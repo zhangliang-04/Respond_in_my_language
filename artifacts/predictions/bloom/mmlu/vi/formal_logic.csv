@@ -1,0 +1,281 @@
+0,1,2,3,4,5,correct,choiceA_probs,choiceB_probs,choiceC_probs,choiceD_probs
+"Xác định kết luận của luận điệu sau. Không dễ để không nhận ra sự suy yếu về trí thông minh do cảm xúc mà chúng ta quan sát ở những đối tác hàng ngày. Tính kiêu căng của nhận thức của chúng ta, nó thuộc về cơ chế bảo vệ mạnh nhất, lại cản trở các tập đoàn không phải ý thức. Vì vậy, khó để thuyết phục người ta nhận thức được bất tỉnh, và đồng thời dạy họ những gì mà kiến thức ý thức của họ mâu thuẫn với. (Sigmund Freud, The Origin and Development of Psychoanalysis)",Không dễ để không nhận ra sự suy yếu về trí thông minh do cảm xúc mà chúng ta quan sát ở những đối tác hàng ngày.,"Tính kiêu căng của nhận thức của chúng ta, nó thuộc về cơ chế bảo vệ mạnh nhất, lại cản trở các tập đoàn không phải ý thức.","Vì vậy, khó để thuyết phục người ta nhận thức được bất tỉnh, và đồng thời dạy họ những gì mà kiến thức ý thức của họ mâu thuẫn với.","Khó để thuyết phục người ta nhận thức được bất tỉnh, và đồng thời dạy họ những gì mà kiến thức ý thức của họ mâu thuẫn với.",D,False,0.1498122662305832,0.32279959321022034,0.2269182950258255,0.29404526948928833
+Chọn câu logic hợp lý nhất để diễn đạt ý nghĩa sau trong lý thuyết tuyên bố. David giảng dạy Chris. (c: Chris; d: David; Txy: x giảng dạy y),Tdc,Tcd,Tcc,dTc,A,False,0.18609224259853363,0.33109989762306213,0.24647481739521027,0.2304476946592331
+"Chọn tối ưu ý nghĩa bằng tiếng Anh của mệnh đề được cho, sử dụng khóa dịch sau: Ax: x là căn hộ Hx: x là ngôi nhà Lx: x lớn hơn Bxy: x lớn hơn y (∃x)[(Ax • Lx) • (∃y)(Hy • Bxy)]",Một số ngôi nhà lớn lớn hơn một số căn hộ.,Một số nhà lớn hơn tất cả các căn hộ lớn.,Một số căn hộ lớn hơn một số nhà.,Một số nhà lớn hơn một số căn hộ lớn.,C,False,0.17260566353797913,0.266813188791275,0.254626989364624,0.29180213809013367
+"Tạo bảng chân trị hoàn chỉnh cho lập luận sau. Sau đó, sử dụng bảng chân trị đó để xác định lập luận là hợp lệ hay không. Nếu lập luận không hợp lệ, chọn một phương án mà nêu bật một phản ví dụ. (Có thể có các phản ví dụ khác.)
+~G ⊃ H
+~H / G",Hợp lệ,Không hợp lệ. Phản ví dụ khi G và H đúng,Không hợp lệ. Phản ví dụ khi G đúng và H sai,Không hợp lệ. Phản ví dụ khi H đúng và G sai,A,False,0.17579232156276703,0.3588763475418091,0.2329118698835373,0.22610488533973694
+"Sử dụng khóa sau để dịch công thức PL cho từng câu tiếng Anh tự nhiên.
+A: Marina đang đọc sách Percy Jackson.
+B: Izzy đang chơi Minecraft.
+C: Emily dừng làm việc.
+D: Russell nấu bữa tối.
+E: Ashleigh ghé qua.
+(~B • E) ⊃ D",Nếu không phải cả hai Izzy chơi Minecraft và Ashleigh ghé qua thì Russell sẽ nấu bữa tối.,Nếu cả hai Izzy không chơi Minecraft và Ashleigh không ghé qua thì Russell sẽ nấu bữa tối.,Khi Izzy chơi Minecraft và Ashleigh ghé qua thì Russell sẽ nấu bữa tối.,Russell nấu bữa tối là điều đủ để Izzy không chơi Minecraft và Ashleigh ghé qua.,B,True,0.2888876497745514,0.2891031801700592,0.20582646131515503,0.2084684818983078
+"Chọn phát biểu Tiếng Anh được đưa ra tốt nhất với đề án đã cho, sử dụng chìa khóa dịch sau: Ax: x là một căn hộ Hx: x là một ngôi nhà Lx: x lớn hơn Bxy: x lớn hơn y (∃x)[Hx • (∀y)(Ay ⊃ Bxy)]",Một số nhà nhỏ hơn tất cả các căn hộ.,Mọi ngôi nhà đều lớn hơn tất cả các căn hộ.,Một số căn hộ nhỏ hơn tất cả các ngôi nhà.,Một số ngôi nhà lớn hơn tất cả các căn hộ.,D,False,0.1697441041469574,0.3001064658164978,0.2441817671060562,0.27509286999702454
+"Xây dựng một bảng chân trị đầy đủ cho luận điểm sau. Sau đó, sử dụng bảng chân trị đó để xác định xem luận điểm có hợp lệ hay không. Nếu luận điểm không hợp lệ, hãy chọn một phương án trình bày một điều bác bỏ. (Có thể có các điều bác bỏ khác.)
+~K ≡ L / (K · L) ∨ (K · ~L)",Hợp lệ,Không hợp lệ. Điều bác bỏ khi K và L đều đúng,Không hợp lệ. Điều bác bỏ khi K đúng và L sai,Không hợp lệ. Điều bác bỏ khi L đúng và K sai,D,False,0.22902235388755798,0.31818079948425293,0.26160311698913574,0.1867009550333023
+"Xác định tiền đề của mệnh đề điều kiện sau đây: Nếu trường đại học không tăng trợ cấp tài chính, thì Chủ tịch không thông qua hoặc Hội đồng quản trị ngăn cản.",Trường đại học tăng trợ cấp tài chính.,Trường đại học không tăng trợ cấp tài chính.,Hội đồng quản trị ngăn cản.,Chủ tịch không thông qua.,B,True,0.2832808494567871,0.28382980823516846,0.2261059284210205,0.2012946605682373
+"Đề xuất nào sau đây là hệ quả trực tiếp (một bước) trong PL của các tiền đề đã cho?
+~E ⊃ ~F
+G ⊃ F
+H ∨ ~E
+H ⊃ I
+~I",E ⊃ F,F ⊃ G,H ⊃ ~E,~H,D,True,0.21094319224357605,0.26617899537086487,0.24370208382606506,0.26853081583976746
+"Lựa chọn công thức PL nào dưới đây là biểu hiện tốt nhất cho câu sau?
+Mọi người đều yêu Raymond, hoặc không.",L,~L,L • ~L,L ∨ ~L,D,True,0.15765395760536194,0.26495495438575745,0.2839289605617523,0.286385715007782
+Chọn đáp án phù hợp nhất vào mệnh đề logic tiền định sau đây. Tất cả các vua đều may mắn hơn tất cả những kẻ ăn mày. (Kx: x là một vua; Px: x là một kẻ ăn mày; Lxy: x may mắn hơn y),(∀x)[Kx ⊃ (∀y)(Py ⊃ Lxy)],(∀x)[Kx ⊃ (∀y)(Lxy ⊃ Py)],(∀x)(∀y)[(Kx • Py) ⊃ Lyx],(∀x)[(Kx • (∀y)(Py)) ⊃ Lxy],A,True,0.31901195645332336,0.2248913198709488,0.23851729929447174,0.20783977210521698
+"Xây dựng một bảng chân trị hoàn chỉnh cho các cặp mệnh đề sau. Sau đó, dựa trên các bảng chân trị, xác định xem các câu phát biểu có phải là tương đương logic hay trái ngược. Nếu không phải, xác định xem chúng có nhất quán hay không nhất quán. Lý giải câu trả lời của bạn.
+(~M ⊃ ~N) ∨ (O ≡ N) và (~M · N) · [(~O ∨ ~N) · (O ∨ N)]",Tương đương logic,Trái ngược,"Không tương đương logic hoặc trái ngược, nhưng nhất quán",Không nhất quán,B,False,0.17059186100959778,0.2603170573711395,0.3923685550689697,0.16979137063026428
+"Những mục đích nào sau đây là học quẹ (một bước) trực tiếp của các giải thích sau? E ⊃ ~F
+~F ⊃ G
+~G",E ⊃ F,F ⊃ G,G ⊃ E,~~F,D,True,0.21914304792881012,0.2505022883415222,0.2514112591743469,0.26312920451164246
+"Sử dụng bảng chân trị gián tiếp để xác định xem luận điểm sau đây có hợp lệ hay không. Nếu luận điểm là vô hiệu, hãy chọn một tùy chọn mà cho một ví dụ phản chứng. (Có thể có các phản chứng khác nhau.)
+E ⊃ (F ∨ ~G)
+F ⊃ (~E ∨ ~G) / ~(E ≡ F)",Hợp lệ,"Vô hiệu. Ví dụ phản chứng khi E, F, và G là đúng",Vô hiệu. Ví dụ phản chứng khi E và F là đúng và G là sai,"Vô hiệu. Ví dụ phản chứng khi E, F, và G là sai",C,False,0.186285600066185,0.36666300892829895,0.23989862203598022,0.20272859930992126
+"Sử dụng bảng chân trị gián tiếp để xác định xem luận điểm sau có hợp lý không. Nếu luận điểm là không hợp lý, hãy chọn một phương án mà có một phản ví dụ. (Có thể có các phản ví dụ khác.)
+H ≡ (~I ∨ J)
+H ∨ ~J / ~I",Hợp lệ,"Không hợp lệ. Phản ví dụ khi H, I và J đều sai",Không hợp lệ. Phản ví dụ khi H và I đúng và J sai,Không hợp lệ. Phản ví dụ khi I đúng và H và J sai,D,False,0.21061158180236816,0.39014795422554016,0.21209672093391418,0.18086038529872894
+Chọn lựa chọn đúng nhất vào đúng lý thuyết hình thức. Một vài lính cứu hỏa cứu nạn nhân khỏi tai hoạ. (Dx: x là nguy hiểm; Fx: x là lính cứu hỏa; Vx: x là nạn nhân; Rxyz: x cứu y khỏi z),(∃x){Fx • (∀y)[Dy ⊃ (∃z)(Vz • Rxyz)]},(∃x){Fx • (∃y)[Vy • (∃z)(Dz • Rxyz)]},(∃x){Fx • (∃y)(∃z)[(Vy • Dz) • Rxzy]},(∀x){Fx ⊃ (∃y)[Vy . (∃z)(Dz • Rxyz)]},B,True,0.2693435549736023,0.30927368998527527,0.2466953992843628,0.16546903550624847
+"Xác định giá trị trước của phương án điều kiện sau: Đại học sẽ tăng học phí nếu và chỉ nếu, cả thống đốc đồng ý và hội đồng quản trị đề xuất.",Đại học tăng học phí.,Thống đốc đồng ý.,Hội đồng quản trị đề xuất.,Không có phương án nào đúng.,D,False,0.2628970444202423,0.3133445680141449,0.22662191092967987,0.19122172892093658
+Chọn câu khẳng định phù hợp nhất trong lý thuyết mệnh đề. Tất cả các hành tinh đều nhỏ hơn sao Mộc. (j: Sao Mộc; Px: x là một hành tinh; Sxy: x nhỏ hơn y),(∃x)(Px • Sxj),(∀x)(Px • Sxj),(∀x)(Px ⊃ Sjx),(∀x)(Px ⊃ Sxj),D,False,0.273753821849823,0.21802881360054016,0.2510473132133484,0.24895067512989044
+Chọn câu đúng nhất trong số các công thức logic liên quan đến cụm từ đã cho. José giới thiệu Wilma cho Kevin. (j: José; k: Kevin; w: Wilma; Ixyz: x giới thiệu y cho z),Iwkj,Ijwk,Iwjk,Ijkw,B,True,0.21184520423412323,0.4208811819553375,0.19308748841285706,0.1709222048521042
+Chọn lựa chọn phù hợp nhất về logic cái khẳng định sau: Không có tác phẩm điêu khắc nào là con người.,~Pa,(∀x)(Ax ⊃ ~Px),~Ap,(∀x)(Ax • ~Px),B,False,0.2627113461494446,0.2150207757949829,0.21349279582500458,0.2994883358478546
+"Xây dựng một bảng chân trị hoàn chỉnh cho lập luận sau. Sau đó, sử dụng bảng chân trị để xác định liệu lập luận có hợp lệ hay không. Nếu lập luận là không hợp lệ, chọn một phương án mà liệt kê một phản ví dụ. (Có thể có các phản ví dụ khác.)
+P ⊃ Q
+Q · R / ~P · R",Hợp lệ,"Không hợp lệ. Phản ví dụ khi P, R, và Q đều đúng",Không hợp lệ. Phản ví dụ khi P và Q đúng và R sai,Không hợp lệ. Phản ví dụ khi R và Q đúng và P sai,B,True,0.21007420122623444,0.34918683767318726,0.27623793482780457,0.15948684513568878
+Chọn bản dịch tốt nhất vào lý thuyết vị từ. Marco di chuyển từ Ý đến Tây Ban Nha. (i: Ý; m: Marco; s: Tây Ban Nha; Mxyz: x di chuyển đến y từ z),Msim,Mmis,Mims,Mmsi,D,False,0.19569484889507294,0.3459317982196808,0.296702116727829,0.15371696650981903
+"Chọn câu diễn đạt tiếng Anh tốt nhất cho phát biểu được cho, sử dụng chìa khóa dịch sau đây: Ax: x là căn hộ Hx: x là nhà Lx: x lớn Bxy: x lớn hơn y (∀x){Ax ⊃ (∀y)[(Hy • Ly) ⊃ ∼Bxy]}",Tất cả các căn hộ đều không lớn hơn một số ngôi nhà lớn.,Không có căn hộ nào lớn hơn bất kỳ ngôi nhà lớn nào.,Tất cả các ngôi nhà lớn đều không lớn hơn một số căn hộ.,Không có ngôi nhà lớn nào lớn hơn tất cả các căn hộ.,B,True,0.1782563179731369,0.38117730617523193,0.2424089014530182,0.18554116785526276
+"Xây dựng bảng chân trị hoàn chỉnh cho luận điểm sau. Sau đó, sử dụng bảng chân trị để xác định xem luận điểm là hợp lệ hay không hợp lệ. Nếu luận điểm không hợp lệ, hãy chọn một tùy chọn mà đưa ra một phản ví dụ. (Có thể có các phản ví dụ khác.)
+J ≡ ~K
+J ∨ L
+~K / L",Hợp lệ,Không hợp lệ. Phản ví dụ khi J và K là đúng và L là sai,Không hợp lệ. Phản ví dụ khi J là đúng và K và L là sai,Không hợp lệ. Phản ví dụ khi K là đúng và J và L là sai,C,False,0.20292729139328003,0.3581027388572693,0.2527846693992615,0.18116740882396698
+"Hãy chọn công thức của PL tốt nhất biểu diễn câu sau đây:
+Pablo sẽ đi đến cửa hàng nếu và chỉ nếu, anh trai của anh ta lái xe và trả tiền xăng.",(P ≡ D) ≡ G,(D • G) ⊃ P,P ⊃ (D • G),P ≡ (D • G),D,False,0.2841850221157074,0.2606550455093384,0.265441358089447,0.18228542804718018
+"Sử dụng bảng chân trị gián tiếp để xác định xem mỗi tập các mệnh đề có mâu thuẫn hay không. Nếu tập hợp đó có thể duy trì, hãy chọn một tùy chọn với giá trị hợp lệ. (Có thể có các giá trị hợp lệ khác.) 
+D ≡ E
+F ∨ D
+~E · ~F",Mâu thuẫn,"Hợp lệ. Giá trị hợp lệ khi D, E, và F đều đúng","Hợp lệ. Giá trị hợp lệ khi D và E đúng, và F sai","Hợp lệ. Giá trị hợp lệ khi D và F đúng, và E sai",A,False,0.1577410250902176,0.3056190013885498,0.30291518568992615,0.22749915719032288
+"Trong các công thức sau đây của PL, công thức nào là biểu tượng tốt nhất cho câu sau?
+Nhà hàng phục vụ bánh ngọt hoặc bánh phô mai hoặc kem làm tráng miệng.",P ∨ (C ∨ I),(P ∨ C) ∨ I,P ∨ C ∨ I,Lựa chọn A và B,D,False,0.28452542424201965,0.4590078592300415,0.13267925381660461,0.10898129642009735
+"Công thức PL nào sau đây là biểu thức tốt nhất của câu sau?
+Nếu Beth đi xe đạp, cô ấy sẽ đến chỗ làm sớm hơn.",B ⊃ W,W ⊃ B,B ≡ W,Cả A và B,A,False,0.21736305952072144,0.3706544041633606,0.20475023984909058,0.20145444571971893
+Chọn phát biểu chân lý đúng nhất: Taylor hoặc Eric là một chàng trai uống latte.,Lt ∨ Le,Lx ∨ Ly,tL ∨ eL,Tl ⊃ El,A,False,0.15375028550624847,0.28133800625801086,0.3436298668384552,0.21513040363788605
+"Sử dụng bảng chân trị gián tiếp để xác định xem lập luận sau có hợp lệ hay không. Nếu lập luận không hợp lệ, hãy chọn một lựa chọn giới thiệu một phản ví dụ. (Có thể có các phản ví dụ khác nhau.)
+E ⊃ F
+G ⊃ ~F / ~G ∨ ~E",Hợp lệ,"Không hợp lệ. Phản ví dụ khi E, F và G đều đúng",Không hợp lệ. Phản ví dụ khi E và G đúng và F sai,Không hợp lệ. Phản ví dụ khi F và G đúng và E sai,A,False,0.17856302857398987,0.3402124047279358,0.26277047395706177,0.2128812074661255
+"Sử dụng bảng chân trị gián tiếp để xác định liệu mỗi tập mệnh đề có là thống nhất. Nếu tập hợp đó thống nhất, hãy chọn một tùy chọn với đánh giá thống nhất. (Có thể có các đánh giá thống nhất khác.)
+A ⊃ (~B ∨ C)
+C ⊃ D
+A ∨ (B · ~D)
+A ≡ (B ⊃ D)",Không thống nhất,Thống nhất. Đánh giá thống nhất khi A và D đúng và B và C sai,"Thống nhất. Đánh giá thống nhất khi A, B và D đúng và C sai",Thống nhất. Đánh giá thống nhất khi C và D đúng và A và B sai,B,True,0.22669634222984314,0.32129648327827454,0.22378487884998322,0.22060555219650269
+"Xây dựng một bảng chân trị đầy đủ cho luận điệu sau. Sau đó, sử dụng bảng chân trị, xác định xem luận điệu có hợp lệ hay không. Nếu luận điệu là không hợp lệ, hãy chọn một lựa chọn cho một trường hợp phản ví dụ. (Có thể có các phản ví dụ khác chưa liệt kê.)
+M ∨ N
+~M · O / N",Hợp lệ,Không hợp lệ. Phản ví dụ khi M và O đúng và N sai,Không hợp lệ. Phản ví dụ khi M đúng và O và N sai,Không hợp lệ. Phản ví dụ khi O đúng và M và N sai,A,False,0.20246653258800507,0.3117631673812866,0.3021147847175598,0.1784370094537735
+"Đâu trong các mệnh đề sau là hệ quả trực tiếp (một bước) trong PL của các giả thiết đã cho?
+U ⊃ W
+W ⊃ (X ≡ ~Y)
+(X ≡ ~Y) ⊃ Z
+~Z",U ⊃ Z,U ∨ W,~W,~(X ≡ ~Y),D,True,0.2015051543712616,0.2388336956501007,0.23465287685394287,0.3173951208591461
+"Xác định giá trị trước đó của giả thiết có điều kiện sau: Nếu đội ong không thắng trận đầu tiên của họ, thì cả đội lợn kiến ​​và đội đầu chóp sẽ thắng trận đầu tiên của họ.",Đội lợn kiến ​​sẽ thắng trận đầu tiên của họ.,Đội ong không thắng trận đầu tiên của họ.,Đội đầu chóp sẽ thắng trận đầu tiên của họ.,Cả đội lợn kiến ​​và đội đầu chóp đều sẽ thắng trận đầu tiên của họ.,B,False,0.2525283694267273,0.25552019476890564,0.25690168142318726,0.22863130271434784
+Chọn câu đúng nhất trong số các câu dưới đây để biểu diễn trong mệnh đề logic. Holly yêu Frances. (f: Frances; h: Holly; Lxy: x yêu y),hLf,fLh,Lfh,Lhf,D,False,0.15535035729408264,0.3733982443809509,0.2766120135784149,0.18887382745742798
+"Sử dụng bảng chân trị gián tiếp để xác định xem luận điệu sau đây có hợp lệ không. Nếu luận điệu không hợp lệ, hãy chọn một lựa chọn làm nêu một trường hợp phản ví dụ. (Có thể có các trường hợp phản ví dụ khác.)
+P ⊃ (Q ∨ R)
+(Q · S) ⊃ ~P
+~(~Q ∨ R) / ~P",Hợp lệ,"Không hợp lệ. Một trường hợp phản ví dụ là khi P, Q, R, và S đều đúng",Không hợp lệ. Một trường hợp phản ví dụ là khi P và Q đều đúng và R và S đều sai,"Không hợp lệ. Một trường hợp phản ví dụ là khi P, R, và S đều đúng và Q sai",C,False,0.17857734858989716,0.36975595355033875,0.2416331171989441,0.20592622458934784
+"Xây dựng một bảng chân trị đầy đủ cho luận điệu sau đây. Sau đó, sử dụng bảng chân trị để xác định xem luận điệu đó có hợp lệ hay không. Nếu luận điệu không hợp lệ, hãy chọn một tùy chọn cung cấp một phản ví dụ. (Có thể có các phản ví dụ khác nhau.)
+T ∨ U
+W · T / U",Hợp lệ,Không hợp lệ. Phản ví dụ khi T và W đều đúng và U là sai,Không hợp lệ. Phản ví dụ khi T đúng và W và U đều sai,Không hợp lệ. Phản ví dụ khi W đúng và T và U đều sai,B,True,0.19984304904937744,0.32375484704971313,0.2995625436306,0.17214049398899078
+Xác định ngữ cảnh của giả thiết có điều kiện sau đây: Đại học tăng học phí nếu cả thống đốc tán thành và hội đồng quản trị khuyến khích điều đó.,Đại học tăng học phí.,Thống đốc tán thành điều này.,Hội đồng quản trị khuyến khích điều đó.,Cả thống đốc tán thành và hội đồng quản trị khuyến khích điều đó.,D,False,0.2772195339202881,0.24490498006343842,0.21639393270015717,0.2555186450481415
+"Xác định tiền đề của mệnh đề điều kiện sau: Nhà hàng không có đậu hạt, vì vậy họ phục vụ ngô và khoai tây thay thế.",Nhà hàng có đậu hạt.,Nhà hàng không có đậu hạt.,Nhà hàng phục vụ ngô.,Nhà hàng phục vụ khoai tây.,B,False,0.26130279898643494,0.24677444994449615,0.24675843119621277,0.24002011120319366
+Chọn câu tường minh logic đúng nhất cho đoạn văn sau. Tất cả kẹo jelly đều ngọt hơn tất cả các loại trái cây. (Fx: x là một loại trái cây; Jx: x là kẹo jelly; Sxy: x ngọt hơn y),(∀x)[Fx ⊃ (∀y)(Jy ⊃ Sxy)],(∀x)(∀y)[(Fx • Jy) • Sxy],(∀x)(∀y)[Sxy ⊃ (Fy • Jx)],(∀x)[Jx ⊃ (∀y)(Fy ⊃ Sxy)],D,False,0.26268094778060913,0.2703249454498291,0.23908889293670654,0.21887488663196564
+"Xác định kết luận của bài luận sau đây. Rằng thế giới là ý tưởng của tôi là một sự thật có hiệu lực đối với mọi sinh vật sống, nhưng chỉ có con người mới có thể suy ngẫm về nó. Khi làm như vậy, anh ta đạt được sự khôn ngoan triết học. Không có sự thật nào chắc chắn tuyệt đối hơn rằng tất cả những gì tồn tại để hiểu biết và do đó thế giới này chỉ là đối tượng trong quan hệ với chủ thể, sự nhận thức của người nhận thức. Thế giới là một ý tưởng. (Arthur Schopenhauer, Thế giới như ý muốn và ý tưởng)",Thế giới là một ý tưởng.,"Rằng thế giới là ý tưởng của tôi là một sự thật có hiệu lực đối với mọi sinh vật sống, nhưng chỉ có con người mới có thể suy ngẫm về nó.","Khi làm như vậy, anh ta đạt được sự khôn ngoan triết học.","Không có sự thật nào chắc chắn tuyệt đối hơn rằng tất cả những gì tồn tại để hiểu biết và do đó thế giới này chỉ là đối tượng trong quan hệ với chủ thể, sự nhận thức của người nhận thức.",A,False,0.1654033362865448,0.3142572045326233,0.23298399150371552,0.2818461060523987
+Chọn biểu diễn hợp lý nhất trong logic liên từ cho mệnh đề. Leo cao hơn Cathy. (c: Cathy; l: Leo; Txy: x cao hơn y),Tlc,Tcl,lTc,cTl,A,False,0.195331871509552,0.30915379524230957,0.29594284296035767,0.19285669922828674
+"Xây dựng một bảng chân trị đầy đủ cho các cặp mệnh đề sau. Tiếp theo, sử dụng bảng chân trị để xác định liệu các câu lệnh có tương đương logic hoặc mâu thuẫn. Nếu không phải thì xác định xem chúng có nhất quán hay không nhất quán. Lí do cho câu trả lời của bạn. C ⊃ (D · C) và C · ~D",Tương đương logic,Mâu thuẫn,"Không tương đương logic cũng không mâu thuẫn, nhưng đồng nhất",Không đồng nhất,C,True,0.2219933271408081,0.271452397108078,0.3601033091545105,0.13690732419490814
+"Xây dựng một bảng chân trị hoàn chỉnh cho các cặp mệnh đề sau. Sau đó, sử dụng bảng chân trị, xác định liệu các mệnh đề này có tương đương logic hoặc trái ngược logic. Nếu không phải, xác định liệu chúng có nhất quán hoặc không nhất quán. Lý giải câu trả lời của bạn. 
+~O ⊃ P và O ∨ P",Tương đương logic,Trái ngược logic,"Không phải là tương đương logic cũng không phải là trái ngược logic, nhưng là nhất quán",Không nhất quán,A,False,0.19859200716018677,0.2669234871864319,0.4006117582321167,0.12525327503681183
+"Sử dụng bảng chân trị gián tiếp để xác định xem luận điểm sau đây có hợp lệ không. Nếu luận điểm không hợp lệ, hãy chọn một tùy chọn cung cấp một phản ví dụ. (Có thể có các phản ví dụ khác nhau.)
+(T · ~U) ⊃ ~W
+~W ⊃ X
+~Z ⊃ W
+~(X · Z) / T ⊃ U",Hợp lệ,"Không hợp lệ. Phản ví dụ khi T, X và Z là đúng và U và W là sai","Không hợp lệ. Phản ví dụ khi T và X là đúng và U, W và Z đều là sai","Không hợp lệ. Phản ví dụ khi T, W và Z là đúng và U và X là sai",A,False,0.17910130321979523,0.32879438996315,0.2643651068210602,0.2233322113752365
+Chọn lựa chọn dịch thành câu logic phát biểu tốt nhất: Cecilia làm tan nát trái tim tôi nếu và chỉ nếu Maria là một vấn đề hoặc một cô gái.,Bc ≡ (Pm ∨ Gm),Bc ≡ (Pm • Gm),Bc ⊃ (Pm ∨ Gm),Cb ⊃ (Pm • Gm),A,False,0.11783143132925034,0.2860439419746399,0.2582511603832245,0.3231234848499298
+"Hãy chọn câu luận lí tốt nhất: Nếu Delilah đang ở thành phố New York, thì Juana đang ở Bogota hoặc Layla đang ở San Juan.",Nd ⊃ (Bj • Sl),Dn ≡ (Bx • Ly),Nd ≡ (Bj • Sl),Nd ⊃ (Bj ∨ Sl),D,False,0.20740798115730286,0.24277004599571228,0.30781280994415283,0.2360060214996338
+"Sử dụng khóa sau để dịch công thức PL sau thành câu tiếng Anh tự nhiên.
+A: Marina đang đọc một quyển sách của Percy Jackson.
+B: Izzy chơi Minecraft.
+C: Emily ngừng làm việc.
+D: Russell chuẩn bị cơm tối.
+E: Ashleigh ghé qua.
+~(A ⊃ B) • (B ⊃ ~E)","Không phải trường hợp đọc một quyển sách của Percy Jackson của Marina ngụ ý rằng Izzy đang chơi Minecraft, nhưng việc Izzy chơi Minecraft đúng có ngụ ý rằng Ashleigh sẽ không ghé qua.","Nếu Marina không đọc một quyển sách của Percy Jackson, Izzy sẽ chơi Minecraft, điều này ngụ ý rằng Ashleigh không ghé qua.","Việc Marina đọc một quyển sách của Percy Jackson không ngụ ý rằng Izzy đang chơi Minecraft, nhưng Izzy chơi Minecraft miễn sao Ashleigh không ghé qua.","Không chính xác rằng Marina chỉ đọc một quyển sách của Percy Jackson khi Izzy đang chơi Minecraft, nhưng Izzy chơi Minecraft chỉ khi Ashleigh ghé qua.",A,False,0.20595839619636536,0.341665118932724,0.2144833356142044,0.23015838861465454
+"Sử dụng bảng chân trị gián tiếp để xác định xem lập luận sau đây có hợp lệ không. Nếu lập luận không hợp lệ, hãy chọn một tùy chọn cho phép trình bày một phản ví dụ. (Có thể có các phản ví dụ khác.)
+(A ∨ B) ⊃ C
+C ⊃ ~D / D ⊃ A",Hợp lệ,"Không hợp lệ. Phản ví dụ khi B, C, và D đúng và A sai",Không hợp lệ. Phản ví dụ khi B và D đúng và A và C sai,"Không hợp lệ. Phản ví dụ khi A, B, và C sai và D đúng",D,False,0.12216462939977646,0.3820852041244507,0.2871188223361969,0.20272238552570343
+"Chọn sự diễn giải tiếng Anh tốt nhất cho các lập luận cho trước trong logic phát biểu. 
+Dh ⊃ ~Pt 
+ (∀x) Px ∨ (∀x) Mx 
+ ~Mb 	/ ~Dh","Nếu cơn đau đầu của tôi là trạng thái hỗn hợp, thì cơn gãi của bạn là trạng thái vật lý. Hoặc mọi thứ đều vật lý hoặc mọi thứ đều tâm lý. Nhưng ngón chân cái bị gãy của tôi không phải là trạng thái tâm lý. Vì vậy, cơn đau đầu của tôi không phải là trạng thái hỗn hợp.","Nếu cơn đau đầu của tôi là trạng thái hỗn hợp, thì cơn gãi của bạn không phải là trạng thái vật lý. Hoặc mọi thứ đều vật lý hoặc mọi thứ đều tâm lý. Nhưng ngón chân cái bị gãy của tôi không phải là trạng thái tâm lý. Vì vậy, cơn đau đầu của tôi không phải là trạng thái hỗn hợp.","Nếu cơn đau đầu của tôi là trạng thái hỗn hợp, thì cơn gãi của bạn không phải là trạng thái vật lý. Nếu mọi thứ đều vật lý thì mọi thứ đều tâm lý. Nhưng ngón chân cái bị gãy của tôi không phải là trạng thái tâm lý. Vì vậy, cơn đau đầu của tôi không phải là trạng thái hỗn hợp.","Nếu cơn đau đầu của tôi là trạng thái hỗn hợp, thì cơn gãi của bạn không phải là trạng thái vật lý. Mọi thứ đều là vật lý hoặc tâm lý. Nhưng ngón chân cái bị gãy của tôi không phải là trạng thái tâm lý. Vì vậy, cơn đau đầu của tôi không phải là trạng thái hỗn hợp.",B,True,0.11589488387107849,0.3391319811344147,0.27710574865341187,0.2530001699924469
+"Từ những giả thiết sau đây, mệnh đề nào là hệ quả trực tiếp (một bước) trong PL?
+A ⊃ (B • C)
+~(B • C)
+A ∨ (D ∨ B)",A,~A,B,~B,B,False,0.2639980614185333,0.19786876440048218,0.2922643721103668,0.2368762046098709
+"Từ các giả thiết sau, đề xuất nào là kết quả trực tiếp (một bước) trong PL?
+(N ⊃ ~O) ⊃ (O ∨ Q)
+P ⊃ (N ⊃ ~O)
+N ⊃ P",P,N ⊃ ~O,O ∨ Q,~P,A,False,0.22750218212604523,0.26697421073913574,0.2640441060066223,0.23568525910377502
+Chọn lựa chọn chuyển đổi thành hệ thức lô-gic đúng nhất. Trái đất không lớn hơn sao Mộc. (e: Trái đất; j: Sao Mộc; Bxy: x lớn hơn y),~Bje,Bej,Bje~,~Bej,D,False,0.15978121757507324,0.29435163736343384,0.2869347333908081,0.24977105855941772
+Xác định giả thuyết của đề xuất có điều kiện sau: Thắng trận đầu tiên của đội The Bees là điều cần thiết cho việc đội Aardvarks hoặc đội Chipmunks không thắng trận đầu tiên của họ.,Đội Aardvarks không thắng trận đầu tiên của họ.,Đội The Bees thắng trận đầu tiên của họ.,Đội Chipmunks không thắng trận đầu tiên của họ.,Hoặc đội Aardvarks hoặc đội Chipmunks không thắng trận đầu tiên của họ.,D,False,0.22595280408859253,0.29909512400627136,0.20863443613052368,0.2607450783252716
+Xác định tiền đề của mệnh đề có điều kiện sau đây: The Bees win their first game only if either the Aardvarks or the Chipmunks do not win their first games.,Aardvarks không thắng trận đầu tiên của họ.,The Bees thắng trận đầu tiên của họ.,Các con sóc không thắng trận đầu tiên của họ.,Hoặc là Aardvarks hoặc là các con sóc không thắng trận đầu tiên của họ.,B,False,0.21843338012695312,0.27083244919776917,0.2302434742450714,0.2735930383205414
+Chọn lựa chọn định lí giác tốt nhất: Một số cầu thủ không bị thương.,~Ia,(∃x)(Ax • ~Ix),~Ai,(∃x)(Ix ∨ ~Ax),B,False,0.1977258324623108,0.24035926163196564,0.2590138912200928,0.29389166831970215
+"Xây dựng bảng chân trị đầy đủ cho các cặp mệnh đề sau. Sau đó, sử dụng bảng chân trị, xác định xem các câu lệnh có tương đương logic hoặc trái ngược nhau hay không. Nếu không, xác định xem chúng tương thích hoặc không tương thích. Chứng minh câu trả lời của bạn.
+I ≡ ~ H và ~(~ I ≡ H)",Tương đương logic,Trái ngược nhau,"Không tương đương logic cũng không trái ngược nhau, nhưng tương thích",Không tương thích,B,False,0.19354447722434998,0.2773337960243225,0.3333284556865692,0.18990382552146912
+"Sử dụng bảng chân trị gián tiếp để xác định liệu mỗi tập câu đề có nhất quán hay không. Nếu tập hợp ĐẠT NHẤT QUÁN, chọn một tùy chọn với đánh giá nhất quán. (Có thể có đánh giá khác nhất quán.)
+(T ⊃ U) ⊃ (W ⊃ U)
+T ⊃ ~(U ⊃ X)
+(T ⊃ ~X) ⊃ W",Không nhất quán,"Nhất quán. Đánh giá nhất quán khi U, W, và X đều đúng và T là sai",Nhất quán. Đánh giá nhất quán khi W và X đều đúng và T và U là sai,Nhất quán. Đánh giá nhất quán khi T và U đều đúng và W và X là sai,B,True,0.17524650692939758,0.31903576850891113,0.24321798980236053,0.2561696469783783
+"Chọn lựa chọn đúng nhất theo lô-gic phát biểu: Caroline đáng yêu nếu, và chỉ nếu, Janet đang hẹn hò với Brad.",Cs ⊃ Ej,Sc ≡ Ej,sC ≡ eJ,Sx ≡ Jy,B,False,0.16289466619491577,0.3015756607055664,0.32730111479759216,0.1982634961605072
+"Công thức nào của PL sau đây là biểu tượng tốt nhất cho câu sau đây? 
+Hoặc nhập khẩu thịt bò của Anh là điều kiện đủ để Pháp trợ cấp cho nông nghiệp, hoặc Trung Quốc không thúc đẩy quyền con người khi và chỉ khi Nam Phi cung cấp kim cương.",(E ⊃ F) ∨ (~C ⊃ S),(F ⊃ E) ∨ (S ⊃ ~C,(E ⊃ F) ∨ ~(S ≡ C),(E ⊃ F) ∨ (~C ≡ S),D,False,0.22859393060207367,0.24717365205287933,0.2638034522533417,0.24951410293579102
+"Sử dụng khóa sau để dịch công thức của PL thành câu tự nhiên tiếng Anh. 
+A: Marina đọc một quyển sách Percy Jackson.
+B: Izzy chơi Minecraft.
+C: Emily ngừng làm việc.
+D: Russell chuẩn bị bữa tối.
+E: Ashleigh ghé qua.
+(~A ∨ ~B) ⊃ C","Nếu không phải Marina đọc một quyển sách Percy Jackson hoặc Izzy chơi Minecraft, thì Emily sẽ ngừng làm việc.","Nếu không đồng thời Marina đọc một quyển sách Percy Jackson và Izzy chơi Minecraft, thì Emily sẽ ngừng làm việc.",Hoặc Marina không đọc một quyển sách Percy Jackson hoặc Izzy không chơi Minecraft đều dẫn đến việc Emily ngừng làm việc.,Việc Emily ngừng làm việc là điều kiện đủ để Marina không đọc một quyển sách Percy Jackson hoặc Izzy không chơi Minecraft.,C,False,0.1382153332233429,0.3746226727962494,0.18999262154102325,0.28531718254089355
+"Xác định kết luận của luận điệu sau. Có những người sử dụng biến số tiên đoán; giá trị của các biến số này là thuộc tính. Tiên đoán được yêu cầu trong tất cả các câu mệnh đề không phân biệt có hay không có thuộc tính để tham chiếu. Tiên đoán giả 'F' thông thường được sử dụng cho mục đích giảng dạy. Nếu chúng ta sẽ phân tích về thuộc tính và tham chiếu đến chúng, thì rõ ràng sẽ được phục vụ bằng cách sử dụng các biến số dễ nhận ra và các tên đặc biệt cho các mục đích này, và không hỗn hợp chúng với tiên đoán. (Quine, Triết học logic)",Có những người sử dụng biến số tiên đoán; giá trị của các biến số này là thuộc tính.,Tiên đoán được yêu cầu trong tất cả các câu mệnh đề không phân biệt có hay không có thuộc tính để tham chiếu.,Tiên đoán giả 'F' thông thường được sử dụng cho mục đích giảng dạy.,"Nếu chúng ta sẽ phân tích về thuộc tính và tham chiếu đến chúng, thì rõ ràng sẽ được phục vụ bằng cách sử dụng các biến số dễ nhận ra và các tên đặc biệt cho các mục đích này, và không hỗn hợp chúng với tiên đoán.",D,False,0.18787242472171783,0.27213233709335327,0.2710796594619751,0.26185140013694763
+"Sử dụng khóa sau để dịch công thức PL sau thành câu tiếng Anh tự nhiên.
+A: Marina đọc một cuốn sách Percy Jackson.
+B: Izzy chơi Minecraft.
+C: Emily ngưng làm việc.
+D: Russell nấu bữa tối.
+E: Ashleigh ghé qua.
+~C ∨ D",Nếu Emily không ngưng làm việc thì Russell sẽ nấu bữa tối.,Emily ngưng làm việc trừ khi Russell nấu bữa tối.,Emily ngưng làm việc trừ khi Russell không nấu bữa tối.,Emily không ngưng làm việc trừ khi Russell nấu bữa tối.,D,False,0.24698248505592346,0.38766229152679443,0.14373233914375305,0.21164853870868683
+Chọn câu diễn đạt tốt nhất vào mệnh đề predicate: Abdul và Cleopatra là người Ai Cập.,Ea • Ec,Ea • c,Ae ∨ Ce,Ex • Ey,A,False,0.19660212099552155,0.2934037744998932,0.29335007071495056,0.2007077932357788
+Chọn câu phát biểu hợp lý nhất trong số các câu sau và viết lại dưới dạng lô-gic: Sheena là một ca sĩ punk.,Sx,xS,sP,Ps,D,False,0.1440664827823639,0.26518914103507996,0.3274673819541931,0.24555614590644836
+Chọn lựa chọn đúng nhất trong lô-gic phân nhánh. Kevin được giới thiệu với José bởi Wilma. (j: José; k: Kevin; w: Wilma; Ixyz: x giới thiệu y cho z),Iwjk,Ijkw,Ikjw,Iwkj,D,False,0.20800280570983887,0.43358203768730164,0.20886191725730896,0.14496831595897675
+Chọn câu dịch đúng nhất sang lý thuyết vị từ: Nếu Eileen chơi đàn vi ô lông thì Sherri sẽ hát.,Fe ∨ Ss,eF ⊃ Ss,Fe ∨ Es,Fe ⊃ Ss,D,False,0.1278570145368576,0.27156275510787964,0.3377513587474823,0.25280874967575073
+"Xây dựng một bảng chân trị đầy đủ cho luận điểm sau. Sau đó, sử dụng bảng chân trị để xác định xem luận điểm có hợp lệ hay không. Nếu luận điểm là không hợp lệ, hãy chọn tùy chọn mà cung cấp một phản ví dụ. (Có thể có các phản ví dụ khác.)
+~C ⊃ D
+D ⊃ C / C",Hợp lệ,Không hợp lệ. Phản ví dụ khi C và D đều đúng,Không hợp lệ. Phản ví dụ khi C đúng và D sai,Không hợp lệ. Phản ví dụ khi D đúng và C sai,A,False,0.2190367877483368,0.37682655453681946,0.23789599537849426,0.16083283722400665
+Chọn phát biểu chân lý hợp lý nhất để diễn đạt câu sau: Một số diều xanh di cư.,(∀x)[(Hx • Bx) • Mx],(∃x)[(Hx • Bx) ⊃ Mx],(∀x)[(Hx • Bx) ⊃ Mx],(∃x)[(Hx • Bx) • Mx],D,False,0.26284101605415344,0.21516917645931244,0.27316078543663025,0.23974069952964783
+"Chọn lựa chọn tiếng Anh được tốt nhất trong các luận điểm được đưa ra trong logic phủ định.
+(∃x)(Cx • Ox)
+(∀x)[(~Cx ⊃ ~Bx) ⊃ ~Og]	/ ~Og","Một số bánh quy có yến mạch. Nếu điều gì đó không phải là bánh quy đồng nghĩa với điều đó không có viên chocolate, thì bánh quy này không có yến mạch. Vì vậy, bánh quy này không có yến mạch.","Một số bánh quy có yến mạch. Nếu điều đó không phải là bánh quy và không có viên socola thì nó không có yến mạch. Vì vậy, bánh quy này không có yến mạch.","Một số bánh quy có yến mạch. Nếu điều gì đó không có yến mạch, thì nó không phải là bánh quy và không có viên socola. Vì vậy, bánh quy này không có yến mạch.","Một số bánh quy có yến mạch. Nếu điều không có viên socola nghĩa là nó không phải là bánh quy, thì nó không có yến mạch. Vì vậy, bánh quy này không có yến mạch.",A,False,0.14331141114234924,0.37898004055023193,0.27929264307022095,0.1796804517507553
+"Xác định kết luận của luận điệu sau. All of psychology has gotten stuck in moral prejudices and fears. No one has come close to understanding it as the development of the will to power. However, if a person even begins to regard the effects of hatred, envy, covetousness, and the lust to rule as conditions of life and furthermore, as factors essential to the general economy of life, he will begin to get seasick. At this point, he begins to lose himself, and sail over morality. Thus, psychology becomes again the path to fundamental problems. (Friedrich Nietzsche, Beyond Good and Evil)",Tất cả các lĩnh vực của tâm lý học đều đang bị mắc kẹt trong thành kiến đạo đức và nỗi sợ hãi.,Chẳng ai đến gần được việc hiểu nó là sự phát triển của ý chí phục vụ cho việc có quyền lực.,"Nếu một người ngay cả bắt đầu xem xét các tác động của sự căm ghét, đố kỵ, ham muốn chiếm đóng và tham lam như là điều kiện của cuộc sống và là những yếu tố cần thiết cho nền kinh tế chung của cuộc sống thì ông ta sẽ bắt đầu trở nên say sưa.",Tâm lý học trở thành con đường dẫn đến các vấn đề cơ bản.,D,False,0.3182547986507416,0.28548479080200195,0.1798357367515564,0.2108774334192276
+"Sử dụng bảng chân trị gián tiếp để xác định liệu mỗi tập mệnh đề có nhất quán hay không. Nếu tập hợp đó nhất quán, hãy chọn một tùy chọn có phỏng đoán nhất quán. (Có thể có các phỏng đoán khác nhất quán.)
+~N ≡ (O · P)
+~O ⊃ Q
+N · ~Q",Không nhất quán,"Nhất quán. Phỏng đoán nhất quán khi N, O, và P đúng và Q sai",Nhất quán. Phỏng đoán nhất quán khi N và O đúng và P và Q sai,Nhất quán. Phỏng đoán nhất quán khi N và P đúng và O và Q sai,C,False,0.16999119520187378,0.34576621651649475,0.2651870548725128,0.21288025379180908
+"Hãy chọn công thức PL được cho là tốt nhất để biểu diễn câu sau đây?
+Một người được coi là đã sống với bạn suốt năm nay nếu người đó sinh ra hoặc chết trong năm nay và ngôi nhà của bạn là địa điểm sống suốt thời gian người đó còn sống.",[(B ∨ D) • H] ⊃ L,[L ⊃ (B ∨ D)] • H,L ⊃ [(B ∨ D) • H],(B ∨ D • H) ⊃ L,A,False,0.20559898018836975,0.29693061113357544,0.286433607339859,0.20606616139411926
+"Xây dựng một bảng chân trị hoàn chỉnh cho luận điệu sau đây. Sau đó, sử dụng bảng chân trị để xác định xem luận điệu có hợp lệ hay không. Nếu luận điệu là không hợp lệ, hãy chọn một tùy chọn mà trình bày một phản ví dụ. (Có thể có những phản ví dụ khác.)
+(O ≡ P) ∨ P / P ∨ ~O",Hợp lệ,Không hợp lệ. Phản ví dụ khi O và P là đúng,Không hợp lệ. Phản ví dụ khi O đúng và P sai,Không hợp lệ. Phản ví dụ khi P đúng và O sai,A,False,0.26439592242240906,0.3111811876296997,0.25981470942497253,0.15893003344535828
+Chọn lựa chọn phát biểu chính xác nhất trong lô-gic phân số: Leroy xấu chỉ khi DJ Khaled hét tên của anh ta.,Sk ≡ Bl,Bl ≡ Sk,Bx ⊃ Sy,Bl ⊃ Sk,D,False,0.19862088561058044,0.261256605386734,0.292514830827713,0.2386453002691269
+"Công thức PL nào sau đây là biểu diễn tốt nhất cho câu sau? Nếu George hoặc Harry đăng ký học, thì Ira sẽ không đăng ký học.",(G ⊃ H) ∨ I,(G ∨ H) ⊃ I,(G ⊃ H) ∨ ~I,(G ∨ H) ⊃ ~I,D,False,0.2081904411315918,0.2869996428489685,0.23237639665603638,0.2668744921684265
+"Chọn bản dịch tốt nhất thành lời tổng quát logic: Bà Jackson đã cho tôi mượn một ít đường, nhưng cả Janet và Latoya đều không cho.",Lm ∨ ~(Jl ∨ Ll),Lm • ~(Lj • Ll),Lm • ~(Lj ∨ Ll),Lm ∨ ~(Lj • Ll),C,True,0.12646695971488953,0.2653011977672577,0.330599308013916,0.2645558714866638
+Chọn phương án diễn đạt tốt nhất vào lý thuyết mệnh đề. Một số động vật bị bỏ bê bởi những người độc ác. (Ax: x là một con vật; Cx: x độc ác; Px: x là một người; Nxy: x bỏ mặc y),(∃x)[(Ax • Cx) • (∃y)(Py • Nyx)],(∃x)[(Cx • Px) • (∃y)(Ay • Nxy)],(∃x)[(Ax • Px) • (∃y)(Cy • Nxy)],(∃x)(∃y){[(Ax • Cy) • Py] • Nxy)]},B,False,0.28248724341392517,0.25967320799827576,0.2569447457790375,0.1870216727256775
+" Sử dụng bảng chân trị gián tiếp để xác định xem mỗi tập câu phát biểu có nhất quán hay không. Nếu tập hợp là nhất quán, hãy chọn một tùy chọn với giá trị nhất quán. (Có thể có các giá trị nhất quán khác.)
+(E ⊃ F) ⊃ G
+(~E ∨ F) ≡ (H ∨ I)
+I ⊃ (J ⊃ ~H)
+~G ⊃ ~J",Không nhất quán,"Nhất quán. Giá trị nhất quán khi E đúng và F, G, H, I, và J sai","Nhất quán. Giá trị nhất quán khi E và H đúng và F, G, I, và J sai","Nhất quán. Giá trị nhất quán khi E và I đúng và F, G, H, và J sai",B,True,0.18912434577941895,0.31190136075019836,0.2912590801715851,0.1974252611398697
+Chọn câu diễn đạt tốt nhất bằng logic hậu nghiệm: Một số học sinh làm việc chăm chỉ.,(∃x)(Wx ∨ Sx),(∃x)(Sx ∨ Wx),(∃x)(Sx • Wx),(∃x)(Sx ⊃ Wx),C,True,0.24309058487415314,0.1975216120481491,0.29009464383125305,0.25905948877334595
+"Trong các công thức PL dưới đây, công thức nào là biểu thức tốt nhất của câu sau đây?
+Hoặc là nhập khẩu thịt bò của Anh không phải là điều kiện cần thiết để Pháp bao trợ nông nghiệp, hoặc Trung Quốc đề cao nhân quyền nếu Nam Phi cung cấp kim cương.",(~F ⊃ E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ S),(~F ⊃ E) ∨ (C ≡ S),~(F ⊃ E) ∨ (S ⊃ C),D,False,0.2126334309577942,0.2827151417732239,0.21421939134597778,0.2823594808578491
+"Xây dựng bảng chân trị hoàn chỉnh cho luận điểm sau. Sau đó, sử dụng bảng chân trị để xác định xem luận điểm có hiệu lực hay không. Nếu luận điểm không hiệu lực, hãy chọn một tùy chọn mà trình bày một phản ví dụ. (Có thể có nhiều phản ví dụ khác.)
+ ~A · ~B 
+(A ∨ C) ∨ B / C",Hiệu lực,Không hiệu lực. Phản ví dụ khi A và B đều đúng và C sai,Không hiệu lực. Phản ví dụ khi A đúng và B và C đều sai,Không hiệu lực. Phản ví dụ khi B đúng và A và C đều sai,A,False,0.13764731585979462,0.3345431387424469,0.25615793466567993,0.26372629404067993
+Chọn câu đúng nhất và dịch sang lời tường thuật logic. Tất cả chim sống trong một số tổ. (Bx: x là một con chim; Nx: x là một cái tổ; Lxy: x sống trong y),(∀x)(∀y)[(Bx • Ny) ⊃ Lxy],(∀x)[Bx ⊃ (∃y)(Ny • Lxy)],(∀x)[(∃y)(Ny • Bx) ⊃ Lxy],(∀x)(∃y)[(Bx • Ny) ⊃ Lxy],B,True,0.19586555659770966,0.306392103433609,0.26210156083106995,0.22393137216567993
+"Xác định kết luận của lập luận sau đây. Lý thuyết cực đoan hữu ích gặp rắc rối khi đối mặt với khả năng xuất hiện những con quái vật lợi ích. Một con quái vật lợi ích có được lợi ích khổng lồ, lớn hơn lợi ích bị đánh mất bởi những nỗ lực hy sinh của người khác. Sự hy sinh của ngay cả số lượng lớn những người khác cũng bị che khuất bởi lợi ích của con quái vật lợi ích. Lý thuyết có vẻ như yêu cầu chúng ta tất cả đều phải hy sinh để tăng tổng lợi ích. (Robert Nozick, Anarchy, State, and Utopia)",Lý thuyết cực đoan hữu ích gặp rắc rối khi đối mặt với khả năng xuất hiện những con quái vật lợi ích.,Một con quái vật lợi ích có được lợi ích khổng lồ.,Một con quái vật lợi ích có được lợi ích lớn hơn mức lợi ích bị đánh mất bởi những nỗ lực hy sinh của người khác.,Sự hy sinh của ngay cả số lượng lớn những người khác cũng bị che khuất bởi lợi ích của con quái vật lợi ích.,A,False,0.17385195195674896,0.3400079309940338,0.24302516877651215,0.23816150426864624
+"Sử dụng khóa sau để dịch công thức PL cho thành câu tự nhiên tiếng Anh.
+A: Marina đọc một cuốn sách Percy Jackson.
+B: Izzy chơi Minecraft.
+C: Emily dừng làm việc.
+D: Russell nấu cơm.
+E: Ashleigh ghé thăm.
+(A ∨ ~E) ≡ (D • ~B)",Hoặc là Marina đang đọc một cuốn sách Percy Jackson hoặc Ashleigh không ghé thăm là điều kiện cần cho cả Russell nấu cơm và Izzy không chơi Minecraft.,Hoặc là Marina đang đọc một cuốn sách Percy Jackson hoặc Ashleigh không ghé thăm là điều kiện cần và đủ cho Russell nấu cơm và Izzy chơi Minecraft.,"Marina đọc một cuốn sách Percy Jackson trừ khi Ashleigh ghé thăm nếu, và chỉ nếu, cả Russell nấu cơm và Izzy không chơi Minecraft.","Hoặc là Marina đang đọc một cuốn sách Percy Jackson hoặc Ashleigh không ghé thăm, như một điều kiện cho cả Russell nấu cơm và Izzy không chơi Minecraft.",D,False,0.11583944410085678,0.3361811637878418,0.2529042065143585,0.27743956446647644
+"Câu nào dưới đây là biểu diễn PL tốt nhất của câu sau?
+Brittany thích cá và thằn lằn, nhưng không thích mèo.",F • L • ~C,(F • L) • ~C,(F • L) ∨ ~C,C • (F • L),B,True,0.22446118295192719,0.3130238950252533,0.23430371284484863,0.22255687415599823
+"Công thức PL nào trong các công thức dưới đây là biểu tượng tốt nhất của câu sau?
+Nếu hoặc Harry đăng ký hoặc George không đăng ký, thì Jim sẽ đăng ký.",H ∨ (~G ⊃ J),~(H ∨ G) ⊃ J,(H ∨ ~G) ⊃ J,(H ⊃ ~G) ∨ J,C,True,0.17365103960037231,0.27831992506980896,0.2996794581413269,0.2423940896987915
+"Xây dựng một bảng chân trị đầy đủ cho luận điệu sau. Sau đó, sử dụng bảng chân trị đó, xác định xem luận điệu có hợp lệ hay không. Nếu luận điệu không hợp lệ, hãy chọn một phương án mà cho một phản ví dụ. (Có thể có các phản ví dụ khác nhau.)
+~X ⊃ Y
+Y ⊃ Z
+~Z / ~X",Hợp lệ,"Không hợp lệ. Phản ví dụ khi X, Y, và Z đều đúng",Không hợp lệ. Phản ví dụ khi Y và Z đều đúng và Z sai,Không hợp lệ. Phản ví dụ khi X đúng và Y và Z sai,D,False,0.21003271639347076,0.30522996187210083,0.2875514328479767,0.19237801432609558
+Chọn giải thích dưới đây sao cho phù hợp với lý thuyết hình thức về logic phủ định. Một số người tốt bụng giúp đỡ và bảo vệ một số loài đang bị đe dọa. (Ví dụ: x là một loài bị đe dọa; Kx: x là người tốt bụng; Px: x là một người; Sx: x là một loài; Hxy: x giúp đỡ y),(∃x){(Kx • Px) • (∃y)[(Ey • Sy) • Hxy]},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hxy},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hyx},(∃x)(∃y){[(Kx • Px) • (Ey • Sy)] ⊃ Hxy},A,False,0.23766674101352692,0.23784132301807404,0.28472232818603516,0.23176302015781403
+"Chọn sự diễn giải tiếng Anh tốt nhất cho mệnh đề cho trước, sử dụng bảng chuyển ngữ sau đây: Ax: x là một căn hộ Hx: x là một ngôi nhà Lx: x lớn hơn Bxy: x lớn hơn y (∀x)[Ax ⊃ (∃y)(Hy • Bxy)]",Mỗi căn hộ đều lớn hơn một số nhà.,Mỗi ngôi nhà đều lớn hơn tất cả các căn hộ.,Mỗi ngôi nhà đều lớn hơn một số căn hộ.,Một số ngôi nhà lớn hơn tất cả các căn hộ.,A,False,0.15353554487228394,0.33445242047309875,0.27483612298965454,0.22394323348999023
+"Tạo bảng chân trị hoàn chỉnh cho luận điểm sau. Sau đó, sử dụng bảng chân trị để xác định xem luận điểm có hợp lệ hay không. Nếu luận điểm không hợp lệ, hãy chọn một tùy chọn mà trình bày một phản ví dụ. (Có thể có các phản ví dụ khác).
+Q ≡ R
+~(S ∨ Q) / R",Hợp lệ,Không hợp lệ. Phản ví dụ khi Q và S đúng và R là sai,"Không hợp lệ. Phản ví dụ khi Q đúng và S, R là sai","Không hợp lệ. Phản ví dụ khi Q, S và R đều sai",D,False,0.17783811688423157,0.38923513889312744,0.278814435005188,0.14776518940925598
+Xác định ngữ nguyên của mệnh đề điều kiện sau đây: Đại học tăng học phí chỉ khi thống đốc tán thành và hội đồng quản trị đề xuất nó.,Đại học tăng học phí.,Thống đốc tán thành.,Hội đồng quản trị đề xuất nó.,Thống đốc tán thành và hội đồng quản trị đề xuất nó.,A,True,0.32722216844558716,0.2435998171567917,0.19969068467617035,0.22241950035095215
+"Phát biểu nào sau đây là hệ quả trực tiếp (một bước) trong PL của các tiền đề đã được cho?
+(A ∨ B) ⊃ (C ∨ D)
+A ∨ B
+~C",~A ∨ ~B,~~C,C ∨ D,(A ∨ B) ⊃ D,C,True,0.2066195011138916,0.2563805878162384,0.2660906910896301,0.257175475358963
+"Xác định tiền đề của mệnh đề điều kiện sau: Khi trường đại học tăng học phí, thì hoặc thống đốc đồng ý hoặc hội đồng quản trị không ngăn cản.",Trường đại học tăng học phí.,Thống đốc đồng ý.,Hội đồng quản trị ngăn cản.,Hội đồng quản trị không ngăn cản.,A,True,0.3061770796775818,0.2536134123802185,0.2031685709953308,0.2313748151063919
+Chọn phép chuyển đổi câu sau sang dạng logic liên từ. Marco không di chuyển từ Tây Ban Nha đến Ý. (i: Ý; m: Marco; s: Tây Ban Nha; Mxyz: x di chuyển từ z đến y),~Mmsi,M~mis,~Mmis,M~msi,C,True,0.13565589487552643,0.2637496292591095,0.3139389157295227,0.27910536527633667
+"Xây dựng một bảng chân trị hoàn chỉnh cho luận điệu sau đây. Sau đó, sử dụng bảng chân trị để xác định liệu luận điệu này có hợp lệ hay không. Nếu luận điệu là không hợp lệ, hãy chọn một tùy chọn nào đó đưa ra một phản ví dụ. (Có thể có những phản ví dụ khác nữa.)
+~S ∨ T
+~S · U
+~T ∨ U / T · U",Hợp lệ,"Không hợp lệ. Phản ví dụ khi S, T, và U đều đúng",Không hợp lệ. Phản ví dụ khi S và U đúng và T sai,Không hợp lệ. Phản ví dụ khi U đúng và S và T sai,D,False,0.2008921355009079,0.3170318007469177,0.27938923239707947,0.19754496216773987
+"Công thức PL nào sau đây là biểu tượng tốt nhất cho câu sau đây?
+Bác sĩ rất hữu ích trừ khi bệnh nhân của họ thô lỗ.",H ≡ R,H • R,H ∨ ~R,H ∨ R,D,False,0.2427716851234436,0.25500941276550293,0.24948063492774963,0.24750752747058868
+"Sử dụng bảng chân trị gián tiếp để xác định xem luận điệu sau có hợp lệ không. Nếu luận điệu không hợp lệ, hãy chọn một tùy chọn có chứa một phản ví dụ. (Có thể có các phản ví dụ khác nhau.)
+L ⊃ [(M ∨ ~N) ⊃ O]
+(N ⊃ O) ⊃ (~P ⊃ Q)
+R ⊃ ~Q / L ⊃ (R ⊃ P)",Hợp lệ,"Không hợp lệ. Phản ví dụ khi L, M, O, Q và R đúng và N và P sai.","Không hợp lệ. Phản ví dụ khi L, N, O, Q và R đúng và M và P sai.","Không hợp lệ. Phản ví dụ khi L, N và R đúng và M, O, P và Q sai.",D,False,0.15657921135425568,0.40019914507865906,0.2323923408985138,0.20684702694416046
+"Xác định kết luận của luận điểm sau đây. Ý nghĩa của một thuật ngữ được cho là quyết định đến sự tham chiếu của nó. Nhưng tham chiếu có thể thay đổi mà không có sự khác biệt trong suy nghĩ. Vì vậy, ý nghĩa của thuật ngữ phải có thể thay đổi mà không có sự khác biệt trong suy nghĩ. Do đó, suy nghĩ của chúng ta không xác định ý nghĩa của các thuật ngữ của chúng ta; ý nghĩa không nằm trong đầu. (Hilary Putnam)",Ý nghĩa của một thuật ngữ được cho là quyết định đến sự tham chiếu của nó.,Nhưng tham chiếu có thể thay đổi mà không có sự khác biệt trong suy nghĩ.,Tham chiếu có thể thay đổi mà không có sự khác biệt trong suy nghĩ.,Suy nghĩ của chúng ta không xác định ý nghĩa của các thuật ngữ của chúng ta; ý nghĩa không nằm trong đầu.,D,False,0.15276385843753815,0.3619171977043152,0.23124735057353973,0.24823041260242462
+"Tạo một bảng chân trị đúng đầy đủ cho các cặp phát biểu sau. Sau đó, sử dụng bảng chân trị đó để xác định liệu các phát biểu đó có tương đương logic hay trái ngược với nhau. Nếu không phải thì xác định liệu chúng có thể thống nhất hay không thống nhất. Cung cấp lý do cho câu trả lời của bạn.
+(G ∨ ~H) ⊃ G và ~G ≡ (~H · G)",Tương đương logic,Trái ngược,"Không tương đương logic hoặc trái ngược, nhưng thống nhất",Không thống nhất,C,True,0.18899627029895782,0.2882019579410553,0.3797190487384796,0.13569210469722748
+"Công thức nào của PL được cung cấp dưới đây là biểu tượng tốt nhất cho câu sau?
+Hoặc việc nhập khẩu thịt bò của Anh là điều kiện cần cho việc bảo trợ nông nghiệp của Pháp hoặc việc thúc đẩy quyền con người của Trung Quốc không là điều kiện đủ cho việc cung cấp kim cương của Nam Phi.",(E ≡ F) ∨ ~(C ≡ S),(E ≡ F) ∨ (~C ⊃ S),(E ⊃ F) ∨ ~(C ⊃ S),(F ⊃ E) ∨ ~(C ⊃ S),D,False,0.23172038793563843,0.30833518505096436,0.21968913078308105,0.23422878980636597
+"Chọn lựa chọn tiếng Anh tốt nhất để diễn giải các lập luận cho trước trong logic phát biểu.
+Wn ∨ Wm
+(∀x)[Lx ⊃ (Dx ⊃ ~Wx)]
+Ln • Dn	/ ~(∀x)~Wx","Hoặc Nancy hoặc Marvin đang làm việc. Tất cả các luật sư không đang làm việc nếu họ đi ăn tối. Nancy là một luật sư và đi ăn tối. Vì vậy, không có gì đang không làm việc.","Hoặc Nancy hoặc Marvin đang làm việc. Tất cả các luật sư đang đi ăn tối nếu họ không đang làm việc. Nancy là một luật sư và đi ăn tối. Vì vậy, không có gì đang không làm việc.","Hoặc Nancy hoặc Marvin đang làm việc. Tất cả các luật sư đang đi ăn tối nếu họ không đang làm việc. Nancy là một luật sư và đi ăn tối. Vì vậy, không có gì đang làm việc.","Hoặc Nancy hoặc Marvin đang làm việc. Tất cả các luật sư không đang làm việc nếu họ đi ăn tối. Nancy là một luật sư và đi ăn tối. Vì vậy, không có gì đang làm việc.",A,False,0.11854047328233719,0.3851311504840851,0.2525578439235687,0.23354707658290863
+"Xác định kết luận của luận điểm sau. Hãy nhớ loại bỏ bất kỳ chỉ báo kết luận nào. Việc giết một kẻ sát nhân là sai. Điều này đúng vì nếu kẻ sát nhân sai khi giết nạn nhân của mình, thì xã hội cũng sai khi giết kẻ sát nhân. Và kẻ sát nhân sai khi giết nạn nhân của mình.",Việc giết một kẻ sát nhân là sai.,"Điều này đúng vì nếu kẻ sát nhân sai khi giết nạn nhân của mình, thì xã hội cũng sai khi giết kẻ sát nhân.","Nếu kẻ sát nhân sai khi giết nạn nhân của mình, thì xã hội cũng sai khi giết kẻ sát nhân.",Và kẻ sát nhân sai khi giết nạn nhân của mình.,A,False,0.19538909196853638,0.29370567202568054,0.21327537298202515,0.2932600975036621
+"Đề xuất nào sau đây không phải là kết quả trực tiếp (một bước) trong PL của các gi premis được cung cấp?
+I ⊃ (J ≡ K)
+(J ≡ K) ⊃ (L ∨ M)
+I ⊃ ~L",~L,J ≡ K,I ⊃ (L ∨ M),~L ⊃ (J ≡ K),D,True,0.21951140463352203,0.24469497799873352,0.23883113265037537,0.283782958984375
+"Xây dựng một bảng chân trị đầy đủ cho lập luận sau đây. Sau đó, sử dụng bảng chân trị để xác định liệu lập luận có hợp lệ hay không. Nếu lập luận là không hợp lệ, hãy chọn một tùy chọn cung cấp một phản ví dụ. (Có thể có các phản ví dụ khác.)
+I ≡ ~J
+I ∨ J / I",Hợp lệ,Không hợp lệ. Phản ví dụ khi I và J đều đúng,Không hợp lệ. Phản ví dụ khi I đúng và J sai,Không hợp lệ. Phản ví dụ khi J đúng và I sai,D,False,0.23313532769680023,0.3331957459449768,0.2477858066558838,0.18029844760894775
+Chọn lựa chọn chuyển đổi tốt nhất sang logic hàm: Một số người may mắn.,(∃x)(Fx • Lx),Fl,Lf,(∀x)(Fx • Lx),A,False,0.1692165732383728,0.225217804312706,0.39460745453834534,0.20018339157104492
+Chọn lựa chọn đúng nhất trong logic phát biểu. Alexis được chào đón bởi Ben. (a: Alexis; b: Ben; Gxy: x chào đón y),Gab,~Gba,aGb,Gba,D,False,0.22252404689788818,0.33457866311073303,0.2875114381313324,0.14943177998065948
+Chọn câu đúng nhất dưới đây để chuyển sang lô-gic hàm: Không phải tất cả tôm hùm đều có màu đỏ.,~(∀x)(Lx ⊃ Rx),~(∃x)(Lx ⊃ Rx),~(∃x)(Lx • Rx),~(∀x)(Lx • Rx),A,False,0.18641968071460724,0.23752251267433167,0.3311123251914978,0.23916040360927582
+"Sử dụng bảng chân trị gián tiếp để xác định xem lập luận sau đây có hợp lệ hay không. Nếu lập luận là không hợp lệ, hãy chọn một tùy chọn để đưa ra một phản ví dụ. (Có thể có các phản ví dụ khác.)
+H ≡ (I · ~J)
+K ≡ ~H
+~(K ⊃ J) / I ≡ J",Hợp lệ,"Không hợp lệ. Phản ví dụ khi I, H, và K đều đúng và J là sai",Không hợp lệ. Phản ví dụ khi I và H đều đúng và J và K đều sai,"Không hợp lệ. Phản ví dụ khi K đúng và I, H, và J đều sai",A,False,0.1778356283903122,0.36095350980758667,0.22603927552700043,0.2303353101015091
+"Xây dựng một bảng chân trị hoàn chỉnh cho các cặp mệnh đề sau. Sau đó, sử dụng các bảng chân trị, xác định xem các câu sau có phải là tương đương logic hay trái ngược nhau. Nếu không, xác định xem chúng có nhất quán hay không nhất quán. Chỉ ra lí do của bạn.
+~(J ∨ K) · L và (L ⊃ J) · K",Tương đương logic,Trái ngược nhau,"Không tương đương logic hay trái ngược nhau, nhưng nhất quán",Không nhất quán,D,False,0.1989552527666092,0.26556509733200073,0.3804081082344055,0.1474015861749649
+Chọn phép biến đổi tốt nhất sang logic lượng từ: Tất cả học sinh năm nhất phải tham gia bài kiểm tra bơi.,(∀x)(Sx ⊃ Fx),(∀x)(Fx ⊃ Sx),(∀x)(Fx ∨ Sx),(∀x)(Fx ≡ Sx),B,False,0.23794186115264893,0.2212369441986084,0.3116961121559143,0.21932904422283173
+Chọn bản dịch thuật lại tốt nhất sang lô-gic hàm: Johnny đến trễ.,jL,Lj,Cj ∨ Lj,Lx,B,False,0.10688526928424835,0.27239036560058594,0.3210577666759491,0.27242207527160645
+Chọn câu đúng nhất trong các câu sau và dịch sang lời tường thuật logic: Không có sinh viên tốt nghiệp khi không chuyên ngành.,(∀x)(Sx ⊃ ~Gx),~(∀x)(Sx ⊃ Gx),(∀x)( ~Sx ⊃ ~Gx),(∀x) ~(Sx ⊃ ~Gx),A,False,0.13923479616641998,0.21736234426498413,0.37660858035087585,0.254047691822052
+"Xác định kết luận của luận điểm sau. Lịch sử cho thấy di truyền học là một khoa học trẻ. Những nguyên tắc điều khiển tính di truyền được mô tả cách đây chưa đầy 150 năm. Hơn nữa, vào cuối thế kỷ 20, những quy luật điều khiển di truyền được khám phá lại. Tuy nhiên, cho tới những năm 1950, tầm quan trọng của ADN mới thực sự được hiểu rõ.","Tuy nhiên, cho tới những năm 1950, tầm quan trọng của ADN mới thực sự được hiểu rõ.",Tầm quan trọng của ADN mới thực sự được hiểu rõ cho tới những năm 1950.,Lịch sử cho thấy di truyền học là một khoa học trẻ.,Những nguyên tắc điều khiển tính di truyền được mô tả cách đây chưa đầy 150 năm.,C,False,0.14805090427398682,0.2859591245651245,0.23305274546146393,0.3287598788738251
+"Phép nào dưới đây của PL mô tả đúng nhất cho câu sau đây?
+Việc nhập khẩu thịt bò của Anh là điều kiện cần thiết cho việc bảo trợ nông nghiệp của Pháp hoặc Trung Quốc đẩy mạnh nhân quyền trong trường hợp Nam Phi không cung cấp kim cương.",(E ⊃ F) ∨ (C ≡ ~S),(F ⊃ E) ∨ (~S ≡ C),(E ⊃ F) ∨ (S ⊃~C),(F ⊃ E) ∨ (~S ⊃ C),D,False,0.24142281711101532,0.32264500856399536,0.19767220318317413,0.2316388636827469
+"Công thức biểu diễn PL nào dưới đây phù hợp nhất để biểu diễn câu sau đây?
+Hoặc việc nhập khẩu thịt bò của Anh là điều kiện đủ để Pháp bảo trợ nông nghiệp hoặc việc khuyến khích quyền con người của Trung Quốc là điều kiện cần cho việc cung cấp kim cương của Nam Phi.",(E ⊃ F) ∨ (S ⊃ C),(F ⊃ E) ∨ (C ⊃ S),(E ⊃ F) ∨ (C ⊃ S),(F ⊃ E) ∨ (S ⊃ C),A,False,0.25577297806739807,0.2735796868801117,0.21345210075378418,0.251027375459671
+"Phiên bản PL được tốt nhất để biểu diễn câu sau đây là gì?
+Dylan không thích toán học hoặc khoa học.",M ∨ S,~(M • S),~(M ∨ S),~M ∨ ~S,C,True,0.17510971426963806,0.2858714461326599,0.3183540999889374,0.21305719017982483
+Chọn lựa chọn biểu diễn đúng nhất cho câu sau bằng logic phủ định: Tất cả các robot đều là tác phẩm của con người.,(∀x)(Ax ∨ Rx),(∀x)(Ax • Rx),(∀x)(Rx ⊃ Ax),(∀x)(Rx • Ax),C,True,0.22748371958732605,0.23476435244083405,0.2743794023990631,0.25518158078193665
+"Công thức nào dưới đây là biểu tượng hóa tốt nhất cho câu sau đây?
+Vì trường đại học tăng học phí, chủ tịch tán thành và hội đồng không ngăn cản.",(P • ~B) ⊃ U,(U ⊃ P) • B,U ⊃ (P • ~B),U ⊃ (P ∨ ~B),C,False,0.25522589683532715,0.2599680423736572,0.23281128704547882,0.24627931416034698
+"Xác định kết luận của luận điệu sau. Chúng ta không nên bãi bỏ án tử hình. Nếu chúng ta làm vậy, nhà tù sẽ trở nên quá tải. Nếu nhà tù trở nên quá tải, chúng ta sẽ phải xây thêm nhà tù. Và chúng ta không muốn xây thêm nhà tù.",Chúng ta không nên bãi bỏ án tử hình.,"Nếu chúng ta làm vậy, nhà tù sẽ trở nên quá tải.","Nếu nhà tù trở nên quá tải, chúng ta sẽ phải xây thêm nhà tù.",Chúng ta sẽ phải xây thêm nhà tù.,A,False,0.20199623703956604,0.32509246468544006,0.20389878749847412,0.2641148865222931
+"Công thức nào của PL là biểu tượng tốt nhất cho câu sau đây?
+Hoặc việc Anh không nhập khẩu thịt bò là điều kiện cần cho việc Pháp bảo trợ nông nghiệp, hoặc Trung Quốc khuyến khích nhân quyền khi và chỉ khi Nam Phi không cung cấp kim cương.",(F ⊃ ~E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ ~S),~(F ⊃ E) ∨ (~S ⊃ C),(F ⊃ E) ∨ (C ≡ ~S),A,False,0.2568715810775757,0.270802766084671,0.2064659148454666,0.25914859771728516
+"Sử dụng bảng chân trị gián tiếp để xác định xem lập luận sau đây có hợp lệ hay không. Nếu lập luận không hợp lệ, hãy chọn một phương án cung cấp một phản ví dụ. (Có thể có phản ví dụ khác ngoài phản ví dụ được cung cấp.)
+(K · L) ⊃ M
+N ⊃ ~M
+N ∨ K / L ⊃ K",Hợp lệ,"Không hợp lệ. Phản ví dụ khi L, M, và N đều đúng và K sai",Không hợp lệ. Phản ví dụ khi L và M đúng và K và N sai,Không hợp lệ. Phản ví dụ khi L và N đúng và K và M sai,D,False,0.17241516709327698,0.35279589891433716,0.24791724979877472,0.22214767336845398
+"Xây dựng bảng chân trị hoàn chỉnh cho luận điệu sau. Sau đó, sử dụng bảng chân trị để xác định xem luận điệu đó hợp lệ hay không hợp lệ. Nếu luận điệu không hợp lệ, hãy chọn một phương án cho biết một phản ví dụ. (Có thể có các phản ví dụ khác cho tương tự.)
+(G ≡ H) · ~I
+~G ∨ (~H ∨ I) / G",Hợp lệ,Không hợp lệ. Phản ví dụ khi H và I đúng và G sai,Không hợp lệ. Phản ví dụ khi H đúng và I và G sai,"Không hợp lệ. Phản ví dụ khi H, I, và G đều sai",D,False,0.2054756134748459,0.3456982374191284,0.2696201205253601,0.1734779179096222
+"Xây dựng một bảng chân trị đầy đủ cho luận điệu sau. Sau đó, sử dụng bảng chân trị để xác định xem luận điệu đó có hợp lệ hay không. Nếu luận điệu không hợp lệ, hãy chọn một trong những lựa chọn dưới đây cho một phản ví dụ. (Có thể có các phản ví dụ khác.)
+~(M ≡ ~N)
+M / N",Hợp lệ,Không hợp lệ. Phản ví dụ khi M và N đều đúng,Không hợp lệ. Phản ví dụ khi M đúng và N sai,Không hợp lệ. Phản ví dụ khi N đúng và M sai,A,False,0.18357227742671967,0.33543872833251953,0.2655123472213745,0.2073926478624344
+Chọn bản dịch tốt nhất sang logic tiền đề. Một số CEO giàu hơn mọi người. (Cx: x là CEO; Px: x là một người; Wxy: x giàu hơn y),(∃x)[Cx • (∀y)(Py • Wxy)],(∃x)[Cx ⊃ (∀y)(Py ⊃ Wxy)],(∃x)[Cx • (∀y)(Py ⊃ Wxy)],(∀x)[Px ⊃ (∃y)(Cy ⊃ Wxy)],C,True,0.27181610465049744,0.23993727564811707,0.27882838249206543,0.1975444108247757
+Chọn phương án logic tiên đoán tốt nhất. Tất cả trẻ em đi học. (Cx: x là trẻ em; Sx: x là trường học; Gxy: x đi đến y),(∀x)(∃y)[(Cx • Sy) • Gxy),(∀x)[Sx ⊃ (∃y)(Cy • Gxy)],(∀x)[Cx ⊃ (∃y)(Sy • Gxy)],(∀x)[Sx • (∃y)(Cy • Gxy)],C,False,0.31046757102012634,0.28255510330200195,0.22354549169540405,0.17578040063381195

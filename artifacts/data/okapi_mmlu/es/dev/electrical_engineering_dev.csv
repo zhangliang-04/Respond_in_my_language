@@ -1,0 +1,5 @@
+"En un latch SR construido a partir de compuertas NOR, ¿qué condición no está permitida?","S=0, R=0","S=0, R=1","S=1, R=0","S=1, R=1",D
+"En una máquina CC de devanado cónico de 2 polos, la resistencia de un conductor es de 2Ω y el número total de conductores es 100. Encuentra la resistencia total",200Ω,100Ω,50Ω,10Ω,C
+"El bobinado de un medidor de bobina móvil tiene 100 vueltas, mide 40 mm de largo y 30 mm de ancho. El par de control es de 240 * 10-6 N-m en la escala completa. Si la densidad de flujo magnético es de 1 Wb / m2, el rango del medidor es",1 mA.,2 mA.,3 mA.,4 mA.,B
+"Dos largos conductores paralelos llevan 100 A. Si los conductores están separados por 20 mm, la fuerza por metro de longitud de cada conductor será",100 N.,"0,1 N.",1 N.,"0,01 N.",B
+Un polo de punto tiene una fuerza de 4π * 10^-4 weber. La fuerza en newtons en un polo puntual de 4π * 1.5 * 10^-4 weber colocado a una distancia de 10 cm de él será,15 N.,20 N.,7.5 N.,3.75 N.,A

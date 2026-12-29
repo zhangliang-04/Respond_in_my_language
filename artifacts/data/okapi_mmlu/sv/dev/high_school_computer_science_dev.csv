@@ -1,0 +1,38 @@
+Många webbläsare tillåter användare att öppna anonyma fönster. Under en surfession i ett anonymt fönster registrerar inte webbläsaren historik eller en lista över nedladdade filer. När det anonyma fönstret stängs raderas cookies som skapats under sessionen. Vilka av följande påståenden om surfessioner i anonymt fönster är sanna?,"Aktiviteterna hos en användare som surfar i ett anonymt fönster kommer inte att vara synliga för personer som övervakar användarens nätverk, såsom systemadministratören.",Objekt placerade i en webbutiks varukorg för framtida köp under anonyma surfessionen kommer inte att sparas på användarens dator.,En användare kommer inte att kunna logga in på e-post eller sociala mediekonton under den anonyma surfessionen.,En användare som surfar i ett anonymt fönster kommer att vara skyddad mot virus som lanseras från någon av de besökta webbplatserna eller filerna som har laddats ned.,B
+"Vad är utmatningen av ""abc""[::-1] i Python 3?",Fel,abc,cba,c,C
+"I programmet nedan är det initiala värdet på x 5 och det initiala värdet på y 10.
+ OM (X < O)
+ {
+ VISNING (""Foxtrot"")
+ }
+ ANNARS
+ {
+ OM (X > y)
+ {
+   VISNING (""Hotel"")
+ }
+ ANNARS 
+ {
+   OM (y > O)
+   {
+   VISNING (""November"")
+   }
+   ANNARS
+   {
+   VISNING (""Yankee"")
+   }
+ }
+ }
+ 
+ Vad visas som ett resultat av att köra programmet?",Foxtrot,Hotel,November,Yankee,C
+"En lista med n element har index från 1 till n. Följande algoritm är avsedd att visa antalet element i listan som har ett värde större än 100. Algoritmen använder variablerna count och position. Steg 3 och 4 saknas.
+ Steg 1: Sätt count till 0 och position till 1.
+ Steg 2: Om värdet på elementet vid index position är större än 100, öka värdet på count med 1.
+ Steg 3: (saknat steg)
+ Steg 4: (saknat steg)
+ Steg 5: Visa värdet på count.
+ Vilket av följande kan användas för att ersätta steg 3 och 4 så att algoritmen fungerar som avsett?","Steg 3: Öka värdet på position med 1.
+ Steg 4: Upprepa steg 2 och 3 tills värdet på count är större än 100.","Steg 3: Öka värdet på position med 1.
+ Steg 4: Upprepa steg 2 och 3 tills värdet på position är större än n.","Steg 3: Upprepa steg 2 tills värdet på count är större än 100.
+ Steg 4: Öka värdet på position med 1.","Steg 3: Upprepa steg 2 tills värdet på position är större än n.
+ Steg 4: Öka värdet på count med 1.",D

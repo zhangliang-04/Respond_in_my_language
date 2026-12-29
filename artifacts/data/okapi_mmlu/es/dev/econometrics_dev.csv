@@ -1,0 +1,17 @@
+"Para un proceso autorregresivo estacionario, los choques eventualmente se",Desvanecerán eventualmente,Persistirán indefinidamente,Crecerán exponencialmente,Nunca ocurrirán,A
+"Considere el siguiente modelo AR(1) con perturbaciones con media cero y varianza unitaria
+
+yt = 0.2 + 0.4 yt-1 + ut
+
+La media (incondicional) de y se dará por",0.2,0.4,0.5,0.33,D
+"Supongamos que un estadístico de prueba tiene asociado un valor p de 0.08. ¿Cuál de las siguientes afirmaciones es verdadera?
+
+(i) Si el tamaño de la prueba fuera exactamente del 8%, seríamos indiferentes entre rechazar o no rechazar la hipótesis nula
+
+(ii) Se rechazaría la hipótesis nula si se utilizara un tamaño de prueba del 10%
+
+(iii) No se rechazaría la hipótesis nula si se utilizara un tamaño de prueba del 1%
+
+(iv) Se rechazaría la hipótesis nula si se utilizara un tamaño de prueba del 5%.",Solo (ii) y (iv),Solo (i) y (iii),"Solo (i), (ii) y (iii)","(i), (ii), (iii) y (iv)",C
+¿Cuáles serían las consecuencias para el estimador OLS si se presenta heterocedasticidad en un modelo de regresión pero se ignora?,Esto estaría sesgado,Será inconsistente,Será ineficiente,"Todas las anteriores (a), (b) y (c) serán verdaderas.",C
+"Supongamos ahora que un investigador desea utilizar criterios de información para determinar la longitud de retraso óptima para un VAR. Hay 500 observaciones disponibles para el VAR bivariado, y los valores del determinante de la matriz de varianza-covarianza de los residuos son 0.0336, 0.0169, 0.0084 y 0.0062 para 1, 2, 3 y 4 retrasos, respectivamente. ¿Cuál es el orden de modelo óptimo de acuerdo con el criterio de información de Akaike?",1 retraso,2 retrasos,3 retrasos,4 retrasos,C

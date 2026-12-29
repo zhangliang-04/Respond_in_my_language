@@ -1,0 +1,13 @@
+Câu nào sau đây mô tả cùng tập hợp chuỗi như (describes the same set of strings as) (a* + b)*(c + d)?,a*(c + d)+ b(c + d),a*(c + d)* + b(c + d)*,a*(c + d)+ b*(c + d),(a + b)*c +(a + b)*d,D
+"Máy tính RISC được xây dựng theo phương pháp đường ống này có 8 thanh ghi đa năng R0, R1, . . . , R7 và hỗ trợ các thao tác sau.
+ADD Rs1, Rs2, Rd Cộng Rs1 với Rs2 và đặt kết quả vào thanh ghi Rd
+MUL Rs1, Rs2, Rd Nhân Rs1 với Rs2 và đặt kết quả vào thanh ghi Rd
+Một thao tác thường mất một chu kỳ; tuy nhiên, một thao tác sẽ mất hai chu kỳ nếu nó cho ra một kết quả được yêu cầu bởi thao tác ngay sau đó trong chuỗi thao tác. Cho biểu thức AB + ABC + BC, trong đó biến A, B, C nằm trong các thanh ghi R0, R1, R2. Nếu nội dung của ba thanh ghi này không được sửa đổi, thì số chu kỳ đồng hồ tối thiểu cần thiết cho một chuỗi thao tác tính giá trị của AB + ABC + BC là bao nhiêu?",5,6,7,8,B
+"Mô hình thiết kế Singleton được sử dụng để đảm bảo rằng chỉ có một phiên bản duy nhất của một lớp được khởi tạo. Điều gì sau đây là đúng về mô hình thiết kế này?
+I. Lớp Singleton có một phương thức tạo đối tượng tĩnh để cung cấp phiên bản của nó.
+II. Lớp Singleton có thể là lớp con của một lớp khác.
+III. Lớp Singleton có một hàm tạo riêng tư.",I only,II only,III only,"I, II, và III",D
+"Bộ biên dịch tạo ra mã cho câu lệnh gán sau đây.
+G := (A + B) * C - (D + E) * F
+Máy đích có một bộ chứa và một tập lệnh địa chỉ đơn bao gồm các lệnh load, store, add, subtract, và multiply. Đối với các phép tính toán, toán hạng bên trái được lấy từ bộ chứa và kết quả xuất hiện trong bộ chứa. Số lượng lệnh nhỏ nhất trong mã kết quả là",5,6,7,9,D
+"Xem xét một thiết kế máy tính trong đó nhiều bộ xử lý, mỗi bộ đều có bộ nhớ cache riêng, chia sẻ bộ nhớ toàn cầu bằng cách sử dụng một bus duy nhất. Bus này là tài nguyên hệ thống quan trọng. Mỗi bộ xử lý có thể thực hiện một lệnh mỗi 500 nanosecond miễn là các tham chiếu bộ nhớ được đáp ứng bởi cache cục bộ của nó. Khi một cache miss xảy ra, bộ xử lý bị chậm lại thêm 2.000 nanosecond. Trong suốt nửa thời gian chậm lại bổ sung này, bus được dành cho phục vụ lỗi cache. Trong nửa còn lại, bộ xử lý không thể tiếp tục, nhưng bus được sử dụng miễn phí để phục vụ yêu cầu từ những bộ xử lý khác. Trung bình, mỗi lệnh yêu cầu 2 tham chiếu bộ nhớ. Trung bình, lỗi cache xảy ra trên 1% các tham chiếu. Tỉ lệ bao nhiêu phần trăm dung lượng của bus mà một bộ xử lý đơn lẻ sử dụng, bỏ qua đợi do sự cạnh tranh từ các bộ xử lý khác?",1/50,1/27,1/25,2/27,B

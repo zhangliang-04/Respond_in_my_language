@@ -1,0 +1,276 @@
+"Identifier la conclusion de l'argument suivant. Il est difficile de ne pas vérifier chez nos pairs la même intelligence affaiblie due aux émotions que nous observons chez nos patients quotidiens. L'arrogance de notre conscience, qui en général appartient aux mécanismes de défense les plus forts, bloque les complexes inconscients. À cause de cela, il est difficile de convaincre les gens de l'inconscient et, en retour, de leur enseigner ce que leur connaissance consciente contredit. (Sigmund Freud, L'Origine et développement de la psychanalyse)",Il est difficile de ne pas vérifier chez nos pairs la même intelligence affaiblie due aux émotions que nous observons chez nos patients quotidiens.,"L'arrogance de notre conscience, qui en général, appartient aux mécanismes de défense les plus forts, bloque les complexes inconscients.","À cause de cela, il est difficile de convaincre les gens de l'inconscient et, en retour, de leur enseigner ce que leur connaissance consciente contredit.","Il est difficile de convaincre les gens de l'inconscient et, en retour, de leur enseigner ce que leur connaissance consciente contredit.",D
+Sélectionnez la meilleure traduction en logique des prédicats. David enseigne à Chris. (c: Chris; d: David; Txy: x enseigne y),Tdc,Tcd,Tcc,dTc,A
+"Sélectionnez la meilleure interprétation en anglais de la proposition donnée, en utilisant la clé de traduction suivante: Ax: x est un appartement Hx: x est une maison Lx: x est grand Bxy: x est plus grand que y (∃x)[(Ax • Lx) • (∃y)(Hy • Bxy)]",Certains grandes maisons sont plus grandes que certains grands appartements.,Certaines maisons sont plus grandes que tous les grands appartements.,Certains grands appartements sont plus grands que certaines maisons.,Certaines maisons sont plus grandes que certains grands appartements.,C
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, à l'aide de la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+~G ⊃ H
+~H / G",Valide,Invalide. Contre-exemple lorsque G et H sont vrais,Invalide. Contre-exemple lorsque G est vrai et H est faux,Invalide. Contre-exemple lorsque H est vrai et G est faux,A
+" Utilisez la clé suivante pour traduire la formule de PL donnée en phrases naturelles en anglais.
+A: Marina lit un livre Percy Jackson.
+B: Izzy joue à Minecraft.
+C: Emily arrête de travailler.
+D: Russell prépare le dîner.
+E: Ashleigh s'arrête brièvement.
+(~B • E) ⊃ D","Si ce n'est pas le cas qu'Izzy joue à Minecraft et qu'Ashleigh s'arrête brièvement, alors Russell prépare le dîner.","Si ce n'est pas le cas qu'Izzy joue à Minecraft et qu'Ashleigh s'arrête brièvement tous les deux, alors Russell prépare le dîner.",Le fait qu'Izzy joue à Minecraft et qu'Ashleigh s'arrête brièvement implique que Russell prépare le dîner.,La préparation du dîner par Russell est une condition suffisante pour qu'Izzy ne joue pas à Minecraft et qu'Ashleigh s'arrête brièvement.,B
+Sélectionnez la meilleure interprétation anglaise de la proposition donnée en utilisant la clé de traduction suivante: Ax: x est un appartement Hx: x est une maison Lx: x est grand Bxy: x est plus grand que y (∃x) [ Hx • (∀y) (Ay ⊃ Bxy)],Certaines maisons sont plus petites que tous les appartements.,Chaque maison est plus grande que chaque appartement.,Certains appartements sont plus petits que chaque maison.,Certaines maisons sont plus grandes que tous les appartements.,D
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+~K ≡ L / (K · L) ∨ (K · ~L)",Valide,Invalide. Contre-exemple lorsque K et L sont vrais,Invalide. Contre-exemple lorsque K est vrai et L est faux,Invalide. Contre-exemple lorsque L est vrai et K est faux,D
+"Identifier l'antécédent de la proposition conditionnelle suivante : Si l'université n'augmente pas l'aide financière, soit le président ne l'approuve pas, soit le conseil d'administration l'empêche.",L'université augmente l'aide financière.,L'université n'augmente pas l'aide financière.,Le conseil d'administration l'empêche.,Le président ne l'approuve pas.,B
+"Quelle est la proposition suivante qui découle immédiatement (d'un seul pas) en logique propositionnelle à partir des prémisses suivantes?
+~E ⊃ ~F
+G ⊃ F
+H ∨ ~E
+H ⊃ I
+~I",E ⊃ F,F ⊃ G,H ⊃ ~E,~H,D
+"Quelle est la meilleure formule de PL qui symbolise la phrase suivante?
+Tout le monde aime Raymond, ou non.",L,~L,L • ~L,L ∨ ~L,D
+Sélectionnez la meilleure traduction en logique des prédicats. Tous les rois sont plus chanceux que tous les pauvres. (Kx: x est un roi ; Px: x est un pauvre ; Lxy: x est plus chanceux que y),(∀x)[Kx ⊃ (∀y)(Py ⊃ Lxy)],(∀x)[Kx ⊃ (∀y)(Lxy ⊃ Py)],(∀x)(∀y)[(Kx • Py) ⊃ Lyx],(∀x)[(Kx • (∀y)(Py)) ⊃ Lxy],A
+"Construisez une table de vérité complète pour les paires de propositions suivantes. Ensuite, à l'aide des tables de vérité, déterminez si les déclarations sont logiquement équivalentes ou contradictoires. Si ce n'est pas le cas, déterminez si elles sont consistantes ou inconsistances. Justifiez vos réponses.
+(~M ⊃ ~N) ∨ (O ≡ N) et (~M · N) · [(~O ∨ ~N) · (O ∨ N)]",Logiquement équivalent,Contradictoire,"Ni logiquement équivalent ni contradictoire, mais consistant",Inconsistent,B
+"Quelle est la conséquence immédiate (d'un pas) en Logique propositionnelle des propositions suivantes ?
+E ⊃ ~F
+~F ⊃ G
+~G",E ⊃ F,F ⊃ G,G ⊃ E,~~F,D
+"Utilisez des tableaux de vérité indirects pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+E ⊃ (F ∨ ~G)
+F ⊃ (~E ∨ ~G) / ~(E ≡ F)",Valide,"Non valide. Contre-exemple lorsque E, F et G sont vrais",Non valide. Contre-exemple lorsque E et F sont vrais et G est faux,"Non valide. Contre-exemple lorsque E, F et G sont faux",C
+"Utilisez des tableaux de vérité indirects pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+H ≡ (~I ∨ J)
+H ∨ ~J / ~I",Valide,"Invalide. Contre-exemple lorsque H, I et J sont faux",Invalide. Contre-exemple lorsque H et I sont vrais et que J est faux,Invalide. Contre-exemple lorsque I est vrai et que H et J sont faux,D
+Sélectionnez la meilleure traduction en logique des prédicats. Certains pompiers sauvent des victimes du danger. (Dx: x est dangereux ; Fx: x est un pompier ; Vx: x est une vicime ; Rxyz: x sauve y du z),(∃x){Fx • (∀y)[Dy ⊃ (∃z)(Vz • Rxyz)]},(∃x){Fx • (∃y)[Vy • (∃z)(Dz • Rxyz)]},(∃x){Fx • (∃y)(∃z)[(Vy • Dz) • Rxzy]},(∀x){Fx ⊃ (∃y)[Vy . (∃z)(Dz • Rxyz)]},B
+"Identifier l'antécédent de la proposition conditionnelle suivante : L'université augmente les frais de scolarité si, et seulement si, le gouverneur l'approuve et le conseil d'administration le recommande.",L'université augmente les frais de scolarité.,Le gouverneur l'approuve.,Le conseil d'administration le recommande.,Aucune des options ci-dessus.,D
+Sélectionnez la meilleure traduction en logique des prédicats. Toutes les planètes sont plus petites que Jupiter. (j: Jupiter; Px: x est une planète; Sxy: x est plus petit que y),(∃x)(Px • Sxj),(∀x)(Px • Sxj),(∀x)(Px ⊃ Sjx),(∀x)(Px ⊃ Sxj),D
+Sélectionnez la meilleure traduction en logique de prédicat. José présente Wilma à Kevin. (j: José; k: Kevin; w: Wilma; Ixyz: x présente y à z),Iwkj,Ijwk,Iwjk,Ijkw,B
+Sélectionnez la meilleure traduction en logique des prédicats: Aucun artéfact n'est une personne.,~Pa,(∀x)(Ax ⊃ ~Px),~Ap,(∀x)(Ax • ~Px),B
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, à l'aide de la table de vérité, déterminez si l'argument est valide ou non. S'il est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+P ⊃ Q
+Q · R / ~P · R",Valide,"Invalide. Contre-exemple lorsque P, R et Q sont vrais",Invalide. Contre-exemple lorsque P et Q sont vrais et R est faux,Invalide. Contre-exemple lorsque R et Q sont vrais et P est faux,B
+Sélectionnez la meilleure traduction en logique des prédicats. Marco déménage d'Italie en Espagne. (i : Italie ; m : Marco ; s : Espagne ; Mxyz : x déménage de z à y),Msim,Mmis,Mims,Mmsi,D
+Sélectionnez la meilleure interprétation anglaise de la proposition donnée en utilisant la clé de traduction suivante : Ax : x est un appartement Hx : x est une maison Lx : x est grand Bxy : x est plus grand que y (∀x){Ax → (∀y)[(Hy ∧ Ly) → ¬Bxy]},Tous les appartements ne sont pas plus grands qu'une grande maison.,Aucun appartement n'est plus grand que n'importe quelle grande maison.,Toutes les grandes maisons ne sont pas plus grandes qu'un appartement.,Aucune grande maison n'est plus grande que tous les appartements.,B
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. S'il est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+J ≡ ~K
+J ∨ L
+~K / L",Valide,Invalide. Contre-exemple lorsque J et K sont vrais et L est faux,Invalide. Contre-exemple lorsque J est vrai et que K et L sont faux,Invalide. Contre-exemple lorsque K est vrai et que J et L sont faux,C
+"Quelle est la meilleure formule de PL qui symbolise la phrase ci-dessous ?
+Pablo ira au magasin si, et seulement si, son frère le conduit et paie pour l'essence.",(P ≡ D) ≡ G,(D • G) ⊃ P,P ⊃ (D • G),P ≡ (D • G),D
+"Utilisez des tables de vérité indirectes pour déterminer si chaque ensemble de propositions est cohérent. Si l'ensemble est cohérent, choisissez une option avec une évaluation cohérente. (Il peut y avoir d'autres évaluations cohérentes.)
+D ≡ E
+F ∨ D
+~E · ~F",Incohérent,"Cohérent. Évaluation cohérente lorsque D, E et F sont vrais.",Cohérent. Évaluation cohérente lorsque D et E sont vrais et F est faux,Cohérent. Évaluation cohérente lorsque D et F sont vrais et E est faux,A
+"Quelle est la meilleure symbolisation en logique propositionnelle de la phrase suivante? Le restaurant sert de la tarte, du cheesecake ou de la crème glacée pour le dessert.",P ∨ (C ∨ I),(P ∨ C) ∨ I,P ∨ C ∨ I,Options A et B,D
+"Quelle est la meilleure formulation de symbole pour la phrase suivante dans la logique propositionnelle ? Si Beth fait du vélo, elle arrive au travail plus tôt.",B ⊃ W,W ⊃ B,B ≡ W,Les options A et B sont toutes les deux correctes.,A
+Sélectionnez la meilleure traduction en logique des prédicats : Soit Taylor ou Eric est un garçon de café.,Lt ∨ Le,Lx ∨ Ly,tL ∨ eL,Tl ⊃ El,A
+"Utilisez des tables de vérité indirectes pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+E ⊃ F
+G ⊃ ~F / ~G ∨ ~E",Valide,"Invalide. Contre-exemple lorsque E, F et G sont vrais",Invalide. Contre-exemple lorsque E et G sont vrais et F est faux,Invalide. Contre-exemple lorsque F et G sont vrais et E est faux,A
+"Utilisez des tables de vérité indirectes pour déterminer si chaque ensemble de propositions est cohérent. Si l'ensemble est cohérent, choisissez une option avec une évaluation cohérente. (Il peut y avoir d'autres évaluations cohérentes.)
+A ⊃ (~B ∨ C)
+C ⊃ D
+A ∨ (B · ~D)
+A ≡ (B ⊃ D)",Incohérent,Cohérent. Évaluation cohérente lorsque A et D sont vrais et que B et C sont faux,"Cohérent. Évaluation cohérente lorsque A, B et D sont vrais et que C est faux",Cohérent. Évaluation cohérente lorsque C et D sont vrais et que A et B sont faux,B
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+M ∨ N
+~M · O / N",Valide,Invalide. Contre-exemple lorsque M et O sont vrais et N est faux,Invalide. Contre-exemple lorsque M est vrai et O et N sont faux,Invalide. Contre-exemple lorsque O est vrai et M et N sont faux,A
+"Quelle proposition suivante est une conséquence immédiate (en une étape) en logique propositionnelle des prémisses suivantes?
+U ⊃ W
+W ⊃ (X ≡ ~Y)
+(X ≡ ~Y) ⊃ Z
+~Z",U ⊃ Z,U ∨ W,~W,~(X ≡ ~Y),D
+"Identifier l'antécédent de la proposition conditionnelle suivante: Si les abeilles ne gagnent pas leur premier match, alors à la fois les oryctéropes et les tamias gagnent leur premier match.",Les oryctéropes gagnent leur premier match.,Les abeilles ne gagnent pas leur premier match.,Les tamias gagnent leur premier match.,À la fois les oryctéropes et les tamias gagnent leur premier match.,B
+Sélectionnez la meilleure traduction en logique des prédicats. Holly aime Frances. (f: Frances; h: Holly; Lxy: x aime y),hLf,fLh,Lfh,Lhf,D
+"Utilisez des tables de vérité indirectes pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+P ⊃ (Q ∨ R)
+(Q · S) ⊃ ~P
+~(~Q ∨ R) / ~P",Valide,"Invalide. Contre-exemple lorsque P, Q, R et S sont vrais",Invalide. Contre-exemple lorsque P et Q sont vrais et que R et S sont faux,"Invalide. Contre-exemple lorsque P, R et S sont vrais et que Q est faux",C
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+T ∨ U
+W · T / U",Valide,Invalide. Contre-exemple lorsque T et W sont vrais et U est faux,Invalide. Contre-exemple lorsque T est vrai et W et U sont faux,Invalide. Contre-exemple lorsque W est vrai et T et U sont faux,B
+Identifier l'antécédent de la proposition conditionnelle suivante : l'université augmente les frais de scolarité si le gouverneur l'approuve et que le conseil d'administration le recommande.,L'université augmente les frais de scolarité.,Le gouverneur l'approuve.,Le conseil d'administration le recommande.,Le gouverneur l'approuve et que le conseil d'administration le recommande.,D
+"Identifier l'antécédent de la proposition conditionnelle suivante: Le restaurant n'a pas de petits pois, donc ils servent du maïs et des pommes de terre.",Le restaurant a des petits pois.,Le restaurant n'a pas de petits pois.,Le restaurant sert du maïs.,Le restaurant sert des pommes de terre.,B
+Sélectionnez la meilleure traduction en logique des prédicats. Tous les bonbons sont plus sucrés que tous les fruits. (Fx: x est un fruit; Jx: x est un bonbon; Sxy: x est plus sucré que y),(∀x)[Fx ⊃ (∀y)(Jy ⊃ Sxy)],(∀x)(∀y)[(Fx • Jy) • Sxy],(∀x)(∀y)[Sxy ⊃ (Fy • Jx)],(∀x)[Jx ⊃ (∀y)(Fy ⊃ Sxy)],D
+"Identifier la conclusion de l'argument suivant. Que le monde est mon idée est une vérité valable pour chaque être vivant, bien que seul l'homme puisse le contempler. En le faisant, il atteint la sagesse philosophique. Aucune vérité n'est plus absolument certaine que tout ce qui existe pour la connaissance et donc ce monde n'est qu'objet en relation avec le sujet, la perception d'un observateur. Le monde est une idée. (Arthur Schopenhauer, Le Monde comme volonté et comme représentation)",Le monde est une idée.,"Que le monde est mon idée est une vérité valable pour chaque être vivant, bien que seul l'homme puisse le contempler.","En le faisant, il atteint la sagesse philosophique.","Aucune vérité n'est plus absolument certaine que tout ce qui existe pour la connaissance et donc ce monde n'est qu'objet en relation avec le sujet, la perception d'un observateur.",A
+Sélectionnez la meilleure traduction en logique des prédicats. Léo est plus grand que Cathy. (c: Cathy; l: Leo; Txy: x est plus grand que y),Tlc,Tcl,lTc,cTl,A
+"Construisez une table de vérité complète pour les paires de propositions suivantes. Ensuite, en utilisant les tables de vérité, déterminez si les déclarations sont logiquement équivalentes ou contradictoires. Si ce n'est ni l'un ni l'autre, déterminez s'ils sont cohérents ou incohérents. Justifiez vos réponses. 
+C ⊃ (D ∨ C) et C · ~D",Logiquement équivalent,Contradictoire,"Ni logiquement équivalent ni contradictoire, mais cohérent",Incohérent,C
+"Construisez une table de vérité complète pour les paires de propositions suivantes. Ensuite, en utilisant les tables de vérité, déterminez si les énoncés sont logiquement équivalents ou contradictoires. Si ce n'est ni l'un ni l'autre, déterminez s'ils sont cohérents ou incohérents. Justifiez vos réponses.
+~O ⊃ P et O ∨ P",Logiquement équivalents,Contradictoires,"Ni logiquement équivalents ni contradictoires, mais cohérents",Incohérents,A
+"Utilisez des tables de vérité indirectes pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+(T · ~U) ⊃ ~W
+~W ⊃ X
+~Z ⊃ W
+~(X · Z) / T ⊃ U",Valide,"Invalide. Contre-exemple lorsque T, X et Z sont vrais et U et W sont faux","Invalide. Contre-exemple lorsque T et X sont vrais et U, W et Z sont faux","Invalide. Contre-exemple lorsque T, W et Z sont vrais et U et X sont faux",A
+"Sélectionnez la meilleure traduction en logique des prédicats : Cécilia brise mon coeur si, et seulement si, Maria est soit un problème, soit une fille.",Bc ≡ (Pm ∨ Gm),Bc ≡ (Pm • Gm),Bc ⊃ (Pm ∨ Gm),Cb ⊃ (Pm • Gm),A
+"Sélectionnez la meilleure traduction en logique des prédicats : Si Delilah est à New York, alors Juana est à Bogota ou Layla est à San Juan.",Nd ⊃ (Bj • Sl),Dn ≡ (Bx • Ly),Nd ≡ (Bj • Sl),Nd ⊃ (Bj ∨ Sl),D
+"Utilisez la clé suivante pour traduire la formule du PL données en phrases naturelles en anglais.
+A: Marina lit un livre de Percy Jackson.
+B: Izzy joue à Minecraft.
+C: Emily arrête de travailler.
+D: Russell prépare le dîner.
+E: Ashleigh passe.
+~(A ⊃ B) • (B ⊃ ~E)","Ce n'est pas le cas que la lecture d'un livre de Percy Jackson par Marina implique qu'Izzy joue à Minecraft, mais qu'Izzy joue à Minecraft implique que Ashleigh ne passe pas.","Si Marina ne lit pas un livre de Percy Jackson, alors Izzy joue à Minecraft, ce qui implique qu'Ashleigh ne passe pas.","La lecture d'un livre de Percy Jackson par Marina n'implique pas qu'Izzy joue à Minecraft, mais Izzy joue à Minecraft à condition qu'Ashleigh ne passe pas.","Il n'est pas vrai que Marina lit un livre de Percy Jackson seulement quand Izzy joue à Minecraft, mais Izzy ne joue à Minecraft que quand Ashleigh passe pas.",A
+"Utilisez des tables de vérité indirectes pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+(A ∨ B) ⊃ C
+C ⊃ ~D / D ⊃ A",Valide,"Invalide. Contre-exemple lorsque B, C et D sont vrais et A est faux",Invalide. Contre-exemple lorsque B et D sont vrais et A et C sont faux,"Invalide. Contre-exemple lorsque A, B et C sont faux et D est vrai",D
+"Sélectionnez la meilleure interprétation anglaise des arguments donnés en logique des prédicats. 
+Dh ⊃ ~Pt
+ (∀x) Px ∨ (∀x) Mx
+ ~Mb	 / ~Dh","Si ma douleur de tête est un état dualiste, alors votre chatouillement est un état physique. Soit tout est physique, soit tout est mental. Mais mon orteil cassé n'est pas un état mental. Donc ma douleur de tête n'est pas un état dualiste.","Si ma douleur de tête est un état dualiste, alors votre chatouillement n'est pas un état physique. Soit tout est physique, soit tout est mental. Mais mon orteil cassé n'est pas un état mental. Donc ma douleur de tête n'est pas un état dualiste.","Si ma douleur de tête est un état dualiste, alors votre chatouillement n'est pas un état physique. Si tout est physique, alors tout est mental. Mais mon orteil cassé n'est pas un état mental. Donc ma douleur de tête n'est pas un état dualiste.","Si ma douleur de tête est un état dualiste, alors votre chatouillement n'est pas un état physique. Tout est soit physique, soit mental. Mais mon orteil cassé n'est pas un état mental. Donc ma douleur de tête n'est pas un état dualiste.",B
+"Quelle est la proposition suivante qui est une conséquence immédiate (d'un seul pas) en logique propositionnelle des propositions données ?
+A ⊃ (B • C)
+~(B • C)
+A ∨ (D ∨ B)",A,~A,B,~B,B
+"Quelle proposition suivante est une conséquence immédiate (d'une seule étape) en logique propositionnelle des prémisses suivantes ?
+(N ⊃ ~O) ⊃ (O ∨ Q)
+P ⊃ (N ⊃ ~O)
+N ⊃ P",P,N ⊃ ~O,O ∨ Q,~P,A
+Sélectionnez la meilleure traduction en logique des prédicats. La Terre n'est pas plus grande que Jupiter. (e: Terre; j: Jupiter; Bxy: x est plus grand que y),~Bje,Bej,Bje~,~Bej,D
+Identifier l'antécédent de la proposition conditionnelle suivante : La victoire des abeilles lors de leur premier match est nécessaire pour que ni les oryctéropes ni les tamias ne gagnent leur premier match.,Les oryctéropes ne remportent pas leur premier match.,Les abeilles remportent leur premier match.,Les tamias ne remportent pas leur premier match.,"Soit les oryctéropes, soit les tamias ne remportent pas leur premier match.",D
+"Identifier l'antécédent de la proposition conditionnelle suivante: Les Abeilles ne remportent leur premier match que si soit les Ours Aardvarks, soit les Écureuils ne remportent pas leur premier match.",Les Ours Aardvarks ne remportent pas leur premier match.,Les Abeilles remportent leur premier match.,Les Écureuils ne remportent pas leur premier match.,"Soit les Ours Aardvarks, soit les Écureuils ne remportent pas leur premier match.",B
+Sélectionnez la meilleure traduction en logique des prédicats : Certains athlètes ne se blessent pas.,~Ia,(∃x)(Ax • ~Ix),~Ai,(∃x)(Ix ∨ ~Ax),B
+"Construisez une table de vérité complète pour les paires de propositions suivantes. Ensuite, en utilisant les tables de vérité, déterminez si les déclarations sont logiquement équivalentes ou contradictoires. Si ce n'est ni l'un ni l'autre, déterminez si elles sont cohérentes ou incohérentes. Justifiez vos réponses.
+I ≡ ~ H et ~(~I ≡ H)",Logiquement équivalentes,Contradictoires,"Ni logiquement équivalentes ni contradictoires, mais cohérentes",Incohérentes,B
+"Utilisez des tables de vérité indirectes pour déterminer si chaque ensemble de propositions est cohérent. Si l'ensemble est cohérent, choisissez une option avec une évaluation cohérente. (Il peut y avoir d'autres évaluations cohérentes.)
+(T ⊃ U) ⊃ (W ⊃ U)
+T ⊃ ~(U ⊃ X)
+(T ⊃ ~X) ⊃ W",Incohérent,"Cohérent. Évaluation cohérente lorsque U, W et X sont vrais et T est faux",Cohérent. Évaluation cohérente lorsque W et X sont vrais et T et U sont faux,Cohérent. Évaluation cohérente lorsque T et U sont vrais et W et X sont faux,B
+"Sélectionnez la meilleure traduction en logique des prédicats : Caroline est douce si, et seulement si, Janet est engagée à Brad.",Cs ⊃ Ej,Sc ≡ Ej,sC ≡ eJ,Sx ≡ Jy,B
+"Utilisez la clé suivante pour traduire la formule PL donnée en phrases naturelles en anglais. 
+A: Marina lit un livre de Percy Jackson. 
+B: Izzy joue à Minecraft. 
+C: Emily arrête de travailler. 
+D: Russell fait le dîner. 
+E: Ashleigh passe voir. 
+ (~A ∨ ~B) ⊃ C","Si ni Marina ne lit un livre de Percy Jackson, ni Izzy ne joue à Minecraft, alors Emily arrête de travailler.","Si ce n'est pas le cas que Marina lit un livre de Percy Jackson et qu'Izzy joue à Minecraft, alors Emily arrête de travailler.","Soit le fait que Marina ne lit pas un livre de Percy Jackson, soit le fait qu'Izzy ne joue pas à Minecraft implique qu'Emily arrête de travailler.",L'arrêt de travail d'Emily est une condition suffisante pour que Marina ne lit pas un livre de Percy Jackson ou qu'Izzy ne joue pas à Minecraft.,C
+"Identifier la conclusion de l'argument suivant. Il y a ceux qui utilisent des variables prédicatifs ; les valeurs de ces variables sont des attributs. Les prédicats sont souhaités dans toutes les phrases indépendamment de la présence d'attributs auxquels se référer. Le prédicat fictif 'F' est généralement souhaité à des fins expositives. Si nous allons quantifier les attributs et nous y référer, alors la clarté est servie en utilisant des variables reconnaissables et des noms distinctifs pour les fins, et en ne mélangeant pas celles-ci avec les prédicats. (Quine, Philosophie de la logique)",Il y a ceux qui utilisent des variables prédicatifs ; les valeurs de ces variables sont des attributs.,Les prédicats sont souhaités dans toutes les phrases indépendamment de la présence d'attributs auxquels se référer.,Le prédicat fictif 'F' est généralement souhaité à des fins expositives.,"Si nous allons quantifier les attributs et nous y référer, alors la clarté est servie en utilisant des variables reconnaissables et des noms distinctifs pour les fins, et en ne mélangeant pas celles-ci avec les prédicats.",D
+"Utilisez la clé suivante pour traduire la formule PL donnée en phrases anglaises naturelles.
+A: Marina lit un livre de Percy Jackson.
+B: Izzy joue à Minecraft.
+C: Emily arrête de travailler.
+D: Russell prépare le dîner.
+E: Ashleigh passe.
+~C ∨ D","Si Emily ne s'arrête pas de travailler, alors Russell prépare le dîner.",Emily s'arrête de travailler à moins que Russell prépare le dîner.,Emily s'arrête de travailler à moins que Russell ne prépare pas le dîner.,Emily ne s'arrête pas de travailler à moins que Russell ne prépare le dîner.,D
+Sélectionnez la meilleure traduction en logique des prédicats : Abdul et Cléopâtre sont égyptiens.,Ea • Ec,Ea • c,Ae ∨ Ce,Ex • Ey,A
+Sélectionnez la meilleure traduction en logique des prédicats : Sheena est une punk rockeuse.,Sx,xS,sP,Ps,D
+Sélectionner la meilleure traduction en logique des prédicats. Kevin est présenté à José par Wilma. (j: José; k: Kevin; w: Wilma; Ixyz: x introduit y à z),Iwjk,Ijkw,Ikjw,Iwkj,D
+"Sélectionnez la meilleure traduction en logique des prédicats : Si Eileen joue du violon, alors Sherri chante.",Fe ∨ Ss,eF ⊃ Ss,Fe ∨ Es,Fe ⊃ Ss,D
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples aussi.)
+~C ⊃ D
+D ⊃ C / C",Valide,Invalide. Contre-exemple lorsque C et D sont vrais,Invalide. Contre-exemple lorsque C est vrai et D est faux,Invalide. Contre-exemple lorsque D est vrai et C est faux,A
+Sélectionnez la meilleure traduction en logique des prédicats: Certains hérons bleus migrent.,(∀x)[(Hx • Bx) • Mx],(∃x)[(Hx • Bx) ⊃ Mx],(∀x)[(Hx • Bx) ⊃ Mx],(∃x)[(Hx • Bx) • Mx],D
+"Sélectionnez la meilleure interprétation en anglais des arguments donnés en logique de prédicat.
+(∃x)(Cx • Ox)
+(∀x)[(~Cx ⊃ ~Bx) ⊃ ~Og]	/ ~Og","Certains cookies ont des flocons d'avoine. Si quelque chose n'est pas un cookie implique qu'il n'a pas de pépites de chocolat, alors ce cookie n'a pas de flocons d'avoine. Donc ce cookie n'a pas de flocons d'avoine.","Certains cookies ont des flocons d'avoine. Si quelque chose n'est pas un cookie et n'a pas de pépites de chocolat, il n'a pas de flocons d'avoine. Donc ce cookie n'a pas de flocons d'avoine.","Certains cookies ont des flocons d'avoine. Si quelque chose n'a pas de flocon d'avoine, alors ce n'est pas un cookie et il n'a pas de pépites de chocolat. Donc, ce cookie n'a pas de flocons d'avoine.","Certains cookies ont des flocons d'avoine. Si le fait de ne pas avoir de pépites de chocolat implique que ce n'est pas un cookie, alors il n'a pas de flocons d'avoine. Donc, ce cookie n'a pas de flocons d'avoine.",A
+"Identifiez la conclusion de l'argument suivant. Toute la psychologie est tombée dans des préjugés et des peurs morales. Personne n'a approché de comprendre qu'elle est le développement de la volonté de puissance. Cependant, si une personne commence même à considérer les effets de la haine, de l'envie, de la convoitise et de la soif de pouvoir comme des conditions de vie et en outre, comme des facteurs essentiels de l'économie générale de la vie, il commencera à avoir le mal de mer. À ce stade, il commence à se perdre et à naviguer sur l'immoralité. Ainsi, la psychologie redevient le chemin vers les problèmes fondamentaux. (Friedrich Nietzsche, Par-delà le Bien et le Mal)",Toute la psychologie est tombée dans des préjugés et des peurs morales.,Personne n'a approché de comprendre qu'elle est le développement de la volonté de puissance.,"Cependant, si une personne commence même à considérer les effets de la haine, de l'envie, de la convoitise et de la soif de pouvoir comme des conditions de vie et en outre, comme des facteurs essentiels de l'économie générale de la vie, il commencera à avoir le mal de mer.","Ainsi, la psychologie redevient le chemin vers les problèmes fondamentaux.",D
+"Utilisez des tableaux de vérité indirects pour déterminer si chaque ensemble de propositions est cohérent. Si l'ensemble est cohérent, choisissez une option avec une évaluation cohérente. (Il peut y avoir d'autres évaluations cohérentes.)
+~N ≡ (O · P)
+~O ⊃ Q
+N · ~Q",Incohérent,"cohérent. Évaluation cohérente lorsque N, O et P sont vrais et Q est faux",cohérent. Évaluation cohérente lorsque N et O sont vrais et P et Q sont faux,cohérent. Évaluation cohérente lorsque N et P sont vrais et O et Q sont faux,C
+"Quelle est la meilleure formulation de la proposition suivante en Logique des propositions ?
+Une personne est considérée comme ayant vécu avec vous pour toute l'année courante si la personne est née ou décédée au cours de l'année courante et si votre domicile était le domicile de cette personne pendant toute la durée de sa vie.",[(B ∨ D) • H] ⊃ L,[L ⊃ (B ∨ D)] • H,L ⊃ [(B ∨ D) • H],(B ∨ D • H) ⊃ L,A
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+(O ≡ P) ∨ P / P ∨ ~O",Valide,Invalide. Contre-exemple lorsque O et P sont vrais,Invalide. Contre-exemple lorsque O est vrai et P est faux,Invalide. Contre-exemple lorsque P est vrai et O est faux,A
+"Quelle est la meilleure formule de PL qui symbolise la phrase suivante ?
+Si George s'inscrit ou Harry s'inscrit, alors Ira ne s'inscrit pas.",(G ⊃ H) ∨ I,(G ∨ H) ⊃ I,(G ⊃ H) ∨ ~I,(G ∨ H) ⊃ ~I,D
+"Sélectionnez la meilleure traduction en logique des prédicats : Mme Jackson m'a prêté du sucre, mais ni Janet ni Latoya ne l'ont fait.",Lm ∨ ~(Jl ∨ Ll),Lm • ~(Lj • Ll),Lm • ~(Lj ∨ Ll),Lm ∨ ~(Lj • Ll),C
+Choisissez la meilleure traduction en logique propositionnelle. Certains animaux sont négligés par des personnes cruelles. (Ax: x est un animal; Cx: x est cruel; Px: x est une personne; Nxy: x néglige y),(∃x)[(Ax • Cx) • (∃y)(Py • Nyx)],(∃x)[(Cx • Px) • (∃y)(Ay • Nxy)],(∃x)[(Ax • Px) • (∃y)(Cy • Nxy)],(∃x)(∃y){[(Ax • Cy) • Py] • Nxy)]},B
+"Utilisez des tableaux de vérité indirects pour déterminer si chaque ensemble de propositions est cohérent. Si l'ensemble est cohérent, choisissez une option avec une évaluation cohérente. (Il peut y avoir d'autres évaluations cohérentes.)
+(E ⊃ F) ⊃ G
+(~E ∨ F) ≡ (H ∨ I)
+I ⊃ (J ⊃ ~H)
+~G ⊃ ~J",Incohérent,"Cohérent. Évaluation cohérente lorsque E est vrai et F, G, H, I, et J sont faux","Cohérent. Évaluation cohérente lorsque E et H sont vrais et F, G, I, et J sont faux","Cohérent. Évaluation cohérente lorsque E et I sont vrais et F, G, H, et J sont faux",B
+Sélectionnez la meilleure traduction en logique des prédicats : Certains élèves travaillent dur.,(∃x)(Wx ∨ Sx),(∃x)(Sx ∨ Wx),(∃x)(Sx • Wx),(∃x)(Sx ⊃ Wx),C
+"Quelle est la meilleure formulation de symbole PL pour la phrase suivante ? Soit l'importation de boeuf en Angleterre n'est pas une condition nécessaire pour que la France subventionne l'agriculture, soit la Chine promeut les droits de l'homme si l'Afrique du Sud fournit des diamants.",(~F ⊃ E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ S),(~F ⊃ E) ∨ (C ≡ S),~(F ⊃ E) ∨ (S ⊃ C),D
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, à l'aide de la table de vérité, déterminez si l'argument est valide ou non. S'il est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+~A · ~B
+(A ∨ C) ∨ B / C",Valide,Invalide. Contre-exemple lorsque A et B sont vrais et que C est faux,Invalide. Contre-exemple lorsque A est vrai et que B et C sont faux,Invalide. Contre-exemple lorsque B est vrai et que A et C sont faux,A
+Sélectionnez la meilleure traduction en logique des prédicats. Tous les oiseaux vivent dans un certain nid. (Bx: x est un oiseau; Nx: x est un nid; Lxy: x vit dans y),(∀x)(∀y)[(Bx • Ny) ⊃ Lxy],(∀x)[Bx ⊃ (∃y)(Ny • Lxy)],(∀x)[(∃y)(Ny • Bx) ⊃ Lxy],(∀x)(∃y)[(Bx • Ny) ⊃ Lxy],B
+"Identifier la conclusion de l'argument suivant. La théorie utilitariste est embarrassée par la possibilité de monstres d'utilité. Un monstre d'utilité obtient des gains énormes en termes d'utilité, supérieurs à l'utilité perdue par les sacrifices des autres. Les sacrifices même de grands nombres d'autres personnes sont dépassés par les gains du monstre d'utilité. La théorie semble exiger que nous soyons tous sacrifiés dans la gueule du monstre afin d'augmenter l'utilité totale. (Robert Nozick, Anarchy, State, and Utopia)",La théorie utilitariste est embarrassée par la possibilité de monstres d'utilité.,Un monstre d'utilité obtient des gains énormes en termes d'utilité.,Un monstre d'utilité obtient des gains en termes d'utilité supérieurs à l'utilité perdue par les sacrifices des autres.,Les sacrifices même de grands nombres d'autres personnes sont dépassés par les gains du monstre d'utilité.,A
+"Utilisez la clé suivante pour traduire la formule de PL donnée en phrases naturelles en anglais.
+A: Marina lit un livre de Percy Jackson.
+B: Izzy joue à Minecraft.
+C: Emily arrête de travailler.
+D: Russell prépare le dîner.
+E: Ashleigh passe.
+(A ∨ ~E) ≡ (D • ~B)","Soit Marina qui lit un livre de Percy Jackson, soit Ashleigh qui ne passe pas est une condition nécessaire pour que Russell prépare le dîner et Izzy ne joue pas à Minecraft.","Soit Marina qui lit un livre de Percy Jackson, soit Ashleigh qui ne passe pas est une condition nécessaire et suffisante pour que Russell prépare le dîner et Izzy joue à Minecraft.","Marina lit un livre de Percy Jackson, sauf si Ashleigh passe, si et seulement si Russell prépare le dîner et Izzy ne joue pas à Minecraft.","Soit Marina qui lit un livre de Percy Jackson, soit Ashleigh qui ne passe pas est vrai dans le cas où Russell prépare le dîner et Izzy ne joue pas à Minecraft.",D
+"Quelle est la meilleure représentation en symboles de la phrase suivante selon les formules de PL qui sont données?
+Brittany aime les poissons et les lézards, mais pas les chats.",F • L • ~C,(F • L) • ~C,(F • L) ∨ ~C,C • (F • L),B
+"Quelle est la meilleure symbolisation de la phrase suivante dans PL à partir des formules proposées?
+Si Harry s'inscrit ou que George ne s'inscrit pas, alors Jim s'inscrit.",H ∨ (~G ⊃ J),~(H ∨ G) ⊃ J,(H ∨ ~G) ⊃ J,(H ⊃ ~G) ∨ J,C
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples aussi.)
+~X ⊃ Y
+Y ⊃ Z
+~Z / ~X",Valide,"Invalide. Contre-exemple lorsque X, Y et Z sont vrais",Invalide. Contre-exemple lorsque Y et Z sont vrais et Z est faux,Invalide. Contre-exemple lorsque X est vrai et Y et Z sont faux,D
+Sélectionnez la meilleure traduction dans la logique des prédicats. Certains gens gentils aident certaines espèces en danger. (Ex : x est en danger ; Kx : x est gentil ; Px : x est une personne ; Sx : x est une espèce ; Hxy : x aide y),(∃x){(Kx • Px) • (∃y)[(Ey • Sy) • Hxy]},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hxy},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hyx},(∃x)(∃y){[(Kx • Px) • (Ey • Sy)] ⊃ Hxy},A
+Sélectionnez la meilleure interprétation anglaise de la proposition donnée en utilisant la clé de traduction suivante: Ax: x est un appartement Hx: x est une maison Lx: x est grand Bxy: x est plus grand que y (∀x)[Ax ⊃ (∃y)(Hy • Bxy)],Tous les appartements sont plus grands que certaines maisons.,Toutes les maisons sont plus grandes que tous les appartements.,Toutes les maisons sont plus grandes que certains appartements.,Certaines maisons sont plus grandes que tous les appartements.,A
+"Construisez un tableau de vérité complet pour l'argument suivant. Ensuite, en utilisant le tableau de vérité, déterminez si l'argument est valide ou invalide. S'il est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+Q ≡ R
+~(S ∨ Q) / R",Valide,Invalide. Contre-exemple lorsque Q et S sont vrais et R est faux,Invalide. Contre-exemple lorsque Q est vrai et S et R sont faux,"Invalide. Contre-exemple lorsque Q, S et R sont faux",D
+Identifier l'antécédent de la proposition conditionnelle suivante : L'université augmente les frais de scolarité uniquement si le gouverneur l'approuve et que le conseil d'administration le recommande.,L'université augmente les frais de scolarité.,Le gouverneur l'approuve.,Le conseil d'administration le recommande.,Le gouverneur l'approuve et le conseil d'administration le recommande.,A
+"Quelle est la proposition suivante qui est une conséquence immédiate (d'un pas) dans la logique propositionnelle des prémices suivantes?
+(A ∨ B) ⊃ (C ∨ D)
+A ∨ B
+~C",~A ∨ ~B,~~C,C ∨ D,(A ∨ B) ⊃ D,C
+"Identifier l'antécédent de la proposition conditionnelle suivante : Quand l'université augmente les frais de scolarité, soit le gouverneur l'approuve, soit le conseil d'administration ne l'empêche pas.",L'université augmente les frais de scolarité.,Le gouverneur l'approuve.,Le conseil d'administration l'empêche.,Le conseil d'administration ne l'empêche pas.,A
+Sélectionnez la meilleure traduction en logique des prédicats. Marco ne déménage pas d'Espagne en Italie. (i: Italie; m: Marco; s: Espagne; Mxyz: x déménage de z vers y),~Mmsi,M~mis,~Mmis,M~msi,C
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+~S ∨ T
+~S · U
+~T ∨ U / T · U",Valide,"Invalide. Contre-exemple lorsque S, T et U sont vrais",Invalide. Contre-exemple lorsque S et U sont vrais et T est faux,Invalide. Contre-exemple lorsque U est vrai et S et T sont faux,D
+"Quelle est la meilleure formule de PL pour symboliser la phrase suivante?
+Les médecins sont utiles sauf si leurs patients sont impolis.",H ≡ R,H • R,H ∨ ~R,H ∨ R,D
+"Utilisez des tableaux de vérité indirects pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+L ⊃ [(M ∨ ~N) ⊃ O]
+(N ⊃ O) ⊃ (~P ⊃ Q)
+R ⊃ ~Q / L ⊃ (R ⊃ P)",Valide,"Invalide. Contre-exemple lorsqu'on a L, M, O, Q et R sont vrais et que N et P sont faux","Invalide. Contre-exemple lorsqu'on a L, N, O, Q et R sont vrais et que M et P sont faux","Invalide. Contre-exemple lorsqu'on a L, N et R sont vrais et que M, O, P et Q sont faux",D
+"Identifier la conclusion de l'argument suivant. Le sens d'un terme est censé déterminer sa référence. Mais la référence peut varier sans aucune différence de pensée. Ainsi, les sens des termes doivent pouvoir varier sans variation de pensée. Par conséquent, nos pensées ne déterminent pas les significations de nos termes; les significations ne sont pas dans la tête. (Hilary Putnam)",Le sens d'un terme est censé déterminer sa référence.,Mais la référence peut varier sans aucune différence de pensée.,La référence peut varier sans aucune différence de pensée.,"Nos pensées ne déterminent pas les significations de nos termes, les significations ne sont pas dans la tête.",D
+"Construisez une table de vérité complète pour les paires de propositions suivantes. Ensuite, à l'aide des tables de vérité, déterminez si les énoncés sont logiquement équivalents ou contradictoires. Si ce n'est ni l'un ni l'autre, déterminez s'ils sont cohérents ou incohérents. Justifiez vos réponses.
+(G ∨ ~H) ⊃ G et ~G ≡ (~H · G)",Logiquement équivalents,Contradictoires,"Ni logiquement équivalents ni contradictoires, mais cohérents",Incohérents,C
+Quelle est la meilleure formulation de symbole en PL pour la phrase suivante? Soit l'importation de boeuf par l'Angleterre est une condition nécessaire pour la subvention de l'agriculture en France ou la promotion des droits de l'homme par la Chine n'est pas une condition suffisante pour que l'Afrique du Sud fournisse des diamants.,(E ≡ F) ∨ ~(C ≡ S),(E ≡ F) ∨ (~C ⊃ S),(E ⊃ F) ∨ ~(C ⊃ S),(F ⊃ E) ∨ ~(C ⊃ S),D
+"Sélectionnez la meilleure interprétation en anglais des arguments donnés en logique des prédicats.
+Wn ∨ Wm
+(∀x)[Lx ⊃ (Dx ⊃ ~Wx)]
+Ln • Dn	/ ~(∀x)~Wx","Soit Nancy, soit Marvin est au travail. Tous les avocats ne sont pas au travail s'ils sont sortis dîner. Nancy est avocate et est sortie dîner. Donc tout n'est pas au travail.","Soit Nancy, soit Marvin est au travail. Tous les avocats sont sortis dîner s'ils ne sont pas au travail. Nancy est avocate et est sortie dîner. Donc tout n'est pas au travail.","Soit Nancy, soit Marvin est au travail. Tous les avocats sont sortis dîner s'ils ne sont pas au travail. Nancy est avocate et est sortie dîner. Donc tout est au travail.","Soit Nancy, soit Marvin est au travail. Tous les avocats ne sont pas au travail s'ils sont sortis dîner. Nancy est avocate et est sortie dîner. Donc tout est au travail.",A
+"Identifier la conclusion de l'argument suivant. N'oubliez pas de supprimer tous les indicateurs de conclusion. Il est faux pour la société de tuer un meurtrier. Cela découle du fait que si un meurtrier a tort de tuer sa victime, alors la société a également tort de tuer le meurtrier. Et un meurtrier a tort de tuer sa victime.",Il est faux pour la société de tuer un meurtrier.,"Cela découle du fait que si un meurtrier a tort de tuer sa victime, alors la société a également tort de tuer le meurtrier.","Si un meurtrier a tort de tuer sa victime, alors la société a également tort de tuer le meurtrier.",Et un meurtrier a tort de tuer sa victime.,A
+"Quelle des propositions suivantes n'est pas une conséquence immédiate (à un pas) en logique propositionnelle des prémisses données?
+I ⊃ (J ≡ K)
+(J ≡ K) ⊃ (L ∨ M)
+I ⊃ ~L",~L,J ≡ K,I ⊃ (L ∨ M),~L ⊃ (J ≡ K),D
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, à l'aide de la table de vérité, déterminez si l'argument est valide ou invalide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+I ≡ ~J
+I ∨ J / I",Valide,Invalide. Contre-exemple lorsque I et J sont vrais,Invalide. Contre-exemple lorsque I est vrai et J est faux,Invalide. Contre-exemple lorsque J est vrai et I est faux,D
+Sélectionnez la meilleure traduction en logique des prédicats : Certaines personnes ont de la chance.,(∃x)(Fx • Lx),Fl,Lf,(∀x)(Fx • Lx),A
+Sélectionnez la meilleure traduction en logique des prédicats. Alexis est salué par Ben. (a: Alexis; b: Ben; Gxy: x salue y),Gab,~Gba,aGb,Gba,D
+Sélectionnez la meilleure traduction en logique des prédicats : Pas tous les homards sont rouges.,~(∀x)(Lx ⊃ Rx),~(∃x)(Lx ⊃ Rx),~(∃x)(Lx • Rx),~(∀x)(Lx • Rx),A
+"Utilisez des tableaux de vérité indirects pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples aussi.)
+H ≡ (I · ~J)
+K ≡ ~H
+~(K ⊃ J) / I ≡ J",Valide,"Invalide. Contre-exemple quand I, H et K sont vrais et J est faux",Invalide. Contre-exemple quand I et H sont vrais et J et K sont faux,"Invalide. Contre-exemple quand K est vrai et I, H et J sont faux",A
+"Construire une table de vérité complète pour les paires de propositions suivantes. Ensuite, en utilisant les tables de vérité, déterminez si les énoncés sont logiquement équivalents ou contradictoires. Si ce n'est ni l'un ni l'autre, déterminez s'ils sont cohérents ou incohérents. Justifiez vos réponses.
+~(J ∨ K) · L et (L ⊃ J) · K",Logiquement équivalents,Contradictoires,"Ni logiquement équivalents ni contradictoires, mais cohérents",Incohérents,D
+Sélectionnez la meilleure traduction en logique des prédicats : Tous les étudiants de première année passent un test de natation.,(∀x)(Sx ⊃ Fx),(∀x)(Fx ⊃ Sx),(∀x)(Fx ∨ Sx),(∀x)(Fx ≡ Sx),B
+Sélectionnez la meilleure traduction en logique des prédicats : Johnny est arrivé en retard.,jL,Lj,Cj ∨ Lj,Lx,B
+Sélectionnez la meilleure traduction en logique des prédicats : Aucun senior ne diplôme sans une majeure.,(∀x)(Sx ⊃ ~Gx),~(∀x)(Sx ⊃ Gx),(∀x)( ~Sx ⊃ ~Gx),(∀x) ~(Sx ⊃ ~Gx),A
+"Identifier la conclusion de l'argument suivant. D'un point de vue historique, la génétique est une science récente. Les principes qui régissent les traits héréditaires ont été décrits il y a moins de 150 ans. De plus, vers le tournant du XXe siècle, les lois de l'hérédité ont été redécouvertes. Mais même alors, l'importance de l'ADN n'a pas été réellement comprise avant les années 1950.","Mais même alors, l'importance de l'ADN n'a pas été réellement comprise avant les années 1950.",L'importance de l'ADN n'a pas été réellement comprise avant les années 1950.,"D'un point de vue historique, la génétique est une science récente.",Les principes qui régissent les traits héréditaires ont été décrits il y a moins de 150 ans.,C
+"Quelle est la meilleure formule de PL symbolisant correctemment la phrase suivante?
+Soit l'importation de boeuf de l'Angleterre est une condition nécessaire pour que l'agriculture de la France soit subventionné, soit la Chine promeut les droits de l'homme pourvu que l'Afrique du Sud ne fournisse pas de diamants.",(E ⊃ F) ∨ (C ≡ ~S),(F ⊃ E) ∨ (~S ≡ C),(E ⊃ F) ∨ (S ⊃~C),(F ⊃ E) ∨ (~S ⊃ C),D
+"Quelle est la meilleure représentation symbolique de la phrase suivante ?
+L'importation de bœuf par l'Angleterre est soit une condition suffisante pour la France de subventionner l'agriculture, soit la promotion des droits de l'homme par la Chine est une condition nécessaire pour la fourniture de diamants par l'Afrique du Sud.",(E ⊃ F) ∨ (S ⊃ C),(F ⊃ E) ∨ (C ⊃ S),(E ⊃ F) ∨ (C ⊃ S),(F ⊃ E) ∨ (S ⊃ C),A
+"Quelle est la meilleure formulation de la phrase ci-dessous selon les options de formules PL données?
+Dylan n'aime ni les maths ni les sciences.",M ∨ S,~(M • S),~(M ∨ S),~M ∨ ~S,C
+Sélectionnez la meilleure traduction en logique des prédicats : Tous les robots sont des artefacts.,(∀x)(Ax ∨ Rx),(∀x)(Ax • Rx),(∀x)(Rx ⊃ Ax),(∀x)(Rx • Ax),C
+"Quelle est la meilleure formule de PL pour symboliser la phrase suivante?
+Depuis que l'université a augmenté les frais de scolarité, le président l'a approuvée et le conseil ne l'a pas empêchée.",(P • ~B) ⊃ U,(U ⊃ P) • B,U ⊃ (P • ~B),U ⊃ (P ∨ ~B),C
+"Identifiez la conclusion de l'argument suivant. Nous ne devrions pas abolir la peine capitale. Si nous le faisons, les prisons deviendront plus encombrées. Si les prisons deviennent plus encombrées, alors nous devrons construire plus de prisons. Et nous ne voulons pas construire plus de prisons.",Nous ne devrions pas abolir la peine capitale.,"Si nous le faisons, les prisons deviendront plus encombrées.","Si les prisons deviennent plus encombrées, alors nous devrons construire plus de prisons.",Nous devrons construire plus de prisons.,A
+"Quelle des formules PL suivantes est la meilleure symbolisation de la phrase suivante?
+Soit le fait que l'Angleterre n'importe pas de viande est une condition nécessaire pour que la France subventionne l'agriculture, soit la Chine promeut les droits de l'homme si et seulement si l'Afrique du Sud ne fournit pas de diamants.",(F ⊃ ~E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ ~S),~(F ⊃ E) ∨ (~S ⊃ C),(F ⊃ E) ∨ (C ≡ ~S),A
+"Utiliser des tables de vérité indirectes pour déterminer si l'argument suivant est valide. Si l'argument est invalide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+(K · L) ⊃ M
+N ⊃ ~M
+N ∨ K / L ⊃ K",Valide,"Invalide. Contre-exemple lorsque L, M et N sont vrais et K est faux",Invalide. Contre-exemple lorsque L et M sont vrais et K et N sont faux,Invalide. Contre-exemple lorsque L et N sont vrais et K et M sont faux,D
+"Construire une table de vérité complète pour l'argument suivant. Ensuite, à l'aide de la table de vérité, déterminer si l'argument est valide ou invalide. Si l'argument est invalide, choisir une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+(G ≡ H) · ~I
+~G ∨ (~H ∨ I) / G",Valide,Invalide. Contre-exemple lorsque H et I sont vrais et G est faux,Invalide. Contre-exemple lorsque H est vrai et I et G sont faux,"Invalide. Contre-exemple lorsque H, I et G sont faux",D
+"Construisez une table de vérité complète pour l'argument suivant. Ensuite, en utilisant la table de vérité, déterminez si l'argument est valide ou non valide. Si l'argument n'est pas valide, choisissez une option qui présente un contre-exemple. (Il peut y avoir d'autres contre-exemples également.)
+~(M ≡ ~N)
+M / N",Valide,Non valide. Contre-exemple lorsque M et N sont vrais,Non valide. Contre-exemple lorsque M est vrai et N est faux,Non valide. Contre-exemple lorsque N est vrai et que M est faux,A
+Sélectionnez la meilleure traduction en logique des prédicats. Certains PDG sont plus riches que tout le monde. (Cx: x est un PDG; Px: x est une personne; Wxy: x est plus riche que y),(∃x)[Cx • (∀y)(Py • Wxy)],(∃x)[Cx ⊃ (∀y)(Py ⊃ Wxy)],(∃x)[Cx • (∀y)(Py ⊃ Wxy)],(∀x)[Px ⊃ (∃y)(Cy ⊃ Wxy)],C
+Sélectionnez la meilleure traduction en logique de prédicat. Tous les enfants vont à une école. (Cx: x est un enfant ; Sx: x est une école ; Gxy: x va à y),(∀x)(∃y)[(Cx • Sy) • Gxy),(∀x)[Sx ⊃ (∃y)(Cy • Gxy)],(∀x)[Cx ⊃ (∃y)(Sy • Gxy)],(∀x)[Sx • (∃y)(Cy • Gxy)],C

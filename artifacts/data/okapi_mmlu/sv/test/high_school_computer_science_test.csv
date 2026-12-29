@@ -1,0 +1,296 @@
+Låt x = 1. Vad är x << 3 i Python 3?,1,3,8,16,C
+"I Python 3, vilken av följande funktioner konverterar en sträng till en heltalsvariabel i Python?","int(x [,base])","long(x [,base] )",float(x),str(x),A
+"En användare anger en webbadress i en webbläsare, och en förfrågan om en fil skickas till en webbserver. Vilket av följande beskriver bäst hur filen skickas till användaren?",Filen bryts upp i paket för överföring. Paketen måste sättas ihop vid mottagandet.,Filen bryts upp i paket för överföring. Användarens webbläsare måste begära varje paket i ordning tills alla paket har mottagits.,Servern försöker ansluta direkt till användarens dator. Om anslutningen lyckas skickas hela filen. Om anslutningen inte lyckas skickas ett felmeddelande till användaren.,Servern försöker upprepade gånger att ansluta direkt till användarens dator tills en uppkoppling görs. När uppkopplingen är gjord skickas hela filen.,A
+"Digitala bilder representeras ofta av värdet för rött, grönt och blått (en RGB-tripel) för varje enskild pixel i bilden. En fotograf manipulerar en digital bild och skriver över originalbilden. Vilket av följande alternativ beskriver en förlustfri transformation av den digitala bilden?",Komprimera bilden på ett sätt som kan förlora information men endast leda till en liten förlust av bildkvalitet.,"Skapa gråskalan av en bild genom att ta medelvärdet av mängden rött, grönt och blått i varje pixel och tilldela det här nya värdet till den motsvarande pixeln i den nya bilden. Det nya värdet på varje pixel representerar en grå nyans, från vit till svart.",Skapa en negativ av en bild genom att skapa en ny RGB-tripel för varje pixel där varje värde beräknas genom att subtrahera det ursprungliga värdet från 255. Ett bildnegativ är omvänt från originalet; ljusa områden visas mörka och färger är omvända.,Modifiera en del av bilden genom att ta pixlarna i en del av bilden och kopiera dem till pixlarna i en annan del av bilden.,C
+En programmerare skriver ett program som är avsett att kunna bearbeta stora datamängder. Vilket av följande överväganden påverkar MINST sannolikt programmets förmåga att bearbeta större datamängder?,Hur lång tid programmet tar att köra,Hur många programmeringsinstruktioner programmet innehåller,Hur mycket minne programmet kräver när det körs,Hur mycket lagringsutrymme programmet kräver när det körs,B
+"Anta att tecknen 0,1, . . . ,8,9, A,B,C,D,E,F används för att representera ett hexadecimalt (bas-16) tal. Här är A = 10, B = 11, . . . , F = 15. Vilket är det största bas-10-heltal som kan representeras med ett två-siffrigt hexadecimalt tal, såsom 14 eller 3A?",32,225,255,256,C
+"En stor datamängd innehåller information om alla studenter som har huvudämnet datavetenskap på college över hela USA. Datamängden innehåller följande information om varje student.
+   ° Studentens kön
+   ° Stat där studenten går på college
+   ° Studentens genomsnittliga betyg på en 4.0-skala
+
+ Vilken av följande frågor kan besvaras genom att endast analysera informationen i datamängden?",Har studenter som huvudämne datavetenskap vanligtvis högre betyg än studenter som huvudämne andra ämnen?,Hur många stater har en högre andel kvinnliga datavetenskap-studenter än manliga datavetenskap-studenter som går på college i den staten?,Vilken procent av studenterna som går på college i en viss stat har huvudämnet datavetenskap?,Vilket college har flest studenter som har huvudämnet datavetenskap?,B
+"Den kodavsnittet nedan använder proceduren IsFound (lista, objekt), som returnerar sant om objektet förekommer i listan och returnerar falskt annars. Listan resultList är initialt tom.
+  FÖR VARJE objekt I inputList1{
+ OM (isFound (inputList2, objekt) )
+ LÄGG TILL (resultList, objekt)
+ }
+ Vilket av följande alternativ beskriver bäst innehållet i resultList efter att kodavsnittet har exekverats?",Alla element i inputList1 följt av alla element i inputList2,Bara element som finns i både inputList1 och inputList2,Bara element som finns i antingen inputList1 eller inputList2 men inte i båda listorna,Bara element som finns i inputList1 men inte i inputList2,B
+Ett program uttrycks med ett programmeringsspråk. Vilket av följande påståenden är sant om programmet?,"Programmet kan också uttryckas som binär kod, men kommer att vara lättare för människor att förstå om det uttrycks i ett högnivåprogrammeringsspråk.","Programmet kan också uttryckas som binär kod, vilket minskar risken för fel.","Programmet kan inte uttryckas som binär kod, eftersom binär kod endast kan användas för att representera data.","Vissa delar av programmet kan uttryckas som binär kod, men operationer måste uttryckas med hjälp av ett högnivåprogrammeringsspråk.",A
+"I Python 3, vad är utmatningen av print tuple[0] om tuple = ( 'abcd', 786 , 2.23, 'john', 70.2 )?","( 'abcd', 786 , 2.23, 'john', 70.2 )",abcd,Fel,Ingen av ovanstående.,B
+"Av följande potentiella fördelar, vilken är MINST troligt att tillhandahållas av det uppgraderade systemet?",Mänskliga representanter kommer inte att behövas för att svara på vissa förfrågningar.,Företaget kommer att kunna tillhandahålla en mänsklig representant för alla inkommande samtal.,Kunder kan förmodligen spendera mindre tid på att lyssna på information som inte är relevant för deras problem.,Kunder kommer att vara oförmögna att av misstag välja fel avdelning för deras specifika problem.,B
+Historiskt sett har det observerats att datorers behandlingshastigheter tenderar att fördubblas vartannat år. Vilket av följande alternativ beskriver bäst hur teknikföretag kan använda denna observation för planering?,Teknikföretag kan noggrant förutsäga datum när nya datorteknologier kommer att vara tillgängliga att använda.,Teknikföretag kan planera för att fördubbla kostnaderna för nya produkter varje gång förbättringar av behandlingshastigheten sker.,Teknikföretag kan sätta upp mål för forskning och utveckling baserat på förväntade behandlingshastigheter.,Teknikföretag kan lägga mindre ansträngning på att utveckla nya processorer eftersom behandlingshastigheten alltid kommer att förbättras i den observerade takten.,C
+"En programmerare skrev programmet nedan. Programmet använder en lista med nummer som kallas numList. Programmet är avsett att visa summan av numren i listan.
+ summa ← numList [1]
+ FÖR VARJE värde I numList
+ summa ← summa + värde
+ VISA summa
+ För att testa programmet initierar programmeraren numList till [0, 1, 4, 5]. Programmet visar 10, och programmeraren drar slutsatsen att programmet fungerar som avsett. Vilket av följande påståenden är sant?",Slutsatsen är korrekt; programmet fungerar som avsett.,"Slutsatsen är inkorrekt; programmet visar inte rätt värde för testfallet [0, 1, 4, 5].","Slutsatsen är inkorrekt; att använda testfallet [0, 1, 4, 5] är inte tillräckligt för att dra slutsatsen att programmet är korrekt.","Slutsatsen är inkorrekt; att använda testfallet [0, 1, 4, 5] bekräftar bara att programmet fungerar för listor i stigande ordning.",C
+En datorsimulering har skapats för att simulera tillväxten av en viss växtart under olika förhållanden. Vilka av följande åtgärder kan användas för att validera modellen som används i simuleringen?,Översätt simuleringsprogramvaran med både rekursiva och iterativa algoritmer. Jämför resultatet av den rekursiva algoritmen med resultaten från den iterativa algoritmen.,Utför verkliga experiment på växtartens tillväxt i olika miljöer. Jämför experimentresultaten med resultaten som erhålls från simuleringen.,Ta bort onödiga detaljer från modellen. Jämför körtiderna för den ursprungliga simuleringen och den förenklade simuleringen.,Kör simuleringsprogramvaran på flera enheter. Jämför resultaten som erhålls från varje enhet.,B
+"Huffman-kodning tilldelar unika variabel-längdkoder till indata värden baserat på förekomsten av varje värde. Ofte förekommande värden tilldelas koder som innehåller färre bitar än värden som förekommer mindre frekvent, vilka tilldelas koder som innehåller fler bitar. Vilket av följande beskriver bäst en lämplig användning av Huffman-kodning?",Dekryptering,Effektiv sortering,Förlustfri komprimering,Förlustyr komprimering,C
+"I Python 3, vilken av följande funktioner kontrollerar i en sträng att alla tecken är stora bokstäver?",isupper(),join(seq),len(string),"ljust(width[, fillchar])",A
+"Kodfragmentet nedan är avsett att visa ""udda"" om det positiva numret num är udda.
+OM (<SAKANDE VILLKOR>)
+VISA “udda”
+
+ Vilket av följande kan användas för att ersätta <SAKANDE VILLKOR> så att kodfragmentet fungerar som avsett?",(num MOD 1) = 0,(num MOD 1) = 1,(num MOD 2 ) = 0,(num MOD 2) = 1,D
+En programmerare använder kod publicerad online med en Creative Commons Attribution(CC BY)-licens i en kommersiell produkt. Vilket av följande beskriver bäst en godtagbar användning av koden?,Att kopiera kod från källan online till programmörens produkt utan några andra åtgärder.,Att kopiera kod från källan online till programmörens produkt och begränsa kopierad kod till tio kodlinjer.,Att kopiera kod från källan online till programmörens produkt och ändra alla variabelnamn.,Att kopiera kod från källan online till programmörens produkt och tilldela ursprungsförfattaren kredit på det sätt som anges i licensen.,D
+"En ny bank planerar att göra kundens bekvämlighet till en prioritet genom att minimera tiden som en kund väntar i kö. Banken överväger två alternativ: en enkel linje där kunden i fronten väntar på nästa tillgängliga teller, eller separata linjer för varje teller. Banken bestämmer sig för att använda en datorsimulering av dessa två alternativ för att bestämma den genomsnittliga väntetiden för kunderna. Vilket av följande är INTE sant om bankens plan?","Banken kan integrera andra faktorer, såsom antalet tellers, i simuleringen.",Banken kan använda simuleringen för att undersöka dessa två alternativ utan att orsaka olägenheter för kunderna.,Banken kan överväga nya alternativ baserat på simuleringens resultat.,Simuleringen kommer inte att producera användbara resultat eftersom faktiska kunddata inte är tillgängliga.,D
+Vilket av följande alternativ förklarar bäst hur data vanligtvis sammansätts i paket för överföring över Internet?,"Varje paket innehåller data som ska överföras, tillsammans med metadata som innehåller information som används för att routa datan.","Varje paket innehåller en krypterad version av datan som ska överföras, tillsammans med metadata som innehåller nyckeln som behövs för att dekryptera datan.",Varje paket innehåller endast metadata som används för att etablera en direkt anslutning så att datan kan överföras.,"Varje paket innehåller flera datafiler som är buntade tillsammans, tillsammans med metadata som beskriver hur varje datafil ska kategoriseras.",A
+En metod ska skrivas för att söka igenom en array efter ett värde som är större än ett givet element och returnera dess index. Problemspecifikationen indikerar inte vad som ska returneras om det finns flera sådana värden i arrayen. Vilket av följande alternativ skulle vara bäst?,Metoden ska skrivas utifrån antagandet att det endast finns ett värde i arrayen som är större än det givna elementet.,Metoden ska skrivas så att indexet för varje förekomst av ett större värde returneras.,Specifikationen bör ändras för att indikera vad som ska göras om det finns flera index av större värden.,Metoden ska skrivas för att lämna ut ett meddelande om flera större värden hittas.,C
+"Vad är utmatningen av uttalandet ""a"" + ""ab"" i Python 3?",Fel,aab,ab,a ab,B
+"I Python 3, vilket av följande är heltalsdivision?",/,//,%,|,B
+Vilken av följande skolpolicyer är mest troligt att ha en positiv inverkan på den digitala klyftan?,En skola tillåter elever att ta med en grafritande miniräknare från hemmet för att slutföra matteläxor i klassrummet.,En skola tillåter elever att ta med en surfplatta till klassen varje dag för att delta i betygsatta quiz.,En skola tillhandahåller en bärbar dator eller surfplatta till alla elever som är inskrivna i skolan.,En skola rekommenderar att alla elever köper en dator med så mycket processorkraft som möjligt så att projekt kan köras snabbare.,C
+"I ett visst land måste en person vara minst 16 år gammal för att köra bil och måste vara minst 18 år gammal för att rösta. Variabeln 'ålder' representerar en persons ålder som ett heltal. Vilket av följande uttryck utvärderar till sant om personen är tillräckligt gammal för att köra men inte tillräckligt gammal för att rösta, och utvärderar till falskt annars?
+ I. (ålder ≥ 16) OCH (ålder ≤ 18)
+ II. (ålder ≥ 16) OCH (INTE(ålder ≥ 18))
+ III. (ålder < 18) OCH (INTE(ålder < 16))",Endast alternativ II,Alternativ I och II,Alternativ I och III,Alternativ II och III,D
+En onlinebutik använder 6-bitars binära sekvenser för att identifiera varje unikt föremål till försäljning. Butiken planerar att öka antalet föremål den säljer och överväger att använda 7-bitars binära sekvenser. Vilket av följande alternativ beskriver bäst resultatet av att använda 7-bitars sekvenser istället för 6-bitars sekvenser?,2 fler föremål kan identifieras på ett unikt sätt.,10 fler föremål kan identifieras på ett unikt sätt.,2 gånger så många föremål kan identifieras på ett unikt sätt.,10 gånger så många föremål kan identifieras på ett unikt sätt.,C
+Vilket av följande program har troligtvis mest nytta av användning av en heuristik?,Ett program som beräknar en students betyg baserat på studentens quiz och läxorpoäng,Ett program som krypterar en mapp med digitala filer,Ett program som hittar den kortaste körvägen mellan två platser på en karta,Ett program som sorterar en lista med nummer i ordning från minst till störst,C
+"Överväg följande kodsegment.
+ int num1 = value1, num2 = value2, num3 = value3;
+ while (num1 > num2 || num1 > num3)
+ {
+ /* kroppsdel av loop */
+ }
+ Du kan anta att value1, value2 och value3 är int värden. Vilket av följande är tillräckligt för att garantera att kroppsdel av loop aldrig utförs?",num1 < num2,num1 < num3,num1 > num2 && num1 > num3,num1 < num2 && num1 < num3,D
+"Två listor, list1 och list2, innehåller namnen på böcker som finns i två olika samlingar. En bibliotekarie vill skapa newList, som kommer att innehålla namnen på alla böcker som finns antingen i list1 eller list2, i alfabetisk ordning, med borttagna dubbletter.
+
+Till exempel om list1 innehåller
+ [""Macbeth"", ""Frankenstein"", ""Jane Eyre""]
+och list2 innehåller
+ [""Frankenstein"", ""Dracula, ""Macbeth"", ""Hamlet""],
+då kommer newList att innehålla
+ [""Dracula"", ""Frankenstein"", ""Hamlet"", ""Jane Eyre"", ""Macbeth""].
+
+Följande procedurer finns tillgängliga för att skapa newList:
+Procedure
+Förklaring
+Sort (list)
+Sorterar listan i alfabetisk ordning och returnerar den resulterande listan.
+Combine (list1, list2)
+Skapar en ny lista som består av posterna från
+ list1 följt av posterna från list2. Den resulterande listan returneras.
+RemoveDuplicates (list)
+Itererar genom listan. Om två eller fler poster har samma värde tas de dubbletta posterna bort så att varje post visas som mest en gång. Den resulterande listan returneras.
+
+Vilken av följande kodsegment skapar newList korrekt?","newList ← Combine (list1, list2)
+ newList ← Sort (newList)
+ newList ← RemoveDuplicates (newList)","list1 ← Sort (list1)
+ list2 ← Sort (list2)
+ newList ← Combine (list1, list2)
+ newList ← RemoveDuplicates (newList)","list1 ← RemoveDuplicates (list1)
+ list2 ← RemoveDuplicates (list2)
+ newList ← Combine (list1, list2)
+ newList ← Sort (newList)","list1 ← RemoveDuplicates (list1)
+ list1 ← Sort (list1)
+ list2 ← RemoveDuplicates (list2)
+ list2 ← Sort (list2)
+ newList ← Combine (list1, list2)",A
+Är variabelnamn i Python skiftlägeskänsliga?,Ja,Nej,Det beror på maskinen,Ingen av ovanstående,A
+En datorprogram använder 3 bitar för att representera heltal. När programmet lägger ihop decimala (bas 10) talen 5 och 3 blir resultatet 0. Vilket av följande alternativ ger den bästa förklaringen till resultatet?,En överflödesfel har inträffat.,En avrundningsfel har inträffat.,Resultatet påverkades av datakomprimering med förlust.,Resultatet approximerades av en flyttalsrepresentation.,A
+Vilken är störst asymptotiskt sett?,O(1),O(n),O(n^2),O(log n),C
+"En programmerare skrev kodsegmentet nedan för att visa medelvärdet av alla element i en lista som heter numbers. Det finns alltid åtminstone ett nummer i listan. 
+ Linje 1: count ← 0 
+ Linje 2: summa ← 0 
+ Linje 3: FÖR VARJE värde I numbers 
+ Linje 4: { 
+ Linje 5: count ← count + 1 
+ Linje 6: summa ← summa + värde 
+ Linje 7: medelvärde ← summa / count 
+ Linje 8: } 
+ Linje 9: DISPLAY (medelvärde) 
+
+ Programmeraren vill minska antalet operationer som utförs när programmet körs. Vilken förändring kommer att resultera i ett korrekt program med färre utförda operationer?",Byta ut linje 1 och linje 2,Byta ut linje 5 och linje 6,Byta ut linje 6 och linje 7,Byta ut linje 7 och linje 8,D
+Både online-tidningar och sociala medieplattformar används för att distribuera information på Internet. Vilket av följande alternativ beskriver bäst en fördel som online-tidningar har över sociala medieplattformar?,Förmågan att distribuera information omedelbart,Förmågan att ge trovärdighet åt den distribuerade informationen,Förmågan att tillhandahålla information som är brett tillgänglig,Förmågan att tillhandahålla mediarikt innehåll till låg kostnad,B
+"En stor Java-program testades omfattande, och inga fel hittades. Vad kan dras?",Alla förutsättningar i programmet är korrekta.,Alla efterkrav i programmet är korrekta.,Programmet kan ha buggar.,Varje metod i programmet kan användas säkert i andra program.,C
+Vad är värdet av detta Python-uttryck: 1 + 3 % 3?,0,1,3,4,B
+"Varje elev som registrerar sig på en skola tilldelas en unik ID-nummer, som lagras som ett binärt nummer. ID-numren ökar sekventiellt med 1 med varje nyligen registrerad elev. Om ID-numret tilldelat till den sista eleven som registrerade sig var det binära numret 1001 0011, vilket binärt nummer kommer att tilldelas till nästa elev som registrerar sig?",1001 0100,1001 0111,1101 0100,1101 0111,A
+"I Python 3, vilken av följande operator beräknar exponentiell (upphöjd till) på operanderna?",**,//,är,inte i,A
+Vilket av följande är den hexadecimala representationen av det decimala talsystemet 231_{10} ?,17_{16},E4_{16},E7_{16},F4_{16},C
+Vilken av följande kalkylbladsfunktioner skulle vara mest användbar för att upptäcka osannolikt höga eller låga värden som har blivit en del av en datamängd som ett resultat av felaktig dataregistrering?,En funktion som beräknar medelvärdet av numeriska värden i en kolumn eller rad,En funktion som räknar antalet värden i en kolumn eller rad,En funktion som avrundar ett numeriskt värde,En funktion som sorterar värden i en kolumn eller rad,D
+Ett visst datorspel spelas mellan en mänsklig spelare och en datorstyrd spelare. Varje gång den datorstyrda spelaren har en tur går spelet långsamt eftersom datorn utvärderar alla möjliga drag och väljer det bästa. Vilket av följande beskriver möjligheten att förbättra spelets hastighet bäst?,Spelets hastighet kan bara förbättras om spelet spelas mellan två mänskliga spelare istället för med den datorstyrda spelaren.,Spelets hastighet kan eventuellt förbättras genom att använda en process som hittar ungefärliga lösningar varje gång den datorstyrda spelaren har en tur.,Spelets hastighet kan inte förbättras eftersom datorer bara kan programmeras för att hitta den bästa möjliga lösningen.,Spelets hastighet kan inte förbättras eftersom spelet är ett exempel på en algoritm som inte körs inom rimlig tid.,B
+"I Python 3, vad är utmatningen av print list[1:3] om list = [ 'abcd', 786 , 2.23, 'john', 70.2 ]?","[ 'abcd', 786 , 2.23, 'john', 70.2 ]",abcd,"[786, 2.23]",Ingen av ovanstående.,C
+"Överväg kodsegmentet nedan.
+ Rad 1: OM (a = 0)
+ Rad 2: {
+ Rad 3: b ← a + 10
+ Rad 4: }
+ Rad 5: ANNARS
+ Rad 6: {
+ Rad 7: b ← a + 20
+ Rad 8: }
+ Vilka av följande ändringar påverkar INTE resultaten när kodsegmentet körs?",Ändra rad 3 till b ← 10,Ändra rad 3 till a ← b + 10,Ändra rad 7 till b ← 20,Ändra rad 7 till a ← b + 10,A
+"En sorterad lista med 120 heltal ska sökas igenom för att avgöra om värdet 100 finns i listan. Under antagande att den mest effektiva sökalgoritmen används, vad är det maximala antalet element som måste undersökas?",7,8,20,100,A
+Vad är korrekt om Python?,Det stödjer automatisk plockning av skräp.,"Det kan enkelt integreras med C, C++, COM, ActiveX, CORBA och Java.",Båda ovanstående alternativet.,Inget av ovanstående alternativ.,C
+Låt x = 8. Vad är x>>1 i Python 3?,3,4,2,8,B
+"Färgen på en pixel kan representeras med RGB (Red, Green, Blue) modellen, som lagrar värden för röd, grön och blå, var och en i intervallet 0 till 255. Hur många bitar (binära siffror) skulle behövas för att representera en färg i RGB-modellen?",8,16,24,32,C
+Det boolska uttrycket a[i] == max || !(max != a[i]) kan förenklas till,a[i] == max,a[i] != max,a[i] < max || a[i] > max,FALSE,A
+En programmerare beslutar mellan att använda en linjär eller binär sökning för att hitta ett målvärde i en sorterad lista. Vilket av följande påståenden är sant?,I alla fall kräver en binär sökning av en sorterad lista färre jämförelser än en linjär sökning.,Generellt ökar fördelen med att använda en binär sökning över en linjär sökning när storleken på listan ökar.,En linjär sökning kommer i allmänhet att köra snabbare än en binär sökning eftersom en linjär sökning kräver färre rader kod att genomföra.,Att använda en linjär sökning är att föredra istället för att använda en binär sökning om det finns en chans att målvärdet inte hittas i listan.,B
+Vilka typer av funktioner växer långsammast?,O(log e^N),O(log N),O(log log N),O(N),C
+En student spelar in en sång på sin dator. När inspelningen är klar sparar hon en kopia på sin dator. Studenten märker att den sparade kopian har lägre ljudkvalitet än den ursprungliga inspelningen. Vilken av följande kan vara en möjlig förklaring till skillnaden i ljudkvalitet?,Sången sparades med färre bitar per sekund än den ursprungliga sången.,Sången sparades med fler bitar per sekund än den ursprungliga sången.,Sången sparades med en förlustfri komprimeringsteknik.,Viss information förloras varje gång en fil sparas från en plats på en dator till en annan plats.,A
+Vilket är det minsta asymptotiska?,O(1),O(n),O(n^2),O(log n),A
+Vilket av följande är MINST troligt att indikera en phishingattack?,Ett e-postmeddelande från din bank ber dig att ringa numret på ditt kort för att verifiera en transaktion,Ett e-postmeddelande från en återförsäljare bjuder in dig att klicka på en länk för att återställa ditt lösenord,Ett e-postmeddelande från ett eltjänstföretag ber dig att ange ditt födelsedatum och personnummer för verifieringsändamål,Ett e-postmeddelande indikerar att du har vunnit en stor summa pengar och ber dig att ange ditt bankkontonummer så att pengarna kan överföras till dig,A
+"Algoritmen nedan används för att simulera resultaten av att kasta en mynt 4 gånger. Överväg målet att avgöra om simuleringen resulterade i ett lika antal huvuden och svansar.
+
+   Steg 1: Börja med att initialisera variablerna  heads_counter och flip_counter till 0.
+   Steg 2: En variabel coin_flip tilldelas slumpmässigt ett värde av antingen 0 eller 1.
+   Om coin_flip har värdet 0, innebär det att myntet visade en ”krona” så heads_counter ökas med 1.
+   Steg 3: Öka värdet av flip_counter med 1.
+   Steg 4: Upprepa steg 2 och 3 tills flip_counter är lika med 4.
+
+ Efter utförandet av algoritmen, vilket av följande uttryck indikerar att simuleringen resulterade i lika många huvuden och svansar?",coin_flip = 1,flip_counter = 1,flip_counter = 2,heads_counter = 2,D
+Vilken pelare inom cybersäkerhet komprometteras när någon loggar in i ett system med hjälp av en stulen inloggningsuppgift och lösenord?,Autentisering,Konfidentialitet,Integritet,Icke-förnekande,A
+"Förfarandet nedan är avsett att returnera antalet gånger som värdet val förekommer i listan myList. Förfarandet fungerar inte som avsett.
+ Line 1: PROCEDURE countNumOccurences(myList, val)
+ Line 2: {
+ Line 3: FOR EACH item IN myList
+ Line 4: {
+ Line 5: count 0
+ Line 6: IF(item = val)
+ Line 7: {
+ Line 8: count count + 1
+ Line 9: }
+ Line 10: }
+ Line 11: RETURN(count)
+ Line 12:}
+ Vilken av de följande ändringarna kan göras för att förfarandet ska fungera som det var tänkt?",Ändra rad 6 till IF(item = count),Ändra rad 6 till IF(myList[item] = val),Flytta uttalandet i rad 5 så att det visas mellan rad 2 och 3,Flytta uttalandet i rad 11 så att det visas mellan rad 9 och 10,C
+Vilken av följande påståenden är sant om programdokumentation?,Programdokumentation ska inte ändras efter att det först har skrivits.,Programdokumentation behövs endast för program under utveckling; det behövs inte efter att ett program är färdigt.,"Programdokumentation är användbart när programmerare samarbetar, men inte när en programmerare arbetar individuellt på ett projekt.",Programdokumentation är användbart under initial programutveckling och även när modifieringar görs till befintliga program.,D
+"Överväg följande tre scenarier, som kan modelleras med tre datastrukturer - ordlista/karta, kö och stapel. Scenario 1: Bilar står i en enkel fil vid en biltvätt. När varje förare når ingången till biltvätten kör föraren ut ur bilen. Ett automatiskt taljfäste flyttar bilen genom biltvätten medan föraren går till utgången av biltvätten för att betala och hämta bilen. Scenario 2: Deltagare som söker till en talangshow på TV tilldelas ett unikt numeriskt ID efter att ha fyllt i en anmälningsblankett. Scenario 3: Tennisbollar säljs i en cylindrisk burk som kan rymma högst 3 bollar, där varje boll förutom den nedre vilar ovanpå bollen under den. De 3 bollarna placeras i burken en i taget genom en öppning högst upp i burken. De 3 bollarna tas bort från burken en i taget genom samma öppning. Vilket av följande visar datastrukturerna som bäst modellerar scenarierna? Scenario 1 | Scenario 2 | Scenario 3",Ordlista/karta | Kö | Stapel,Ordlista/karta | Stapel | Kö,Kö | Ordlista/karta | Stapel,Stapel | Kö | Ordlista/karta,C
+"Låt l = [1,2,3,4]. Vad är min(l) i Python3?",1,2,3,4,A
+"Låt l = [1,2,3,4]. Vad är max(l) i Python3?",1,2,3,4,D
+Vilken av följande är en egenskap hos den felförlåtande naturen hos vägledning på internet?,Förmågan att använda ett hierarkiskt namnsystem för att undvika namnkonflikter,Förmågan att tillhandahålla datatransmission även när vissa anslutningar har misslyckats,Förmågan att åtgärda fel i domännamnssystem (DNS)-uppslagningar,"Förmågan att använda flera protokoll såsom hypertextöverföringsprotokoll (HTTP), internetprotokoll (LP) och simpla mailöverföringsprotokoll (SMTP) för att överföra data",B
+"Överväg följande nummer.
+   ° Binärt 1100
+   ° Decimal 11
+   ° Hexadecimal D
+ Vilka av följande listor anger numren i ordning från minst till störst?","Binärt 1100, Decimal 11, Hexadecimal D","Decimal 11, Binärt 1100, Hexadecimal D","Decimal 11, Hexadecimal D, Binärt 1100","Hexadecimal D, Decimal 11, Binärt 1100",B
+Vilken är rollen för kompilatorn i processen att utveckla körbara program?,Hantering av specifikationsfiler som skapas som en del av utvecklingsprocessen,Körning och testning av programmet som skapats av programmeraren,Spårning av äldre versioner av programvaran i fall att ett fel hittas och programvaran behöver återställas till en tidigare form,Översättning av ett program skrivet i ett abstrakt högnivåspråk till ett program med samma beteende som uttrycks i maskinkod,D
+Vilken av följande är den mest sannolika oro för dataskyddet i den uppgraderade systemet?,Kundernas personliga information kan komprometteras om en obehörig person får tillgång till samtalssessionsdatabasen.,Att lagra information i samtalssessionsdatabasen gör det enkelt för individer att lura systemet med hjälp av skadliga länkar.,Systemdesignen ökar chansen att kunderna ovetande installerar skadlig programvara på sina enheter som delar deras data med obehöriga personer.,Systemdesignen gör det enkelt för obehöriga personer att skaffa kundernas privata krypteringsnycklar.,A
+"Vad är utmatningen av ""abc""[-1] i Python 3?",Fel,a,b,c,D
+"En algoritm kommer att användas för att identifiera det högsta värdet i en lista med ett eller flera heltal. Betrakta de två versionerna av algoritmen nedan.
+
+ Algoritm I: Sätt värdet på en variabel max till -1. Iterera genom listan med heltalsvärden. Om ett datavärde är större än värdet på variabeln max, sätt max till datavärdet.
+ Algoritm II: Sätt värdet på en variabel max till det första datavärdet. Iterera genom resten av värdena i listan med heltal. Om ett datavärde är större än värdet på variabeln max, sätt max till datavärdet.
+
+ Vilket av följande påståenden beskriver bäst beteendet hos de två algoritmerna?",Båda algoritmerna fungerar korrekt för alla inmatningsvärden.,"Algoritm I fungerar alltid korrekt, men Algoritm II fungerar endast korrekt när det högsta värdet inte är det första värdet i listan.","Algoritm II fungerar alltid korrekt, men Algoritm I fungerar endast korrekt när det högsta värdet är större än eller lika med -1.",Ingen av algoritmerna kommer korrekt att identifiera det högsta värdet när inmatningen innehåller både positiva och negativa värden.,D
+"Överväga följande instansvariabel och metoder i samma klass.
+ privat int [] [] matris;
+ / ** Förutsättning: array.length> 0.
+ * @ Return största heltal i arrayen
+ * /
+ privat int max (int [] array) 
+ {/ * Implementation inte visas * /} 
+ / ** @ Returnera num1 om num1> = num2; annars returnera num2 
+ * / 
+ offentligt int max (int num1, int num2) 
+ {/ * Implementation inte visas * /} 
+ Antag att matrisen har ett aktuellt värde av 
+ 2 1 4 8 
+ 6 0 3 9 
+ 5 7 7 6 
+ 1 2 3 4 
+ Vad kommer att returneras av följande metodanrop i samma klass? 
+ max (max (matris [2]), max (matris [3]))",9,8,7,4,C
+Vilket är värdet av följande python-uttryck: 4 + 3 % 2?,1,6,4,5,D
+"Airmail Express avgifter för leverans av små paket genom heltalvärden av vikt. Avgifterna för en vikt w i pund är följande:
+ 0 < w ≤ 2 $4.00
+ 2 < w ≤ 5 $8.00
+ 5 < w ≤ 20 $15.00
+ Företaget accepterar inte paket som väger mer än 20 pund. Vilket av följande representerar det bästa uppsättningen data (vikter) för att testa ett program som beräknar leveranskostnader?","0, 2, 5, 20","1, 4, 16","−1, 1, 2, 3, 5, 16, 20","−1, 0, 1, 2, 3, 5, 16, 20, 22",D
+"I programmet nedan är y en positiv heltalsvariabel (t.ex. l, 2, 3, ...).
+ result ← 0
+ UPPREPA 3 GÅNGER {
+ UPPREPA y GÅNGER {
+ result ← result + 1
+ }
+ }",y+3,3y,y^3,3^y,B
+"En programmerare utformar en programvara för att katalogisera alla böcker i ett bibliotek. Han planerar att ha en Bok-klass som lagrar funktioner för varje bok: författare, titel, finnes i hylla (isOnShelf), med mera, med operationer såsom getFörfattare, getTitel, getHyllInfo, och setHyllInfo. En annan klass, BiblioteksLista, lagrar en array av Bok-objekt. BiblioteksList-klassen inkluderar operationer såsom listaAllaBöcker, läggTillBok, taBortBok, och sökEfterBok. Programmeraren planerar att implementera och testa Bok-klassen först, innan han implementerar BiblioteksList-klassen. Programmerarens plan att skriva Bok-klassen först är ett exempel på",top-down-utveckling,bottom-up-utveckling,procedural abstraktion,informationsgömmning,B
+"Låt l = [1,2,3,4]. Vad är sum(l) i Python3?",4,1,10,8,C
+En webbplats använder flera strategier för att förhindra obehöriga individer från att komma åt användarkonton. Vilket av följande är INTE ett exempel på multifaktorsautentisering?,Varje anställd för ett företag tilldelas en USB-enhet som innehåller en unik tokenkod. För att logga in på en företagsdator måste en anställd sätta in USB-enheten i datorn och ange ett korrekt lösenord.,Efter att ha loggat in på ett konto från en ny enhet måste en användare anger en kod som skickas via e-post till den e-postadress som är kopplad till kontot.,För att logga in på ett konto måste en användare ange både ett lösenord och ett fingeravtryck som fångas med hjälp av användarens enhet.,När en användare anger ett felaktigt lösenord mer än två gånger i följd är användaren låst från kontot under 24 timmar.,D
+"Förfarandet nedan är avsett att visa indexet i en lista över unika namn (nameList) där ett specifikt namn (targetName) hittas. Om targetName inte hittas i nameList, bör koden visa 0.
+ PROCEDUR HittaNamn (nameList, targetName)
+ {
+  index ← 0
+  FÖR VARJE namn I nameList
+  {
+   index ← index + 1
+   OM (namn = targetName)
+   {
+   foundIndex ← index
+   }
+   ANNARS
+   {
+   foundIndex ← 0
+   }
+  }
+  DISPLAY (foundIndex)
+ }
+ Vilket av följande proceduranrop kan användas för att visa att förfarandet INTE fungerar som avsett?","HittaNamn ([""Andrea"", ""Ben""], ""Ben"" )","HittaNamn ([""Andrea"", ""Ben"" ], ""Diane"" )","HittaNamn ([""Andrea"", ""Ben"", ""Chris""], ""Ben"")","HittaNamn ([""Andrea"", ""Chris"", ""Diane""], ""Ben"")",C
+"Denna fråga baseras på följande deklarationer: String strA = ""CARROT"", strB = ""Carrot"", strC = ""car""; Givet att alla stora bokstäver förekommer före alla små bokstäver när man betraktar alfabetisk ordning, vilket alternativ är sant?",strA.compareTo(strB) < 0 && strB.compareTo(strC) > 0,strC.compareTo(strB) < 0 && strB.compareTo(strA) < 0,strB.compareTo(strC) < 0 && strB.compareTo(strA) > 0,!(strA.compareTo(strB) == 0) && strB.compareTo(strA) < 0,C
+"I proceduren Mystery nedan är parametern number ett positivt heltal.
+
+ PROCEDURE Mystery (number)
+ {
+  UPPREPA TILLS (number <= 0)
+  {
+   number ← number - 2
+  }
+  OM (number = 0)
+  {
+   RETURN (true)
+  }
+  ANNARS
+  {
+   RETURN (false)
+  }
+ }
+
+ Vilket av följande beskriver bäst resultatet av att köra proceduren Mystery?","Proceduren returnerar true när det initiala värdet på number är 2, annars returnerar den false.","Proceduren returnerar true när det initiala värdet på number är större än 2, annars returnerar den false.","Proceduren returnerar true när det initiala värdet på number är jämnt, annars returnerar den false.","Proceduren returnerar true när det initiala värdet på number är udda, annars returnerar den false.",C
+"En Insect-klass ska skrivas, som innehåller följande datafält: ålder, som kommer att initialiseras med 0 när en Insect konstrueras. nextAvailableID, som kommer att initialiseras till 0 utanför konstruktören och ökas varje gång en Insect konstrueras. idNum, som kommer att initialiseras till det aktuella värdet av nextAvailableID när en Insect konstrueras. position, som kommer att initialiseras till platsen i en trädgård där Insect placeras när den konstrueras. riktning, som kommer att initialiseras till riktningen som Insect tittar när den placeras i trädgården. Vilken variabel i Insect-klassen ska vara statisk?",ålder,nextAvailableID,idNum,position,B
+En sorterad lista med nummer innehåller 500 element. Vilket av följande alternativ är närmast det maximala antalet element som undersöks när man utför en binär sökning efter ett värde i listan?,10,50,250,500,A
+"I Python 3, vilken av följande funktioner ställer in det heltalsstartvärde som används vid generering av slumpmässiga nummer?",choice(seq),"randrange ([start,] stop [,step])",random(),seed([x]),D
+"I Python 3, vad är outputen av ['Hi!'] * 4?","['Hi!', 'Hi!', 'Hi!', 'Hi!']",['Hi!'] * 4,Fel,Ingen av ovanstående.,A
+"Överväg följande antaganden om elektronisk lagring för texten i alla böcker i universitetsbiblioteken. - Biblioteken vid universitetet innehåller sammanlagt 3 miljoner böcker. - En bok innehåller i genomsnitt 400 sidor. - En sida innehåller i genomsnitt 50 rader. - En rad på en sida innehåller i genomsnitt 10 ord. - Ett ord innehåller i genomsnitt 5 bokstäver/tecken. - En bokstav/karaktär representeras av 1 byte. Med utgångspunkt från de angivna antagandena, vilken av följande är den enhet i vilken den elektroniska lagringen som krävs för texten i alla böcker i universitetsbiblioteken bör mätas bäst?",Megabyte ( 2^20 eller cirka 10^6 byte),Gigabyte ( 2^30 eller cirka 10^9 byte),Terabyte ( 2^40 eller cirka 10^12 byte),Petabyte ( 2^50 eller cirka 10^15 byte),C
+"En sökmotor har en trendspårningsfunktion som ger information om hur populär en sökterm är. Data kan filtreras efter geografisk region, datum och kategori. Kategorier inkluderar konst och nöjen, datorer och elektronik, spel, nyheter, människor och samhälle, shopping, sport och resor. Vilken av följande frågor är MINST troligt att besvaras med hjälp av trendfunktionen?",Vilken månad får en viss sport flest sökningar?,I vilka politiska kandidater är folk intresserade?,Vad kostar en viss elektronikprodukt?,Vilken region i landet har flest personer som söker efter operaföreställningar?,C
+"I Python 3, vad är ['a', 'Kemi', 0, 1] [1]?",en,Kemi,0,1,B
+Vilket av följande alternativ beskriver på bästa sätt det primära sättet som en distribuerad nekning av tjänst (D D o S) attack skiljer sig från en nekning av tjänst (D o S) attack?,Attackens mål,Antalet datorer som attackeras,Antalet datorer som lanserar attacken,Tidsperioden då attacken sker,C
+Vilken av följande har störst potential att kompromettera en användares personliga integritet?,En grupp av cookies som sparas av användarens webbläsare,Internet Protocol (IP)-adressen för användarens dator,Användarens e-postadress,Användarens offentliga nyckel som används för kryptering,A
+Vilket av följande alternativ beskriver bäst vad som händer när en ny enhet ansluts till internet?,En enhetsdrivrutin tilldelas enheten.,En internetprotokoll (IP)-adress tilldelas enheten.,Ett paketnummer tilldelas enheten.,En webbplats tilldelas enheten.,B
+"Om a, b och c är heltal, vilken av följande villkor garanterar att uttrycket a < c || a < b && !(a == c) evalueras till sant?",a < c,a < b,a > b,a == b,A
+"Sätt l = [1,2,2,3,4]. Vad kan vara en utmatning av set(l) i Python3?",{1},"{1,2,2,3,4}","{1,2,3,4}","{4,3,2,2,1}",C
+"En återförsäljare som säljer fotbeklädnad underhåller en enda databas som innehåller poster med följande information om varje föremål som säljs i återförsäljarens butik. 
+
+   ° Artikelidentifikationsnummer
+   ° Fotbeklädnadstyp (sneakers, stövlar, sandaler etc.)
+   ° Försäljningspris (i dollar)
+   ° Storlek
+   ° Färg
+   ° Antal tillgängliga
+
+ Med endast databasen, vilket av följande kan fastställas?",Vilka föremål som listas i databasen inte finns för närvarande i butiken,Vilka färger är mer populära bland män än kvinnor,Vilken typ av fotbeklädnad är mest populär bland vuxna,Det totala antalet sålda skor under en särskild månad,A
+Vad är resultatet av 4*1**4 i Python?,4,1,256,16,A
+"Hänvisa till nästaIntInRange-metoden nedan: 
+ /** @return A random integer in the range low to high, inclusive */
+ public int nextIntInRange(int low, int high)
+ {
+ return /* uttryck */
+ }
+ Vilket /*uttryck */ kommer alltid att returnera ett värde som uppfyller eftervillkoret?",(int) (Math.random() * high) + low;,(int) (Math.random() * (high - low)) + low;,(int) (Math.random() * (high - low + 1)) + low;,(int) (Math.random() * (high + low)) + low;,C
+"I Python 3 skriver du b = [11,13,15,17,19,21]; print(b[::2]). Vad skriver programmet ut?","[19,21]","[11,15]","[11,15,19]","[13,17,21]",C
+"En algoritm för att hitta medelvärdet av N nummer är medelvärde = summa / N, där N och summa är heltal. I ett program som använder denna algoritm glömde en programmerare att inkludera ett test som skulle kontrollera om N är lika med noll. Om N är noll, när upptäcks felet?",Vid kompileringstiden,Vid redigeringstiden,Så snart värdet N matas in,Under körtiden,D
+"En stor lista med nummer ska sorteras i stigande ordning. Förutsatt att en “data movement” är en swap eller omallokering av ett element, vilken av följande är ett sant påstående?","Om arrayen initialt är sorterad i fallande ordning, kommer insättningsortering att vara effektivare än urvalssortering.",Antalet jämförelser för urvalssortering är oberoende av den initiala arrangemanget av elementen.,Antalet jämförelser för insättningsortering är oberoende av den initiala arrangemanget av elementen.,Antalet datarörelser i urvalssortering beror på den initiala arrangemanget av elementen.,B
+"Överväg följande kodsekvens, som använder variablerna r, s och t.
+  r ← 1
+   s ← 2
+   t ← 3
+   r ← s
+   s ← t
+   DISPLAY (r)
+   DISPLAY (s)
+
+ Vad visas som ett resultat av att köra kodsegmentet?",1 1,1 2,2 3,3 2,C
+"En digital fotofil innehåller data som representerar nivån av rött, grönt och blått för varje pixel i bilden. Filen innehåller också metadata som beskriver datumet och geografiska platsen där bilden togs. För vilket av följande mål skulle analys av metadata vara mer lämplig än analys av data?",Att bestämma sannolikheten att bilden är en bild av himlen.,Att bestämma sannolikheten att bilden togs vid en särskild offentlig händelse.,Att bestämma antalet personer som finns på bilden.,Att bestämma användbarheten av bilden för projicering på en särskild färgbakgrund.,B
+"Vad är resultatet av ['a', 'Chemistry', 0, 1][-3] i Python 3?",a,Kemi,0,1,B
+Två datorer byggs av olika tillverkare. En kör en webbserver och den andra kör en webbläsare. Vilket av följande alternativ beskriver bäst förmågan hos de två datorerna att kommunicera med varandra över internet?,Datorerna kan inte kommunicera eftersom olika tillverkare använder olika kommunikationsprotokoll.,"Datorerna kan kommunicera, men ytterligare hårdvara behövs för att konvertera datapaket från det ena datorns protokoll till det andra datorns protokoll.",Datorerna kan kommunicera direkt endast om meddelandena består av text. Andra format kan inte tolkas mellan datorer.,Datorerna kan kommunicera direkt eftersom internetkommunikation använder standardprotokoll.,D
+Vilken av följande aktiviteter utgör den största personliga cybersäkerhetsrisken?,Att göra ett köp på en onlinebutik som använder offentlig nyckelkryptering för att överföra kreditkortsinformation,Att betala en räkning med hjälp av ett säkert elektroniskt betalningssystem,Att boka ett hotellrum genom att e-posta ett kreditkortsnummer till ett hotell,Att ta ut pengar från ett bankkonto med hjälp av en bankomat (ATM),C

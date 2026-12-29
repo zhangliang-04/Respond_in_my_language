@@ -1,0 +1,138 @@
+"Sea k el número de soluciones reales de la ecuación e^x + x - 2 = 0 en el intervalo [0, 1], y sea n el número de soluciones reales que no están en [0, 1]. ¿Cuál de las siguientes opciones es verdadera?",k = 0 y n = 1,k = 1 y n = 0,k = n = 1,k > 1,B
+"¿Cuántos grupos abelianos aditivos G de orden 16 hay, hasta isomorfismo, que tengan la propiedad de que x + x + x + x = 0 para cada x en G?",0,1,2,3,D
+"Suponga que P es el conjunto de polinomios con coeficientes en Z_5 y con grado menor o igual a 7. Si el operador D envía p(x) en P a su derivada p′(x), ¿cuáles son las dimensiones del núcleo n y el rango r de D?",n = 1 y r = 6,n = 1 y r = 7,n = 2 y r = 5,n = 2 y r = 6,D
+La distancia más corta desde la curva xy = 8 hasta el origen es,4,8,16,2sqrt(2),A
+"Hay 25 maletas, 5 de las cuales están dañadas. Se seleccionan tres maletas al azar. ¿Cuál es la probabilidad de que exactamente 2 estén dañadas?",2/69,1/30,2/23,12/125,C
+"Sea (Z_{10} , +, x) el anillo de enteros módulo 10, y sea S el subconjunto de Z_{10} representado por {0, 2, 4, 6, 8}. ¿Cuál de las siguientes afirmaciones es FALSA?","(S, +, x) es cerrado bajo la adición módulo 10.","(S, +, x) es cerrado bajo la multiplicación módulo 10.","(S, +, x) tiene una identidad bajo la adición módulo 10.","(S, +, x) no tiene una identidad bajo la multiplicación módulo 10.",D
+"Una escalera de 9 metros de longitud está apoyada contra una pared vertical en el suelo. A medida que el extremo inferior de la escalera se aleja de la pared a una velocidad constante de 2 metros por segundo, el extremo superior se desliza hacia abajo por la pared. ¿Con qué rapidez, en metros por segundo, se deslizará hacia abajo el extremo superior de la escalera en el momento en que esté a 3 metros sobre el suelo?",12*sqrt(2),6*sqrt(2),4*sqrt(2),1/(2*sqrt(2)),C
+Considere un segmento de longitud 10. Se eligen aleatoriamente los puntos A y B de tal manera que A y B dividen el segmento en tres segmentos más pequeños. ¿Cuál es la probabilidad de que los tres segmentos más pequeños puedan formar los lados de un triángulo?,0,10%,25%,50%,C
+"Sea V un espacio vectorial real de dimensión finita y sea P una transformación lineal de V tal que P^2 = P. ¿Cuál de las siguientes debe ser verdadera?
+I. P es invertible.
+II. P es diagonalizable.
+III. P es o la transformación identidad o la transformación cero.",Ninguno,Solo I,Solo II,Solo III,C
+¿Cuál de las siguientes afirmaciones es verdadera?,Todo espacio compacto es completo,Todo espacio completo es compacto,Ninguna de las anteriores es verdadera.,Ambas afirmaciones son verdaderas.,A
+Un grafo discreto es completo si existe una arista que conecta cualquier par de vértices. ¿Cuántas aristas tiene un grafo completo con 10 vértices?,10,20,25,45,D
+"Suponga que X es una variable aleatoria discreta en el conjunto de enteros positivos tal que para cada entero positivo n, la probabilidad de que X = n es 1/2^n. Si Y es una variable aleatoria con la misma distribución de probabilidad y X e Y son independientes, ¿cuál es la probabilidad de que el valor de al menos una de las variables X e Y sea mayor que 3?",1/64,15/64,1/4,3/8,B
+Sean V y W subespacios de 4 dimensiones de un espacio vectorial X de 7 dimensiones. ¿Cuál de las siguientes opciones NO puede ser la dimensión de la intersección de los subespacios V y W?,0,1,2,3,A
+"Una clase grande debe dividirse en equipos y cada estudiante debe ser miembro de exactamente un equipo. Sin embargo, cada estudiante no le gusta tres de sus compañeros. El desagrado entre los estudiantes no necesita ser mutuo. Si los equipos no necesitan tener el mismo tamaño, ¿cuántos se deben crear para que ningún estudiante sea compañero de alguien que no le gusta?",4,7,10,13,B
+Sofía y Tess elegirán al azar uno de los 10 enteros del 1 al 10. ¿Cuál es la probabilidad de que ninguno de los enteros elegidos sea el cuadrado del otro?,0.64,0.72,0.81,0.95,D
+"Sea K un subconjunto no vacío de R^n, donde n > 1. ¿Cuál de las siguientes afirmaciones debe ser verdadera?
+I. Si K es compacto, entonces cada función continua de valores reales definida en K está acotada.
+II. Si cada función continua de valores reales definida en K está acotada, entonces K es compacto.
+III. Si K es compacto, entonces K es conexo.",Solo I,Solo II,Solo III,Solo I y II,D
+"Supongamos que V es un espacio vectorial real de dimensión finita n. Llamemos al conjunto de matrices de V en sí mismo M(V). Sea T de M(V). Considere los dos subespacios U = {X ∈ M(V) : TX = XT} y W = {TX − XT : X ∈ M(V)}. ¿Cuál de las siguientes opciones DEBE SER VERDADERA?
+I. Si V tiene una base que contiene solo vectores propios de T, entonces U = M(V).
+II. dim(U) + dim(W) = n^2
+III. dim(U) < n",Solo I,Solo II,Solo III,I y II solamente,B
+"Sea F una fuerza constante de unidad que es paralela al vector (-1, 0, 1) en el espacio xyz. ¿Cuál es el trabajo realizado por F en una partícula que se mueve a lo largo del camino dado por (t, t^2, t^3) entre el tiempo t=0 y el tiempo t=1?",-1/4,-1/(4raíz(2)),0,raíz(2),C
+"Sea x_1 = 1 y x_(n+1) = sqrt(3+2x_n) para todo número entero positivo n. Si se asume que {x_n} converge, entonces lim x_n =",3,e,sqrt(5),0,A
+"Si v es un vector propio de una matriz invertible A, ¿cuál de los siguientes enunciados que se detallan a continuación sobre I son necesariamente verdaderos? 
+I. v también es un vector propio de 2A.
+II. v también es un vector propio de A^2.
+III. v también es un vector propio de A^(-1).",Solo I,Solo II,Solo III,"I, II y III",D
+¿Para cuántos enteros positivos k la representación decimal ordinaria del entero k! termina en exactamente 99 ceros?,Ninguno,Uno,Cuatro,Cinco,D
+"Sea R un anillo con una identidad multiplicativa. Si U es un subgrupo aditivo de R tal que ur está en U para todo u en U y para todo r en R, entonces se dice que U es un ideal derecho de R. Si R tiene exactamente dos ideales derechos, ¿cuál de lo siguiente debe ser verdadero?
+I. R es conmutativo.
+II. R es un anillo de división (es decir, todos los elementos excepto la identidad aditiva tienen inversos multiplicativos).
+III. R es infinito.",Solo I,Solo II,Solo III,I y II solamente,B
+"Se sabe que un dado de seis caras (cuyas caras están numeradas del 1 al 6, como es usual) es falso: la probabilidad de sacar un número par es el doble de la probabilidad de sacar un número impar. ¿Cuál es la probabilidad de que si se lanza este dado dos veces, el primer resultado sea 5 y el segundo resultado sea 6?",2/81,1/18,2/27,1/9,A
+Declaración 1 | Suponga que {s_n} y {t_n} son secuencias de números complejos tales que lim_n→∞ s_n = s y lim_n→∞ tn = t. lim_n→∞ s_nt_n = st. Declaración 2 | Existe una secuencia acotada de números reales sin subsecuencia convergente.,"Verdadero, Verdadero","Verdadero, Falso","Falso, Verdadero","Falso, Falso",B
+"Defina una operación binaria en Z, el conjunto de enteros, por la ecuación m • n = m + n + mn. ¿Cuál(es) de las siguientes afirmaciones es (son) verdadera(s) sobre la estructura binaria (Z, •)?
+I. Esta estructura no es un grupo ya que la operación no es asociativa.
+II. Esta estructura no es un grupo ya que no hay un elemento de identidad.
+III. Esta estructura no es un grupo ya que no todos los elementos tienen un inverso.
+IV. Esta estructura es un grupo.",Solo I y II,Solo I y III,Solo II y III,Solo III,D
+"A Kate le toma k días escribir una prueba de práctica de matemáticas GRE. A John le toma j días escribir una prueba de práctica de matemáticas GRE. Si Kate y John trabajan en turnos alternos de 2 días, les lleva 10 días cuando Kate comienza y 10,5 días cuando John comienza. ¿Cuánto tiempo les tomaría a los dos completar una prueba de práctica si Kate y John trabajaran simultáneamente?",9/2 días,5 días,41/8 días,36/7 días,D
+¿Cuál es el área máxima posible de una región triangular con un vértice en el centro de un círculo de radio 1 y los otros dos vértices en el círculo?,1/2,1,sqrt(2),pi,A
+"Sea f(x,y) = x^2 - 2xy + y^3 para todos los números reales x e y. ¿Cuál de las siguientes afirmaciones es verdadera?",f tiene todos sus máximos y mínimos relativos en la recta x = y.,f tiene todos sus máximos y mínimos relativos en la parábola x = y^2.,"f tiene un mínimo relativo en (0, 0).","f tiene un mínimo absoluto en (2/3, 2/3).",A
+¿Cuál es el orden más grande de un elemento en el grupo de permutaciones de 5 objetos?,5,6,12,15,B
+"La declaración S(n) es una afirmación sobre números enteros positivos n, tal que siempre que S(k) es verdadera, S(k + 1) también debe serlo. Además, existe algún entero positivo n0 tal que S(n0) no es verdadero. ¿Cuál de las siguientes conclusiones es la más fuerte que se puede deducir?",S(n0 + 1) no es verdadero.,S(n0 - 1) no es verdadero.,S(n) no es verdadero para ningún n <= n0,S(n) no es verdadero para ningún n >= n0,C
+"En el espacio xyz, ¿cuáles son las coordenadas del punto en el plano 2x + y + 3z = 3 que está más cerca del origen?","(0, 0, 1)","(3/7, 3/14, 9/14)","(7/15, 8/15, 1/15)","(5/6, 1/3, 1/3)",B
+"¿Para cuáles enteros n, tales que 3 ≤ n ≤ 11, hay solo un grupo de orden n (hasta el isomorfismo)?",Para ningún entero n.,"Solo para 3, 5, 7 y 11","Solo para 3, 5, 7, 9 y 11","Solo para 4, 6, 8 y 10",B
+Un árbol es un grafo conectado sin ciclos. ¿Cuántos árboles no isomorfos con 5 vértices existen?,1,2,3,4,C
+"Supongamos que A y B son matrices invertibles de n x n, donde n > 1, e I es la matriz identidad de n x n. Si A y B son matrices similares, ¿cuál(es) de las siguientes afirmaciones debe(n) ser cierta(s)?	I. A - 2I y B - 2I son matrices similares. II. A y B tienen la misma traza.	 III. A^-1 y B^-1 son matrices similares.",Solo I,Solo II,Solo III,"I, II y III",D
+"Sea C el círculo en el plano yz cuya ecuación es (y - 3)^2 + z^2 = 1. Si C es revuelto alrededor del eje z, la superficie generada es un toro. ¿Cuál es la ecuación de este toro?",x^2 + y^2 + z^2 + 8 = 6y,(x^2 + y^2 + z^2)^2 = 8 + 36(x^2 + z^2),(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + z^2),(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2),D
+¿Cuál de las siguientes es una ecuación de la recta tangente a la gráfica de y = x + e^x en x = 0?,y = 2x + 1,y = 2x,y = x + 2,y = x + 1,A
+"Sea V el espacio vectorial real de todas las matrices reales de 2 x 3, y sea W el espacio vectorial real de todos los vectores columna reales de 4 x 1. Si T es una transformación lineal de V a W, ¿cuál es la dimensión del subespacio núcleo de T?",2,3,4,5,A
+Instrucción 1 | Declaración 1 | Supongamos que ∑|a_i| diverge y ∑ a_i = 2. Existe una reorganización a_i_k de los términos tal que ∑ a_i_k = 4. Declaración 2 | Existen espacios métricos X e Y con X cerrado y acotado y una función continua f : X → Y tal que f(X) NO es “cerrado y acotado”.,"Verdadero, Verdadero","Verdadero, Falso","Falso, Verdadero","Falso, Falso",A
+El número máximo de ángulos agudos en un 10-gonio convexo en el plano euclidiano es,1,2,3,4,C
+"Si f(z) es una función analítica que mapea todo el plano complejo finito en el eje real, entonces el eje imaginario debe ser mapeado a",todo el eje real,un punto,un rayo,un intervalo finito abierto,B
+"Un grupo G en el cual (ab)^2 = a^2b^2 para todo a, b en G es necesariamente",finito,cíclico,de orden dos,abeliano,D
+"Si f es una función de valor real continuamente diferenciable definida en el intervalo abierto (-1, 4) tal que f(3) = 5 y f'(x) ≥ -1 para todo x, ¿cuál es el valor máximo posible de f(0)?",3,4,5,8,D
+"Suponga que A y B son matrices n × n con entradas reales. 
+¿Cuál de las siguientes afirmaciones es VERDADERA?
+I. La traza de A^2 es no negativa.
+II. Si A^2 = A, entonces la traza de A es no negativa.
+III. La traza de AB es el producto de las trazas de A y B.",Solo II,Solo III,Solo I y II,Solo II y III,A
+¿Cuál es el dígito de las unidades en la expansión decimal estándar del número 7^25?,1,3,5,7,D
+"Declaración 1 | f:X → Y es continua y X es compacto. f debe ser uniformemente continua. Declaración 2 | Si f(x), g(x): R → R son diferenciables en todas partes, f(g(x)) debe ser diferenciable en todas partes.","Cierto, Cierto","Cierto, Falso","Falso, Cierto","Falso, Falso",A
+La región delimitada por las curvas y = x e y = x^2 en el primer cuadrante del plano xy se gira alrededor del eje y. El volumen del sólido resultante de la revolución es,π/12,π/6,π/3,2π/3,B
+"En el plano xy, la curva con ecuaciones paramétricas x = cos t e y = sin t, 0 <= t <= pi, tiene una longitud",3,pi,3pi,3/2,B
+"¿Cuáles de los siguientes son intervalos de convergencia válidos para una serie de potencias?
+(I) [−1, 3)
+(II) (−∞, 0]
+(III) [2, 2] ∪ [3, 3]
+(IV) (−∞,∞)",Solo (II),Solo (IV),(I) y (IV),(II) y (III),C
+"Si f: R -> R es una función acotada que es integrable en el sentido de Lebesgue, ¿cuál de las siguientes afirmaciones debe ser verdadera?",f es integrable en el sentido de Riemann.,No existe un conjunto E numerable en R tal que f sea no diferenciable en todo x \in E.,No existe un subconjunto no numerable E de R tal que f sea no diferenciable en todo x \in E.,Ninguna de las anteriores.,D
+"En el plano xy, la gráfica de x^(log y) = y^log x es",el primer cuadrante abierto,una curva cerrada,un rayo en el primer cuadrante abierto,un único punto,A
+¿Para qué valor de p la norma ||x||_p puede expresarse como un producto interno?,1,2,p >= 1,infinito,B
+"Sea S un espacio topológico compacto, sea T un espacio topológico, y sea f una función de S sobre T. ¿Cuál de las siguientes condiciones sobre f es la condición más débil suficiente para garantizar la compacidad de T?",f es un homeomorfismo.,f es continua y biyectiva,f es continua.,f es biyectiva,C
+¿Para qué valor de n hay exactamente dos grupos abelianos de orden n hasta el isomorfismo?,4,7,8,12,A
+"¿Cuál de las siguientes afirmaciones no siempre es verdadera para x, y, z ∈ R^k?",|x| ≥ 0,|x · y| ≤ |x||y|,|x| = 0 si y solo si x = 0,|x + y| = |x| + |y|,D
+"Sea V el espacio vectorial, bajo las operaciones usuales, de polinomios reales que son de grado como máximo 3. Sea W el subespacio de todos los polinomios p (x) en V tales que p (0) = p (1) = p (-1) = 0. Entonces, dim V + dim W es",4,5,6,7,B
+"Si V y W son subespacios de 2 dimensiones en R^4, ¿cuáles son las posibles dimensiones del subespacio V intersección W?",Solo 1,Solo 2,Solo 0 y 1,"Solo 0, 1 y 2",D
+"Las curvas y = (sin x + cos x)^4 e y = (sin x - cos x)^4 se intersectan en x = 0. Si a es el valor positivo más pequeño de x en el que estas curvas se intersectan nuevamente, determine el área entre estas curvas desde x = 0 hasta x = a.",2,π,4,3π/2,C
+"Si f es una transformación lineal desde el plano a los números reales y si f(1, 1) = 1 y f(-1, 0) = 2, entonces f(3, 5) =",9,8,0,-5,A
+¿Cuántas raíces reales tiene el polinomio 2x^5 + 8x - 7?,Ninguna,Una,Dos,Tres,B
+"El departamento de matemáticas de una universidad tiene 10 profesores y ofrecerá 20 diferentes cursos el próximo semestre. A cada profesor se le asignarán exactamente 2 de los cursos, y cada curso tendrá exactamente un profesor asignado para enseñarlo. Si cualquier profesor puede ser asignado para enseñar cualquier curso, ¿cuántas asignaciones completas diferentes de los 10 profesores a los 20 cursos son posibles?",20!/2^(10),10!/2^9,10^(20) - 2^(10),10^(20) - 100,A
+¿Cuál de los siguientes enunciados son verdaderos?,"Es posible colocar una relación de orden lineal ≤ en los números complejos C de tal forma que (C, +, ×, ≤) no sea un campo ordenado.","Es posible colocar una relación de orden lineal en los números complejos C que haga que (C, +, ×, ≤) sea un campo ordenado.",Ni (a) ni (b),Ambos (a) y (b).,A
+"En un juego, dos jugadores se turnan para lanzar una moneda justa; el ganador es el primero que lanza una cabeza. La probabilidad de que el jugador que hace el primer lanzamiento gane el juego es",1/4,1/3,1/2,2/3,D
+¿Cuál de los siguientes NO es un grupo?,Los enteros bajo adición,Los enteros no nulos bajo multiplicación,Los números reales no nulos bajo multiplicación,Los números complejos bajo adición,B
+Sean x e y enteros positivos tales que 3x + 7y es divisible por 11. ¿Cuál de las siguientes opciones también debe ser divisible por 11?,4x + 6y,x + y + 5,9x + 4y,4x - 9y,D
+"¿Cuál es el valor mínimo de la expresión x + 4z como una función definida en R^3, sujeta a la restricción x^2 + y^2 + z^2 <= 2?",0,-2,-sqrt(34),-sqrt(35),C
+"Sea R un anillo y sean U y V ideales (doblemente) laterales de R. ¿Cuál(es) de las siguientes opciones también deben ser ideales de R?
+I. {u + v : u \in y v \in V}
+II. {uv : u \in U y v \in V}
+III. {x : x \in U y x \in V}",Solo II,Solo III,I y II solamente,I y III solamente,D
+¿Cuál es el volumen del sólido generado al rotar la región limitada por el eje-x y la función f(x) = x/(1 + x^3) alrededor del eje-x?,π/3,π/4,π,2π,A
+Supongamos que hoy es miércoles. ¿En qué día de la semana estaremos dentro de 10^(10^(10)) días?,Domingo,Lunes,Martes,Miércoles,A
+"El agua gotea de un agujero en el vértice de un cono invertido a una tasa de 3 cm^3 por minuto. La altura y el radio del cono son de 2 cm y 1 cm, respectivamente. ¿A qué velocidad cambia la altura del agua cuando el nivel del agua se encuentra a medio centímetro por debajo de la parte superior del cono? El volumen de un cono es V = (π/3)*r^2*h, donde r es el radio y h es la altura del cono.",−48/π cm/min,−4/(3π) cm/min,−8/(3π) cm/min,−16/(3π) cm/min,D
+"Considere el sistema de ecuaciones lineales
+w + 3x + 2y + 2z = 0
+w + 4x + y = 0
+3w + 5x + 10 y + 14z = 0
+2w + 5x + 5y + 6z = 0
+con soluciones de la forma (w, x, y, z), donde w, x, y, y z son números reales. ¿Cuál de las siguientes afirmaciones es FALSA?",El sistema es consistente.,El sistema tiene infinitas soluciones.,La suma de dos soluciones cualquiera es una solución.,"Toda solución es un múltiplo escalar de (-5, 1, 1, 0).",D
+"Si c > 0 y f(x) = e^x - cx para todos los números reales x, entonces el valor mínimo de f es",f(c),f(e^c),f(1/c),f(log c),D
+"Suponga que A es una matriz de 3 × 3 tal que det(A − λI) = −λ^3 + 3λ^2 + λ − 3, donde I es la matriz de identidad de 3 × 3. ¿Cuál de las siguientes afirmaciones es VERDADERA con respecto a A?
+I. La traza de A es 3.
+II. El determinante de A es −3.
+III. La matriz A tiene autovalores −3 y 1.",Solo I,Solo II,Solo III,Solo I y II,D
+Sea y = f(x) una solución de la ecuación diferencial x dy + (y - xe^x) dx = 0 tal que y = 0 cuando x = 1. ¿Cuál es el valor de f(2)?,1/(2e),1/e,e^2/2,2e,C
+"Se deben lanzar 100 veces una moneda justa, cada lanzamiento resulta en cara o sello. Si H es el número total de caras y T es el número total de sellos, ¿cuál de los siguientes eventos tiene la mayor probabilidad?",H = 50,T >= 60,51 <= H <= 55,H >= 48 y T >= 48,D
+"Declaración 1 | Supongamos que f: [a, b] es una función y supongamos que f tiene un máximo local. ?f'(x) debe existir y ser igual a 0? Declaración 2 | Existen mapas continuos no constantes de R a Q.","Verdadero, Verdadero","Verdadero, Falso","Falso, Verdadero","Falso, Falso",D
+"Sea I != A != -I, donde I es la matriz identidad y A es una matriz real 2 x 2. Si A = A^(-1), entonces la traza de A es",2,1,0,-1,C
+"Un total de x pies de cerca debe formar tres lados de una yarda rectangular nivelada. ¿Cuál es el área máxima posible de la yarda, en términos de x?",x^2/9,x^2/8,x^2/4,x^2,B
+"Declaración 1 | Si A está conectado, el cierre de A también debe estar conectado. Declaración 2 | Toda función continua f : (0, 1) → (0, 1) tiene un punto fijo.","Verdadero, Verdadero","Verdadero, Falso","Falso, Verdadero","Falso, Falso",B
+¿Cuál de los siguientes conjuntos tiene la mayor cardinalidad?,R,El conjunto de todas las funciones de Z a Z,"El conjunto de todas las funciones de R a {0, 1}",El conjunto de todos los subconjuntos finitos de R,C
+"Sea f(x) una función cuya gráfica pasa por el origen. Si f(2n) = n^2 + f[2(n - 1)] para cada número entero n, ¿cuál es el valor de f(8)?",24,30,32,36,B
+¿Cuántos grupos abelianos estructuralmente distintos tienen orden 72?,4,6,8,9,B
+"Si el grupo finito G contiene un subgrupo de orden siete pero ningún elemento (excepto la identidad) es su propio inverso, entonces el orden de G podría ser",27,28,35,37,C
+"Sea f(x, y) = x^3 + y^3 + 3xy para todo x e y reales. Luego existen puntos distintos P y Q tales que f tiene un",máximo local en P y en Q,punto de silla en P y en Q,máximo local en P y un punto de silla en Q,mínimo local en P y un punto de silla en Q,C
+"Si A es un subconjunto de la recta real R y A contiene cada número racional, ¿cuál de lo siguiente debe ser verdad?","Si A es abierto, entonces A = R.","Si A es cerrado, entonces A = R.","Si A es innumerable, entonces A = R.","Si A es innumerable, entonces A es abierto.",B
+Sea M una matriz real de 5 x 5. Exactamente cuatro de las siguientes cinco condiciones de M son equivalentes entre sí. ¿Cuál de las cinco condiciones es NO equivalente a las otras cuatro?,"Para cualquier par distinto de vectores columna u y v de M, el conjunto {u, v} es linealmente independiente.",El sistema homogéneo Mx = 0 tiene únicamente la solución trivial.,El sistema de ecuaciones Mx = b tiene una solución única para cada vector columna real de 5 x 1 b.,El determinante de M es distinto de cero.,A
+¿Cuántos números positivos x satisfacen la ecuación cos(97x) = x?,1,15,31,49,C
+¿En cuál de los siguientes anillos es posible que el producto de dos elementos no nulos sea cero?,El anillo de los números complejos,El anillo de los enteros módulo 11,"El anillo de las funciones continuas valoradas en los números reales en [0, 1]",El anillo {a + b * sqrt(2) : a y b son números racionales},C
+El mapa x -> axa^2 de un grupo G en sí mismo es un homomorfismo si y solo si,G es abeliano,G = {e},a^3 = e,a^2 = a,C
+"Si A es la matriz 2 por 2 cuya entrada (i, j) es igual a i + j, y B es la matriz 3 por 3 cuya entrada (i, j) es igual a i + j, encuentre el valor de la suma detA + detB.",-2,-1,0,2,B
+"Si f : (0, 1) → (0, 1], ¿cuál de las siguientes podría ser VERDADERA?
+I. f es uno-a-uno y sobre.
+II. La imagen de f es compacta.
+III. f es continua, uno-a-uno y sobre.",Solo I,Solo II,Solo I y II,Solo I y III,C
+"Si se elige al azar un número real x en el intervalo [0, 3] y un número real y en el intervalo [0, 4], ¿cuál es la probabilidad de que x < y?",1/2,7/12,5/8,2/3,C
+"La probabilidad de que se elija un punto (x, y) en R^2 sigue una distribución uniforme aleatoria dentro de la región descrita por la desigualdad 0 < |x| + |y| < 1. ¿Cuál es la probabilidad de que 2(x + y) > 1?",0,1/4,sqrt(2)/4,1/sqrt(2),B
+"Si U y V son subespacios tridimensionales de R^5, ¿cuáles son las posibles dimensiones de U ∩ V?",0,1,0 o 1,"1, 2 o 3",D
+"Sea S el subconjunto de R^2 que consiste en todos los puntos (x, y) en el cuadrado unitario [0, 1] × [0, 1] para los cuales x o y, o ambos, son irracionales. Con respecto a la topología estándar en R^2, S es",cerrado,abierto,conexo,totalmente desconectado,C
+¿Cuál de los siguientes círculos tiene el mayor número de puntos de intersección con la parábola x^2 = y + 4?,x^2 + y^2 = 1,x^2 + y^2 = 2,x^2 + y^2 = 9,x^2 + y^2 = 16,C
+X es un conjunto finito con la siguiente propiedad: El número de subconjuntos de X que contienen exactamente 3 elementos es 14 más que el número de subconjuntos de X que contienen exactamente 2 elementos. ¿Cuántos subconjuntos de X contienen exactamente 4 elementos?,24,25,28,35,D
+"Sea T: R^2 -> R^2 una transformación lineal que mapea el punto (1, 2) a (2, 3) y el punto (-1, 2) a (2, -3). Entonces T mapea el punto (2, 1) a","(1, 6)","(-1, 4)","(3, 2)","(-4, 3)",A

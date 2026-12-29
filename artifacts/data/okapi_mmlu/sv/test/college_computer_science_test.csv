@@ -1,0 +1,219 @@
+Access-Matrix-metoden för skydd har svårigheter:,matrisen är stor och kan vara klumpig att hantera om den lagras direkt,den kan inte uttrycka komplexa skyddskrav,det är omöjligt att besluta om en process har tillgång till en resurs,det finns inget sätt att ange vem som har rättigheter att ändra åtkomstmatrisen i sig,A
+Ett heltal c är en gemensam divisor av två heltal x och y om och endast om c är en divisor av x och c är en divisor av y. Vilka av följande uppsättningar av heltal skulle kunna vara uppsättningen av alla gemensamma divisorer av två heltal?,"{-6,-2, -1, 1, 2, 6}","{-6, -2, -1, 0, 1, 2, 6}","{-6, -3, -2, -1, 1, 2, 3, 6}","{-6, -3, -2, -1, 0, 1, 2, 3, 6}",C
+"I operativsystemet NoNicks har tiden för en enstaka fil-läsoperation fyra icke-överlappande komponenter:
+sökning efter disk - 25 millisekunder
+latenstid för disk - 8 millisekunder
+överföringstid för disk - 1 millisekund per 1 000 byte
+överhuvudtaget för operativsystem - 1 millisekund per 1 000 byte + 10 millisekunder
+I version 1 av systemet hämtade filen block om 1 000 byte. I version 2 ändrades fil-läsningsfunktionen (tillsammans med dess underliggande layout på disketten) för att hämta block om 4 000 byte. Förhållandet mellan tiden som krävs för att läsa en stor fil i version 2 kontra tiden som krävs för att läsa samma fil i version 1 är ungefär",1:4,"1:3,5",1:1,"1,1:1",B
+"Du vill klustra 7 punkter i 3 kluster med hjälp av algoritmen för k-Means-klustrering. Antag att efter första iterationen innehåller klustren C1, C2 och C3 följande tvådimensionella punkter: C1 innehåller 2 punkter: {(0,6), (6,0)} C2 innehåller 3 punkter: {(2,2), (4,4), (6,6)} C3 innehåller 2 punkter: {(5,5), (7,7)} Vilka är klustercentrarna som beräknats för dessa 3 kluster?","C1: (3,3), C2: (4,4), C3: (6,6)","C1: (3,3), C2: (6,6), C3: (12,12)","C1: (6,6), C2: (12,12), C3: (12,12)","C1: (0,0), C2: (48,48), C3: (35,35)",A
+En uppsättning booleska operatorer som är tillräckliga för att representera alla booleska uttryck kallas komplett. Vilken av följande är INTE komplett?,"{OCH, INTE}","{INTE, ELLER}","{OCH, ELLER}",{NAND},C
+"Betrakta samlingen av alla oinriktade grafer med 10 noder och 6 kanter. Låt M respektive m vara det maximala och minimala antalet sammanhängande komponenter i en graf i samlingen. Om en graf inte har några slingor och det finns högst en kant mellan varje par av noder, vilket av följande påståenden är sant?","M = 10, m = 10","M = 10, m = 1","M = 7, m = 4","M = 6, m = 4",C
+"Uppslutningsbevis för att visa att en formel för påståendelogik inte är fullständig har vilka följande egenskaper? 
+I. Det är ett ljudbevisssystem i den meningen att det inte finns ett bevis för att förnekandet av en uppfyllbar formel för påståendelogik.
+II. Det är ett fullständigt bevisssystem i den meningen att det finns ett bevis för oförliknelighet för varje oförliknelig formel för påståendelogik.
+III. Det är ett kortfattat bevisssystem i den meningen att när en oförliknelig formel F för påståendelogik har ett upplösningsbevis, har F också ett bevis vars längd är polynomiell i F:s längd.",Endast I,Endast III,Endast I och II,Endast I och III,C
+"Vilket av följande påståenden beskriver egenskaper hos ett rent segmenterat minnessystem?
+I. Det delar upp minnet i enheter av lika storlek.
+II. Det tillåter implementering av virtuellt minne.
+III. Det lider av intern fragmentering.",Endast I,Endast II,Endast III,I och III,B
+Vilket av följande påståenden om flyttalsaritmetik är INTE sant?,Den är intrinsikalt icke-associativ eftersom vissa nummer inte har exakt representation.,Den är intrinsikalt icke-associativ eftersom det måste finnas övre och undre gränser för storleken på nummer.,Associativitet kan uppnås med lämpliga avrundningsregler.,Vissa rationella tal har ingen exakt representation.,C
+"Anta att delning av kataloger i en flernivås katalogstruktur är uppnådd med hjälp av katalogposter som är länkar som pekar till en nod som innehåller information om en delad fil. Informationen i denna nod inkluderar (1) ägaren av filen, (2) en räkning av antalet länkar till filen och (3) diskblocknumren för filen. Vad är en primär nackdel med detta tillvägagångssätt för delning?",Om ägaren modifierar filen kommer en annan användare som inte delar att se ändringarna.,Om ägaren byter namn på filen kommer andra användare inte att kunna komma åt den.,Om ägaren tillåts radera en fil kan hängande länkar uppstå.,Om någon användare som delar filen lägger till data i den kommer andra som delar inte att kunna komma åt de nya diskblocken.,C
+"Mergesort fungerar genom att dela upp en lista med n nummer i hälften, sortera varje halva rekursivt och sammanfoga de två halvorna. Vilken av följande datastrukturer gör det möjligt för mergesort att fungera på O(n log n) tid?
+I. En enkel länkad lista
+II. En dubbel länkad lista
+III. En array",Ingen,Endast III,Endast I och II,"I, II och III",D
+"Om p(x) är det interpolerande polynomet med minimal grad för den reella funktionen f(x) vid n + 1 distinkta reella tal x0, .... xn, vad är högsta möjliga grad av p(x)?",n,n + 1,n + 2,2n,A
+"En intern hashtabell har 5 brickor, numrerade 0, 1, 2, 3, 4. Nycklarna är heltal och hash-funktionen h(i) = i mod 5 används, med linjär upplösning av kollisioner (dvs om bricka h(i) är fylld, försöks brickorna h(i) + 1, h(i) + 2, ... successivt med alla bricknummer beräknade modulo 5). Om element med nycklar 13, 8, 24, 10 och 3 sätts in, m den ordningen, i en initialt tom hashtabell, så är innehållet i brickan med nummer 2",3,8,10,13,A
+TCP-protokollet är ansvarigt (bland annat) för,Att skicka datapaket genom nätverket,Tillförlitlig överföring av datapaket mellan direkt anslutna maskiner,Tillförlitlig överföring av stora (flerpackets-) meddelanden mellan maskiner som inte nödvändigtvis är direkt anslutna,Att hantera skillnader mellan operativsystemarkitekturer,C
+"Låt A och B vara två uppsättningar av ord (strängar) från Σ *, för något alfabet av symboler Σ. Antag att B är en delmängd av A. Vilken av följande påståenden måste alltid vara sant om A och B?
+I. Om A är ändlig, då är B ändlig.
+II. Om A är regelbunden, då är B regelbunden.
+III. Om A är kontextfri, då är B kontextfri.",Endast I,Endast II,Endast III,I och II endast,A
+"För alla strängar x är funktionen x^M definierad rekursivt enligt följande regler.
+e^M = e och
+om w är en sträng och a är en sträng med längd 1, då
+(aw)^M = aw^Ma.
+Låt a vara en sträng med längd 1 och låt x och y vara godtyckliga strängar. Vilket av följande är sant?",a^M = a,(ax)^M = (xa)^M,(xy)^M = y^Mx^M,Inget av ovanstående,D
+Vilket av följande är INTE en rimlig motivering för att välja att vänta aktivt på en asynkron händelse?,Väntetiden förväntas vara kort.,En aktivt väntande slinga är lättare att koda än en avbrottsbehandlare.,Det finns inget annat arbete för processorn att göra.,Programmet körs på ett tidsdelningssystem.,D
+Språket {ww | w i (0 + 1)*} är,inte accepterat av någon Turingmaskin,"accepterat av vissa Turingmaskiner, men inte av någon pushdown-automat","accepterat av vissa pushdown-automater, men inte kontextfritt","kontextfritt, men inte reguljärt",B
+Vilket av följande påståenden om Ethernets är vanligtvis FALSKT?,Ethernets använder kretskoppling för att skicka meddelanden.,Ethernets använder bussar med flera huvuden.,Ethernet-protokoll använder en kollision detektion metod för att säkerställa att meddelanden överförs korrekt.,Nätverk anslutna med Ethernets är begränsade i längd till några hundra meter.,A
+"Låt P vara en procedur som för vissa inmatningar kallar sig själv (dvs. är rekursiv). Om P är garanterat att avsluta, vilka av följande påståenden måste vara sanna?
+I. P har en lokal variabel.
+II. P har en exekveringsväg där den inte kallar sig själv.
+III. P antingen hänvisar till en global variabel eller har åtminstone en parameter.",Endast I,Endast II,I och II endast,II och III endast,D
+Vilket av följande alternativ är närmast att vara en fullständigt säker krypteringsmetod?,"Caesar Cipher, en substitutionschiffer","DES (Data Encryption Standard), en symmetrisk nyckelalgoritm","Enigma, en transposition chiffer",One-time pad,D
+"Av följande problem som rör en given oriktad graf G, vilket är för närvarande känt vara lösbar i polynomtid?",Hitta en längsta enkla cykel i G,Hitta en kortaste cykel i G,Hitta ALLA spännande träd i G,Hitta en största klik i G,B
+IP-protokollet handlar främst om,Rutning av datapaket genom nätverket,Tillförlitlig leverans av datapaket mellan direkt anslutna maskiner,Tillförlitlig leverans av stora (flermaskin) meddelanden mellan maskiner som inte nödvändigtvis är direkt anslutna,Att hantera skillnader mellan operativsystemarkitekturer,A
+"Av följande alternativ, vilket approximerar bäst proportionen av antalet icke-terminalnoder till det totala antalet noder i en komplett K-är trä av djup N?",1/K,K-1/K,log_10 (1/N),N-1/m,A
+"Betänk ett datorsystem där processer kan begära och frige en eller flera resurser. När en process har beviljats en resurs har processen exklusiv användning av den resursen tills den släpps. Om en process begär en resurs som redan används, går processen in i en kö för den resursen och väntar tills resursen är tillgänglig. Vilket av följande alternativ kommer INTE att hantera problemet med dödläge på ett effektivt sätt?",Ge prioritet åt processer och ordna vänteköerna efter prioritet,"Låta en process begära alla sina nödvändiga resurser när den först börjar, och starta om om den inte kan få dem alla",Numrera resurserna och kräva att processer begär resurser i stigande nummerordning,Låta processer timeouta och starta om efter en slumpmässig intervall av väntan,A
+"""Magiska minnet"" har två operationer: Läs och Rensa. Båda är odelbara och ömsesidigt uteslutande. Rensa sätter magiska minnet till noll. Läs returnerar ett värde som representerar antalet Läs-operationer sedan den senaste Rensa-operationen. Vilket/vilka av följande påståenden är sant om ""Magiska minnet""? 
+I. Det kan ge funktionaliteten av en atomisk Test-and-Set. 
+II. Det kan användas för att samordna processer som körs på en deladminnesmultiprocessor. 
+III. Det är endast användbart på en multiprocessor.",Endast I,Endast II,Endast III,I och II,D
+Vilket av följande är namnet på datastrukturen i en kompilator som är ansvarig för att hantera information om variabler och deras attribut?,Abstrakt syntaxträd (AST),Attributgrammatik,Symboltabell,Semantisk stack,C
+Vilken av följande algoritmer har en körtid på Θ(n^2) i det värsta fallet men Θ(n log n) i genomsnitt?,Bubblesort,Mergesort,Heapsort,Quicksort,D
+"Språk med en struktur som implementerar abstrakta datatyper (t.ex. en C++-klass) kan förhindra åtkomst till komponenter i denna struktur från alla operationer utom de som ingår i denna struktur. Men definitioner av en sådan struktur innehåller ofta deklarationer av strukturkomponenter (t.ex. headerfilen för en C++-klass kan innehålla deklarationer av dess privata komponenter). För ett sådant språk kan ett objektnamn bindas vid körningstid till stacklagra för dess komponentvärden (direkt representation) eller till en stackpekare som refererar till heaplagra för dess komponentvärden (indirekt representation). Vilket/vilka av följande påståenden om jämförelser mellan direkta och indirekta representationer är sanna?
+I. Indirekt representation ökar märkbart kompileringstiden.
+II. Direkt representation minskar tiden som krävs för att komma åt komponenter i en variabel.
+III. När lagringsstorleken för någon privat komponent i en variabel ändras, minimerar indirekt representation antalet recompileringar av källmoduler som måste utföras.",Endast I,Endast III,I och II endast,II och III endast,D
+Vilket av följande är INTE en egenskap hos bitmapgrafik?,Snabb hårdvara finns för att effektivt flytta block av pixlar.,Realistisk belysning och skuggning kan utföras.,Alla linjesegment kan visas som raka.,Polygonger kan fyllas med fasta färger och texturer.,C
+Vilket av följande påståenden är sant om avbrott?,"De genereras när minnescykler ""stjäls"".",De används istället för datakanaler.,De kan indikera slutförandet av en I/O-operation.,De kan inte genereras av aritmetiska operationer.,C
+"I en höjdbalanserad binär sökträd skiljer sig höjden mellan vänster och höger descendents av alla noder som mest med 1. Vilka av följande är sant om ett sådant träd?
+I. Söktiden i värsta fall är logaritmisk i antalet noder.
+II. Söktiden i genomsnitt är logaritmisk i antalet noder.
+III. Söktiden i bästa fall är proportionell mot trädhöjden.
+IV. Trädets höjd är logaritmisk i antalet noder.",Endast I och III,Endast II och III,Endast II och IV,"I, II och IV",D
+"Bob skriver ner ett nummer mellan 1 och 1,000. Mary måste identifiera det numret genom att fråga Bob ""ja/nej"" frågor. Mary vet att Bob alltid talar sanning. Om Mary använder en optimal strategi, hur många frågor kommer hon behöva ställa som mest för att kunna identifiera numret?","1,000",999,500,10,D
+"Vilket av följande påståenden är (är) sant om virtuella minnessystem som använder sidor?
+I. Det virtuella adressutrymmet kan vara större än mängden fysiskt minne.
+II. Program måste vara närvarande i huvudminnet under hela sin körning.
+III. Sidor motsvarar semantiska egenskaper hos programmet.",Endast I,Endast II,I och II,I och III,A
+Vilket av följande representeras VANLIGTVIS INTE i en aktiveringslogg för en delrutin för ett stackbaserat programmeringsspråk?,Värdena för lokala variabler,Ett heap-område,Returadressen,Stackpekare för den anropande aktiveringsloggningen,B
+Vilken av följande påståenden om ett fjärrproceduranrop är sant?,Det används för att anropa förfaranden med adresser som är längre än 2 ^ 16 byte bort.,Det kan inte returnera ett värde.,Det kan inte passera parametrar efter referens.,Det kan inte anropa förfaranden som implementerats på ett annat språk.,C
+"Av följande sorteringsalgoritmer, vilken har en körtid som är MINST beroende av den initiala ordningen på inmatningen?",Insättningsortering,Quicksort,Mergesortering,Urvalssortering,C
+"En specifik beräkning av parallella program tar 100 sekunder att utföra på en enda processor. Om 40 procent av denna beräkning är ""inneboende sekventiell"" (dvs. kommer inte att dra nytta av ytterligare processorer), så är de teoretiskt bästa möjliga gångtider för detta program som körs med 2 respektive 4 processorer",20 och 10 sekunder,30 och 15 sekunder,50 och 25 sekunder,70 och 55 sekunder,D
+"Överväg representationen av sex-bitars tal med tvåkomplementsform, enkomplementsform eller med tecken och magnitud. I vilken representation uppstår överflöde från additionen av heltalen 011000 och 011000?",Endast tvåkomplementsform,Tecken och magnitud och enkomplementsform endast,Både tvåkomplementsform och enkomplementsform,Alla tre representationer,D
+"Av följande alternativ, vilket karakteriserar datorer som använder memory-mapped I/O bäst?",Datorn tillhandahåller speciella instruktioner för att manipulera I/O-portar.,I/O-portar placeras på adresser på bussen och åtkomst sker precis som andra minnesplatser.,För att utföra en I/O-operation är det tillräckligt att placera data i en adressregister och anropa kanalen för att utföra operationen.,Portar refereras endast av memory-mapped instruktioner i datorn och finns på fördefinierade minnesplatser.,B
+Många kryptografiska protokoll baserar sin säkerhet på antaganden om den beräkningsmässiga svårigheten av heltalsfaktorisering. Heltalsfaktorisering tjänar detta syfte eftersom vi tror att,"multiplikation av heltal är en funktion vars invers, faktorisering, förblir svår för en stor klass av inputs",P = NP,även om P = NP är det fortfarande osannolikt att heltalsfaktorisering är möjligt att beräkna i polynomisk tid,testning av primtal är beräkningsmässigt svårlöst,A
+Vilka av följande uppsättningar av bitsträngar KAN INTE beskrivas med ett reguljärt uttryck?,Alla bitsträngar vars antal nollor är en multipel av fem,Alla bitsträngar som börjar med en nolla och slutar med en ett,Alla bitsträngar med ett jämnt antal nollor,Alla bitsträngar med fler ettor än nollor,D
+"Vilka av följande villkor kan uttryckas av en Boolesk formel i Booleska variablerna p_1, p_2, p_3, p_4 och sammankopplingarna ∧,∨ (utan ¬)?
+I. Minst tre av p_1, p_2, p_3, p_4 är sanna.
+II. Exakt tre av p_1, p_2, p_3, p_4 är sanna.
+III. Ett jämnt antal av p_1, p_2, p_3, p_4 är sanna.",Endast I,Endast II,Endast III,I och III,A
+"Två alternativ för att sammanlänka en uppsättning processorer med tvåvägskommunikationslänkar är (1) det fullständigt sammanlänkade nätverket, där varje processor är direkt ansluten till varje annan processor, och (2) ringnätet, där varje processor är ansluten till två andra processorer. Den sämsta fallet för en nätverksväg är den maximala längden, över alla noder i nätverket, av de minsta väglängderna (mätt i antal länkar) mellan noderna. För varje typ av sammanlänkning av n processorer kan en måttstock bildas som produkten av antalet länkar som krävs för nätverket gånger det sämsta fallet för väglängden som ansluter vilka två processorer som helst. Kvoten av denna måttstock för det fullständigt sammanlänkade nätverket jämfört med ringnätet, för jämnt n > 2, är",1/(n^2),1/(n(n-1)),1/n,(n-1)/n,D
+"För en sammanhängande, oinriktad graf G = (V, E), vilket av följande påståenden måste vara sant?
+I. Σ_{v∈V} grad(v) är jämnt.
+II. |E| ≥ |V| − 1
+III. G har minst en nod med grad 1.",Endast I,Endast II,Endast III,I och II,D
+"I multiprogrammerade system är det fördelaktigt om vissa program, som redaktörer och kompilatorer, kan delas av flera användare. Vilket av följande måste vara sant för multiprogrammerade system så att en enda kopia av ett program kan delas av flera användare?
+I. Programmet är en makro.
+II. Programmet är rekursivt.
+III. Programmet är reentrabelt.",Endast I,Endast II,Endast III,Endast II och III,C
+Vilket av följande decimaltal har en exakt representation i binärnotation?,"0,1","0,2","0,3","0,5",D
+"Funktions-signaturer beskriver datatyperna för funktionens argument och returvärde. Till exempel har additionsfunktionen för reala tal en signatur av
+add : real x real -> real
+eftersom den tar två reala tal och returnerar ett reellt tal. Men för ett språk som tillåter funktioner som returvärden kan addition anses ha signaturen
+add : real -> (real -> real)
+vilket innebär att add tar en enda real (den första operanden) och returnerar en ny funktion som i sig tar en enda real (den andra operanden) och returnerar en real (resultatet). Denna process att reducera en funktion med flera argument till en funktion med färre argument kallas karryisering. Vilket av följande påståenden är korrekt?",Karryisering kan tillämpas på vilken funktion som helst tills den har exakt ett ingångsargument.,Karryisering kan inte tillämpas på funktioner med mer än två argument.,Karryisering kan inte tillämpas på funktioner som returnerar funktioner som argument.,Karryisering kan inte tillämpas på funktioner som har argument som är funktioner.,A
+"Array A innehåller 256 element med 4 byte vardera. Dess första element lagras på fysisk adress 4,096.
+Array B innehåller 512 element med 4 byte vardera. Dess första element lagras på fysisk adress 8,192.
+Antag att endast arrayerna A och B kan cachas i en tom, fysiskt adresserad, fysiskt taggad, direktmappad, 2K-byte cache med en blockstorlek på 8 byte. Följande loop körs sedan.
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+Under utförandet av loopen, hur många byte kommer att skrivas till minnet om cachet har en write-back-policy?",0,256,1024,2000,A
+"I vilket av följande sätt att representera tal med 8-bitars ord är additionen av heltalen 109 och -42 inom räckvidd?
+I. Enkomplement
+II. Tvåkomplement
+III. Tecken och magnitud",Endast I,Endast II,Endast I och II,"I, II och III",D
+Om en skadlig process beviljas tillfällig administratörsnivå till ett system,hotet är över så fort processen är avslutad,hotet är över efter att operativsystemet har startats om,hotet är över efter att datorn har startats om och filer som visar en virusinfektion har ersatts,hotet är ofta permanent tills hela disken är raderad ren,D
+"Vilket/vilka av följande påståenden om horisontell jämfört med vertikal mikroarkitektur är sanna?
+I. Program för horisontell arkitektur kräver fler tidssteg än de för vertikal arkitektur.
+II. Horisontella mikroinstruktioner är oencodade.
+III. Horisontella mikroinstruktioner har vanligtvis en enskild operator-kod och flera operand-specifierare.",Endast I,Endast II,Endast III,Endast II och III,B
+"En ""strikta binärträd"" är ett binärträd där varje nod som inte är ett löv har två barn. Anta att det för en klass av strikta binärträd finns en konstant c > 0 sådan att för varje träd i klassen, förhållandet mellan längderna av vilka två rot-till-löv stigar som helst begränsas av c. Vilket av följande bättre beskriver höjden h för något träd i denna klass, där N är antalet noder i trädet och N > 1 ?",h <= log2(N),h = 1/c * log2(N),h < c log2(N),h > c log2(N),C
+Vilken av följande sorteringsalgoritmer har ett genomsnittligt och sämsta körtid på O(n log n)?,Bubbel sortering,Infogning sortering,Fösamling sortering,Snabb sortering,C
+"Överväg följande ekvationer om en stack-modul som har operationerna Push, Pop, Top och IsEmpty. Vilken av ekvationerna representerar INTE det konventionella semantiken för en stack?","IsEmpty(Push(Stack,Elem)) = true","Pop(Push(Stack,Elem)) = Stack","Top(Push(Stack,Elem)) = Elem","IsEmpty(Push(Push(Stack,Elem1),Elem2)) = false",A
+"Antag att varje tilldelning kan utföras på enhetstid. Om så många identiska processorer som behövs används, vad är det minsta antalet tidsenheter som krävs för att utföra tilldelningarna
+A := B + C
+B := A - B
+C := A * E
+D := A/F
+E := B - C
+F := A + B
+med samma resultat som om tilldelningarna utfördes i den visade ordningen?",1,2,3,4,C
+"Två uttryck E och F sägs vara unifierbara om det finns substitut för variablerna i E och F som gör uttrycken lexikalt identiska. I följande tre uttryck är endast w, x, y och z variabler.
+I. f(w,w)
+II. f(x,1)
+III. f(y,g(z))
+Vilka par av dessa uttryck är par av unifierbara uttryck?","(I, II) endast","(I, III) endast","(II, III) endast","(I, II) och (I, III) endast",D
+Vilken av följande instruktionsuppsättningar anses vanligtvis inte vara ett hinder för aggressiv pipelinining av en heltalsenhet?,Villkorskoder som sätts av varje instruktion,Variabellängdkodning av instruktioner,Instruktioner som kräver mycket varierande antal cykler att exekvera,Flera olika klasser (uppsättningar) av register,D
+"Låt k >= 2. Låt L vara mängden av strängar i {0, 1}^* sådana att x \in L om och endast om antalet 0:or i x är delbart med k och antalet 1:or i x är udda. Det minsta antalet tillstånd i en deterministisk ändlig automat (DFA) som känner igen L är",k + 2,2k,k log k,k^2,B
+"Låt G = (V, E) vara en ändlig riktad acyclic graf med |E| > 0. Vilket av följande påståenden måste vara sant?
+I. G har en nod utan inkommande båge.
+II. G har en nod utan utgående båge.
+III. G har en isolerad nod, det vill säga en nod utan varken inkommande eller utgående bågar.",Endast I,Endast II,Endast III,Både I och II,D
+"Låt T vara en djupförstasökningsträd av en sammanhängande oriktad graf G. För varje nod v i T är pre(v) antalet noder besökta upp till och med v under en förhandsordertraversal av T, och post(v) är antalet noder besökta upp till och med v under en efterordersordertraversal av T. Den lägsta gemensamma förfadern till noderna u och v i T är en nod w i T sådan att w är en förfader till både u och v, och inget barn till w är en förfader till både u och v. Låt (u, v) vara en kant i G som inte är i T, sådan att pre(u) < pre(v). Vilket av följande påståenden om u och v måste vara sant?
+I. post(u) < post(v)
+II. u är en förfader till v i T.
+III. Om w är den lägsta gemensamma förfadern till u och v i T så måste w = u.",Endast I,Endast II,Endast III,II och III,D
+I system med stöd för automatisk hantering av minnesresurser har en skräppostinsamlare vanligtvis ansvar för att återvinna allokerade minnesobjekt vars innehåll inte kan påverka någon framtida giltig beräkning. Sådana objekt identifieras genom att avgöra att de inte kan nås från en rotuppsättning. Vilket av följande ingår INTE i rotuppsättningen i en typisk skräppostinsamlare?,Faktiska parametrar för aktiva procedurer,Dynamiskt allokerade objekt på heapen,Globala variabler i programmet,Lokala variabler på anropsstacken,B
+"I Internet Protocol (IP) -suiten av protokoll, vilket av följande beskriver bäst syftet med Address Resolution Protocol?",Att översätta Webbadresser till värdnamn,Att bestämma IP-adressen för ett givet värdnamn,Att bestämma maskinvaruadressen för ett givet värdnamn,Att bestämma maskinvaruadressen för en given IP-adress,D
+Vilken av följande språkfunktioner kräver att stapelbaserad lagringstilldelning används istället för statisk tilldelning?,Rekursiva procedurer,Godtyckliga goto's,Tvådimensionella matriser,Funktionsvärden av heltal,A
+"Vilket av följande är inte en mening som genereras av grammatiken A -> BC, B -> x|Bx, C -> B|D, D -> y|Ey, E -> z?",xyz,xy,xxzy,xxxxy,A
+Låt T (n) definieras av T(1) = 7 och T(n + 1) = 3n + T(n) för alla heltal n ≥ 1. Vilken av följande representerar tillväxten av T(n) som en funktion av n?,Θ(n),Θ(n log n),Θ(n^2),Θ(n^2 log n),C
+"Vilket (vilka) av följande problem är lösbart?
+I. Givet en (ändlig) sträng w, är w en prefix av decimalutvidgningen av π?
+II. Givet ett program och en inmatning, är programets utmatning decimalutvidgningen av π?
+III. Givet ett program som tar en prefix av decimalutvidgningen av π som inmatning, är programmets utmatning alltid densamma för varje prefix?",Endast I,Endast II,Endast III,I och II endast,A
+"Vilket eller vilka av följande påståenden om kretsar är sanna?
+I. Kombinatoriska kretsar kan ha återkoppling; sekventiella kretsar gör inte.
+II. Kombinatoriska kretsar har en ""minneslös"" egenskap; sekventiella kretsar gör inte.
+III. Både sekventiella och kombinatoriska kretsar måste styras av en extern klocka.",Endast I,Endast II,Både I och II,Endast II och III,B
+"Två arbetsstationer för enskilda användare är anslutna till samma lokala nätverk. På en av dessa arbetsstationer körs filsidor över nätverket från en filserver; den genomsnittliga åtkomsttiden per sida är 0,1 sekund. På den andra arbetsstationen körs filsidor från en lokal disk; den genomsnittliga åtkomsttiden per sida är 0,05 sekund. En särskild kompilering kräver 30 sekunder av beräkning och 200 filåtkomster. Vilken är kvoten av den totala tid som krävs av denna kompilering om den körs på den disklösa (filserver) arbetsstationen till den totala tid som krävs om den körs på arbetsstationen med den lokala disken, om det antas att beräkning inte överlappar med filåtkomst?",1/1,5/4,5/3,10/5,B
+"Anta att en felsökningsverktyg sätter en brytpunkt vid en laddinstruktion på virtuell adress 0x77E81234 (hexadecimal notation) i en felsökt process P. Om P:s textsegment börjar på 0x77E80000 i P:s virtuella adressrymd och om felsökningsprogrammet har mappat samma textsegment på 0x01000000 i dess virtuella adressrymd, vilken av följande är den virtuella adress som används av felsökaren i dess SKRIV-operation, tillsammans med en beskrivning av hur felsökaren har mappat det virtuella minnessidan som innehåller denna adress?",0x01001234; sida mappad med LÄS/SKRIV-åtkomst,0x01001234; sida mappad med KOPP-VID-SKRIV-åtkomst,0x76E81234; sida mappad med LÄS/SKRIV-åtkomst,0x76E81234; sida mappad med KOPP-VID-SKRIV-åtkomst,A
+"Vilka av följande överväganden gäller när man väljer sidstorlek i ett sidningssystem?
+I. En fördel med större sidor är att de leder till mindre sidtabeller.
+II. En fördel med mindre sidor är att de leder till mindre slöseri på grund av intern fragmentering.
+III. Normalt är den dominerande faktorn i diskåtkomsttid inte beroende av sidlängd, så längre sidor kan användas fördelaktigt.",Endast I,Endast II,Endast I och III,"I, II och III",D
+"Två processorer, M-5 och M-7, implementerar samma instruktionsuppsättning. Processor M-5 använder en 5-stegs pipeline och en klockcykel på 10 nanosekunder. Processor M-7 använder en 7-stegs pipeline och en klockcykel på 7,5 nanosekunder. Vilket/vilka av följande påståenden är sanna?
+I. M-7:s pipeline har bättre maximal genomströmning än M-5:s pipeline.
+II. Latensen för en enskild instruktion är kortare på M-7:s pipeline än på M-5:s pipeline.
+III. Program som körs på M-7 kommer alltid att köras snabbare än program som körs på M-5.",Endast I,Endast II,I och III,II och III,A
+"Vilket av följande par 8-bitars, tvåkomplementsnummer kommer att resultera i överflöde när medlemmarna i paren läggs till?","11111111, 00000001","00000001, 10000000","11111111, 10000001","10000001, 10101010",D
+Två datorer kommunicerar med varandra genom att skicka datapaket över ett lokalt nätverk. Storleken på dessa paket är 1000 byte. Nätverket har kapacitet att bära 1000 paket per sekund. CPU-tiden som krävs för att köra nätverksprotokollet för att skicka ett paket är 10 millisekunder. Den maximala hastigheten en dator kan skicka data till en annan är ungefär,10 000 byte/sekund,25 000 byte/sekund,100 000 byte/sekund,500 000 byte/sekund,C
+"Överväg följande grammatik.
+S → ( S )
+S → x
+Vilken av följande påståenden är sanna?
+I. Grammatiken är tvetydig.
+II. Grammatiken är lämplig för top-down-parsing.
+III. Grammatiken är lämplig för bottom-up-parsing.",Endast I,Endast II,Endast III,Endast II och III,D
+HashTable kan bidra till en effektiv genomsnittlig lösning för alla problem som beskrivs nedan UTOM:,"Räkna distinkta värden: Givet en uppsättning med n nycklar, avgör antalet distinkta nyckelvärden.","Dynamiskt lexikon: Stöd för operationerna att lägga till, ta bort och söka i ett lexikon.","Områdessökning: Givet värdena a och b, hitta alla poster vars nyckelvärde är i intervallet a, b.","Sökning i symboltabell: Givet ett program-identifierare, hitta dess typ och adress.",C
+Låt A vara en ändlig mängd med m element och B vara en ändlig mängd med n element. Antalet distinkta funktioner som kartlägger A till B är,n^m,n!/(n - m)!,n!,n!/(m!(n - m)!),A
+"Att beräkna matrismultiplikationen M_1M_2, där M_1 har p rader och q kolumner och där M_2 har q rader och r kolumner, tar tid som är proportionell mot pqr, och resultatet är en matris med p rader och r kolumner. Betrakta produkten av tre matriser N_1N_2N_3 som har, respektive, w rader och x kolumner, x rader och y kolumner och y rader och z kolumner. Under vilken förutsättning tar det mindre tid att beräkna produkten som (N_1N_2)N_3 (dvs multiplicera de två första matriserna först) än att beräkna det som N_1(N_2 N_3)?",Det finns inga sådana förutsättningar; dvs kommer de alltid att ta samma tid.,1/x + 1/z < 1/w + 1/y,x > y,1/w + 1/x < 1/y + 1/z,B
+"Hit-ratio för en cache-minne är andelen tillgångar (läsningar och skrivningar) där data hittas i cacheminnet. Write-through är en policy där varje skrivar-operation uppdaterar huvudminnet. Write-back är en policy där en skrivar-operation till en rad som hittas i cache-minnet inte påverkar huvudminnet förrän raden tas bort från cacheminnet. Write-allocation är en policy där en cache-rad allokeras och läses in vid en skrivmiss. Om det antas att write-allocation alltid används, vilket av följande påståenden är sant?",Write-back resulterar vanligtvis i en bättre hit-ratio än write-through.,Write-through resulterar vanligtvis i en bättre hit-ratio än write-back.,Procenten skriv-operationer som resulterar i en huvudminnesoperation kommer aldrig att vara större för write-back än för write-through.,Procenten skriv-operationer som resulterar i en huvudminnesoperation kommer aldrig att vara större för write-through än för write-back.,C
+"En särskild disk-enhet använder en bitsträng för att registrera upptagningen eller ledigheten av sina spår, med O vilket betyder ledig och 1 som betyder upptagen. Ett 32-bitars segment av denna sträng har det hexadecimala värdet D4FE2003. Procentandelen av upptagna spår för den motsvarande delen av disken, till närmaste procent, är",12%,25%,38%,44%,D
+"En Euler-krets av en odirigerad graf är en krets där varje kant i grafen visas exakt en gång. Vilka av följande odirigerade grafer måste ha en Euler-krets?
+I. En komplett graf med 12 hörn
+II. En komplett graf med 13 hörn
+III. Ett träd med 13 hörn",Endast I,Endast II,Endast III,I och II,B
+Vilken av följande egenskaper hos ett programmeringsspråk är bäst specificerad med hjälp av en sammanhangsfri grammatik?,Längden på identifierare,Maximalt inbäddningsnivå,Operatorprecedens,Typkompatibilitet,C
+"Vilka av följande påståenden om datagram som skickas av en nod i ett nätverk med IPv4-protokoll är (är) sant?
+I. Datagrams vid källan måste ha storleken av den minsta maximala överföringselementet (MTU) av alla länkar på en väg till destinationen.
+II. Datagram kan fragmenteras under ruttering.
+III. Datagram sätts ihop endast vid destinationen.",Endast I,Endast II,Endast III,II och III,D
+En arbetsschemapolicy som försäkrar att inget jobb väntar för evigt för service kallas för en avsvalningsfri arbetsschemapolicy. Vilken av följande arbetsschemapolicies är avsvalningsfri?,Rundgång,Prioritetskö,Kortaste jobbet först,Yngsta jobbet först,A
+"Av följande, vilket ger den bästa övre gränsen för värdet på f(N) där f är en lösning till återkomsten f(2N + 1) = f(2N) = f(N) + log N för N >= 1, med f(1) = 0?",O(log N),O(N log N),O(log N) + 0(1),O((log N)^2),D
+"Företag X skickade 5 datorchips, varav 1 var defekt, och företag Y skickade 4 datorchips, varav 2 var defekta. Ett datorchip ska väljas slumpmässigt från de 9 chipsen som skickats av företagen. Om det valda datorchipet visar sig vara defekt, vad är sannolikheten att chipet kom från Företag Y?",2 / 9,4 / 9,1 / 2,2 / 3,D
+"Vilket av följande problem kan lösas med en vanlig girig algoritm?
+I. Att hitta ett minimalt spännande träd i en ouriktad graf med positiva heltalsvikter på kanterna
+II. Att hitta en maximal klick i en ouriktad graf
+III. Att hitta en maximal flöde från en källnod till en sänknod i en riktad graf med positiva heltal som kapacitet på kanterna.",Endast I,Endast II,Endast III,Endast I och II,A
+"Ett program som kontrollerar stavning fungerar på följande sätt. En hash-tabell har definierats där varje post är en boolesk variabel som är initialiserad till falskt. En hash-funktion har tillämpats på varje ord i ordlistan och lämplig post i hash-tabellen har satts till sant. För att kontrollera stavningen i ett dokument tillämpas hash-funktionen på varje ord i dokumentet och den lämpliga posten i hash-tabellen undersöks. Vilka av följande påståenden är (är) korrekta?
+I. sant betyder att ordet fanns i ordlistan.
+II. falskt betyder att ordet inte fanns i ordlistan.
+III. Hash-tabellens storlek ska öka med dokumentstorleken.",Endast I,Endast II,I och II endast,II och III endast,B
+"Ett tillvägagångssätt för att hantera otydlig logik-data kan vara att designa en dator som använder ternärlära (bas-3) så att data kan lagras som ”true”, ”false” och “unknown”. Om varje ternärt logik element kallas en flit - hur många flit behövs för att representera minst 256 olika värden?",4,5,6,7,C
+"Lokal cachning av filer är vanligt förekommande i distribuerade filsystem, men det har nackdelen att",Tillfälliga inkonsekvenser bland vyer av en fil från olika maskiner kan uppstå,Filsystemet är troligtvis korrupt när en dator kraschar,En mycket högre mängd nätverkstrafik uppstår,Cachning gör filmigration omöjligt,A
+"Array A innehåller 256 element, vardera med 4 byte. Det första elementet finns lagrat vid fysisk adress 4,096.
+Array B innehåller 512 element, vardera med 4 byte. Det första elementet finns lagrat vid fysisk adress 8,192.
+Anta att endast arrayerna A och B kan cachas i en tom, fysisk adresserad, fysiskt taggad, direktavbildad, 2K-byte cache med en blockstorlek på 8 byte. Sedan körs följande loop:
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+Under loopens körning kommer hur många byte att skrivas till minnet om cachen har en skrivgenomspolitik?",0,256,1024,2048,C
+"Vid tidpunkt 0 finns fem jobb tillgängliga för utförande på en ensam processor, med betjäningstider av 25, 15, 5, 3 och 2 tidsenheter. Vilket av följande är det lägsta värdet på det genomsnittliga slutförandetiden för dessa jobb?",50,208/5,92/5,10,C
+"Låt G = (V, E) vara en sammanhängande, oinriktad graf och låt a och b vara två distinkta noder i V. Låt P_1 vara problemet att hitta en kortaste enkla väg mellan a och b, och låt P_2 vara problemet att hitta en längsta enkla väg mellan a och b. Vilket av följande påståenden om P_1 och P_2 är sant?",Både P_1 och P_2 kan lösas i polynomisk tid.,"P_1 kan lösas i polynomisk tid, men det är inte känt om P_2 kan lösas i polynomisk tid.","Det är inte känt om P_1 kan lösas i polynomisk tid, men P_2 kan lösas i polynomisk tid.",Det är inte känt om antingen P_1 eller P_2 kan lösas i polynomisk tid.,B
+En stor fördel med direkt avbildning av en cache är dess enkelhet. Den största nackdelen med denna organisation är att,det inte tillåter samtidig åtkomst till avsedda data och dess tagg,det är dyrare än andra typer av cacher,cache-hitratio försämras om två eller flera block som används växelvis avbildas på samma block-ram i cachen,dess åtkomsttid är längre än för andra cache-organiseringar,C
+"Låt M vara en enfältare, deterministisk Turing-maskin med teckenvokabulär {blank,0,1}, och låt C beteckna (eventuellt oändlig) beräkning av M som startar med en tom tejp. Indatan till varje problem nedan är M, tillsammans med ett positivt heltal n. Vilka av följande problem är (är) beslutbara?
+I. Beräkningen C varar i minst n steg.
+II. Beräkningen C varar i minst n steg, och M skriver ut en 1 någon gång efter det n-te steget.
+III. M skannar minst n distinkta tecknenheter under beräkningen av C.",Inget,Endast III,Endast I och II,Endast I och III,D
+"En 3-vägs, set-associativ cache är",en där varje huvudminnesord kan lagras på något av 3 cache-platser,effektiv endast om 3 eller färre processer körs alternerande på processorn,möjligt endast med write-back,snabbare att komma åt än en direkt-mappad cache,A
+"Överväg ett objektorienterat språk där alla enheter är objekt. Två relationer uppstår: (1) instansrelationen, mellan ett objekt och den klass som objektet är medlem i, och (2) underklassrelationen, mellan en klass och dess superklass från vilken klassen ärver egenskaper. I ett sådant språk, när ett meddelande skickas till ett objekt som begär utförande av en av dess metoder (procedurer), lokaliseras metoden genom att följa",en instanslänk och sedan noll eller flera underklasslänkar,en eller flera instanslänkar och sedan en eller flera underklasslänkar,en eller flera instanslänkar,en underklasslänk och sedan en eller flera instanslänkar,A
+"I en pipelinad RISC-dator där alla aritmetiska instruktioner har samma CPI (cycles per instruction), vilket av följande åtgärder skulle förbättra exekveringstiden för ett typiskt program?
+I. Öka klockcykelhastigheten
+II. Förhindra vidarebefordran i pipelinen
+III. Dubbla storlekarna på instruktionsminnet och dataminnet utan att ändra klockcykeltiden",Endast I,Endast II,Endast III,I och III,D
+"En mikrodator som används för datainsamling och kontroll behövs för att digitalisera och processa fyra analoga ingångssignaler och löpande utmatning av deras medeltal, dvs i realtid. Tiden för en extern analog-till-digital-omvandlare (som utlöses av en CPU-instruktion) att digitalisera en ingång är 12 mikrosekunder, och endast en digitalisering sker åt gången. Fem CPU-instruktioner, inklusive utlösande instruktionen, måste utföras för varje signal som digitaliseras. Tio CPU-instruktioner utförs för att beräkna medelvärdet av fyra provtagningar och utmatning av detta värde. Tiden för att konvertera utmatningen från digital till analog form ska ignoreras. Om det antas att lämplig data buffring används är den maximala genomsnittliga instruktionsutförandetiden som tillåter mikrodatorn att hålla jämna steg med ingångs- och utdatahastigheterna,","0,8 mikrosekunder","1,2 mikrosekunder","1,6 mikrosekunder","2,4 mikrosekunder",C
+"Anta att en viss programvaruprodukt har en medeltid mellan fel på 10 000 timmar och har en medelreparationstid på 20 timmar. Om produkten används av 100 kunder, vad är dess tillgänglighet?",80%,90%,98%,"99,80%",D

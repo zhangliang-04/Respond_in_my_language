@@ -1,0 +1,296 @@
+Defina x = 1. Qual é o resultado de x << 3 em Python 3?,1,3,8,16,C
+"No Python 3, qual das seguintes funções converte uma string em um int em Python?","int(x [,base])","long(x [,base] )",float(x),str(x),A
+Um usuário digita um endereço Web em um navegador e uma solicitação de arquivo é enviada para um servidor Web. Qual das seguintes alternativas descreve melhor como o arquivo é enviado ao usuário?,O arquivo é quebrado em pacotes para transmissão. Os pacotes devem ser reagrupados ao serem recebidos.,O arquivo é quebrado em pacotes para transmissão. O navegador do usuário deve solicitar cada pacote em ordem até receber todos os pacotes.,"O servidor tenta se conectar diretamente ao computador do usuário. Se a conexão tiver êxito, o arquivo inteiro é enviado. Caso contrário, uma mensagem de erro é enviada ao usuário.","O servidor tenta se conectar repetidamente diretamente ao computador do usuário até que uma conexão seja estabelecida. Depois que a conexão for feita, o arquivo inteiro é enviado.",A
+"As imagens digitais são frequentemente representadas pelos valores de vermelho, verde e azul (uma tríade RGB) de cada pixel individual na imagem. Um fotógrafo está manipulando uma imagem digital e sobrescrevendo a imagem original. Qual das seguintes opções descreve uma transformação sem perda da imagem digital?","Comprimir a imagem de uma maneira que pode perder informações, mas sofrerá apenas uma pequena perda de qualidade da imagem.","Criar a escala de cinza de uma imagem, obtendo a média dos valores de vermelho, verde e azul em cada pixel e atribuindo esse novo valor ao pixel correspondente na nova imagem. O novo valor de cada pixel representa uma tonalidade de cinza, variando do branco ao preto.",Criar o negativo de uma imagem criando uma nova tríade RGB para cada pixel em que cada valor é calculado subtraindo o valor original de 255. O negativo de uma imagem é invertido em relação à original; áreas claras aparecem escuras e as cores são invertidas.,"Modificar parte da imagem, tomando os pixels em uma parte da imagem e copiando para outros pixels em outra parte da imagem.",C
+Um programador está escrevendo um programa que pretende ser capaz de processar grandes quantidades de dados. Qual das seguintes considerações é MENOS provável de afetar a capacidade do programa de processar conjuntos de dados maiores?,Quanto tempo o programa leva para ser executado,Quantas declarações de programação o programa contém,Quanta memória o programa requer enquanto ele é executado,Quanto espaço de armazenamento o programa requer enquanto ele é executado,B
+"Suponha que os caracteres 0, 1, ..., 8, 9, A, B, C, D, E, F são usados para representar um número hexadecimal (base 16). Aqui A = 10, B = 11, ..., F = 15. Qual é o maior inteiro decimal (base 10) que pode ser representado com um número hexadecimal de dois dígitos, como 14 ou 3A?",32,225,255,256,C
+"Um grande conjunto de dados contém informações sobre todos os alunos que estão se formando em ciência da computação em faculdades em todo os Estados Unidos. O conjunto de dados contém as seguintes informações sobre cada aluno.
+   ° O gênero do aluno
+   ° O estado em que o aluno frequenta a faculdade
+   ° A média de pontos do aluno numa escala de 0 a 4
+
+ Qual das seguintes perguntas poderia ser respondida analisando apenas informações no conjunto de dados?",Os estudantes que se formam em ciência da computação tendem a ter médias de pontos mais altas do que os alunos que se formam em outros cursos?,Quantos estados têm uma porcentagem maior de mulheres que cursam ciência da computação em relação aos homens que cursam ciência da computação no mesmo estado?,Qual a porcentagem de estudantes em um determinado estado que estão cursando ciência da computação?,Qual faculdade tem o maior número de alunos formados em ciência da computação?,B
+"O segmento de código abaixo usa o procedimento IsFound (lista, item), que retorna verdadeiro se o item aparece na lista e retorna falso caso contrário. A lista de resultados resultList está inicialmente vazia. 
+  PARA CADA item EM inputList1 {
+ SE (isFound (inputList2, item) )
+ ANEXE (resultList, item)
+ }
+ Qual das alternativas abaixo descreve melhor o conteúdo de resultList após a execução do segmento de código?",Todos os elementos em inputListl seguido por todos os elementos em inputList2,Apenas os elementos que aparecem em ambos inputListl e inputList2,"Apenas os elementos que aparecem em inputListl ou inputList2, mas não em ambas as listas","Apenas os elementos que aparecem em inputListl, mas não em inputList2",B
+Um programa é expresso em uma linguagem de programação. Qual das seguintes afirmações é verdadeira sobre o programa?,"O programa também pode ser expresso como código binário, mas será mais facilmente compreendido pelos humanos quando expresso em uma linguagem de programação de nível superior.","O programa também pode ser expresso como código binário, o que reduzirá a probabilidade de erros.","O programa não pode ser expresso como código binário, porque o código binário só pode ser usado para representar dados.","Algumas partes do programa podem ser expressas como código binário, mas as operações devem ser expressas usando uma linguagem de programação de nível superior.",A
+"Qual é a saída de print tuple[0] em Python 3 se tuple = ( 'abcd', 786 , 2.23, 'john', 70.2 )?","( 'abcd', 786 , 2.23, 'john', 70.2 )",abcd,Erro,Nenhuma das opções acima.,B
+"Das possíveis vantagens a seguir, qual é a que MENOS provavelmente será proporcionada pelo sistema atualizado?",Representantes humanos não serão necessários para responder a algumas consultas.,A empresa será capaz de fornecer um representante humano para qualquer chamada recebida.,É provável que os clientes gastem menos tempo ouvindo informações irrelevantes para o problema deles.,"Os clientes serão incapazes de selecionar, por engano, o departamento incorreto para seu problema específico.",B
+"Historicamente, foi observado que as velocidades de processamento de computadores tendem a dobrar a cada dois anos. Qual das seguintes opções melhor descreve como as empresas de tecnologia podem usar essa observação para fins de planejamento?",As empresas de tecnologia podem prever com precisão as datas em que as novas inovações em computação estarão disponíveis para uso.,As empresas de tecnologia podem planejar dobrar os custos de novos produtos cada vez que ocorrerem avanços na velocidade de processamento.,As empresas de tecnologia podem estabelecer metas de pesquisa e desenvolvimento com base nas velocidades de processamento previstas.,As empresas de tecnologia podem gastar menos esforço no desenvolvimento de novos processadores porque a velocidade de processamento sempre melhorará na taxa observada.,C
+"Um programador escreveu o programa abaixo. O programa usa uma lista de numeros chamada numList. O programa tem como objetivo exibir a soma dos numeros na lista.
+ sum ← numList [1]
+ PARA CADA valor EM numList
+ sum ← sum + valor
+ EXIBIR sum
+ Para testar o programa, o programador inicializa numList como [0 , 1 , 4 , 5]. O programa exibe 10 e o programador conclui que o programa funciona como pretendido. Qual dos seguintes afirmações é verdadeira?",A conclusão está correta; o programa funciona como pretendido.,"A conclusão está incorreta; o programa não exibe o valor correto para o caso de teste [0, 1, 4, 5].","A conclusão está incorreta; usar o caso de teste [0, 1, 4, 5] não é suficiente para concluir que o programa está correto.","A conclusão está incorreta; o uso do caso de teste [0, 1, 4, 5] apenas confirma que o programa funciona para listas em ordem crescente.",C
+É criada uma simulação computacional para simular o crescimento de uma determinada espécie de planta em diferentes condições. Qual das seguintes ações poderia ser usada para validar o modelo usado na simulação?,Expressar o software de simulação usando algoritmos recursivos e iterativos. Comparar os resultados do algoritmo recursivo com aqueles do algoritmo iterativo.,Realizar experimentos no mundo real sobre o crescimento da espécie de planta em diferentes ambientes. Comparar os resultados experimentais com os resultados fornecidos pela simulação.,Remover quaisquer detalhes desnecessários do modelo. Comparar os tempos de execução da simulação original e da simulação simplificada.,Executar o software de simulação em vários dispositivos. Comparar os resultados obtidos de cada um dos dispositivos.,B
+"A codificação de Huffman atribui códigos únicos de comprimento variável aos valores de entrada com base na frequência de ocorrência de cada valor. Os valores que ocorrem com frequência são atribuídos a códigos que contêm menos bits do que os valores que ocorrem com menos frequência, que são atribuídos a códigos que contêm mais bits. Qual das seguintes opções descreve melhor um uso apropriado da codificação de Huffman?",Descriptografia,Classificação eficiente,Compressão sem perda,Compressão com perda,C
+"Em Python 3, qual das seguintes funções verifica em uma string se todos os caracteres estão em maiúsculas?",isupper(),join(seq),len(string),"ljust(width[, fillchar])",A
+"O trecho de código abaixo tem como objetivo exibir ""ímpar"" se o número positivo num for ímpar. 
+SE (<CONDIÇÃO FALTANTE>)
+EXIBIR ""ímpar""
+
+ Qual dos seguintes pode ser usado para substituir <CONDIÇÃO FALTANTE> de modo que o trecho de código funcione como pretendido?",(num MOD 1) = 0,(num MOD 1) = 1,(num MOD 2) = 0,(num MOD 2) = 1,D
+Um programador utiliza o código publicado on-line sob uma licença Creative Commons Attribution (C C B Y) em um produto comercial. Qual das seguintes opções descreve melhor um uso aceitável do código?,Copiar o código da origem on-line para o produto do programador sem outras ações,Copiar o código da origem on-line para o produto do programador e limitar o código copiado a dez linhas de código,Copiar o código da origem on-line para o produto do programador e alterar todos os nomes de variáveis,Copiar o código da origem on-line para o produto do programador e creditar o autor original de acordo com a indicação da licença,D
+"Um novo banco pretende priorizar a conveniência do cliente, minimizando o tempo de espera em filas. O banco está considerando duas opções: uma única fila em que o cliente da frente espera pelo próximo atendente disponível ou filas separadas para cada atendente. O banco decide usar uma simulação por computador dessas duas opções para determinar o tempo médio de espera dos clientes. Qual das seguintes opções NÃO é verdadeira sobre o plano do banco?","O banco pode incorporar outros fatores, como o número de atendentes, na simulação.",O banco pode usar a simulação para investigar essas duas opções sem causar inconveniência aos clientes.,O banco pode considerar novas alternativas com base nos resultados da simulação.,A simulação não produzirá resultados utilizáveis porque não há dados reais dos clientes disponíveis.,D
+Qual das seguintes opções melhor explica como os dados são normalmente reunidos em pacotes para transmissão pela Internet?,"Cada pacote contém dados a serem transmitidos, juntamente com metadados contendo informações usadas para rotear os dados.","Cada pacote contém uma versão criptografada dos dados a serem transmitidos, juntamente com metadados contendo a chave necessária para descriptografar os dados.",Cada pacote contém apenas os metadados usados para estabelecer uma conexão direta para que os dados possam ser transmitidos.,"Cada pacote contém vários arquivos de dados agrupados juntos, juntamente com metadados descrevendo como categorizar cada arquivo de dados.",A
+Deve ser escrita um método para pesquisar um array por um valor que seja maior do que um determinado item e retornar seu índice. A especificação do problema não indica o que deve ser retornado se houver vários desses valores no array. Qual das seguintes ações seria a melhor?,O método deve ser escrito sob a suposição de que há apenas um valor no array que é maior do que o item dado.,O método deve ser escrito de forma a retornar o índice de cada ocorrência de um valor maior.,A especificação deve ser modificada para indicar o que deve ser feito se houver mais de um índice de valores maiores.,O método deve ser escrito para imprimir uma mensagem se mais de um valor maior for encontrado.,C
+"Qual é o resultado da instrução ""a"" + ""ab"" em Python 3?",Erro,aab,ab,a ab,B
+"Em python 3, qual dos seguintes é divisão piso?",/,//,%,|,B
+Qual das seguintes políticas escolares é mais provável de ter um impacto positivo na divisão digital?,Uma escola permite que os alunos levem uma calculadora gráfica de casa para completar as tarefas de matemática em aula.,Uma escola permite que os alunos tragam um tablet para a aula todos os dias para participar de questionários avaliados.,Uma escola fornece um laptop ou tablet para todos os alunos matriculados na escola.,Uma escola recomenda que todos os alunos comprem um computador com o máximo de velocidade de processamento possível para que os projetos funcionem mais rápido.,C
+"Em um certo país, uma pessoa deve ter no mínimo 16 anos para dirigir um carro e deve ter no mínimo 18 anos para votar. A variável idade representa a idade de uma pessoa como um número inteiro. Qual das seguintes expressões é verdadeira se a pessoa for velha o suficiente para dirigir, mas não é velha o suficiente para votar, e é falsa caso contrário? 
+ I. (idade ≥ 16) E (idade ≤ 18) 
+ II. (idade ≥ 16) E (NÃO(idade ≥ 18)) 
+ III. (idade < 18) E (NÃO(idade < 16))",Somente a II,I e II somente,I e III somente,II e III somente,D
+Uma loja online usa sequências binárias de 6 bits para identificar cada item único para venda. A loja planeja aumentar o número de itens que vende e está considerando usar sequências binárias de 7 bits. Qual das seguintes opções descreve melhor o resultado do uso de sequências de 7 bits em vez de sequências de 6 bits?,2 itens a mais podem ser identificados de forma única.,10 itens a mais podem ser identificados de forma única.,2 vezes mais itens podem ser identificados de forma única.,10 vezes mais itens podem ser identificados de forma única.,C
+Qual dos seguintes programas provavelmente se beneficiaria mais com o uso de uma heurística?,Um programa que calcula a nota de um aluno com base nas pontuações de seus testes e trabalhos de casa,Um programa que criptografa uma pasta de arquivos digitais,Um programa que encontra a rota de direção mais curta entre dois locais em um mapa,Um programa que classifica uma lista de números em ordem crescente do menor para o maior,C
+"Considere o seguinte trecho de código.
+ int num1 = valor1, num2 = valor2, num3 = valor3;
+ while (num1 > num2 || num1 > num3)
+ {
+ /* corpo do loop */
+ }
+ Você pode assumir que valor1, valor2 e valor3 são valores inteiros. O que é suficiente para garantir que /* corpo do loop */ nunca será executado?",num1 < num2,num1 < num3,num1 > num2 && num1 > num3,num1 < num2 && num1 < num3,D
+"Duas listas, list1 e list2, contêm os nomes de livros encontrados em duas coleções diferentes. Um bibliotecário deseja criar newList, que conterá os nomes de todos os livros encontrados em qualquer uma das listas, em ordem alfabética, com entradas duplicadas removidas.
+
+ Por exemplo, se list1 contém
+ [""Macbeth"", ""Frankenstein"", ""Jane Eyre""]
+ e list2 contém
+ [""Frankenstein"", ""Dracula, ""Macbeth"", ""Hamlet""],
+ então newList conterá
+ [""Dracula"", ""Frankenstein"", ""Hamlet"", ""Jane Eyre"", ""Macbeth""].
+
+ Os seguintes procedimentos estão disponíveis para criar newList.
+ Procedimento
+ Explicação
+ Sort (list)
+ Classifica a lista em ordem alfabética e retorna a lista resultante.
+ Combine (list1, list2)
+ Cria uma nova lista composta pelas entradas de list1 seguidas pelas entradas de list2. A lista resultante é retornada.
+ RemoveDuplicates (list)
+ Itera através da lista. Se quaisquer duas ou mais entradas tiverem o mesmo valor, as entradas duplicadas são removidas para que cada entrada apareça no máximo uma vez. A lista resultante é retornada.
+
+ Qual dos seguintes segmentos de código criará corretamente newList?","newList ← Combine (list1, list2)
+ newList ← Sort (newList)
+ newList ← RemoveDuplicates (newList)","list1 ← Sort (list1)
+ list2 ← Sort (list2)
+ newList ← Combine (list1, list2)
+ newList ← RemoveDuplicates (newList)","list1 ← RemoveDuplicates (list1)
+ list2 ← RemoveDuplicates (list2)
+ newList ← Combine (list1, list2)
+ newList ← Sort (newList)","list1 ← RemoveDuplicates (list1)
+ list1 ← Sort (list1)
+ list2 ← RemoveDuplicates (list2)
+ list2 ← Sort (list2)
+ newList ← Combine (list1, list2)",A
+Os nomes de variáveis em Python são sensíveis a maiúsculas e minúsculas?,Sim,Não,Depende da máquina,Nenhuma das opções acima,A
+"Um programa de computador usa 3 bits para representar números inteiros. Quando o programa adiciona os números decimais (base 10) 5 e 3, o resultado é 0. Qual das seguintes opções é a melhor explicação para o resultado?",Ocorreu um erro de estouro.,Ocorreu um erro de arredondamento.,O resultado foi afetado pela compressão de dados com perda de informação.,O resultado foi aproximado por uma representação de ponto flutuante.,A
+Qual é a maior assintoticamente?,O(1),O(n),O(n^2),O(log n),C
+"Um programador escreveu o segmento de código abaixo para exibir a média de todos os elementos em uma lista chamada numbers. Sempre há pelo menos um número na lista.
+ Linha 1: contagem ← 0
+ Linha 2: soma ← 0
+ Linha 3: PARA CADA valor EM numbers
+ Linha 4: {
+ Linha 5: contagem ← contagem + 1
+ Linha 6: soma ← soma + valor
+ Linha 7: média ← soma / contagem
+ Linha 8: }
+ Linha 9: EXIBIR (média)
+
+ O programador quer reduzir o número de operações executadas quando o programa é executado. Qual mudança resultará em um programa correto com um número reduzido de operações executadas?",Interchangeando a linha 1 e a linha 2,Interchangeando a linha 5 e a linha 6,Interchangeando a linha 6 e a linha 7,Interchangeando a linha 7 e a linha 8,D
+Tanto jornais online quanto sites de mídia social são utilizados para distribuir informações na internet. Qual das a seguir é a melhor descrição de uma vantagem que jornais online têm sobre sites de mídia social?,A capacidade de distribuir informações instantaneamente,A capacidade de fornecer credibilidade para a informação distribuída,A capacidade de fornecer informações amplamente acessíveis,A capacidade de fornecer conteúdo enriquecido em mídia por baixo custo,B
+Um grande programa Java foi testado extensivamente e nenhum erro foi encontrado. O que pode ser concluído?,Todas as precondições do programa estão corretas.,Todas as pós-condições do programa estão corretas.,O programa pode ter bugs.,Todo método no programa pode ser usado com segurança em outros programas.,C
+Qual é o valor dessa expressão Python: 1 + 3 % 3?,0,1,3,4,B
+"Cada aluno que se matricula em uma escola recebe um número de ID exclusivo, que é armazenado como um número binário. Os números de ID aumentam sequencialmente por 1 com cada aluno recém-matriculado. Se o número de ID atribuído ao último aluno matriculado foi o número binário 1001 0011, qual número binário será atribuído ao próximo aluno que se matricular?",1001 0100,1001 0111,1101 0100,1101 0111,A
+"No Python 3, qual dos seguintes operadores realiza cálculo exponencial (potência) nos operandos?",**,//,é,não está em,A
+Qual das seguintes é a representação hexadecimal do número decimal 231_{10}?,17_{16},E4_{16},E7_{16},F4_{16},C
+Qual das seguintes funções de planilha seria mais útil para detectar valores muito altos ou baixos que se tornaram parte de um conjunto de dados como resultado de erros de entrada de dados?,Uma função que calcula a média de valores numéricos em uma coluna ou linha,Uma função que conta os valores em uma coluna ou linha,Uma função que arredonda um valor numérico,Uma função que ordena valores em uma coluna ou linha,D
+"Um certo jogo de computador é jogado entre um jogador humano e um jogador controlado pelo computador. Sempre que o jogador controlado pelo computador tem uma jogada, o jogo é executado lentamente porque o computador avalia todas as jogadas potenciais e seleciona a melhor. Qual dos seguintes melhor descreve a possibilidade de melhorar a velocidade de execução do jogo?",A velocidade de execução do jogo só pode ser melhorada se o jogo for jogado entre dois jogadores humanos em vez de com o jogador controlado pelo computador.,A velocidade de execução do jogo pode ser melhorada usando um processo que encontre soluções aproximadas sempre que o jogador controlado pelo computador tiver uma jogada.,A velocidade de execução do jogo não pode ser melhorada porque os computadores só podem ser programados para encontrar a melhor solução possível.,A velocidade de execução do jogo não pode ser melhorada porque o jogo é um exemplo de um algoritmo que não é executado em um tempo razoável.,B
+"No Python 3, qual é a saída de print list[1:3] se list = ['abcd', 786, 2.23, 'john', 70.2]?","['abcd', 786, 2,23, 'john', 70,2]",abcd,"[786, 2.23]",Nenhuma das anteriores.,C
+"Considere o trecho de código abaixo.
+ Linha 1: SE (a = 0)
+ Linha 2: {
+ Linha 3: b ← a + 10
+ Linha 4: }
+ Linha 5: SENÃO
+ Linha 6: {
+ Linha 7: b ← a + 2O
+ Linha 8: }
+ Qual das seguintes mudanças NÃO afetará os resultados quando o trecho de código for executado?",Alterar linha 3 para b ← 10,Alterar linha 3 para a ← b + 10,Alterar linha 7 para b ← 20,Alterar linha 7 para a ← b + 10,A
+"Uma lista ordenada de 120 inteiros deve ser pesquisada para determinar se o valor 100 está na lista. Supondo que o algoritmo de pesquisa mais eficiente seja usado, qual é o número máximo de elementos que devem ser examinados?",7,8,20,100,A
+Qual das seguintes afirmações é correta sobre Python?,Ele suporta coleta automática de lixo.,"Ele pode ser facilmente integrado com C, C++, COM, ActiveX, CORBA e Java.",Ambas as opções são corretas.,Nenhuma das opções é correta.,C
+"Qual é o valor de x>>1 em Python 3, se x = 8?",3,4,2,8,B
+"A cor de um pixel pode ser representada usando o modelo de cor RGB (Vermelho, Verde, Azul), que armazena valores para o vermelho, verde e azul, variando cada um de 0 a 255. Quantos bits (dígitos binários) seriam necessários para representar uma cor no modelo RGB?",8,16,24,32,C
+A expressão booleana a[i] == max || !(max != a[i]) pode ser simplificada para,a[i] == max,a[i] != max,a[i] < max || a[i] > max,FALSO,A
+Um programador está decidindo entre usar uma busca linear ou binária para encontrar um valor alvo em uma lista ordenada. Qual das seguintes afirmações é verdadeira?,"Em todos os casos, uma busca binária em uma lista ordenada requer menos comparações do que uma busca linear.","Geralmente, a vantagem de usar uma busca binária em relação a uma busca linear aumenta à medida que o tamanho da lista aumenta.",Uma busca linear geralmente é mais rápida do que uma busca binária porque uma busca linear requer menos linhas de código para ser implementada.,Usar uma busca linear é preferível a usar uma busca binária se houver uma chance de que o alvo não seja encontrado na lista.,B
+"Um estudante está gravando uma música em seu computador. Quando a gravação termina, ela salva uma cópia no computador. A estudante percebe que a cópia salva tem qualidade de som inferior à gravação original. Qual das seguintes poderia ser uma possível explicação para a diferença na qualidade do som?",A música foi salva usando menos bits por segundo do que a música original.,A música foi salva usando mais bits por segundo do que a música original.,A música foi salva usando uma técnica de compressão sem perda de qualidade.,Algumas informações são perdidas toda vez que um arquivo é salvo de uma localização em um computador para outra localização.,A
+"No Python 3, qual função a seguir retorna o item da lista com o valor máximo?",cmp(lista),len(lista),max(lista),min(lista),C
+Qual é a notação assintótica que indica a menor complexidade?,O(1),O(n),O(n^2),O(log n),A
+Qual dos seguintes é o MENOS provável de indicar um ataque de phishing?,Um e-mail do seu banco pede que você ligue para o número do seu cartão para verificar uma transação,Um e-mail de um comerciante solicita que você clique em um link para redefinir sua senha,Um e-mail de uma empresa de serviços públicos solicita que você insira sua data de nascimento e número de Segurança Social para fins de verificação,Um e-mail indica que você ganhou uma grande quantia de dinheiro e pede para você inserir o número da sua conta bancária para que o dinheiro possa ser transferido para você,A
+"O algoritmo abaixo é usado para simular os resultados de jogar uma moeda 4 vezes. Considere o objetivo de determinar se a simulação resultou em um número igual de caras e coroas.
+
+   Passo 1: Inicialize as variáveis heads_counter e flip_counter para 0.
+   Passo 2: A variável coin_flip é atribuída aleatoriamente um valor de 0 ou 1.
+   Se a coin_flip tiver o valor 0, o resultado da jogada é cara, então
+  heads_counter é incrementado por 1.
+   Passo 3: Incremente o valor de flip_counter por 1.
+   Passo 4: Repita os Passos 2 e 3 até que flip_counter seja igual a 4.
+
+ Após a execução do algoritmo, qual das seguintes expressões indica que a simulação resultou em um número igual de caras e coroas?",coin_flip = 1,flip_counter = 1,flip_counter = 2,heads_counter = 2,D
+Qual pilar da cibersegurança é comprometido quando alguém faz login em um sistema usando um login e senha roubados?,Autenticação,Confidencialidade,Integridade,Não repúdio,A
+"O procedimento a seguir destina-se a retornar o número de vezes que o valor val aparece na lista myList. O procedimento não funciona conforme o pretendido.
+ Linha 1: PROCEDURE contarNumOcorrencias(myList, val)
+ Linha 2: {
+ Linha 3: PARA CADA item em myList
+ Linha 4: {
+ Linha 5: contador 0
+ Linha 6: SE (item = val)
+ Linha 7: {
+ Linha 8: contador contador + 1
+ Linha 9: }
+ Linha 10: }
+ Linha 11: RETORNA(contador)
+ Linha 12:}
+ Qual das seguintes alterações podem ser feitas para que o procedimento funcione conforme o pretendido?",Mudando a linha 6 para SE(item = contador),Mudando a linha 6 para SE(myList[item] = val),Movendo a instrução na linha 5 para que ela apareça entre as linhas 2 e 3,Movendo a instrução na linha 11 para que ela apareça entre as linhas 9 e 10,C
+Qual das seguintes declarações é verdadeira sobre documentação de programa?,A documentação do programa não deve ser alterada depois de ter sido escrita pela primeira vez.,A documentação do programa é necessária apenas para programas em desenvolvimento; não é necessária após a conclusão de um programa.,"A documentação do programa é útil quando os programadores colaboram, mas não quando um programador trabalha individualmente em um projeto.",A documentação do programa é útil durante o desenvolvimento inicial do programa e também quando são feitas modificações em programas existentes.,D
+"Considere os seguintes três cenários, que poderiam ser modelados usando três estruturas de dados - dicionário/mapa, fila e pilha. Cenário 1: Carros formam uma fila em uma única pista em um lava-rápido. Conforme cada motorista chega à entrada do lava-rápido, o motorista sai do carro. Uma roldana automática move o carro através do lava-rápido, enquanto o motorista caminha até a saída do lava-rápido para pagar e pegar o carro. Cenário 2: Participantes fazendo audições para um programa de talentos de televisão recebem um identificador numérico exclusivo após preencher um formulário de registro. Cenário 3: As bolinhas de tênis são vendidas em uma lata cilíndrica que pode guardar no máximo 3 bolinhas, onde cada bolinha, exceto a inferior, repousa sobre a bolinha abaixo dela. As 3 bolas são colocadas na lata, uma de cada vez, através de uma única abertura na parte superior da lata. As 3 bolas são retiradas da lata, uma de cada vez, pela mesma abertura. Qual das seguintes opções mostra as estruturas de dados que melhor modelam os cenários? Cenário 1 | Cenário 2 | Cenário 3",Dicionário/mapa | Fila | Pilha,Dicionário/mapa | Pilha | Fila,Fila | Dicionário/mapa | Pilha,Pilha | Fila | Dicionário/mapa,C
+"Que tal l = [1,2,3,4]? Qual é o min(l) em Python3?",1,2,3,4,A
+"Qual é o valor máximo de l=[1,2,3,4] em Python3?",1,2,3,4,D
+Qual das seguintes opções é uma característica da natureza tolerante a falhas do encaminhamento na Internet?,A capacidade de usar um sistema de nomeação hierárquico para evitar conflitos de nome,A capacidade de fornecer transmissão de dados mesmo quando algumas conexões falham,A capacidade de resolver erros nas pesquisas de sistema de nome de domínio (DNS),"A capacidade de usar múltiplos protocolos, como protocolo de transferência de hipertexto (HTTP), protocolo de internet (IP) e protocolo de transferência de correio simples (SMTP) para transferir dados",B
+"Considere os seguintes números.
+   ° Binário 1100
+   ° Decimal 11
+   ° Hexadecimal D
+ Qual das opções abaixo lista os números em ordem do menor para o maior?","Binário 1100, Decimal 11, Hexadecimal D","Decimal 11, Binário 1100, Hexadecimal D","Decimal 11, Hexadecimal D, Binário 1100","Hexadecimal D, Decimal 11, Binário 1100",B
+Qual é o papel do compilador no processo de desenvolvimento de software executável?,Gerenciando arquivos de especificação criados como parte do processo de desenvolvimento,Executando e testando o executável criado pelo programador,Rastreando versões antigas do software caso um erro seja encontrado e o software precise ser revertido para uma forma anterior,Traduzir um programa escrito em uma linguagem abstrata e de alto nível em um programa com o mesmo comportamento expresso em código de máquina,D
+Qual dos seguintes é a preocupação mais provável de privacidade de dados do sistema atualizado?,As informações pessoais dos clientes podem ser comprometidas se um indivíduo não autorizado ganhar acesso ao banco de dados da sessão de chamada.,Armazenar informações no banco de dados da sessão de chamada torna fácil para indivíduos enganar o sistema usando links maliciosos.,O design do sistema aumenta a chance de os clientes instalarem malwares em seus dispositivos sem saber e compartilharem seus dados com pessoas não autorizadas.,O design do sistema torna fácil para indivíduos não autorizados adquirirem as chaves de criptografia privadas dos clientes.,A
+"Qual é a saída de ""abc"" [-1] em Python 3?",Erro,a,b,c,D
+"Será utilizado um algoritmo para identificar o valor máximo em uma lista de um ou mais números inteiros. Considere as duas versões do algoritmo abaixo.
+
+  Algoritmo I: Defina o valor de uma variável max como -1. Itere pela lista de valores inteiros. Se um valor de dados for maior que o valor da variável max, defina max como o valor de dados.
+  Algoritmo II: Defina o valor de uma variável max como o primeiro valor de dados. Itere pelos valores restantes na lista de inteiros. Se um valor de dados for maior que o valor da variável max, defina max como o valor de dados.
+
+Qual das seguintes afirmações descreve melhor o comportamento dos dois algoritmos?",Ambos os algoritmos funcionam corretamente em todos os valores de entrada.,"O Algoritmo I sempre funciona corretamente, mas o Algoritmo II só funciona corretamente quando o valor máximo não é o primeiro valor na lista.","O Algoritmo II sempre funciona corretamente, mas o Algoritmo I só funciona corretamente quando o valor máximo é maior ou igual a -1.",Nenhum dos algoritmos identificará corretamente o valor máximo quando a entrada contiver valores de entrada positivos e negativos.,D
+"Considere a seguinte variável de instância e métodos na mesma classe.
+ private int[][] matrix;
+ /** Pré-condição: array.length > 0.
+ * @return o maior inteiro em array
+ */
+ private int max(int[] array)
+ { /* implementação não mostrada */ }
+ /** @return num1 se num1 >= num2; caso contrário, retorna num2
+ */
+ public int max(int num1, int num2)
+ { /* implementação não mostrada */ }
+ Suponha que matrix tenha um valor atual de
+ 2 1 4 8
+ 6 0 3 9
+ 5 7 7 6
+ 1 2 3 4
+ O que será retornado pela seguinte chamada de método na mesma classe?
+ max(max(matrix[2]), max(matrix[3]))",9,8,7,4,C
+Qual é o valor desta expressão em Python: 4 + 3 % 2?,1,6,4,5,D
+"As cargas para o Airmail Express para envio de pacotes pequenos são medidas em valores inteiros de peso, em libras. As tarifas para um peso w em libras são as seguintes:
+ 0 < w ≤ 2 $4.00
+ 2 < w ≤ 5 $8.00
+ 5 < w ≤ 20 $15.00
+ A empresa não aceita pacotes que pesem mais de 20 libras. Qual das seguintes representações é o melhor conjunto de dados (pesos) para testar um programa que calcula as tarifas de envio?","0, 2, 5, 20","1, 4, 16","−1, 1, 2, 3, 5, 16, 20","−1, 0, 1, 2, 3, 5, 16, 20, 22",D
+"No programa abaixo, y é um número inteiro positivo (ex: l, 2, 3, ...).
+ resultado ← 0
+ REPETIR 3 VEZES {
+ REPETIR y VEZES {
+ resultado ← resultado + 1
+ }
+ }",y+3,3y,y^3,3^y,B
+"Um programador está projetando um programa para catalogar todos os livros em uma biblioteca. Ele planeja ter uma classe Livro que armazena características de cada livro: autor, título, estáNaPrateleira, e assim por diante, com operações como getAutor, getTitulo, getInfoPrateleira e setInfoPrateleira. Outra classe, ListaLivros, armazenará um array de objetos Livro. A classe ListaLivros incluirá operações como listarTodosLivros, adicionarLivro, removerLivro e procurarLivro. O programador planeja implementar e testar a classe Livro primeiro, antes de implementar a classe ListaLivros. O plano do programador de escrever a classe Livro primeiro é um exemplo de",desenvolvimento top-down,desenvolvimento bottom-up,abstração procedural,ocultação de informação,B
+"Defina l = [1,2,3,4]. Qual é o resultado de sum(l) em Python 3?",4,1,10,8,C
+Um site usa várias estratégias para evitar que indivíduos não autorizados acessem contas de usuários. Qual das opções NÃO é um exemplo de autenticação multifatorial?,"Cada funcionário de uma empresa recebe um dispositivo USB que contém um código de token exclusivo. Para fazer login em um computador da empresa, o funcionário deve inserir o dispositivo USB no computador e fornecer uma senha correta.","Depois de entrar em uma conta de um novo dispositivo, um usuário deve inserir um código que é enviado por e-mail para o endereço de e-mail cadastrado na conta.","Para fazer login em uma conta, o usuário deve fornecer tanto uma senha quanto uma impressão digital que é capturada usando o dispositivo do usuário.","Quando um usuário digita uma senha incorreta mais de duas vezes seguidas, o usuário fica bloqueado fora da conta por 24 horas.",D
+"O procedimento abaixo destina-se a exibir o índice em uma lista de nomes únicos (nameList) onde um nome específico (targetName) é encontrado. Se targetName não for encontrado em nameList, o código deve exibir 0.
+ PROCEDURE FindName (nameList, targetName)
+ {
+  index ← 0
+  PARA CADA nome EM nameList
+  {
+   index ← index + 1
+   SE (name = targetName)
+   {
+   foundIndex ← index
+   }
+   SENÃO
+   {
+   foundIndex ← 0
+   }
+  }
+  EXIBIR (foundIndex)
+ }
+ Qual das seguintes chamadas de procedimento pode ser usada para demonstrar que o procedimento NÃO funciona conforme o pretendido?","FindName ([""Andrea"", ""Ben""], ""Ben"" )","FindName ([""Andrea"", ""Ben"" ], ""Diane"" )","FindName ([""Andrea"", ""Ben"", ""Chris""], ""Ben"")","FindName ([""Andrea"", ""Chris"", ""Diane""], ""Ben"")",C
+"Esta pergunta é baseada nas seguintes declarações: String strA = ""CARROT"", strB = ""Carrot"", strC = ""car""; Dado que todas as letras maiúsculas precedem todas as minúsculas ao considerar a ordem alfabética, o que é verdadeiro?",strA.compareTo(strB) < 0 && strB.compareTo(strC) > 0,strC.compareTo(strB) < 0 && strB.compareTo(strA) < 0,strB.compareTo(strC) < 0 && strB.compareTo(strA) > 0,!(strA.compareTo(strB) == 0) && strB.compareTo(strA) < 0,C
+"No procedimento Mistério abaixo, o parâmetro número é um inteiro positivo.
+
+ PROCEDURE Mystery (number)
+ {
+  REPETIR ATÉ (número <= 0)
+  {
+   número ← número - 2
+  }
+  SE (número = 0)
+  {
+   RETORNA (verdadeiro)
+  }
+  SENÃO
+  {
+   RETORNA (falso)
+  }
+ }
+
+ Qual das seguintes descrições melhor descreve o resultado da execução da função Mistério?","O procedimento retorna verdadeiro quando o valor inicial de número é 2, caso contrário ele retorna falso.","O procedimento retorna verdadeiro quando o valor inicial de número é maior que 2, caso contrário ele retorna falso.","O procedimento retorna verdadeiro quando o valor inicial de número é par, caso contrário ele retorna falso.","O procedimento retorna verdadeiro quando o valor inicial de número é ímpar, caso contrário ele retorna falso.",C
+"Deve ser escrita uma classe Inseto, contendo os seguintes campos de dados: idade, que será inicializada como 0 quando um Inseto for construído. nextAvailableID, que será inicializada como 0 fora do construtor e incrementada cada vez que um Inseto for construído. idNum, que será inicializada com o valor atual de nextAvailableID quando um Inseto for construído. posição, que será inicializada com a localização em um jardim onde o Inseto é colocado quando é construído. direção, que será inicializada com a direção em que o Inseto está se virando quando colocado no jardim. Qual variável na classe Inseto deve ser estática?",idade,nextAvailableID,idNum,posição,B
+Uma lista ordenada de números contém 500 elementos. Qual dos seguintes valores é o mais próximo do número máximo de elementos da lista que serão examinados ao executar uma busca binária por um valor na lista?,10,50,250,500,A
+"No Python 3, qual das seguintes funções define o valor inicial inteiro usado na geração de números aleatórios?",choice(seq),"randrange ([start,] stop [,step])",random(),seed([x]),D
+"Em Python 3, qual é a saída de ['Oi!'] * 4?","['Oi!', 'Oi!', 'Oi!', 'Oi!']",['Oi!'] * 4,Erro,Nenhum dos anteriores.,A
+"Considere as seguintes suposições sobre o armazenamento eletrônico para o texto de todos os livros das bibliotecas de uma universidade. - As bibliotecas na universidade contêm coletivamente 3 milhões de livros. - Um livro contém em média 400 páginas. - Uma página contém em média 50 linhas. - Uma linha em uma página contém em média 10 palavras. - Uma palavra contém em média 5 letras / caracteres. - Uma letra / caractere é representada por 1 byte. Com base nas suposições dadas, qual das seguintes unidades seria a melhor para medir o armazenamento eletrônico necessário para o texto de todos os livros das bibliotecas da universidade?",Megabyte (2 ^ 20 ou aproximadamente 10 ^ 6 bytes),Gigabyte (2 ^ 30 ou aproximadamente 10 ^ 9 bytes),Terabyte (2 ^ 40 ou aproximadamente 10 ^ 12 bytes),Petabyte (2 ^ 50 ou aproximadamente 10 ^ 15 bytes),C
+"Um mecanismo de busca possui um recurso de rastreamento de tendências que fornece informações sobre o quão popular é um termo de pesquisa. Os dados podem ser filtrados por região geográfica, data e categoria. As categorias incluem artes e entretenimento, computadores e eletrônicos, jogos, notícias, pessoas e sociedade, compras, esportes e viagens. Qual das seguintes perguntas é MENOS provável de ser respondida usando o recurso de tendências?",Em que mês um determinado esporte recebe mais pesquisas?,Em quais candidatos políticos as pessoas estão interessadas?,Qual é o custo de um determinado produto eletrônico?,Qual região do país tem o maior número de pessoas procurando por apresentações de ópera?,C
+"No Python 3, qual é o resultado de ['a', 'Química', 0, 1][1]?",a,Química,0,1,B
+Qual das seguintes opções descreve melhor a maneira primária pela qual um ataque de negação de serviço distribuído (D D o S) difere de um ataque de negação de serviço (D o S)?,O objetivo do ataque,O número de computadores que estão sendo atacados,O número de computadores lançando o ataque,O período de tempo em que o ataque ocorre,C
+Qual dos seguintes tem o maior potencial para comprometer a privacidade pessoal do usuário?,Um grupo de cookies armazenados pelo navegador da web do usuário,O endereço do Protocolo de Internet (IP) do computador do usuário,O endereço de e-mail do usuário,A chave pública do usuário usada para criptografia,A
+Qual das seguintes opções melhor explica o que acontece quando um novo dispositivo é conectado à Internet?,É atribuído um driver de dispositivo ao dispositivo.,É atribuído um endereço de Protocolo de Internet (IP) ao dispositivo.,É atribuído um número de pacote ao dispositivo.,Um site da Web é atribuído ao dispositivo.,B
+"Se a, b e c são inteiros, qual das seguintes condições é suficiente para garantir que a expressão a < c || a < b && !(a == c) avalie como verdadeira?",a < c,a < b,a > b,a == b,A
+"Defina l = [1,2,2,3,4]. Em Python3, qual é uma possível saída de set(l)?",{1},"{1,2,2,3,4}","{1,2,3,4}","{4,3,2,2,1}",C
+"Um varejista que vende calçados mantém um único banco de dados contendo registros com as seguintes informações sobre cada item à venda na loja do varejista.
+
+   ° Número de identificação do item
+   ° Tipo de calçado (tênis, botas, sandálias, etc.)
+   ° Preço de venda (em dólares)
+   ° Tamanho
+   ° Cor
+   ° Quantidade disponível
+
+ Usando apenas o banco de dados, qual das seguintes opções pode ser determinada?",Quais itens listados no banco de dados não estão atualmente na loja,Quais cores são mais populares entre homens do que mulheres,Qual tipo de calçado é mais popular entre adultos,O número total de sapatos vendidos em um determinado mês,A
+Qual é a saída de 4*1**4 em Python?,4,1,256,16,A
+"Consulte o método nextIntInRange abaixo:
+ /** @return um número inteiro aleatório no intervalo de baixo até alto, inclusive */
+ public int nextIntInRange(int baixo, int alto)
+ {
+ return /* expressão */
+ }
+ Qual /* expressão */ sempre retornará um valor que atenda a pós-condição?",(int) (Math.random() * alto) + baixo;,(int) (Math.random() * (alto - baixo)) + baixo;,(int) (Math.random() * (alto - baixo + 1)) + baixo;,(int) (Math.random() * (alto + baixo)) + baixo;,C
+"No Python 3, b = [11,13,15,17,19,21]; imprimir(b[::2]) resulta em que?","[19,21]","[11,15]","[11,15,19]","[13,17,21]",C
+"Um algoritmo para encontrar a média de N números é média = soma / N, onde N e soma são ambos inteiros. Em um programa que usa esse algoritmo, um programador esqueceu de incluir um teste que verificaria se N é igual a zero. Se N é zero, quando o erro será detectado?",Na hora da compilação,Na hora da edição,Assim que o valor de N for inserido,Durante a execução,D
+"Uma grande lista de números deve ser organizada em ordem ascendente. Supondo que um “movimento de dados” é uma troca ou reatribuição de um elemento, qual das seguintes afirmações é verdadeira?","Se o array estiver inicialmente organizado em ordem decrescente, então a ordenação por inserção será mais eficiente do que a ordenação por seleção.",O número de comparações para a ordenação por seleção é independente da disposição inicial dos elementos.,O número de comparações para a ordenação por inserção é independente da disposição inicial dos elementos.,O número de movimentos de dados na ordenação por seleção depende da disposição inicial dos elementos.,B
+"Considere o seguinte trecho de código, que usa as variáveis r, s e t.
+  r ← 1
+   s ← 2
+   t ← 3
+   r ← s
+   s ← t
+   DISPLAY (r)
+   DISPLAY (s)
+
+ O que é exibido como resultado da execução do trecho de código?",1 1,1 2,2 3,3 2,C
+"Um arquivo de foto digital contém dados representando o nível de vermelho, verde e azul para cada pixel na foto. O arquivo também contém metadados que descrevem a data e a localização geográfica onde a foto foi tirada. Para qual dos seguintes objetivos analisar os metadados seria mais apropriado do que analisar os dados?",Determinar a probabilidade de que a foto é uma imagem do céu,Determinar a probabilidade de que a foto foi tirada em um evento público específico,Determinar o número de pessoas que aparecem na foto,Determinar a usabilidade da foto para projeção em um fundo de cor específica,B
+"Em Python 3, o que é ['a', 'Química', 0, 1][-3]?",a,Química,0,1,B
+Dois computadores são construídos por diferentes fabricantes. Um está executando um servidor Web e o outro está executando um navegador Web. Qual das seguintes opções descreve melhor a capacidade dos dois computadores de se comunicarem através da Internet?,Os computadores não podem se comunicar porque diferentes fabricantes usam diferentes protocolos de comunicação.,"Os computadores podem se comunicar, mas hardware adicional é necessário para converter pacotes de dados do protocolo de um computador para o protocolo do outro computador.",Os computadores podem se comunicar diretamente apenas se as mensagens consistirem em texto; outros formatos não podem ser interpretados em computadores diferentes.,Os computadores podem se comunicar diretamente porque a comunicação na Internet usa protocolos padrão.,D
+Qual das seguintes atividades apresenta o maior risco pessoal de segurança cibernética?,Fazer uma compra em uma loja online que usa criptografia de chave pública para transmitir informações do cartão de crédito,Pagar uma conta usando um sistema de pagamento eletrônico seguro,Reservar um quarto de hotel enviando um número de cartão de crédito por e-mail para um hotel,Retirar dinheiro de uma conta bancária usando um caixa automático (ATM),C

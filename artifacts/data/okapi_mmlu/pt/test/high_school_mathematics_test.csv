@@ -1,0 +1,269 @@
+"Se um pentágono P com vértices em (-2, -4), (-4, 1), (-1, 4), (2, 4) e (3, 0) é refletido pela linha y = x para obter um novo pentágono, P', então um dos vértices de P' é","(0, -3)","(4, 1)","(2, 2)","(-4, -2)",D
+"O comprimento de um retângulo é duas vezes sua largura. Dado que o comprimento da diagonal é $5\sqrt{5}$, encontre a área do retângulo.",2500,2,50,25,C
+"Um inteiro positivo n é chamado de “poderoso” se, para cada fator primo p de n, p^2 também é um fator de n. Um exemplo de número poderoso é",392,336,300,297,A
+"No café da manhã, almoço e jantar, Joe escolhe aleatoriamente com probabilidades iguais uma maçã, uma laranja ou uma banana para comer. Em um determinado dia, qual é a probabilidade de Joe comer pelo menos dois tipos diferentes de frutas?",\frac{7}{9},\frac{8}{9},\frac{5}{9},\frac{9}{11},B
+"Suponha que $f(x)$ é uma função que possui esta propriedade: para todos os números reais $a$ e $b$ de modo que $a<b$, a parte do gráfico de $y=f(x)$ entre $x=a$ e $x=b$ fica abaixo do segmento de linha cujos pontos finais são $(a,f(a))$ e $(b,f(b))$. (Uma função com esta propriedade é chamada de estritamente convexa.) Dado que $f(x)$ passa por $(-2,5)$ e $(2,9)$, qual é o intervalo de todos os possíveis valores para $f(1)$? Expressar sua resposta em notação de intervalo.","(-inf, 10)","(-inf, 9)","(-inf, 8)","(-inf, 7)",C
+John dividiu seus alfinetes de boné de lembrança em dois montes. Os dois montes tinham um número igual de alfinetes. Ele deu para seu irmão a metade de um terço de um monte. John ficou com 66 alfinetes restantes. Quantos alfinetes John tinha originalmente?,396,72,66,36,B
+"Um meteorologista relata que há 30% de probabilidade de chuva e sem sol. Se houver uma probabilidade de 40% de não chover, então, qual é a probabilidade de ter tanto chuva quanto sol?","0,16","0,24","0,3","0,5",C
+Qual é a soma de todos os valores inteiros positivos de $n$ tais que $n^2$ é um fator de $1200$?,42,12,36,39,A
+"Rolamos um dado justo de 6 faces 5 vezes. Qual é a probabilidade de obtermos um 6 em, no máximo, 2 dos arremessos?",\frac{125}{648},\frac{25}{648},\frac{625}{648},\frac{1}{648},C
+Quantas sequências aritméticas de números ímpares consecutivos somam 240?,8,12,10,4,B
+Inteiros positivos $x$ e $y$ têm um produto de 56 e $x < y$. Sete vezes o recíproco do inteiro menor mais 14 vezes o recíproco do inteiro maior é igual a 4. Qual é o valor de $x$?,13,14,1,2,D
+"Dado que $n > 1$, qual é o menor número inteiro positivo $n$ cujos divisores positivos têm um produto de $n^6$?",30,64,2048,60,D
+Qual é o resto da divisão de $2^{87} +3$ por $7$?,0,1,2,4,D
+"As notas de Jane nos testes foram 98, 97, 92, 85 e 93. Qual foi sua média?",92,93,94.5,95,B
+"Suponha que o gráfico de f seja crescente e côncavo para cima em a <= x <= b. Então, usando o mesmo número de subdivisões e com L, R, M e T denotando, respectivamente, as somas à esquerda, à direita, do ponto médio e do trapézio, conclui-se que",R <= T <= M <= L,L <= T <= M <= R,R <= M <= T <= L,L <= M <= T <= R,D
+"Uma formiga rasteja em linha reta de $(-4,6)$ até a origem e, em seguida, continua em linha reta até $(4,3)$. Quão longe ela viaja?",16,2\sqrt{2},5,5+2\sqrt{13},D
+Seja $n$ o produto dos dois menores números primos de três dígitos. Encontre a soma dos dígitos de $n$.,8,3,6,9,A
+O polinômio resultante da expansão de $(x^2+5x+6)^2+(px+q)(x^3+7x^2+3x)$ tem grau igual a $2$. Encontre o valor de $p+q$.,-2,-4,-1,1,B
+"Se $f(x)=ax^6-bx^4+x-1$ e $f(2)=5$, então qual é o valor de $f(-2)$?",1,3,0,5,A
+Qual é o domínio da função $f(x) = \frac{1}{1-x}$? Escreva sua resposta usando notação de intervalo.,"(-\infty,-1)\cup (1,\infty)","(-\infty,0)\cup (0,\infty)","[-1,1]","(-1,1)",B
+Qual é o inverso de $f(x)=4-5x$?,\frac{5}{x-4},\frac{x-4}{5},\frac{x+4}{5},-\frac{x-4}{5},D
+Qual é o quinto termo de uma série em que o primeiro termo é 2 e cada termo subsequente é multiplicado por −2 do termo anterior?,−16,32,−32,64,B
+Quantas maneiras existem de colocar 4 bolas distinguíveis em 2 caixas indistinguíveis?,7,11,16,8,D
+Quantos números inteiros positivos são fatores de 120 e também fatores de 40?,4,8,2,1,B
+"Carlos Montado nasceu no sábado, 9 de novembro de 2002. Em que dia da semana Carlos terá 706 dias de idade? (Escreva o dia inteiro da semana).",Sexta-feira,Quinta-feira,Quarta-feira,Terça-feira,A
+O símbolo $5!$ significa $5\cdot 4\cdot 3\cdot 2\cdot 1$. Qual é o maior inteiro ímpar que é fator de $5!$?,5,3,15,31,C
+"No paralelogramo $ABCD$, o ângulo $B$ mede $110^\circ$. Qual é o número de graus na medida do ângulo $C$?",145,90,60,70,D
+"A taxa na qual um processo de purificação pode remover contaminantes de um tanque de água é proporcional à quantidade de contaminante restante. Se 20% do contaminante puder ser removido durante o primeiro minuto do processo e 98% precisar ser removido para tornar a água segura, aproximadamente quanto tempo levará o processo de descontaminação?",2 min,5 min,18 min,20 min,C
+Qual é o domínio da função $f(x)=\frac{x+6}{\sqrt{x^2-3x-4}}$?,"(-4,4)","[0,4]","(-inf, -1) U (4, inf)","(-inf, -1) U (-1, 4) U (4, inf)",C
+Um valor máximo relativo da função y = (ln x)/x é,1,e,2/e,1/e,D
+Qual é o último dígito de $1 \cdot 2 \cdot 3 \cdot 4 \cdot 5 \cdot 6 \cdot 7 \cdot 8 \cdot 9$?,1,2,0,5,C
+Qual é a distância mais curta do ponto de origem até o círculo definido por $x^2-24x +y^2+10y +160=0$?,10,16,24,12,A
+"Qual é o menor inteiro positivo com fatores de 16, 15 e 12?",12,22,840,240,D
+"Quantas maneiras existem de escolher 3 cartas de um baralho padrão de 52 cartas, se todas as três cartas devem ser de naipes diferentes? (Assuma que a ordem das cartas não importa.)",8788,2,2197,21,A
+"Seja $C$ o círculo com equação $x^2+12y+57=-y^2-10x$. Se $(a,b)$ é o centro de $C$ e $r$ é o raio, qual é o valor de $a+b+r$?",-9,-5,-6,-57,A
+"Suponha que o gráfico de $y=f(x)$ inclua os pontos $(1,5),$ $(2,3),$ e $(3,1)$. Baseado apenas nesta informação, existem dois pontos que devem estar no gráfico de $y=f(f(x))$. Se chamarmos esses pontos de $(a,b)$ e $(c,d),$ qual é o valor de $ab+cd$?",15,5,9,17,D
+Calcule $\dbinom{85}{82}$. ,252,4680,98770,101170,C
+"Uma folha de papel de 8,5 por 11 polegadas é dobrada repetidamente ao meio (sem nunca ser desdobrada), encurtando o que era então o tamanho maior. Qual é o comprimento do lado mais longo, em polegadas, imediatamente após a segunda dobra? Express your answer as a decimal to the nearest tenth.","4,5",1,"5,5",5,C
+"Qual é o menor número inteiro positivo com fatores de 16, 15 e 12?",240,120,60,111,A
+Encontre a soma de todos os inteiros $k$ tal que $\binom{23}{4} + \binom{23}{5} = \binom{24}{k}$.,24,5,3,21,A
+"Se $888x + 889y = 890$ e $891x + 892y = 893$, qual é o valor de $x - y$?",1,-3,-1,3,B
+"Os fatores primos de um número são 2, 5, 7, 13 e 31. Qual dos seguintes deve ser um fator do número?",4,6,10,15,C
+"Um grupo de pessoas tem o número 12345.6789 escrito em um pedaço de papel. Em seguida, o grupo decide jogar um jogo. O vencedor do jogo é a pessoa que pode arredondar o número dado e obter um número maior do que qualquer outra pessoa. Alice arredonda para o mais próximo de dezenas de milhar, Bob para o mais próximo de milhares, Carol para o mais próximo de centenas, Devon para o mais próximo de dezenas e Eugene para o número inteiro mais próximo. Além disso, Felicity arredonda o número para o décimo mais próximo, Gerald para o centésimo mais próximo, Harry para o milésimo mais próximo e Irene arredonda para a dez milésimo mais próximo. Quem ganha o jogo?",Alice,Devon,Bob,Gerald,B
+Fatorizar $36-9x^2$.,(6-3x)(6+3x),(-3x+6)(3x+6),9(2-x)(2+x),3(2+x)^2,C
+"Para colocar a primeira pedra de pavimentação em um caminho, Alex começa na caixa de pedras, caminha três pés, coloca a pedra e retorna à caixa. Para cada pedra subsequente, Alex anda dois pés a mais em cada caminho. Alex colocará as primeiras 50 pedras em um caminho. Após retornar à caixa depois de colocar a $50^\text{a}$ pedra, qual é a distância total percorrida por Alex, em pés?",100,90950,5200,50,C
+"Uma caixa contém 4 bolas brancas e 4 bolas pretas. Eu as retiro da caixa, uma de cada vez. Qual é a probabilidade de todas as minhas escolhas alternarem cores?",\ frac {1} {8},\ frac {1} {7},\ frac {1} {40},\ frac {1} {35},D
+Qual é o menor número primo cuja soma dos dígitos é $19$?,5,11,17,199,D
+O domínio da função $h(x) = \sqrt{25-x^2}+\sqrt{-(x-2)}$ é um intervalo de que largura?,7,5,2,25,A
+John dividido o seu chapéu de colecionador em duas pilhas. As duas pilhas tinham o mesmo número de pinos. Ele deu a metade de um terço de uma pilha para o seu irmão. John ficou com 66 pinos restantes. Quantos pinos John tinha originalmente?,792,66,396,72,D
+"Se $f(x) = 8x^3 - 6x^2 - 4x + 5$, encontre o valor de $f(-2)$. ",5,-75,-64,-24,B
+"Como punição por um mau comportamento durante o recreio, a Sra. Busywork pediu que sua turma multiplicasse 10 por $\frac{1}{3}$ cinco vezes. John, no entanto, percebeu que é possível multiplicar 10 por uma única fração e ainda obter a mesma resposta que os outros estudantes. Qual é essa fração única?",\frac{1}{27},\frac{1}{68},\frac{1}{3},\frac{1}{243},D
+"Suponha que o gráfico de uma certa função, $y=f(x)$, tenha a propriedade de que se for deslocado 20 unidades para a direita, então o gráfico resultante é idêntico ao gráfico original de $y=f(x)$. Qual é o menor número positivo $a$ tal que, se o gráfico de $y=f\left(\frac x5\right)$ for deslocado $a$ unidades para a direita, então sabemos que o gráfico resultante é idêntico ao gráfico original de $y=f\left(\frac x5\right)$?",100,4,5,20,A
+"Quantos números únicos podem ser criados ao criar uma fração com $2,3,4$ ou $6$ no numerador e $2,3,4$ ou $6$ no denominador?",1,9,2,10,B
+Qual é o segundo número na fileira do triângulo de Pascal que tem 43 números?,43,16,42,44,C
+"O Sr. Patrick está preparando um teste de verdadeiro-falso de cinco perguntas para sua turma. Ele joga uma moeda antes de escrever a primeira pergunta. Se cair cara, ele escreve uma afirmação verdadeira e se cair coroa, ele escreve uma afirmação falsa. Ele continua assim até que as cinco afirmações estejam escritas. Qual é a probabilidade de que a sequência correta das respostas seja TFTFT? Express sua resposta como uma fração comum.",\frac{1}{6},\frac{1}{64},\frac{1}{32},\frac{1}{2},C
+"Seja $f(x)=\frac{(x-2)^2-9}{3}$. A equação $y=f(x)$ é representada graficamente, e os interceptos $x$ e $y$ do gráfico são conectados formando um polígono. Qual é a área desse polígono?",5,\frac{25}{6},\frac{\sqrt{2465}}{9},2,A
+Encontre $b$ se $\log_{b}343=-\frac{3}{2}$.,3,\frac{1}{49},\frac{1}{7},7,B
+O lado mais longo de um triângulo é 10. Qual dos seguintes valores NÃO poderia ser o comprimento dos outros dois lados?,"4, 7","5, 5","3, 9","9, 8",B
+"O menor múltiplo comum de dois inteiros é 240, e o máximo divisor comum é 24. Dado que um dos inteiros é 48, qual é o outro inteiro?",1,120,20,12,B
+Determine a soma de todos os possíveis valores de $x$ quando $3^{x^2+4x+4}=9^{x+2}$.,1,2,-2,0,C
+"Bactérias em uma cultura aumentam a uma taxa proporcional ao número presente. Uma população inicial de 200 triplica em 10 horas. Se esse padrão de aumento continuar sem interrupções, então o número aproximado de bactérias após 1 dia completo é",1160,1440,2408,2793,D
+"Se x e y são diretamente proporcionais e x = 3 quando y = 8, qual é o valor de x quando y = 13?",0.615,4.875,15,34.667,B
+"Se f(x) = x ^3 + 2x^2 - 9x - 18, qual das seguintes afirmações é verdadeira?",f(x) = 0 tem três soluções reais.,f(x) ≥ –18 para todos os x ≥ 0.,f(x) ≤ –18 para todos os x ≤ 0.,A função f(x) é decrescente para x ≤ –3.,A
+"Anton tem duas espécies de formigas, Espécie A e Espécie B, em sua fazenda de formigas. As duas espécies são idênticas em aparência, mas Anton sabe que todos os dias há o dobro de formigas da Espécie A do que antes, enquanto há três vezes mais formigas da Espécie B. No Dia 0, Anton contou que havia 30 formigas em sua fazenda de formigas. No Dia 5, Anton contou que há 3281 formigas em sua fazenda de formigas. Quantas delas são da Espécie A?",211,2321,11,608,D
+"Na equação $|x-4| -10 = 2$, qual é o produto de todos os possíveis valores de $x$?",-8,128,-128,16,C
+"A média de 7 números é 15. Quando um 8º número é adicionado, a média diminui para 12. Qual é o 8º número?",–12,–9,0,8,B
+"Se 3^(x – 3) + 10 = 19, então x =",3,4,5,6,C
+"Suponha que $f(x)$ é um polinômio de grau $6$ e $g(x)$ é um polinômio de grau $3$. Se $h(x)$ também é um polinômio tal que $f(g(x)) + g(h(x)) + h(f(x))$ é um polinômio de grau $36$, então qual é o grau do polinômio $h$?",72,6,18,12,B
+"Um ponto $(x,y)$ é escolhido aleatoriamente no interior do retângulo com vértices $(0,0)$, $(3,0)$, $(3,2)$ e $(0,2)$. Qual é a probabilidade de que $x < y$?",\frac{1}{12},\frac{1}{6},\frac{2}{3},\frac{1}{3},D
+"Roslyn tem vinte caixas. Treze das caixas contêm lápis, nove das caixas contêm canetas e três das caixas não contêm nem canetas nem lápis. Quantas caixas contêm tanto canetas quanto lápis?",5,2,13,139,A
+Quantos inteiros positivos de 4 dígitos possuem apenas dígitos ímpares?,100,999,625,500,C
+Qual é $$\frac{-\frac{18}{7}}{-\frac{6}{5}}?$$,\frac{7}{15},\frac{15}{7},\frac{15}{8},\frac{15}{11},B
+Qual é a porcentagem em que a raiz quadrada positiva de 200 é maior do que a raiz quadrada positiva de 121? Responda arredondando para o número inteiro mais próximo.,29,14,27,11,A
+"Se $(2x + 3y)^2 = 4$ e $xy = -5$, qual é o valor de $4x^2 + 9y^2$?",-5,13,64,25,C
+"Uma sequência de três números reais forma uma progressão aritmética com um primeiro termo de 9. Se 2 for adicionado ao segundo termo e 20 for adicionado ao terceiro termo, os três números resultantes formam uma progressão geométrica. Qual é o menor valor possível para o terceiro termo da progressão geométrica?",2,1,9,16,B
+O primeiro termo de uma sequência dada é 1 e cada termo sucessivo é a soma de todos os termos anteriores da sequência. Qual é o valor do primeiro termo que excede 5000?,10240,5001,5002,8192,D
+Qual afirmação é verdadeira?,"Se f(x) é contínua em x = c, então f′(c) existe.","Se f′(c) = 0, então f tem um máximo ou mínimo local em (c, f (c)).","Se f′′(c) = 0, então o gráfico de f tem um ponto de inflexão em (c, f (c)).","Se f é diferenciável em x = c, então f é contínua em x = c.",D
+"Seja $a\star b = a^b-ab$. Se $2\star x = 22$, encontre $x$.",5,22,11,6,A
+"Fevereiro de 2011 tem 28 dias e março tem 31 dias. Em que dia da semana começará o próximo mês, abril?",Quarta-feira,Quinta-feira,Sexta-feira,Sábado,C
+"Um vírus está se espalhando pela população de uma cidade e o número de pessoas com o vírus dobra a cada 3 dias. Se há 1.000 pessoas na cidade e 10 pessoas têm o vírus em 1º de janeiro, qual é a data mais próxima em que toda a cidade estaria infectada pelo vírus, dado que existem 365 dias em um ano e 31 dias no mês de janeiro?",10 de janeiro,21 de janeiro,31 de janeiro,10 de fevereiro,B
+"Quantos números estão na lista $25, 26, 27, \ldots, 99, 100?$",75,76,22,23,B
+"Quantos palíndromos (arranjos que se lê da mesma forma de trás para frente) de 2 letras ou mais, contendo a letra M, podem ser formados rearranjando qualquer subconjunto das letras MISSISSIPPI?",89,66,86,2012,A
+Encontre o resto da divisão de 25^1059 por 23.,11,13,8,5,C
+Qual é o maior fator comum de 252 e 96?,6,24,5,12,D
+"Na sala de armazenamento existem nove sacos de ração para pássaros. Dezessete sacos a mais serão entregues na segunda-feira. Vinte e dois sacos serão entregues na terça-feira. Três sacos serão entregues na quarta-feira. Onze sacos serão entregues na quinta-feira. Por fim, dezoito sacos serão entregues na sexta-feira. Ao final da semana, quantos sacos de ração para pássaros haverá no total?",9,25,60,80,D
+Simplifique $\frac{k-3}{2} + 3k+1+\frac{3k+1}{2}$.,3k+1,5k,3k,1,B
+"Se um relógio toca a mesma quantidade de vezes que a hora que é (por exemplo, às 3 da tarde ele toca 3 vezes) e uma vez para cada incremento de 15 minutos entre as horas (por exemplo, às 3:15, 3:30 e 3:45), quantas vezes ele irá tocar entre as 5:10 e as 7:35 da tarde?",3,15,18,21,D
+Um triângulo equilátero possui lados de 12 polegadas. Qual é a área aproximada do triângulo?,62,72,84,112,A
+"Quando o gráfico de uma certa função $f(x)$ é deslocado $2$ unidades para a direita e esticado verticalmente por um fator de $2$ (o que significa que todas as coordenadas $y$ são duplicadas), a figura resultante é idêntica ao gráfico original. Dado que $f(0)=0.1$, qual é o valor de $f(10)$?",0.01,1,32,3.2,D
+"Defina $f(x)=\frac{1+x}{1-x}$ e $g(x)=\frac{-2}{x+1}$. Encontre o valor de \[g(f(g(f(\dotsb g(f(12)) \dotsb ))))\] onde a função $f$ é aplicada 8 vezes, e a função $g$ é aplicada 8 vezes, alternando entre as duas.",12,8,4,0,C
+"John percebeu que o ângulo formado pelo ponteiro dos minutos e pelo ponteiro das horas em um relógio padrão de 12 horas era de 110 graus quando ele saiu de casa depois das 6 da tarde; também era de 110 graus quando ele voltou antes das 7 da noite daquele mesmo dia. Se ele saiu de casa por mais de cinco minutos, por quantos minutos ele esteve fora?",36,40,38,43,B
+"Seja $f(x)=3x+4$ e $g(x)=2x-3$. Se $h(x)=f(g(x))$, qual é o inverso de $h(x)$?",\frac{x-5}{3},\frac{x+5}{3},\frac{x+5}{6},\frac{x-5}{6},C
+Encontre $-\dfrac{1}{-3}\cdot\cfrac{1}{~\frac{1}{-3}~}.$,1,-1,0,2,B
+"A base de um sólido é a região limitada por x^2 = 4y e a linha y = 2, e cada seção plana perpendicular ao eixo y é um quadrado. O volume do sólido é",8,16,20,32,D
+"Dado que $a$ e $b$ são números reais tais que $-3\leq a\leq1$ e $-2\leq b\leq 4$, e valores para $a$ e $b$ são escolhidos aleatoriamente, qual é a probabilidade de que o produto $a\cdot b$ seja positivo? Expressa a tua resposta como uma fração comum.",\frac{5}{12},\frac{5}{11},\frac{7}{12},\frac{5}{17},A
+O coeficiente do termo (x – 8)2 no polinômio de Taylor para y = x2/3 em torno de x = 8 é,-1/144,-1/72,1/144,1/6,A
+"Qual é a inclinação da reta que passa pelos pontos (5, 4) e (-2, 3)?","0,14","0,2","0,33",5,A
+"Se há 70% de chance de chover em um determinado dia, qual a porcentagem de chance de NÃO chover nesse mesmo dia?",0%,30%,50%,70%,B
+Qual valor de $N$ satisfaz $\frac{4^{(3^3)}}{(4^3)^3} = 2^N$?,9,27,36,34,C
+Qual dos seguintes pontos NÃO é uma solução para as desigualdades y > 9x - 8 e y < -x + 8?,"(-2, 15)","(-1, 5)","(0, 0)","(1, 5)",A
+Simplifique $(5x+3) - 2(2x-4)$.,10+x,x+11,5x+3,7+2x,B
+Seja $f(x) = 3x^2-2$ e $g(f(x)) = x^2 + x +1$. Encontre a soma de todos os valores possíveis de $g(25)$.,13,25,9,20,D
+Qual é o maior fator de 54.321 que é menor do que 54.321?,6,121,18107,54.320,C
+A hipotenusa de um triângulo retângulo mede 10 polegadas e um ângulo é $45^{\circ}$. Qual é o número de polegadas quadradas na área do triângulo?,10,45,125,25,D
+"Suponha que 5 inteiros diferentes são escolhidos aleatoriamente entre 20 e 69, inclusive. Qual é a probabilidade de que cada um tenha um dígito de dezena diferente?",\frac{1}{4},\frac{1}{3},\frac{1000}{52969},\frac{2500}{52969},D
+"Se $f(x) = 2$ para todos os números reais $x$, qual é o valor de $f(x + 2)$?",2,4,0,1,A
+Quantos dos 401 inteiros de $-200$ a $200$ são congruentes a $5 \pmod{13}?$,30,31,60,45,B
+Qual é o menor valor possível inteiro e positivo de $n$ para que $\sqrt{18\cdot n \cdot 34}$ seja um número inteiro?,34,2,17,3,C
+"Se f(2x) = x + 5 e f(g(6)) = 13, então 2 * g(6) =",6,16,32,36,C
+Escreva como uma fração comum o recíproco de $0.\overline7$.,\frac{7}{2},\frac{7}{9},\frac{9}{2},\frac{9}{7},D
+"Jennifer está competindo em uma maratona, que é uma corrida de 26,2 milhas. Se Jennifer corre a primeira metade da corrida a 8 mph e a segunda metade da corrida a 6 mph, aproximadamente quantas horas ela leva para completar a corrida?","2,62","3,74","3,82","4,12",C
+Qual é o menor quadrado perfeito com 3 fatores primos diferentes?,300,9,900,666,C
+"Se $a=7$ e $b=13$, qual é o número de inteiros positivos pares menores que $ab$?",45,46,90,180,A
+"Suponha que $a$, $b$ e $c$ são números positivos que satisfazem $a^2/b = 1, b^2/c = 2, c^2/a = 3$. Encontre $a$.",12^(1/7),7^(1/12),1,6,A
+Resolver para $x$:$$\left(\frac{1}{25}\right)^{x + 2} = 125^{-x}.$$,1,2,3,4,D
+O círculo $2x^2 = -2y^2 + 12x - 4y + 20$ está inscrito dentro de um quadrado que tem um par de lados paralelos ao eixo x. Qual é a área do quadrado?,80,\sqrt{20},2\sqrt{20},20,A
+Avalie a soma\[\frac{1}{2^1} + \frac{2}{2^2} + \frac{3}{2^3} + \cdots + \frac{k}{2^k} + \cdots \],\infty,1,2,4,C
+"Um ponto no espaço $(x,y,z)$ é selecionado aleatoriamente tendo $-1\le x \le 1$,$-1\le y \le 1$, $-1\le z \le 1$. Qual é a probabilidade de que $x^2+y^2+z^2\le 1$?",\frac{\pi}{24},\frac{\pi}{12},\frac{\pi}{6},\frac{\pi}{3},C
+Um número $x$ é igual a $2^{15}\cdot3^6$. Qual é o cubo desse número?,288,27,125,121,A
+"Suponha que $a,b$ e $c$ são inteiros positivos que satisfazem $(a+b+c)^3 - a^3 - b^3 - c^3 = 150$. Encontre $a+b+c$.",16,6,12,150,B
+Quantos números inteiros positivos de três dígitos existem?,899,900,1000,999,B
+"Juan joga um dado regular octaédrico justo marcado com os números de 1 a 8. Em seguida, Amal joga um dado justo de seis lados. Qual é a probabilidade de que o produto dos dois lançamentos seja um múltiplo de 3?",\ frac {1} {2},\ frac {1} {4},\ frac {1} {144},\ frac {1} {288},A
+"Em 1960, houve 450.000 casos de sarampo relatados nos EUA. Em 1996, foram relatados 500 casos. Quantos casos de sarampo teriam sido relatados em 1987 se o número de casos relatados de 1960 a 1996 diminuisse linearmente?",337125,449500,27,112875,D
+"Quando $(x\sqrt{x^3})^4$ é simplificado, qual é o expoente de $x$?",5,10,2,12,B
+"São escolhidas 3 cartas aleatoriamente de um baralho padrão com 52 cartas. Qual é a probabilidade de elas formarem um par? (Uma mão de 3 cartas é um 'par' se duas das cartas são iguais em valor, mas a terceira carta é diferente. Por exemplo, 668 é um par, mas 999 não é.)",\frac{1}{8},\frac{1}{36},\frac{1}{78},\frac{72}{425},D
+Quantas diagonais existem em um octógono regular?,8,16,17,20,D
+"O diretor da escola precisa de três professores diferentes para falar na cerimônia de formatura - um como abridor, outro como leitor de nomes e outro como o encerrador. Há 85 professores na equipe. Quantas combinações possíveis de oradores o diretor pode ter?",592.620,592.704,614.125,614.126,A
+Encontre o comprimento da curva y = ln x entre os pontos onde y = 1/2 e y = 1.,"0,53","0,86","1,18","1,36",C
+"Encontre a área da região do primeiro quadrante limitada por y = x^2, y = cos(x) e o eixo y.","0,292","0,508","0,547","0,667",C
+Quantos números inteiros positivos e negativos são múltiplos de $12$?,3,12,4,6,B
+Calcule $\log_3 81$.,4,"0,25",-1,27,A
+"Reescreva a expressão $6j^2 - 4j + 12$ na forma $c(j + p)^2 + q$, onde $c$, $p$ e $q$ são constantes. Qual é o valor de $\frac{q}{p}$?",3,-34,-38,11,B
+"Para todos os números reais $r$ e $s$, defina a operação matemática $\#$ de forma que as seguintes condições se apliquem: $r\ \#\ 0 = r, r\ \#\ s = s\ \#\ r$, e $(r + 1)\ \#\ s = (r\ \#\ s) + s + 1$. Qual é o valor de $11\ \#\ 5$?",11,12,64,71,D
+"Um romance tem 400 páginas e Veronica quer estimar quanto tempo levará para concluí-lo. Ela lê 250 palavras por minuto. Ela contou as palavras em um quarto de uma página típica e descobriu que havia aproximadamente 200 palavras por página. Arredondando para o minuto mais próximo, quanto tempo levará Veronica para ler o livro?",225,320,400,450,B
+"Um casaco tem um preço de lista de $325.00. Durante o mês de novembro, não houve vendas e o comerciante baixou o preço em 20 por cento. Em seguida, em dezembro, ela baixou o preço em mais 10 por cento. Quanto um comprador de Natal pagaria pelo casaco em dólares?",$227.50,$234.00,$286.00,$290.00,B
+"John está jogando um jogo no qual ele tenta obter o maior número possível. Ele deve colocar os símbolos +, $\times$, e - (mais, vezes e menos) nas lacunas seguintes, usando cada símbolo exatamente uma vez: \[2 \underline{\hphantom{8}} 4 \underline{\hphantom{8}} 6 \underline{\hphantom{8}} 8. \] John não pode usar parênteses ou rearranjar os números. Qual é o número máximo possível que John pode obter?",22,46,100,99,B
+Oitenta e cinco a mais do que o quadrado de um número é igual ao quadrado da quantidade que é $17$ menor do que o número. Qual é o número?,17,6,2,11,B
+A forma do sinal fora da Bob's Burger Barn é um octógono regular. Quantos graus há na medida de um ângulo interno deste sinal?,90,135,45,180,B
+"Os planetas X, Y e Z levam, respectivamente, 360, 450 e 540 dias para girar em torno do mesmo sol. Se os três planetas estiverem alinhados em um raio tendo o sol como seu ponto final, qual é o número positivo mínimo de dias antes de estarem todos novamente nos exatos mesmos locais?",360,5400,900,1200,B
+"Qual é a magnitude do vetor v = (5, 0, 7)?",0,"3,5","4,2","8,6",D
+"Se transformarmos sin x em 3 sin 2x, o que acontecerá com o domínio e o alcance da função?",Domínio e alcance permanecem os mesmos,O domínio dobra; o alcance permanece o mesmo,O domínio triplica; o alcance dobra,O domínio permanece o mesmo; o alcance triplica,D
+"Suponha que para alguns $a, b, c$, temos $a + b + c = 1$, $ab + ac + bc = abc = -4$. Qual é o valor de $a^3 + b^3 + c^3$?",0,1,112,12,B
+Simplifique a seguinte expressão: $(9x^9+7x^8+4x^7) + (x^{11}+x^9+2x^7+3x^3+5x+8).$ Express o seu resultado como um polinômio com os graus dos termos em ordem decrescente.,x^{11}+2x^9+2x^8,x^{11}-6x^8+6x^7+3x^3+5x+8,x^11 + 10x^9 + 7x^8+6x^73x^3+5x+8,x^{11}+10x^9+7x^8+6x^7+3x^3+5x+8,D
+"A gorjeta padrão em um restaurante é de $ 15 \% $ da conta antes dos impostos. Muitas pessoas na Califórnia calculam a gorjeta duplicando o imposto sobre vendas, que é de $ 8,25 \% $. Em quantos centavos isso excede a gorjeta padrão em uma conta de $ \$60 $ antes dos impostos?",90,80,70,60,A
+"Qual é o maior quociente possível entre quaisquer dois membros distintos do conjunto $\{\frac{2}{5}, \frac{1}{2},5,10\}$? Especificamente, queremos maximizar  $\frac{x}{y}$, onde $x$ e $y$ são escolhidos a partir do conjunto anterior.",5,10,20,25,D
+A área delimitada pela parábola y = x^2 e as linhas y = 1 e y = 9 é igual a,8,84/3,64\sqrt{2}/3,104/3,D
+"Suponha que para alguns $a,b, c$ nós temos $a + b + c = 6$, $ab + ac + bc = 5$ e $abc = -12$. Qual é o valor de $a^3 + b^3 + c^3$?",90,99,64,91,A
+Três pontos são escolhidos aleatória e independentemente em um círculo. Qual é a probabilidade de que todas as três distâncias entre os pontos sejam menores que o raio do círculo?,\frac{1}{20},\frac{1}{32},\frac{1}{12},\frac{1}{16},C
+"Se expressarmos $3x^2 + x - 4$ na forma $a(x - h)^2 + k$, então qual é o valor de $k$?",-\frac{7}{12},-7,49,-\frac{49}{12},D
+"Ao meio-dia, um experimentador tem 50 gramas de um isótopo radioativo. Ao meio-dia, 9 dias depois, apenas 45 gramas permanecem. Para o dia mais próximo, quantos dias após o início do experimento haverá apenas 20 gramas?",54,59,60,78,D
+Existem três números reais $x$ que não estão no domínio da função$$f(x) = \frac{1}{1+\frac{1}{1+\frac 1x}}.$$ Qual é a soma desses três números?,1,0,"-1,5",-1,C
+"Uma lata de refrigerante de 12 onças contém 41 gramas de açúcar, o que é 14% da quantidade diária normal permitida de açúcar. Aproximadamente quantos gramas de açúcar são recomendados na dieta normal?","5,74",69,293,574,C
+"Quantos números há na lista $ -36, -29, -22, \ldots, 41, 48?$",12,10,13,11,C
+"Encontre a soma dos números primos entre 100 e 200, inclusive, que são 1 ou 2 a mais do que um quadrado perfeito.",102,298,256,300,B
+Expresse $0.1\overline{7}$ como uma fração comum.,\frac{8}{45},\frac{8}{5},\frac{8}{7},\frac{8}{33},A
+Quantas diagonais distintas de um hexágono convexo podem ser desenhadas?,6,8,9,36,C
+"Seis números inteiros positivos são escritos nas faces de um cubo. Cada vértice é rotulado com o produto dos três números nas faces adjacentes ao vértice. Se a soma dos números nos vértices for igual a $1001$, qual é a soma dos números escritos nas faces?",18,13,1001,31,D
+"Se um número inteiro termina em $0$ e a soma dos seus dígitos é divisível por $3$, quantos dos números $2, 3, 4, 5, 6, 8, 9$ necessariamente o dividem?",1,2,3,4,D
+"Morgan está em um website de rede social. Ela tem 60 amigas mulheres e 50 amigos homens e pertence a 5 grupos sociais. Se 30% de suas amigas mulheres moram na cidade e 40% de seus amigos homens moram na cidade, quantos amigos ela tem fora da cidade no site de rede social?",38,72,110,360,B
+"Na Academia Acadêmica, para passar em um teste de álgebra você deve marcar pelo menos $80\%$. Se há 35 problemas no teste, qual é o maior número que você pode errar e ainda assim passar?",7,28,35,8,A
+"Dado que um retângulo com comprimento de $3x$ polegadas e largura de $x + 5$ polegadas tem a propriedade de que sua área e perímetro têm valores iguais, qual é o valor de $x$?",1,5,\frac{10}{3},\frac{3}{10},A
+Um investimento de $4000 cresce à taxa de 320*e^(0.08t) dólares por ano após t anos. Seu valor após 10 anos é aproximadamente,"$4,902","$8,902","$7,122","$12,902",B
+Quantos comitês diferentes de 5 pessoas podem ser escolhidos de um grupo de 15 pessoas?,75,120,225,"3,003",D
+Encontre a área delimitada pela espiral r = ln θ no intervalo π <= θ <= 2π.,"2,405","2,931","3,743","4,81",C
+"Para a equação: 3 x − 4(x − 2) + 6 x − 8 = 0, encontrar o valor de x.",−4,0,2,4,B
+"Um ameba é colocada em uma poça em um dia e, no mesmo dia, ela se divide em duas amebas. No dia seguinte, cada nova ameba se divide em duas novas amebas e assim por diante, de modo que, a cada dia, cada ameba viva se divide em duas novas amebas. Depois de uma semana, quantas amebas há na poça? (Assuma que a poça não tem amebas antes que a primeira seja colocada nela.)",256,1024,64,128,D
+Encontre $(2^{20} + 2^{20} + 2^{20} +2^{21}) \div 2^{17}$.,20,40,0,10,B
+"No Canadá em 2014, o preço médio de atacado da soja foi de $0,24 por libra. Em 2015, o preço médio de atacado da soja foi de $0,16 por libra. Se um varejista comprou 20.000 libras de soja em 2014 e em 2015, qual foi a mudança percentual nas despesas do varejista de 2014 a 2015?",–8%,–33%,–50%,8%,B
+"Um triângulo retângulo tem catetos com comprimento de $6$ e $b$, e uma hipotenusa com comprimento de $c$. O perímetro do triângulo é $18$. Calcule $c$.",18,\frac{15}{2},8,6,B
+Qual dos seguintes NÃO poderia ser os lados de um triângulo isósceles?,"2,2,3","2,2,4","4,12,12","5,5,5",B
+"Ramanujan e Hardy jogaram um jogo onde ambos escolheram um número complexo. Se o produto dos seus números foi $32-8i$, e Hardy escolheu $5+3i$, que número Ramanujan escolheu?",32-8i,5+3i,4-i,4-4i,D
+"Se o ponto $(3,6)$ está no gráfico de $y=g(x)$, e $h(x)=(g(x))^2$ para todo $x$, então há um ponto que deve estar no gráfico de $y=h(x)$. Qual é a soma das coordenadas desse ponto?",12,36,39,13,C
+"A sequência de Fibonacci é a sequência 1, 1, 2, 3, 5, $\ldots$ onde cada termo é a soma dos dois termos anteriores. Qual é o resto da divisão do $100^{\mathrm{th}}$ termo da sequência por 4?",2,3,4,5,B
+"A altura (em metros) de um projétil disparado por um canhão segue uma trajetória dada por $h(t) = -4.9t^2 + 14t - 0.4$ no tempo $t$ (em segundos). Como fração imprópria, por quanto tempo o projétil fica acima de uma altura de $6$ metros?",\frac{5}{7},\frac{7}{12},\frac{12}{7},\frac{7}{5},C
+"Se Wayne considera a letra ""Y"" como uma vogal, mas Kristen não, pensando que há apenas 5 vogais, qual é a diferença percentual entre a probabilidade de selecionar aleatoriamente uma vogal em relação à opinião de Wayne em relação à opinião de Kristen?",5%,6%,20%,30%,C
+Dada a expressão: $1990\times1991 - 1989\times1990$. Qual número natural é equivalente à expressão?,5,8,3980,1160,C
+"O salário anual inicial de Patricia em seu novo emprego é de $20.000. Após um ano no trabalho, seu salário aumenta em 10%; após o segundo ano no trabalho, seu salário aumenta em mais 10% sobre o salário do ano anterior. Depois desses dois anos, qual seria o salário dela?",$24.200,$24.000,$22.000,$4.000,A
+"Qual a probabilidade de que um inteiro selecionado aleatoriamente do conjunto $$\{1,2,3,\ldots,100\}$$ seja divisível por 2 e não seja divisível por 3? Expressa a tua resposta como uma fração comum.",\frac{31}{66},\frac{17}{66},\frac{17}{31},\frac{17}{50},D
+"Se eu jogar 5 dados padrão de 6 lados e multiplicar o número na face de cada dado, qual é a probabilidade de que o resultado seja um número composto?",\frac{485}{486},\frac{16}{7776},\frac{4}{7776},\frac{2}{7776},A
+Um sólido é cortado de uma esfera de raio 2 por dois planos paralelos a 1 unidade do centro. O volume deste sólido é,8π,32π/3,25π/3,22π/3,D
+"Se a razão de $2x-y$ para $x+y$ é 2 para 3, qual é a razão de $x$ para $y$? Express sua resposta como uma fração comum.",\frac{5}{4},\frac{4}{5},\frac{5}{2},\frac{2}{5},A
+Uma curva é dada parametricamente pelas equações,π/2,π,2 + π,2π,D
+"Em um plano de coordenadas cartesianas, os pontos $(1,2)$ e $(7, 4)$ são vértices opostos de um quadrado. Qual é a área do quadrado?",20,34,40,\sqrt{40},A
+A equação do segundo grau $2x^2+5x+12=19-7x$ tem duas soluções. Qual é a diferença positiva entre essas soluções?,2,\sqrt{2},5\sqrt{2},5,C
+A soma $1^2 + 2^2 + 3^2 + 4^2 + \cdots + n^2 = n(n+1)(2n+1) \div 6$. Qual é o valor de $21^2 + 22^2 + \cdots + 40^2$?,41,22140,19270,2870,C
+Seis dados de 6 faces são jogados. Qual é a probabilidade de que três dos dados mostrem números primos e os outros mostrem números compostos?,\frac{125}{2916},\frac{5}{16},\frac{5}{54},\frac{5}{55},C
+Avalie $\log_8 2$.,\frac{1}{4},4,3,\frac{1}{3},D
+"Se um triângulo equilátero tiver um lado de comprimento 8, qual será a área de um quadrado que tiver o mesmo perímetro desse triângulo?",9,16,36,49,C
+"Um número $x$ é fatorado como $107\cdot109^5$, sendo $107$ e $109$ primos. Qual é o expoente de $109$ na fatoração prima de $x^{11}$?",9,55,21,11,B
+"Seja $M=4a^2-2b^2+a$. Se $a=5$ e $b=3$, deixe $j$ ser o valor de $M$ e se $a=-1$ e $b=4$, deixe $k$ ser o valor de $M$. Calcule $j+2k$.",29,28,27,26,A
+"Ben joga quatro dados justos de 20 faces cada um, com números de 1 a 20 em cada face. Qual é a probabilidade de exatamente dois dados mostrarem um número par?",\frac{5}{24},\frac{5}{16},\frac{3}{8},\frac{5}{8},C
+"Se $m$ e $n$ são inteiros ímpares, quantos termos na expansão de $(m+n)^6$ são ímpares?",4,2,1,9,A
+"Um cliente não tem certeza se a largura anunciada de uma televisão de 48 polegadas é ao longo do comprimento horizontal da tela ou ao longo da diagonal da tela. Se a proporção do comprimento para a altura da tela da televisão é de 5 para 3, qual será o comprimento horizontal da tela da televisão mais curto, arredondado para a polegada mais próxima, se a medida for feita ao longo da diagonal da tela da televisão em vez de ao longo do comprimento horizontal?",3,7,8,9,B
+"A turma do Sr. Cleary e a turma da Sra. Ntuala vão usar o laboratório de informática. Há 20 computadores disponíveis, sendo que dois não funcionam. A turma do Sr. Cleary tem 14 alunos e a da Sra. Ntuala tem 12. Se cada aluno deve usar um computador e só pode haver no máximo 2 alunos em um mesmo computador, qual é o número máximo de alunos que podem ter um computador só para eles?",2,6,10,14,C
+"Quando três dados padrão são lançados, os números $a,b,c$ são obtidos. Encontre a probabilidade de que $abc = 180$.",\frac{1}{30},\frac{1}{72},\frac{1}{71},\frac{1}{70},B
+"Uma caixa tem 5 bolas verdes e $k$ bolas roxas, onde $k$ é um número inteiro desconhecido e positivo. Uma bola é retirada aleatoriamente da caixa. Se uma bola verde for retirada, o jogador ganha 2 dólares, mas se for retirada uma bola roxa, o jogador perde 2 dólares. Se o valor esperado ganho por jogar o jogo for 50 centavos, então qual é o valor de $k$?",6,12,3,4,C
+"Seja $p$, $q$ e $r$ constantes. Uma solução para a equação $(x-p)(x-q) = (r-p)(r-q)$ é $x=r$. Encontre a outra solução em termos de $p$, $q$ e $r$.",pqr,pq-r,p-q-r,p+q-r,D
+"Se a matriz A tem dimensões 2 x 7 e a matriz B tem dimensões 7 x 5, qual são as dimensões da matriz produto AB?",2 x 2,2 x 5,5 x 2,7 x 7,B
+"Suponha que $x-3$ e $y+3$ são múltiplos de $7$. Qual é o menor número inteiro positivo, $n,$ para o qual $x^2+xy+y^2+n$ é um múltiplo de $7$?",2,6,4,5,D
+"Se g(x) = f(–x) para todos os números reais x, e se (3, 2) é um ponto no gráfico de g, qual dos seguintes pontos DEVE estar no gráfico de f?","(3, 2)","(3, –2)","(–3, 2)","(–3, –2)",C
+"Grady repara bicicletas $60\%$ mais rápido que seu irmãozinho Noah. Se Grady andar $12$ milhas a mais do que Noah durante duas horas, a que velocidade em milhas por hora, Noah anda?",32,20,10,"7,2",C
+"Uma bolsa tem 4 bolinhas vermelhas e 6 azuis. Uma bolinha é selecionada e não colocada de volta, em seguida, uma segunda é selecionada. Qual é a probabilidade de que ambas sejam da mesma cor?",\frac{1}{8},\frac{8}{15},\frac{1}{15},\frac{7}{15},D
+"Qual é o menor número inteiro que tem um resto de 1 quando dividido por 4, um resto de 1 quando dividido por 3 e um resto de 2 quando dividido por 5?",67,43,57,37,D
+Qual é a soma de todas as soluções inteiras para $|n| < |n-3| < 9$?,-9,-14,14,9,B
+"Para o número complexo z = a + bi, sabe-se que a e b são inteiros positivos e que z ^ 3 + z ^ 2 + z é um número real. Encontre o menor valor possível para b.",10,1,6,11,D
+"Os números $x$ e $y$ são inversamente proporcionais. Quando a soma de $x$ e $y$ é 42, $x$ é o dobro de $y$. Qual é o valor de $y$ quando $x=-8$?",-49,-7,-40,40,A
+"Uma escada de 26 pés está apoiada em um prédio de modo que o seu pé se afasta do prédio a uma taxa de 3 pés por segundo. Quando o pé da escada está a 10 pés do prédio, o topo está se movendo para baixo a uma taxa de r pés por segundo, onde r é",46/3,3/4,5/4,5/2,C
+O gráfico da equação $x + 2y + 3 = 0$ é perpendicular ao gráfico da equação $ax + 2y + 3 = 0$. Qual é o valor de $a$?,-4,-13,-9,-15,A
+"O $n^{\text{th}}$ termo de uma certa série geométrica é dado por $a\cdot r^{n-1}$, onde $a$ e $r$ são números inteiros positivos e $r$ é maior do que 1. Bill seleciona $k$ números diferentes nesta sequência, todos com o mesmo número de dígitos. Qual é o valor máximo possível de $k$?",4,5,8,16,A
+"Se Owen tem jeans azuis com 32 polegadas de cintura, qual será o novo tamanho de cintura de sua calça jeans que ele precisará usar (arredondado para a polegada inteira) se sua circunferência de cintura aumentar em 15%?",35 polegadas,36 polegadas,37 polegadas,38 polegadas,C
+"A quantidade de tinta que David precisa para cobrir um cubo é diretamente proporcional à área de superfície. Se David pode cobrir completamente um cubo de lado 2 pés com exatamente 16 quartos de tinta, qual é o tamanho de um cubo (em termos de comprimento de aresta em pés) que David pode cobrir com 169 quartos de tinta?",\frac{13}{4},8,\frac{13}{2},13,C
+Quantos quadrados perfeitos ímpares existem entre 5 e 211?,2,25,6,75,C
+"Encontre $x$, dado que\[\dfrac{\sqrt{x}}{x\sqrt{3}+\sqrt{2}} = \dfrac{1}{2x\sqrt{6}+4}.\]",\frac{3}{4},\frac{1}{4},\frac{1}{2},\frac{1}{8},D
+De quantas maneiras é possível selecionar 5 alunos de um grupo de 6 alunos?,12,3,5,6,D
+Qual destas vogais NÃO tem um eixo de simetria vertical?,A,E,I,O,B
+Qual é o intervalo da função y = 5 + 3 * sin(pi – x)?,–3 ≤ y ≤ 3,–2 ≤ y ≤ 8,0 ≤ y ≤ 6,2 ≤ y ≤ 8,D
+"Escreva uma equação para a linha tangente à curva definida por F(t) = (t^2 + 1, 2^t) no ponto em que y = 4.",y – 4 = ln 2(x – 2),y – 4 = 4 ln 2(x – 2),y – 4 = 4(x – 5),y – 4 = ln 2(x – 5),D
+"John tem cinco filhos. Qual é a probabilidade de que pelo menos metade deles sejam meninas? (Podemos assumir que um menino tem a mesma probabilidade de ser nascido como uma menina, e vice-versa.)",\frac{1}{2},\frac{1}{4},\frac{1}{8},\frac{3}{5},A
+"Se a parábola $ y_1 = x^2 + 2x + 7 $ e a linha $ y_2 = 6x + b $ se cruzam em apenas um ponto, qual é o valor de $ b $?",7,3,12,4,B
+"Em quantos pontos do intervalo [0, π] a função f(x) = 2 sen x + sen 4x satisfaz o Teorema do Valor Médio?",1,2,3,4,D
+"Há cinco anos, um computador que trabalhava com metade da velocidade de um computador atual custava o dobro do dinheiro. O percentual da relação velocidade-preço do computador atual é igual a qual percentual da relação velocidade-preço do computador antigo?",20,400,32,\frac{2}{5},B
+"Ben rola dois dados justos de seis lados. Qual é o valor esperado do maior dos dois números rolados? Expressa a tua resposta como uma fração. (Se os dois números forem iguais, considera esse número como o número ""maior"".)",\frac{161}{6},\frac{161}{36},161,\frac{161}{3},B
+"Avalie$$\lceil\sqrt{5}\rceil + \lceil\sqrt{6}\rceil + \lceil\sqrt{7}\rceil + \cdots + \lceil\sqrt{29}\rceil$$Nota: Para um número real $x$, $\lceil x \rceil$ denota o menor número inteiro que é maior ou igual a $x$.",112,111,2006,110,A
+"Qual é a área, em unidades quadradas, de um quadrado cujos lados têm o mesmo comprimento que o raio de um círculo com circunferência de $12\pi$ unidades?",10,11,12,36,D
+"Se f(x) = 3x, g(x) = 5x + 3 e h(x) = 1 - x^2, então f(g(h(x)))=",15x^2 + 15,-15x^2 + 18,-15x^2 + 24,-225x^2 + 90x - 8,C
+"Um relatório do consumidor revelou as seguintes informações sobre três tubos de pasta de dente. Bright é $60\%$ mais caro do que Fresh e tem $25\%$ menos volume do que Glow. Glow é $25\%$ mais barato do que Bright e tem $33\frac{1}{3}\%$ mais volume do que Fresh. Fresh custa $\$1,00$ por unidade de volume. Qual é o número de centavos por unidade de volume de Glow?",90,120,60,320,A
+"Encontre o volume do sólido gerado quando a região delimitada pelo eixo y, y = e^x, e y = 2 é girada em torno do eixo y.","0,296","0,592","2,427","3,998",B
+Qual é o menor inteiro positivo $n$ tal que $\frac{1}{n}$ é um decimal finito e $n$ contém o dígito 9?,32,64,4096,256,C
+"Em suas últimas cinco tentativas, Sarah conseguiu tempos, em segundos, de 86, 94, 97, 88 e 96, para nadar 50 metros. Depois de sua sexta tentativa, ela reduziu seu tempo médio para 92 segundos. Qual foi o tempo dela, em segundos, para sua sexta tentativa?",92,90,87,10,B
+"Quando o múltiplo comum mínimo de dois inteiros positivos é dividido pelo seu divisor comum máximo, o resultado é 33. Se um dos inteiros é 45, qual é o valor mínimo possível do outro inteiro?",165,46,45,9,A
+A curva definida por x^3 + xy - y^2 = 10 tem uma linha tangente vertical quando x =,0 ou –1/3,"1,037","2,074","2,096",C
+"John tem 12 bolinhas de gude de diferentes cores, incluindo uma bolinha vermelha, uma bolinha verde e uma bolinha azul. De quantas maneiras ele pode escolher 4 bolinhas, se exatamente uma das bolinhas escolhidas é vermelha, verde ou azul?",252,276,441,84,A
+"Se 4 daps = 7 yaps e 5 yaps = 3 baps, quantos daps equivalem a 42 baps?",28,21,40,30,C
+Calcule $\left(\frac{1}{a}\right)^4 \cdot 2 \cdot a^4+a^{2+1-3}$ quando $a=42$.,0,1,2,3,D
+"Zoey está colocando tijolos para sua área de pátio. O vendedor quer vender para Zoey o maior número de tijolos possível para cobrir o pátio com uma espessura de um tijolo, sem ter nenhum tijolo extra. A área do pátio é um retângulo com dimensões de 12 pés por 10 pés, e cada tijolo individual tem dimensões de 4 polegadas por 6 polegadas por 2 polegadas. Qual seria o maior número de tijolos que o vendedor poderia vender para atender aos seus critérios de venda?",5.760,2.880,2.160,1.440,C
+"Onze lápis custam tanto quanto três canetas. Se sete canetas custam $\$ 9.24$, qual é o custo, em centavos, de um lápis?",11,33,36,52,C
+Um computador em um laboratório é programado para fazer backup de dados na virada do minuto a cada cinco minutos. Outro computador é programado para fazer backup de dados na virada do minuto a cada dois minutos. Encontre o número de vezes em vinte e quatro horas que os dois computadores fazem backup de dados ao mesmo tempo. (Suponha que os computadores não façam backup no início do período de 24 horas.),144,12,6,36,A
+Simplifique a fração racionalizando o denominador: $$\frac{4}{\sqrt{108}+2\sqrt{12}+2\sqrt{27}}.$$,\frac{4\sqrt{3}}{33},\frac{\sqrt{3}}{12},2\sqrt{27},\frac{1}{4\sqrt{3}},B
+O valor máximo da função f(x)=xe^{–x} é,1/e,e,1,-1,A
+"Quatro pacotes são entregues em quatro casas, um em cada casa. Se esses pacotes forem entregues aleatoriamente, qual é a probabilidade de exatamente dois deles serem entregues nas casas corretas? Expressar a resposta como uma fração comum.",\frac{1}{4},\frac{27}{128},\frac{1}{2},\frac{1}{9},A
+"Uma patinadora artística está virada para o norte quando começa a rodar para a sua direita. Ela gira 2250 graus. Em que direção (norte, sul, leste ou oeste) ela está virada quando termina sua rotação?",norte,leste,sul,oeste,B
+Qual é o menor valor positivo possível de $n$ para que $\sqrt{18\cdot n \cdot 34}$ seja um número inteiro?,15,10,17,34,C
+Quantos inteiros positivos e negativos são múltiplos de $12$?,1,4,12,3,C
+"Rowena pode pintar um quarto em $14$ horas, enquanto Ruby pode pintá-lo em $6$ horas. Se Rowena pintar por $x$ horas e Ruby pintar por $y$ horas, eles concluirão metade da pintura, enquanto se Rowena pintar por $y$ horas e Ruby por $x$ horas, eles pintarão o quarto inteiro. Encontre o par ordenado $(x, y)$.","(\frac{11}{10}, \frac{11}{10})","(\frac{231}{20}, \frac{21}{20})","(\frac{231}{40}, \frac{21}{40})","(1,1)",C
+"Onde, no primeiro quadrante, a rosa r = sin 3θ tem uma tangente vertical?",em nenhum lugar,θ= 0.39,θ= 0.47,θ= 0.52,C
+"Se a meia-vida de uma substância radioativa é de 8 anos, quanto tempo levará, em anos, para que dois terços da substância se decaiam?","4,68","7,69","12,21","12,68",D
+"Um objeto movendo-se ao longo de uma linha possui velocidade v(t) = t cos(t) - ln(t + 2), onde 0 <= t <= 10. Quantas vezes o objeto reverte a direção?",nenhum,uma,duas,três,C
+Quantos números inteiros positivos são fatores de 120 e também fatores de 40?,1,3,4,8,D
+"Qual é o intervalo que consiste em todos os valores de $u$ de forma que nem $2u$ nem $-20u$ estejam no intervalo $(-\infty,-1)$?","[-\frac{1}{2}, 0]","[-1,1]","[-\frac{1}{2}, -\frac{1}{20}]","[0,2]",C
+"Qual é a distância mais curta entre o eixo y e o ponto (2, 7)?",1,2,3,7,B
+Qual é o maior divisor comum de $2^{1001}-1$ e $2^{1012}-1$?,1,2049,2048,2047,D
+"À medida que as marés mudam, o nível da água em uma baía varia sinusoidalmente. Na maré alta de hoje às 8h, o nível da água estava em 15 pés; na maré baixa, 6 horas depois às 14h, estava em 3 pés. Qual a velocidade, em pés por hora, o nível da água estava caindo ao meio-dia de hoje?",3,π\sqrt{3}/2,3\sqrt{3},π\sqrt{3},B
+"Uma pessoa caminhou 3 milhas para leste, depois virou para o norte e caminhou 10 milhas, depois virou para oeste e caminhou 6 milhas e, finalmente, virou para o sul e caminhou 16 milhas. Aproximadamente, a que distância a pessoa está do ponto de partida em milhas?","3,4","6,7","9,2","12,8",B
+"Terri abriu um restaurante de fast food. O custo inicial para abrir o restaurante é de $800.000. Ela tem que pagar custos operacionais diários de $250 e custos de mão de obra de $400. Qual expressão representa o custo total se ela teve o restaurante aberto por ""D"" dias?",800.000 + 150 D,800.000 + 650 D,800.000 - 650 D,650 + 800.000 D,B
+"Suponha que $f(x)$ seja uma função inversível, e suponha que $f(2)=f^{-1}(2)=4$. Qual é o valor de $f(f(2))$?",1,2,4,0,B
+"Se $725x + 727y = 1500$ e $729x + 731y = 1508$, qual é o valor de $x - y$?",725,-2,2,-48,D
+"Considere dois números pares positivos menores que $15$ (não necessariamente distintos). Quando a soma desses dois números é adicionada ao seu produto, quantos valores diferentes possíveis podem resultar?",21,27,49,45,B
+Suponha que rolemos dois dados justos de seis lados. Qual é a probabilidade de que a soma dos dois números seja 4?,\frac{1}{4},\frac{1}{12},\frac{1}{3},\frac{1}{9},B
+Encontre todos os valores positivos de $c$ para os quais a desigualdade $x^2-6x+c<0$ tem soluções reais para $x$. Escreva sua resposta na notação de intervalo.,"(0, 9)","(1, 1)","(6, 0)","(6, 6)",A
+"Calcular a área do triângulo cujas alturas têm comprimentos 10, 12 e 15.",56\sqrt{15},240\sqrt{7},60\sqrt{7},240\sqrt{7}/7,D
+"Na codificação Morse, cada símbolo é representado por uma sequência de traços e pontos. Quantos símbolos distintos podem ser representados usando sequências com 1, 2, 3 ou 4 pontos e/ou traços no total?",3,4680,30,10,C
+Dois números somados resultam em 19. O produto desses números é 70. Quais são os dois números?,"5, 14","7, 10","4, 15","3, 16",A
+"Um grupo de teatro tem oito membros, dos quais quatro são mulheres. Quantas maneiras existem de atribuir os papéis de uma peça que envolve uma líder feminina, um líder masculino e três objetos diferentes que podem ser interpretados por ambos os géneros?",640,720,8,1920,D
+"O caminho de um satélite é dado pelas equações paramétricas x = 4 cos(t) + cos(12t), y = 4 sin(t) + sin(12t). A velocidade para cima em t = 1 é igual a","2,829","3,005","3,999","12,287",D
+"Alex precisa pegar emprestado $\$10,\!000$ do banco. O banco oferece duas opções. 1. Um empréstimo de dez anos com uma taxa de juros anual de $10\%$ com capitalização trimestral, com a condição de que, no final de 5 anos, Alex deve fazer um pagamento igual à metade do que ele deve. A outra metade continua a acumular juros e, no final dos dez anos, Alex pagará o saldo restante. 2. Um empréstimo de dez anos com uma taxa de juros anual simples de $12\%$, com apenas um pagamento único feito no final dos dez anos. Encontre a diferença positiva entre o total de dinheiro que Alex deve pagar pelas duas opções. Arredonde sua resposta para o dólar mais próximo.",16401,16400,382,383,C
+"Se f é uma função linear com inclinação não nula, e c < d, qual dos seguintes DEVE ser FALSO?",f(c) = f(d),f(c) ≠ f(d),f(c) > f(d),f(c) < f(d),A
+Se F(3) = 8 e F′(3) = -4 então F(3.02) é aproximadamente,-8.08,7.92,7.98,8.02,B
+"Bob rola um dado justo de seis lados todas as manhãs. Se Bob rolar um número composto, ele come cereal açucarado. Se ele rolar um número primo, ele come cereal sem açúcar. Se ele rolar um 1, então ele rola novamente. Em um ano não bissexto, qual é o número esperado de vezes que Bob vai rolar o dado?",\frac{5}{8},\frac{1825}{4},\frac{5}{4},438,D
+"Quando a expressão $-2x^2-20x-53$ é escrita na forma $a(x+d)^2+e$, onde $a$, $d$ e $e$ são constantes, qual é a soma $a+d+e$?",-80,0,6,53,B

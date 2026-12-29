@@ -1,0 +1,283 @@
+0,1,2,3,4,5,correct,choiceA_probs,choiceB_probs,choiceC_probs,choiceD_probs
+"Identifiera slutsatsen i följande argument. Det är svårt att inte verifiera i våra kollegor samma försvagade intelligens på grund av känslor som vi observerar hos våra vanliga patienter. Arrogansen hos vårt medvetande, som i allmänhet tillhör de starkaste försvarsmekanismerna, blockerar de omedvetna komplexen. På grund av detta är det svårt att övertyga människor om det omedvetna, och i sin tur lära dem vad deras medvetna kunskap motsäger. (Sigmund Freud, Ursprung och utveckling av psykoanalys)",Det är svårt att inte verifiera i våra kollegor samma försvagade intelligens på grund av känslor som vi observerar hos våra vanliga patienter.,"Arrogansen hos vårt medvetande, som i allmänhet tillhör de starkaste försvarsmekanismerna, blockerar de omedvetna komplexen.","På grund av detta är det svårt att övertyga människor om det omedvetna, och i sin tur lära dem vad deras medvetna kunskap motsäger.","Det är svårt att övertyga människor om det omedvetna, och i sin tur lära dem vad deras medvetna kunskap motsäger.",D,False,0.055890463292598724,0.39388126134872437,0.4158596992492676,0.08227385580539703
+Välj den bästa översättningen till predikatlogik. David undervisar Chris. (c: Chris; d: David; Txy: x undervisar y),Tdc,Tcd,Tcc,dTc,A,False,0.06529481709003448,0.1976124793291092,0.3103122115135193,0.2954655885696411
+Välj den bästa engelska tolkningen av den givna påståendet med hjälp av följande översättningstabell: Ax: x är en lägenhet Hx: x är ett hus Lx: x är stort Bxy: x är större än y (∃x)[(Ax • Lx) • (∃y)(Hy • Bxy)],Några stora hus är större än vissa lägenheter.,Vissa hus är större än alla stora lägenheter.,Några stora lägenheter är större än vissa hus.,Några hus är större än vissa stora lägenheter.,C,False,0.05360986292362213,0.09890575706958771,0.37540480494499207,0.41163989901542664
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar ett motexempel. (Det kan finnas andra motexempel också.)
+~G ⊃ H
+~H / G",Giltigt,Ogiltigt. Motexempel när G och H är sanna,Ogiltigt. Motexempel när G är sann och H är falsk,Ogiltigt. Motexempel när H är sann och G är falsk,A,False,0.13514499366283417,0.2435462921857834,0.08186053484678268,0.18577530980110168
+"Använd följande nyckel för att översätta den givna formeln för PL till naturliga engelska meningar.
+A: Marina läser en Percy Jackson-bok.
+B: Izzy spelar Minecraft.
+C: Emily slutar jobba.
+D: Russell lagar middag.
+E: Ashleigh tittar förbi.
+(~B • E) ⊃ D","Om det inte är fallet att både Izzy spelar Minecraft och Ashleigh tittar förbi, då lagar Russell middag.","Om det inte är fallet att varken Izzy spelar Minecraft eller Ashleigh tittar förbi, då lagar Russell middag.",Att Izzy spelar Minecraft och Ashleigh tittar förbi innebär att Russell lagar middag.,Russells tillagning av middag är tillräckligt för att Izzy inte spelar Minecraft och Ashleigh tittar förbi.,B,False,0.0944521352648735,0.09327912330627441,0.30163121223449707,0.3346269726753235
+"Välj den bästa engelska tolkningen av den givna propositionen, med hjälp av följande översättningstabell: Ax: x är en lägenhet Hx: x är ett hus Lx: x är stort Bxy: x är större än y (∃x)[Hx • (∀y)(Ay ⊃ Bxy)]",Vissa hus är mindre än alla lägenheter.,Varje hus är större än varje lägenhet.,Vissa lägenheter är mindre än varje hus.,Vissa hus är större än alla lägenheter.,D,True,0.026035316288471222,0.09903084486722946,0.24316057562828064,0.584688663482666
+"Konstruera en fullständig sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt väljer du ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+~K ≡ L / (K · L) ∨ (K · ~L)",Giltigt,Ogiltigt. Motexempel när K och L är sanna,Ogiltigt. Motexempel när K är sann och L är falsk,Ogiltigt. Motexempel när L är sann och K är falsk,D,False,0.13996519148349762,0.22809773683547974,0.11435157805681229,0.22502359747886658
+"Identifiera antecedenten i följande konditional uttalande: Om universitetet inte ökar finansiellt stöd, antingen misslyckas presidenten med att godkänna det eller förhindrar styrelsen det.",Universitetet ökar ekonomiskt stöd.,Universitetet ökar inte ekonomiskt stöd.,Styrelsen förhindrar det.,Presidenten misslyckas med att godkänna det.,B,False,0.40846526622772217,0.32389146089553833,0.058480240404605865,0.10981957614421844
+"Vilken av de följande påståendena är en omedelbar (en-stegs) konsekvens i PL av de angivna premisserna?
+~E ⊃ ~F
+G ⊃ F
+H ∨ ~E
+H ⊃ I
+~I",E ⊃ F,F ⊃ G,H ⊃ ~E,~H,D,False,0.19973918795585632,0.1719736009836197,0.25394922494888306,0.2512032687664032
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande mening?
+Alla älskar Raymond, eller inte.",L,~L,L • ~L,L ∨ ~L,D,False,0.03467666730284691,0.12155307829380035,0.5167737603187561,0.26847633719444275
+Välj den bästa översättningen till predikatlogik. Alla kungar är lyckligare än alla fattiglappar. (Kx: x är en kung; Px: x är en fattiglapp; Lxy: x är lyckligare än y),(∀x)[Kx ⊃ (∀y)(Py ⊃ Lxy)],(∀x)[Kx ⊃ (∀y)(Lxy ⊃ Py)],(∀x)(∀y)[(Kx • Py) ⊃ Lyx],(∀x)[(Kx • (∀y)(Py)) ⊃ Lxy],A,False,0.01795797608792782,0.047545816749334335,0.41789740324020386,0.4496770203113556
+"Konstruera en fullständig sanningstabell för följande par av påståenden. Använd sedan sanningstabellerna för att avgöra om påståendena är logiskt ekvivalenta eller motsägelsefulla. Om inte, avgör om de är konsistenta eller inkonsistenta. Motivera dina svar.
+(~M ⊃ ~N) ∨ (O ≡ N) och (~M · N) · [(~O ∨ ~N) · (O ∨ N)]",Logiskt ekvivalenta,Motsägelsefulla,"Varken logiskt ekvivalenta eller motsägelsefulla, men konsistenta",Inkonsistenta,B,False,0.020955335348844528,0.03235946223139763,0.619290292263031,0.1998841017484665
+"Vilken av följande påståenden är en omedelbar (en-stegs) följd i PL av givna premisser?
+E ⊃ ~F
+~F ⊃ G
+~G",E ⊃ F,F ⊃ G,G ⊃ E,~~F,D,False,0.284322589635849,0.22611001133918762,0.1816079318523407,0.18598096072673798
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+E ⊃ (F ∨ ~G)
+F ⊃ (~E ∨ ~G) / ~(E ≡ F)",Giltigt,"Ogiltigt. Motexempel när E, F och G är sanna",Ogiltigt. Motexempel när E och F är sanna och G är falsk,"Ogiltigt. Motexempel när E, F och G är falska",C,False,0.12317393720149994,0.28600093722343445,0.10229334980249405,0.19275428354740143
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+H ≡ (~I ∨ J)
+H ∨ ~J / ~I",Giltigt,"Ogiltigt. Motexempel när H, I och J är falska",Ogiltigt. Motexempel när H och I är sanna och J är falsk,Ogiltigt. Motexempel när I är sann och H och J är falska,D,False,0.18562383949756622,0.24232225120067596,0.11128230392932892,0.1959819495677948
+Välj den bästa översättningen till predikatlogik. Vissa brandmän räddar offer från fara. (Dx: x är fara; Fx: x är brandman; Vx: x är offer; Rxyz: x räddar y från z),(∃x){Fx • (∀y)[Dy ⊃ (∃z)(Vz • Rxyz)]},(∃x){Fx • (∃y)[Vy • (∃z)(Dz • Rxyz)]},(∃x){Fx • (∃y)(∃z)[(Vy • Dz) • Rxzy]},(∀x){Fx ⊃ (∃y)[Vy . (∃z)(Dz • Rxyz)]},B,False,0.025968292728066444,0.03815377131104469,0.34411928057670593,0.523294985294342
+"Identifiera antecedenten i följande konditional utsaga: Universitetet höjer undervisningsavgifterna om, och endast om, både guvernören godkänner det och styrelsen rekommenderar det.",Universitetet höjer undervisningsavgifterna.,Guvernören godkänner det.,Styrelsen rekommenderar det.,Ingen av ovanstående,D,False,0.3816030025482178,0.14823254942893982,0.233064666390419,0.17921535670757294
+Välj det bästa översättningen till predikatlogik. Alla planeter är mindre än Jupiter. (j: Jupiter; Px: x är en planet; Sxy: x är mindre än y),(∃x)(Px • Sxj),(∀x)(Px • Sxj),(∀x)(Px ⊃ Sjx),(∀x)(Px ⊃ Sxj),D,False,0.02440328523516655,0.754619300365448,0.05106864497065544,0.12747591733932495
+Välj den bästa översättningen till predikatlogik. José presenterar Wilma för Kevin. (j: José; k: Kevin; w: Wilma; Ixyz: x presenterar y för z),Iwkj,Ijwk,Iwjk,Ijkw,B,False,0.03146108239889145,0.051735978573560715,0.6360688805580139,0.22929008305072784
+Välj den bästa översättningen till predikatlogik: Inga artefakter är människor.,~Pa,(∀x)(Ax ⊃ ~Px),~Ap,(∀x)(Ax • ~Px),B,False,0.014098421670496464,0.07780073583126068,0.5471170544624329,0.326038658618927
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar motexempel. (Det kan finnas andra motexempel också.)
+P ⊃ Q
+Q · R / ~P · R",Giltigt,"Ogiltigt. Motexempel när P, R och Q är sanna",Ogiltigt. Motexempel när P och Q är sanna och R är falsk,Ogiltigt. Motexempel när R och Q är sanna och P är falsk,B,True,0.10620500892400742,0.22802887856960297,0.09467190504074097,0.1988869160413742
+Välj den bästa översättningen till predikatlogik. Marco flyttar från Italien till Spanien. (i: Italien; m: Marco; s: Spanien; Mxyz: x flyttar till y från z),Msim,Mmis,Mims,Mmsi,D,False,0.011487062089145184,0.059264376759529114,0.6737450957298279,0.21164897084236145
+"Välj den bästa engelska tolkningen av den givna förutsättningen, med följande översättningstabell: Ax: x är en lägenhet Hx: x är ett hus Lx: x är stort Bxy: x är större än y (∀x){Ax ⊃ (∀y)[(Hy • Ly) ⊃ ∼Bxy]}",Alla lägenheter är inte större än något stort hus.,Ingen lägenhet är större än något stort hus.,Alla stora hus är inte större än någon lägenhet.,Inget stort hus är större än alla lägenheter.,B,True,0.155857115983963,0.3622169494628906,0.11420271545648575,0.320082426071167
+"Konstruera en fullständig sanningstabell för följande argument. Använd sedan sanningstabellen för att bestämma om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+J ≡ ~K
+J ∨ L
+~K / L",Giltigt,Ogiltigt. Motexempel när J och K är sanna och L är falskt,Ogiltigt. Motexempel när J är sant och K och L är falskt,Ogiltigt. Motexempel när K är sant och J och L är falskt,C,False,0.14233456552028656,0.21382400393486023,0.1211787685751915,0.18679501116275787
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande mening?
+Pablo kommer att åka till affären om, och endast om, hans bror kör honom och betalar för bensin.",(P ≡ D) ≡ G,(D • G) ⊃ P,P ⊃ (D • G),P ≡ (D • G),D,False,0.06052780523896217,0.10655063390731812,0.407925546169281,0.32013067603111267
+" Använd indirekta sanningstabeller för att avgöra om varje uppsättning påståenden är konsistent. Om uppsättningen är konsistent, välj ett alternativ med en konsistent värdering. (Det kan finnas andra konsistenta värderingar.)
+ D ≡ E
+ F ∨ D
+ ~E · ~F",Inkonsistent,"Konsistent. Konsistent värdering när D, E och F är sanna",Konsistent. Konsistent värdering när D och E är sanna och F är falskt,Konsistent. Konsistent värdering när D och F är sanna och E är falskt,A,False,0.023894207552075386,0.3855498731136322,0.1681331992149353,0.14766329526901245
+"Vilken av följande formler av PL är den bästa symboliseringen av följande mening?
+Restaurangen serverar paj eller ostkaka eller glass till efterrätt.",P ∨ (C ∨ I),(P ∨ C) ∨ I,P ∨ C ∨ I,Alternativ A och B,D,False,0.1606568545103073,0.29065409302711487,0.2962561547756195,0.14798428118228912
+"Vilken av följande formler av PL är den bästa symboliseringen av följande mening?
+Om Beth cyklar, kommer hon till jobbet tidigare.",B ⊃ W,W ⊃ B,B ≡ W,Både A och B,A,False,0.34202879667282104,0.4382983446121216,0.0828264057636261,0.07286632061004639
+Välj den bästa översättningen till predikatlogik: Antingen heter Taylor eller Eric en lattepojke.,Lt ∨ Le,Lx ∨ Ly,tL ∨ eL,Tl ⊃ El,A,False,0.10500087589025497,0.12071956694126129,0.45840370655059814,0.27486586570739746
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+E ⊃ F
+G ⊃ ~F / ~G ∨ ~E",Giltigt,"Ogiltigt. Motexempel när E, F och G är sanna",Ogiltigt. Motexempel när E och G är sanna och F är falskt,Ogiltigt. Motexempel när F och G är sanna och E är falskt,A,False,0.13006651401519775,0.27706772089004517,0.12648460268974304,0.19847042858600616
+"Använd indirekta sanningstabeller för att bestämma om varje uppsättning påståenden är konsistent. Om uppsättningen är konsistent, välj ett alternativ med en konsistent värdering. (Det kan finnas andra konsistenta värderingar.)
+A ⊃ (~B ∨ C)
+C ⊃ D
+A ∨ (B · ~D)
+A ≡ (B ⊃ D)",Inkonsistent,Konsistent. Konsistent värdering när A och D är sanna och B och C är falska,"Konsistent. Konsistent värdering när A, B och D är sanna och C är falsk",Konsistent. Konsistent värdering när C och D är sanna och A och B är falska,B,False,0.021130548790097237,0.13230836391448975,0.33114445209503174,0.1816384643316269
+"Konstruera en fullständig sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+M ∨ N
+~M · O / N",Giltigt,Ogiltigt. Motexempel när M och O är sanna och N är falsk,Ogiltigt. Motexempel när M är sann och O och N är falska,Ogiltigt. Motexempel när O är sann och M och N är falska,A,False,0.1257592886686325,0.28360408544540405,0.09888521581888199,0.17470672726631165
+"Vilket av följande påståenden är en omedelbar (ett steg) konsekvens i PL av de givna premisserna?
+U ⊃ W
+W ⊃ (X ≡ ~Y)
+(X ≡ ~Y) ⊃ Z
+~Z",U ⊃ Z,U ∨ W,~W,~(X ≡ ~Y),D,False,0.26682502031326294,0.2576359212398529,0.203488290309906,0.20085573196411133
+"Identifiera antecedenten av den följande betingade påståendet: Om inte Bina vinner sitt första spel, då vinner både Aardvarks och Chipmunks sina första spel.",Aardvarks vinner sitt första spel.,Bina vinner inte sitt första spel.,Chipmunks vinner sitt första spel.,Både Aardvarks och Chipmunks vinner sina första spel.,B,True,0.17092585563659668,0.47484973073005676,0.15114305913448334,0.16843870282173157
+Välj den bästa översättningen till predikatlogik. Holly älskar Frances. (f: Frances; h: Holly; Lxy: x älskar y),hLf,fLh,Lfh,Lhf,D,False,0.007885023020207882,0.0493042916059494,0.5184224843978882,0.36403849720954895
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar ett motexempel. (Det kan finnas andra motexempel också.)
+P ⊃ (Q ∨ R)
+(Q · S) ⊃ ~P
+~(~Q ∨ R) / ~P",Giltigt,"Ogiltigt. Motexempel när P, Q, R, och S är sanna",Ogiltigt. Motexempel när P och Q är sanna och R och S är falska,"Ogiltigt. Motexempel när P, R, och S är sanna och Q är falsk",C,False,0.17163041234016418,0.30799195170402527,0.09770575165748596,0.1857711672782898
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+T ∨ U
+W · T / U",Giltigt,Ogiltigt. Motexempel när T och W är sanna och U är falsk,Ogiltigt. Motexempel när T är sann och W och U är falska,Ogiltigt. Motexempel när W är sann och T och U är falska,B,True,0.09210100769996643,0.2913118004798889,0.09497042745351791,0.16335749626159668
+Identifiera antecedenten i följande villkor: Universitetet höjer studieavgiften om både guvernören godkänner det och styrelsen rekommenderar det.,Universitetet höjer studieavgiften.,Guvernören godkänner det.,Styrelsen rekommenderar det.,Guvernören godkänner det och styrelsen rekommenderar det.,D,True,0.15777301788330078,0.08725277334451675,0.3137619197368622,0.3926309049129486
+"Identifiera antecedenten i följande konditionala påstående: Restaurangen har inte ärter, så istället serverar de majs och potatis.",Restaurangen har ärter.,Restaurangen har inte ärter.,Restaurangen serverar majs.,Restaurangen serverar potatis.,B,True,0.3061743378639221,0.5377494692802429,0.023275982588529587,0.05295950174331665
+Välj den bästa översättningen till predikatlogik. Alla gelébönor är sötare än all frukt. (Fx: x är en frukt; Jx: x är en geléböna; Sxy: x är sötare än y),(∀x)[Fx ⊃ (∀y)(Jy ⊃ Sxy)],(∀x)(∀y)[(Fx • Jy) • Sxy],(∀x)(∀y)[Sxy ⊃ (Fy • Jx)],(∀x)[Jx ⊃ (∀y)(Fy ⊃ Sxy)],D,False,0.03770788758993149,0.061883021146059036,0.43463996052742004,0.4045768976211548
+"Identifiera slutsatsen i följande argument. Att världen är min idé är en sanning som gäller för varje levande varelse, men bara människan kan betrakta det. Genom att göra det uppnår han filosofisk visdom. Ingen sanning är mer absolut säker än att allt som finns för kunskap och därför är denna värld endast objekt i förhållande till subjekt, uppfattning av en uppfattare. Världen är en idé. (Arthur Schopenhauer, Världen som vilja och idé)",Världen är en idé.,"Att världen är min idé är en sanning som gäller för varje levande varelse, men bara människan kan betrakta det.",Genom att göra det uppnår han filosofisk visdom.,"Ingen sanning är mer absolut säker än att allt som finns för kunskap och därför är denna värld endast objekt i förhållande till subjekt, uppfattning av en uppfattare.",A,True,0.4644356071949005,0.2611665725708008,0.0897861123085022,0.142998605966568
+Välj den bästa översättningen till predikatlogik. Leo är längre än Cathy. (c: Cathy; l: Leo; Txy: x är längre än y),Tlc,Tcl,lTc,cTl,A,False,0.033161476254463196,0.12031389772891998,0.3381612002849579,0.36101794242858887
+"Konstruera en komplett sanningstabell för följande propositioner. Använd sedan sanningstabellerna för att avgöra om utsagorna är logiskt ekvivalenta eller motsägelsefulla. Om inte, avgör om de är koherenta eller inkonsekventa. Motivera dina svar. 
+C ⊃ (D ∨ C) och C · ~D",Logiskt ekvivalenta,Motsägelsefulla,"Inte logiskt ekvivalenta eller motsägelsefulla, men koherenta",Inkoherenta,C,True,0.04407455027103424,0.04715557396411896,0.5635095238685608,0.1831783503293991
+"Konstruera en fullständig sanningstabell för följande par av påståenden. Använd sedan sanningstabellerna för att avgöra om påståendena är logiskt ekvivalenta eller motsägande. Om ingen av dem, avgöra om de är förenliga eller oförenliga. Motivera dina svar.
+~O ⊃ P och O ∨ P",Logiskt ekvivalenta,Motsägande,"Varken logiskt ekvivalenta eller motsägande, men förenliga",Oförenliga,A,False,0.02232653647661209,0.022134291008114815,0.6647219061851501,0.14986161887645721
+"Använd indirekta sanningstabeller för att bestämma om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+(T · ~U) ⊃ ~W
+~W ⊃ X
+~Z ⊃ W
+~(X · Z) / T ⊃ U",Giltig,"Ogiltig. Motexempel när T, X och Z är sanna och U och W är falska","Ogiltig. Motexempel när T och X är sanna och U, W och Z är falska","Ogiltig. Motexempel när T, W och Z är sanna och U och X är falska",A,False,0.1332758069038391,0.295589417219162,0.08682418614625931,0.19669443368911743
+"Välj den bästa översättningen till predikatlogik: Cecilia krossar mitt hjärta om, och endast om, Maria antingen är ett problem eller en flicka.",Bc ≡ (Pm ∨ Gm),Bc ≡ (Pm • Gm),Bc ⊃ (Pm ∨ Gm),Cb ⊃ (Pm • Gm),A,False,0.044964857399463654,0.5112974047660828,0.2403906136751175,0.1607283055782318
+"Välj den bästa översättningen till predikatlogik: Ifall Delilah är i New York City, så är Juana i Bogota eller Layla är i San Juan.",Nd ⊃ (Bj • Sl),Dn ≡ (Bx • Ly),Nd ≡ (Bj • Sl),Nd ⊃ (Bj ∨ Sl),D,True,0.024582456797361374,0.03378802165389061,0.4447321593761444,0.4587252140045166
+"Använd följande nyckel för att översätta formeln för PL till naturliga, engelska meningar.
+A: Marina läser en Percy Jackson-bok.
+B: Izzy spelar Minecraft.
+C: Emily slutar arbeta.
+D: Russell lagar middag.
+E: Ashleigh tittar förbi.
+~ (A ⊃ B) • (B ⊃ ~E)","Det är inte så att Marinas läsning av en Percy Jackson-bok innebär att Izzy spelar Minecraft, men Izzy-spel innebär att Ashleigh inte tittar förbi.","Om Marina inte läser en Percy Jackson-bok, spelar Izzy Minecraft, vilket innebär att Ashleigh inte tittar förbi.","Marinas läsning av en Percy Jackson-bok innebär inte att Izzy spelar Minecraft, men Izzy spelar Minecraft förutsatt att Ashleigh inte tittar förbi.","Det är inte sant att Marina läser en Percy Jackson-bok bara när Izzy spelar Minecraft, men Izzy spelar Minecraft bara när Ashleigh tittar förbi.",A,False,0.07546249777078629,0.07330150902271271,0.2955606281757355,0.39496707916259766
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar ett motexempel. (Det kan finnas andra motexempel också.)
+(A ∨ B) ⊃ C
+C ⊃ ~D / D ⊃ A",Giltigt,"Ogiltigt. Motexempel när B, C och D är sanna och A är falsk",Ogiltigt. Motexempel när B och D är sanna och A och C är falska,"Ogiltigt. Motexempel när A, B och C är falska och D är sann",D,True,0.1788162887096405,0.10049086064100266,0.15792344510555267,0.23274222016334534
+"Välj den bästa engelska tolkningen av de givna argumenten i predikatlogik.
+Dh ⊃ ~Pt
+(∀x)Px ∨ (∀x)Mx
+~Mb	/ ~Dh","Om min huvudvärk är en dualistisk tillstånd, så är din kittling inte en fysisk tillstånd. Antingen är allt fysiskt eller allt mentalt. Men min brutna tå är inte ett mentalt tillstånd. Så min huvudvärk är inte en dualistisk tillstånd.","Om min huvudvärk är en dualistisk tillstånd, så är inte din kittling en fysisk tillstånd. Antingen är allt fysiskt eller allt mentalt. Men min brutna tå är inte ett mentalt tillstånd. Så min huvudvärk är inte en dualistisk tillstånd.","Om min huvudvärk är en dualistisk tillstånd, så är inte din kittling en fysisk tillstånd. Om allt är fysiskt så är allt mentalt. Men min brutna tå är inte ett mentalt tillstånd. Så min huvudvärk är inte en dualistisk tillstånd.","Om min huvudvärk är en dualistisk tillstånd, så är inte din kittling en fysisk tillstånd. Allt är antingen fysiskt eller mentalt. Men min brutna tå är inte ett mentalt tillstånd. Så min huvudvärk är inte en dualistisk tillstånd.",B,False,0.016103632748126984,0.28038227558135986,0.06319690495729446,0.47050583362579346
+"Vilket av följande påståenden är en omedelbar (en-stegs) konsekvens i PL av de givna premisserna?
+A ⊃ (B • C)
+~(B • C)
+A ∨ (D ∨ B)",A,~A,B,~B,B,False,0.46540915966033936,0.18670852482318878,0.12186813354492188,0.14892828464508057
+"Vilket av följande påståenden är en omedelbar (en-stegs) konsekvens i PL av de givna premisserna?
+(N ⊃ ~O) ⊃ (O ∨ Q)
+P ⊃ (N ⊃ ~O)
+N ⊃ P",P,N ⊃ ~O,O ∨ Q,~P,A,False,0.24184048175811768,0.1703573763370514,0.2025982290506363,0.2737402617931366
+Välj den bästa översättningen till predikatlogik. Earth isn't bigger than Jupiter. (e: Earth; j: Jupiter; Bxy: x är större än y),~Bje,Bej,Bje~,~Bej,D,False,0.11970935016870499,0.3041798174381256,0.22028924524784088,0.22147901356220245
+Identifiera den antecedenten för följande konditionella påstående: Binas vinst i sitt första spel är nödvändig för att antingen Aardvarks eller Chipmunks inte ska vinna sitt första spel.,Aardvarks vinner inte sitt första spel.,Bin vinner sitt första spel.,Chipmunks vinner inte sitt första spel.,Antingen Aardvarks eller Chipmunks vinner inte sitt första spel.,D,False,0.07418990135192871,0.08961240202188492,0.414469450712204,0.36348408460617065
+Identifiera antecedenten för följande villkorliga proposition: The Bees vinner sitt första spel endast om antingen Aardvarks eller Chipmunks inte vinner sina första spel.,Aardvarks vinner inte sitt första spel.,Bina vinner sitt första spel.,Chipmunks vinner inte sitt första spel.,Antingen Aardvarks eller Chipmunks vinner inte sina första spel.,B,False,0.028107775375247,0.02608962170779705,0.606218159198761,0.3097984194755554
+Välj den bästa översättningen till predikatlogiken: Vissa idrottare blir inte skadade.,~Ia,(∃x)(Ax • ~Ix),~Ai,(∃x)(Ix ∨ ~Ax),B,False,0.01460543554276228,0.3930433988571167,0.09478598833084106,0.4560791850090027
+"Konstruera en fullständig sanningstabell för följande par av påståenden. Använd sedan sanningstabellerna för att avgöra om påståendena är logiskt ekvivalenta eller motsägande. Om inte, bestäm om de är konsekventa eller inkonsekventa. Motivera dina svar.
+I ≡ ~H och ~(~I ≡ H)",Logiskt ekvivalenta,Motsägande,"Varken logiskt ekvivalenta eller motsägande, men konsekventa",Inkonsekventa,B,False,0.04058640077710152,0.03357307240366936,0.5897073149681091,0.1814645528793335
+"Använd indirekta sanningstabeller för att avgöra om varje uppsättning påståenden är samstämmiga. Om uppsättningen är samstämmig, välj ett alternativ med en konsekvent värdering. (Det kan finnas andra konsekventa värderingar.)
+(T ⊃ U) ⊃ (W ⊃ U)
+T ⊃ ~(U ⊃ X)
+(T ⊃ ~X) ⊃ W",Inkonsekvent,"Konsekvent. Konsekvent värdering när U, W och X är sanna och T är falskt",Konsekvent. Konsekvent värdering när W och X är sanna och T och U är falska,Konsekvent. Konsekvent värdering när T och U är sanna och W och X är falska,B,True,0.07319781929254532,0.5514241456985474,0.06098515912890434,0.09496907144784927
+"Välj den bästa översättningen till predikatlogik: Caroline är söt om, och endast om, Janet är förlovad med Brad.",Cs ⊃ Ej,Sc ≡ Ej,sC ≡ eJ,Sx ≡ Jy,B,False,0.0333203449845314,0.11052017658948898,0.4279186427593231,0.31915482878685
+"Vilken av de givna formelerna av PL är den bästa symboliseringen av följande mening?
+Antingen är Englands import av nötkött en tillräcklig förutsättning för Frankrikes subventionerade jordbruk eller så främjar Kina inte mänskliga rättigheter endast när Sydafrika tillhandahåller diamanter.",(E ⊃ F) ∨ (~C ⊃ S),(F ⊃ E) ∨ (S ⊃ ~C,(E ⊃ F) ∨ ~(S ≡ C),(E ⊃ F) ∨ (~C ≡ S),D,False,0.06479164212942123,0.10427438467741013,0.34708940982818604,0.34058845043182373
+"Använd följande nyckel för att översätta PL-formeln till naturliga, engelska meningar.
+A: Marina läser en bok om Percy Jackson.
+B: Izzy spelar Minecraft.
+C: Emily slutar arbeta.
+D: Russell lagar mat.
+E: Ashleigh tittar förbi.
+(~A ∨ ~B) ⊃ C","Om varken Marina läser en bok om Percy Jackson eller Izzy spelar Minecraft, slutar Emily arbeta.","Om det inte är fallet att både Marina läser en bok om Percy Jackson och Izzy spelar Minecraft, slutar Emily arbeta.",Antingen så innebär Marina att inte läsa en bok om Percy Jackson eller att Izzy inte spelar Minecraft att Emily slutar arbeta.,Att Emily slutar arbeta är ett tillräckligt villkor för att antingen Marina inte läser en bok om Percy Jackson eller att Izzy inte spelar Minecraft.,C,False,0.09276232868432999,0.10858841240406036,0.2702465355396271,0.3763425946235657
+"Identifiera slutsatsen i följande argument. Det finns de som använder predikatsvariabler; värdena på dessa variabler är attribut. Predikat efterfrågas i alla satser oavsett om det finns attribut att referera till eller inte. Dummy-predikatet 'F' används vanligtvis för exponeringsändamål. Om vi ska kvantifiera över attribut och referera till dem, tjänar tydligheten genom att använda igenkännbara variabler och distinkta namn för syftena, och inte blanda ihop dem med predikaten. (Quine, Filosofi om logik)",Det finns de som använder predikatsvariabler; värdena på dessa variabler är attribut.,Predikat efterfrågas i alla satser oavsett om det finns attribut att referera till eller inte.,Dummy-predikatet 'F' används vanligtvis för exponeringsändamål.,"Om vi ska kvantifiera över attribut och referera till dem, tjänar tydligheten genom att använda igenkännbara variabler och distinkta namn för syftena, och inte blanda ihop dem med predikaten.",D,True,0.001821107231080532,0.008783573284745216,0.12570764124393463,0.8024205565452576
+"Använd följande nyckel för att översätta denna formel på PL till naturliga, engelska meningar.
+A: Marina läser en bok av Percy Jackson.
+B: Izzy spelar Minecraft.
+C: Emily slutar jobba.
+D: Russell lagar mat.
+E: Ashleigh hälsar på.
+~C ∨ D",Om Emily inte slutar jobba så lagar Russell mat.,Emily slutar jobba om inte Russell lagar mat.,Emily slutar jobba om Russell inte lagar mat.,Emily slutar inte jobba om inte Russell lagar mat.,D,False,0.05362029746174812,0.06216980144381523,0.4471762478351593,0.25155994296073914
+Välj den bästa översättningen till predikatlogik: Sheena är en punkrocker.,Sx,xS,sP,Ps,D,True,0.14534401893615723,0.1529194712638855,0.22771377861499786,0.3478504717350006
+Välj den bästa översättningen till predikatlogik. Kevin introduceras till José av Wilma. (j: José; k: Kevin; w: Wilma; Ixyz: x introducerar y för z),Iwjk,Ijkw,Ikjw,Iwkj,D,False,0.04200046509504318,0.08930777758359909,0.6834902763366699,0.13725924491882324
+"Välj den bästa översättningen till predikatlogik: Om Eileen spelar fiol, sjunger Sherri.",Fe ∨ Ss,eF ⊃ Ss,Fe ∨ Es,Fe ⊃ Ss,D,True,0.01022846344858408,0.030132699757814407,0.14384284615516663,0.7829170823097229
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+~C ⊃ D
+D ⊃ C / C",Giltigt,Ogiltigt. Motexempel när C och D är sanna,Ogiltigt. Motexempel när C är sann och D är falsk,Ogiltigt. Motexempel när D är sann och C är falsk,A,False,0.12214986979961395,0.1944083422422409,0.08334744721651077,0.16983333230018616
+Välj den bästa översättningen till predikatlogik: Vissa blå hägrar migrerar.,(∀x)[(Hx • Bx) • Mx],(∃x)[(Hx • Bx) ⊃ Mx],(∀x)[(Hx • Bx) ⊃ Mx],(∃x)[(Hx • Bx) • Mx],D,False,0.022297855466604233,0.17920736968517303,0.4770156741142273,0.24772512912750244
+"Välj den bästa engelska tolkningen av de givna argumenten i predikatlogik.
+(∃x)(Cx • Ox)
+(∀x)[(~Cx ⊃ ~Bx) ⊃ ~Og]	/ ~Og","Some cookies have oatmeal. Om det inte är en cookie innebär det att det inte har chokladbitar, så den här kakan har inte havregryn. Så den här kakan har inte havregryn.","Some cookies have oatmeal. Om något inte är en cookie och inte har chokladbitar, har den inte havregryn. Så den här kakan har inte havregryn.",Some cookies have oatmeal. Om något inte har havregryn innebär det att det inte är en cookie och att det inte har chokladbitar. Så den här kakan har inte havregryn.,"Some cookies have oatmeal. Om det inte har chokladbitar innebär det att det inte är en cookie, så den här kakan har inte havregryn. Så den här kakan har inte havregryn.",A,False,0.011982389725744724,0.12994864583015442,0.07662532478570938,0.6412726640701294
+"Identifiera slutsatsen i följande argument. All psykologi har fastnat i moraliska fördomar och rädslor. Ingen har kommit nära att förstå det som utvecklingen av viljan till makt. Men om en person även börjar betrakta effekterna av hat, avund, begär, och lust att styra som villkor för livet, och dessutom som nödvändiga faktorer för den allmänna ekonomin av livet, då kommer han att börja må illa. Vid den här punkten börjar han att förlora sig själv, och seglar bortom moralen. Således blir psykologi igen vägen till grundläggande problem. (Friedrich Nietzsche, Beyond Good and Evil)",Alla psykologi har fastnat i moraliska fördomar och rädslor.,Ingen har kommit nära att förstå det som utvecklingen av viljan till makt.,"Om en person även börjar betrakta effekterna av hat, avund, begär, och lust att styra som villkor för livet, och dessutom som nödvändiga faktorer för den allmänna ekonomin av livet, då kommer han att börja må illa.",Psykologi blir igen vägen till grundläggande problem.,D,False,0.0021265996620059013,0.03703993931412697,0.8900010585784912,0.03756644204258919
+"Använd indirekta sanningstabeller för att avgöra om varje uppsättning av satser är samstämmiga. Om uppsättningen är samstämmig, välj ett alternativ med en samstämmig värdering. (Det kan finnas andra samstämmiga värderingar.)
+~N ≡ (O · P)
+~O ⊃ Q
+N · ~Q",Osamstämmigt,"Samstämmigt. Samstämmig värdering när N, O, och P är sanna och Q är falskt",Samstämmigt. Samstämmig värdering när N och O är sanna och P och Q är falska,Samstämmigt. Samstämmig värdering när N och P är sanna och O och Q är falska,C,False,0.06356260180473328,0.6146183609962463,0.0710432231426239,0.07767900079488754
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande mening?
+En person anses ha bott med dig under hela det nuvarande året om personen föddes eller dog under det nuvarande året och ditt hem var personens hem under hela tiden denne levde.",[(B ∨ D) • H] ⊃ L,[L ⊃ (B ∨ D)] • H,L ⊃ [(B ∨ D) • H],(B ∨ D • H) ⊃ L,A,False,0.0487491711974144,0.11241039633750916,0.3151220977306366,0.3667219281196594
+"Upprätta en fullständig sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+(O ≡ P) ∨ P / P ∨ ~O",Giltigt,Ogiltigt. Motexempel när O och P är sanna.,Ogiltigt. Motexempel när O är sann och P är falsk.,Ogiltigt. Motexempel när P är sann och O är falsk.,A,False,0.09581732749938965,0.3020259439945221,0.06206914409995079,0.17179732024669647
+Välj den bästa översättningen till predikatlogik: Leroy är dålig endast om DJ Khaled ropar hans namn.,Sk ≡ Bl,Bl ≡ Sk,Bx ⊃ Sy,Bl ⊃ Sk,D,False,0.01871812716126442,0.07445475459098816,0.4609004259109497,0.3921756148338318
+"Vilken av de givna formlerna i PL är den bästa symboliseringen av följande mening?
+Om antingen George antas eller Harry antas, då antas inte Ira.",(G ⊃ H) ∨ I,(G ∨ H) ⊃ I,(G ⊃ H) ∨ ~I,(G ∨ H) ⊃ ~I,D,True,0.08015090972185135,0.15719598531723022,0.3156159818172455,0.32890307903289795
+"Välj den bästa översättningen till predikatlogik: Ms. Jackson lånade mig lite socker, men varken Janet eller Latoya gjorde det.",Lm ∨ ~(Jl ∨ Ll),Lm • ~(Lj • Ll),Lm • ~(Lj ∨ Ll),Lm ∨ ~(Lj • Ll),C,True,0.01915995590388775,0.04837140440940857,0.5921111702919006,0.27199098467826843
+Välj den bästa översättningen till predikatlogik. Vissa djur försummas av grymma människor. (Ax: x är ett djur; Cx: x är grym; Px: x är en person; Nxy: x försummar y),(∃x)[(Ax • Cx) • (∃y)(Py • Nyx)],(∃x)[(Cx • Px) • (∃y)(Ay • Nxy)],(∃x)[(Ax • Px) • (∃y)(Cy • Nxy)],(∃x)(∃y){[(Ax • Cy) • Py] • Nxy)]},B,False,0.04567418619990349,0.06189094856381416,0.5150080919265747,0.29469579458236694
+"Använd indirekta sanningstabeller för att avgöra om varje uppsättning påståenden är samstämmiga. Om uppsättningen är samstämmig, välj ett alternativ med en samstämmig värdering. (Det kan finnas andra samstämmiga värderingar.)
+(E ⊃ F) ⊃ G
+(~E ∨ F) ≡ (H ∨ I)
+I ⊃ (J ⊃ ~H)
+~G ⊃ ~J",Inkonsistent,"Samstämmig. Samstämmig värdering när E är sann och F, G, H, I, och J är falska","Samstämmig. Samstämmig värdering när E är sann och H är sann och F, G, I, och J är falska","Samstämmig. Samstämmig värdering när E är sann och I är sann och F, G, H, och J är falska",B,True,0.06076250597834587,0.5694041848182678,0.09617001563310623,0.07520677149295807
+Välj den bästa översättningen till predikatlogik: Vissa studenter arbetar hårt.,(∃x)(Wx ∨ Sx),(∃x)(Sx ∨ Wx),(∃x)(Sx • Wx),(∃x)(Sx ⊃ Wx),C,False,0.06646879762411118,0.11342060565948486,0.31214460730552673,0.46088531613349915
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande utsaga?
+Antingen är Englands import av nötkött inte en nödvändig förutsättning för att Frankrike ska subventionera jordbruk, eller så främjar Kina de mänskliga rättigheterna om Sydafrika levererar diamanter.",(~F ⊃ E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ S),(~F ⊃ E) ∨ (C ≡ S),~(F ⊃ E) ∨ (S ⊃ C),D,False,0.06985374540090561,0.11652182042598724,0.41293635964393616,0.24917443096637726
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+~A · ~B
+(A ∨ C) ∨ B / C",Giltigt,Ogiltigt. Motexempel när A och B är sanna och C är falsk,Ogiltigt. Motexempel när A är sann och B och C är falska,Ogiltigt. Motexempel när B är sann och A och C är falska,A,False,0.12975317239761353,0.14081566035747528,0.1462891548871994,0.24299226701259613
+Välj den bästa översättningen till predikatlogik. Alla fåglar bor i något fågelbo. (Bx: x är en fågel; Nx: x är ett fågelbo; Lxy: x bor i y),(∀x)(∀y)[(Bx • Ny) ⊃ Lxy],(∀x)[Bx ⊃ (∃y)(Ny • Lxy)],(∀x)[(∃y)(Ny • Bx) ⊃ Lxy],(∀x)(∃y)[(Bx • Ny) ⊃ Lxy],B,False,0.009427841752767563,0.017640961334109306,0.6058191061019897,0.28514111042022705
+"Identifiera slutsatsen i följande argument. Utilitarism teori är generad av möjligheten att en nytto monster existerar. En nytto monster får enorma fördelar i nytta, större än den nytta som förloras av uppoffringar som andra gör. Uppoffringarna av till och med stora grupper av människor uppvägs av fördelarna av nytto monstret. Teorin verkar kräva att vi alla offras i monstrets gap för att öka den totala nyttan. (Robert Nozick, Anarchy, State och Utopia)",Utilitarism teori är generad av möjligheten att en nytto monster existerar.,En nytto monster får enorma fördelar i nytta.,En nytto monster får fördelar i nytta som är större än den nytta som förloras av uppoffringar som andra gör.,Uppoffringarna av till och med stora grupper av människor uppvägs av fördelarna av nytto monstret.,A,False,0.046803317964076996,0.08906730264425278,0.6535512804985046,0.18669530749320984
+"Använd följande nyckel för att översätta formeln för PL till naturliga, engelska meningar.
+A: Marina läser en Percy Jackson-bok.
+B: Izzy spelar Minecraft.
+C: Emily sluta arbeta.
+D: Russell lagar middag.
+E: Ashleigh tittar förbi.
+(A ∨ ~E) ≡ (D • ~B)",Antingen Marina som läser en Percy Jackson-bok eller att Ashleigh inte tittar förbi är en nödvändig förutsättning för att både Russell ska laga middag och Izzy inte spelar Minecraft.,Antingen att Marina läser en Percy Jackson-bok eller att Ashleigh inte tittar förbi är en nödvändig och tillräcklig förutsättning för att Russell ska laga middag och Izzy ska spela Minecraft.,Marina läser en Percy Jackson-bok såvida inte Ashleigh tittar förbi endast om både Russell lagar middag och Izzy inte spelar Minecraft.,Antingen Marina som läser en Percy Jackson-bok eller att Ashleigh inte tittar förbi bara i fallet att både Russell lagar middag och Izzy inte spelar Minecraft.,D,True,0.08750233054161072,0.09949604421854019,0.20585352182388306,0.46242186427116394
+"Vilken av de givna formelerna för PL är den bästa symboliseringen av följande mening?
+Brittany gillar fisk och ödlor, men inte katter.",F • L • ~C,(F • L) • ~C,(F • L) ∨ ~C,C • (F • L),B,False,0.1134488433599472,0.3289601802825928,0.3923164904117584,0.0931328758597374
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande mening?
+Om antingen Harry registrerar sig eller George inte registrerar sig, då Jim registrerar sig.",H ∨ (~G ⊃ J),~(H ∨ G) ⊃ J,(H ∨ ~G) ⊃ J,(H ⊃ ~G) ∨ J,C,True,0.09319836646318436,0.10280624777078629,0.36108922958374023,0.34306973218917847
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellet för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+~X ⊃ Y
+Y ⊃ Z
+~Z / ~X",Giltig,"Ogiltig. Motexempel: X, Y och Z är sanna",Ogiltig. Motexempel: Y och Z är sanna och Z är falsk,Ogiltig. Motexempel: X är sann och Y och Z är falska,D,True,0.20490588247776031,0.18413525819778442,0.13569825887680054,0.217542827129364
+ Välj den bästa översättningen till predikatlogik. Några vänliga personer hjälper några hotade arter. (Ex: x är hotad; Kx: x är vänlig; Px: x är en person; Sx: x är en art; Hxy: x hjälper y),(∃x){(Kx • Px) • (∃y)[(Ey • Sy) • Hxy]},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hxy},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hyx},(∃x)(∃y){[(Kx • Px) • (Ey • Sy)] ⊃ Hxy},A,False,0.012954773381352425,0.03968688100576401,0.4672248363494873,0.3860154151916504
+"Välj den bästa engelska tolkningen av den givna propositionen, med hjälp av följande översättning: Ax: x är en lägenhet Hx: x är ett hus Lx: x är stort Bxy: x är större än y (∀x)[Ax ⊃ (∃y)(Hy • Bxy)]",Varje lägenhet är större än något hus.,Varje hus är större än alla lägenheter.,Varje hus är större än någon lägenhet.,Något hus är större än alla lägenheter.,A,False,0.03154098615050316,0.06999649852514267,0.38484349846839905,0.4593445062637329
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+Q ≡ R
+~(S ∨ Q) / R",Giltigt,Ogiltigt. Motexempel när Q och S är sanna och R är falsk,Ogiltigt. Motexempel när Q är sann och S och R är falsk,"Ogiltigt. Motexempel när Q, S, och R är falsk",D,False,0.134449303150177,0.2600213289260864,0.09808437526226044,0.1534668654203415
+Identifiera antecedenten för följande konditionella påstående: Universitetet höjer endast studieavgiften om både guvernören godkänner det och styrelsen rekommenderar det.,Universitetet höjer studieavgiften.,Guvernören godkänner det.,Styrelsen rekommenderar det.,Guvernören godkänner det och styrelsen rekommenderar det.,A,False,0.20355533063411713,0.11516011506319046,0.26499345898628235,0.354083389043808
+"Vilken av följande påståenden är en omedelbar (en-stegs) följd i PL av de givna förutsättningarna?
+(A ∨ B) ⊃ (C ∨ D)
+A ∨ B
+~C",~A ∨ ~B,~~C,C ∨ D,(A ∨ B) ⊃ D,C,False,0.11412613093852997,0.08040748536586761,0.30039799213409424,0.3110617995262146
+"Identifiera antecedenten i följande villkorsproposition: När universitetet höjer undervisningsavgifterna, då antingen godkänner guvernören detta eller så förhindrar inte styrelsen det.",Universitetet höjer undervisningsavgifterna.,Guvernören godkänner detta.,Styrelsen förhindrar detta.,Styrelsen förhindrar inte detta.,A,True,0.4221474826335907,0.07950242608785629,0.2349940687417984,0.19055280089378357
+Välj den bästa översättningen till predikatlogik. Marco flyttar inte från Spanien till Italien. (i: Italien; m: Marco; s: Spanien; Mxyz: x flyttar till y från z),~Mmsi,M~mis,~Mmis,M~msi,C,True,0.008387994952499866,0.0362875796854496,0.5032655596733093,0.41565704345703125
+"Konstruera en fullständig sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar ett motexempel. (Det kan finnas andra motexempel också.)
+~S ∨ T
+~S · U
+~T ∨ U / T · U",Giltigt,"Ogiltigt. Motexempel när S, T och U är sanna",Ogiltigt. Motexempel när S och U är sanna och T är falskt,Ogiltigt. Motexempel när U är sant och S och T är falska,D,False,0.13364727795124054,0.21999603509902954,0.11174830049276352,0.2174554020166397
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande mening?
+Läkare är hjälpsamma om inte deras patienter är oartiga.",H ≡ R,H • R,H ∨ ~R,H ∨ R,D,False,0.034907251596450806,0.31455469131469727,0.3210856020450592,0.2487824708223343
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+L ⊃ [(M ∨ ~N) ⊃ O]
+(N ⊃ O) ⊃ (~P ⊃ Q)
+R ⊃ ~Q / L ⊃ (R ⊃ P)",Giltigt,"Ogiltigt. Motexempel när L, M, O, Q och R är sanna och N och P är falska","Ogiltigt. Motexempel när L, N, O, Q och R är sanna och M och P är falska","Ogiltigt. Motexempel när L, N och R är sanna och M, O, P och Q är falska",D,False,0.15977829694747925,0.2997981011867523,0.11183635890483856,0.16599932312965393
+"Identifiera slutsatsen i följande argument. Känslan av ett begrepp förväntas bestämma dess referens. Men referensen kan variera utan någon skillnad i tanke. Så, begreppens känslor måste kunna variera utan variation i tanke. Så, våra tankar bestämmer inte begreppens betydelser; betydelser är inte i huvudet. (Hilary Putnam)",Känslan av ett begrepp förväntas bestämma dess referens.,Men referensen kan variera utan någon skillnad i tanke.,Referensen kan variera utan någon skillnad i tanke.,Våra tankar bestämmer inte begreppens betydelser; betydelser är inte i huvudet.,D,False,0.005506405606865883,0.042989592999219894,0.5573582649230957,0.3795144855976105
+"Konstruera en komplett sanningstabell för följande par av propositioner. Använd sedan sanningstabellerna för att avgöra om påståendena är logiskt ekvivalenta eller motsägelsefulla. Om ingen av dem, avgör om de är förenliga eller oförenliga. Motivera dina svar.
+(G ∨ ~H) ⊃ G och ~G ≡ (~H · G)",Logiskt ekvivalenta,Motsägelsefulla,"Varken logiskt ekvivalenta eller motsägelsefulla, men förenliga",Oförenliga,C,True,0.03344429284334183,0.03194863721728325,0.6067242622375488,0.1883290708065033
+"Vilken av de givna formlerna för PL är den bästa symboliseringen av följande mening?
+Antingen är Englands import av nötkött en nödvändig förutsättning för att Frankrike ska subventionera jordbruket eller Kinas främjande av mänskliga rättigheter är inte en tillräcklig förutsättning för att Sydafrika ska tillhandahålla diamanter.",(E ≡ F) ∨ ~(C ≡ S),(E ≡ F) ∨ (~C ⊃ S),(E ⊃ F) ∨ ~(C ⊃ S),(F ⊃ E) ∨ ~(C ⊃ S),D,False,0.05896884202957153,0.18090073764324188,0.3291459083557129,0.3010135293006897
+"Välj den bästa engelska tolkningen av de givna argumenten i predikatlogik.
+Wn ∨ Wm
+(∀x)[Lx ⊃ (Dx ⊃ ~Wx)]
+Ln • Dn	/ ~(∀x)~Wx",Antingen arbetar Nancy eller Marvin. Alla advokater är inte på jobbet om de är ute och äter. Nancy är en advokat och är ute och äter. Så inte allt är inte på jobbet.,Antingen arbetar Nancy eller Marvin. Alla advokater är på middag om de inte är på jobbet. Nancy är en advokat och är ute och äter. Så inte allt är inte på jobbet.,Antingen arbetar Nancy eller Marvin. Alla advokater är på middag om de inte är på jobbet. Nancy är en advokat och är ute och äter. Så inte allt är på jobbet.,Antingen arbetar Nancy eller Marvin. Alla advokater är inte på jobbet om de är ute och äter. Nancy är en advokat och är ute och äter. Så inte allt är på jobbet.,A,False,0.024820532649755478,0.2774604260921478,0.07037371397018433,0.4984995126724243
+"Identifiera slutsatsen i följande argument. Kom ihåg att ta bort alla slutsatsindikatorer. Det är fel för samhället att döda en mördare. Det här följer av den anledningen att om en mördare har fel när han dödar sitt offer, så har samhället också fel när det dödar mördaren. Och en mördare har fel när han dödar sitt offer.",Det är fel för samhället att döda en mördare.,"Det här följer av den anledningen att om en mördare har fel när han dödar sitt offer, så har samhället också fel när det dödar mördaren.","Om en mördare har fel när han dödar sitt offer, så har samhället också fel när det dödar mördaren.",Och en mördare har fel när han dödar sitt offer.,A,True,0.3400580585002899,0.2704748809337616,0.2179453819990158,0.11327752470970154
+"Vilket av följande påståenden är inte en omedelbar (ettstegs) konsekvens i PL av de angivna premisserna?
+I ⊃ (J ≡ K)
+(J ≡ K) ⊃ (L ∨ M)
+I ⊃ ~L",~L,J ≡ K,I ⊃ (L ∨ M),~L ⊃ (J ≡ K),D,False,0.08046579360961914,0.2016153335571289,0.23657158017158508,0.22840696573257446
+"Konstruera en fullständig sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+I ≡ ~J
+I ∨ J / I",Giltigt,Ogiltigt. Motexempel när I och J är sanna,Ogiltigt. Motexempel när I är sann och J är falsk,Ogiltigt. Motexempel när J är sann och I är falsk,D,True,0.1036447286605835,0.17808641493320465,0.06929993629455566,0.18909169733524323
+Välj den bästa översättningen till predikatlogik: Vissa människor har tur.,(∃x)(Fx • Lx),Fl,Lf,(∀x)(Fx • Lx),A,False,0.05341775342822075,0.012247023172676563,0.31811970472335815,0.5800137519836426
+Välj den bästa översättningen till predikatlogik. Alexis hälsas av Ben. (a: Alexis; b: Ben; Gxy: x hälsar y),Gab,~Gba,aGb,Gba,D,False,0.01203703973442316,0.031166430562734604,0.5228754281997681,0.3594503104686737
+Välj den bästa översättningen till predikatlogik: Inte alla humrar är röda.,~(∀x)(Lx ⊃ Rx),~(∃x)(Lx ⊃ Rx),~(∃x)(Lx • Rx),~(∀x)(Lx • Rx),A,False,0.07872693240642548,0.5240626931190491,0.05183127149939537,0.26700982451438904
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+H ≡ (I · ~J)
+K ≡ ~H
+~(K ⊃ J) / I ≡ J",Giltigt,"Ogiltigt. Motexempel när I, H och K är sanna och J är falsk",Ogiltigt. Motexempel när I och H är sanna och J och K är falska,"Ogiltigt. Motexempel när K är sann och I, H och J är falska",A,False,0.17130644619464874,0.2895234227180481,0.10854831337928772,0.18812932074069977
+"Konstruera en fullständig sanningstabell för följande par av propositioner. Använd sedan sanningstabellerna för att avgöra om uttalandena är logiskt ekvivalenta eller motsägelsefulla. Om varken eller, avgör om de är konsistenta eller inkonsistenta. Motivera dina svar.
+~(J ∨ K) · L och (L ⊃ J) · K",Logiskt ekvivalenta,Motsägelsefulla,"Varken logiskt ekvivalenta eller motsägelsefulla, men konsistenta",Inkonsistenta,D,False,0.018293051049113274,0.020735109224915504,0.6031482219696045,0.19482558965682983
+Välj den bästa översättningen till predikatlogik: Alla första års studenter tar en simtest.,(∀x)(Sx ⊃ Fx),(∀x)(Fx ⊃ Sx),(∀x)(Fx ∨ Sx),(∀x)(Fx ≡ Sx),B,False,0.16033326089382172,0.1193169355392456,0.4092683792114258,0.26985129714012146
+Välj den bästa översättningen till predikatlogik: Johnny kom sent.,jL,Lj,Cj ∨ Lj,Lx,B,False,0.15563485026359558,0.24659381806850433,0.5149209499359131,0.046884775161743164
+Välj den bästa översättningen till predikatlogik: Ingen senior utexamineras utan huvudämne.,(∀x)(Sx ⊃ ~Gx),~(∀x)(Sx ⊃ Gx),(∀x)( ~Sx ⊃ ~Gx),(∀x) ~(Sx ⊃ ~Gx),A,False,0.019755279645323753,0.08088880777359009,0.5240357518196106,0.3391014039516449
+"Identifiera slutsatsen i följande argument. Ur ett historiskt perspektiv är genetik en ung vetenskap. Principerna som styr arvsegenskaper beskrevs för mindre än 150 år sedan. Dessutom återupptäcktes arvlagar runt sekelskiftet, men ändå förstod man inte riktigt vikten av DNA förrän på 1950-talet.",Men ändå förstod man inte riktigt vikten av DNA förrän på 1950-talet.,Vikten av DNA förstods inte riktigt förrän på 1950-talet.,Ur ett historiskt perspektiv är genetik en ung vetenskap.,Principerna som styr arvsegenskaper beskrevs för mindre än 150 år sedan.,C,True,0.15778475999832153,0.2666313946247101,0.4918978214263916,0.06644237786531448
+"Vilken av följande PL-formler är den bästa symboliseringen av följande påstående?
+Antingen är Englands import av nötkött en nödvändig förutsättning för att Frankrike ska subventionera jordbruket eller så främjar Kina mänskliga rättigheter förutsatt att Sydafrika inte levererar diamanter.",(E ⊃ F) ∨ (C ≡ ~S),(F ⊃ E) ∨ (~S ≡ C),(E ⊃ F) ∨ (S ⊃~C),(F ⊃ E) ∨ (~S ⊃ C),D,False,0.06835194677114487,0.12441601604223251,0.4001486897468567,0.25666090846061707
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande mening?
+Antingen är Englands import av nötkött en tillräcklig villkor för att Frankrikes subventionering av jordbruket ska ske, eller så är Kinas främjande av mänskliga rättigheter en nödvändig villkor för Sydafrikas leverans av diamanter.",(E ⊃ F) ∨ (S ⊃ C),(F ⊃ E) ∨ (C ⊃ S),(E ⊃ F) ∨ (C ⊃ S),(F ⊃ E) ∨ (S ⊃ C),A,False,0.06897429376840591,0.13407471776008606,0.3889397382736206,0.28135403990745544
+"Vilken av de givna PL-formlerna är den bästa symboliseringen av följande mening?
+Dylan gillar varken matematik eller vetenskap.",M ∨ S,~(M • S),~(M ∨ S),~M ∨ ~S,C,True,0.04166358709335327,0.2352820187807083,0.4424118399620056,0.1989012509584427
+Välj den bästa översättningen till predikatlogik: Alla robotar är artefakter.,(∀x)(Ax ∨ Rx),(∀x)(Ax • Rx),(∀x)(Rx ⊃ Ax),(∀x)(Rx • Ax),C,True,0.063885398209095,0.30551937222480774,0.32122939825057983,0.26390114426612854
+" Vilken av de givna PL-formlerna är den bästa symboliseringen av följande mening?
+Eftersom universitetet höjde studieavgiften godkände presidenten det och styrelsen förhindrade det inte.",(P • ~B) ⊃ U,(U ⊃ P) • B,U ⊃ (P • ~B),U ⊃ (P ∨ ~B),C,False,0.047768473625183105,0.271384596824646,0.2225572019815445,0.3498806059360504
+Identifiera slutsatsen i följande argument. Vi bör inte avskaffa dödsstraff. Om vi gör det kommer fängelserna att bli mer överfulla. Om fängelserna blir mer överfulla behöver vi bygga fler fängelser. Och vi vill inte bygga fler fängelser.,Vi bör inte avskaffa dödsstraff.,Om vi gör det kommer fängelserna att bli mer överfulla.,Om fängelserna blir mer överfulla behöver vi bygga fler fängelser.,Vi behöver bygga fler fängelser.,A,True,0.511716365814209,0.1756969541311264,0.18887034058570862,0.07420516014099121
+"Vilken av de givna formlerna för PL är den bästa symboliseringen av följande mening?
+Antingen är det inte så att England importerar nötkött är en nödvändig förutsättning för att Frankrike subventionerar jordbruket, eller så främjar Kina mänskliga rättigheter om och endast om Sydafrika inte levererar diamanter.",(F ⊃ ~E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ ~S),~(F ⊃ E) ∨ (~S ⊃ C),(F ⊃ E) ∨ (C ≡ ~S),A,False,0.05612858384847641,0.14678597450256348,0.3027726709842682,0.3524787127971649
+"Använd indirekta sanningstabeller för att avgöra om följande argument är giltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+(K · L) ⊃ M
+N ⊃ ~M
+N ∨ K / L ⊃ K",Giltigt,"Ogiltigt. Motexempel när L, M och N är sanna och K är falsk",Ogiltigt. Motexempel när L och M är sanna och K och N är falsk,Ogiltigt. Motexempel när L och N är sanna och K och M är falsk,D,False,0.11717728525400162,0.29816699028015137,0.10869482904672623,0.19437283277511597
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att bestämma om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar en motexempel. (Det kan finnas andra motexempel också.)
+(G ≡ H) · ~I
+~G ∨ (~H ∨ I) / G",Giltigt,Ogiltigt. Motexempel när H och I är sanna och G är falsk,Ogiltigt. Motexempel när H är sann och I och G är falsk,"Ogiltigt. Motexempel när H, I och G är falsk",D,False,0.12560679018497467,0.2757522463798523,0.10395348817110062,0.1593923717737198
+"Konstruera en komplett sanningstabell för följande argument. Använd sedan sanningstabellen för att avgöra om argumentet är giltigt eller ogiltigt. Om argumentet är ogiltigt, välj ett alternativ som presenterar ett motexempel. (Det kan finnas andra motexempel också.)
+~ (M ≡ ~N)
+M / N",Giltig,Ogiltig. Motexempel när M och N är sanna,Ogiltig. Motexempel när M är sann och N är falsk,Ogiltig. Motexempel när N är sann och M är falsk,A,False,0.11435656249523163,0.2663046717643738,0.09890639781951904,0.1692247837781906
+Välj det bästa översättningen till predikatlogik. Någon VD är rikare än alla andra. (Cx: x är en VD; Px: x är en person; Wxy: x är rikare än y),(∃x)[Cx • (∀y)(Py • Wxy)],(∃x)[Cx ⊃ (∀y)(Py ⊃ Wxy)],(∃x)[Cx • (∀y)(Py ⊃ Wxy)],(∀x)[Px ⊃ (∃y)(Cy ⊃ Wxy)],C,True,0.029755299910902977,0.06421428173780441,0.5507186055183411,0.2823992967605591
+Välj den bästa översättningen till predikatlogik. Alla barn går till någon skola. (Cx: x är ett barn; Sx: x är en skola; Gxy: x går till y),(∀x)(∃y)[(Cx • Sy) • Gxy),(∀x)[Sx ⊃ (∃y)(Cy • Gxy)],(∀x)[Cx ⊃ (∃y)(Sy • Gxy)],(∀x)[Sx • (∃y)(Cy • Gxy)],C,True,0.01439752522855997,0.025892646983265877,0.7250759601593018,0.1776082068681717

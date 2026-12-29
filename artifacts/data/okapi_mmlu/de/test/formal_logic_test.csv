@@ -1,0 +1,257 @@
+"Identifizieren Sie den Schluss des folgenden Arguments. Es fällt schwer, bei unseren Mitmenschen nicht dieselbe durch Gefühle geschwächte Intelligenz festzustellen, die wir täglich bei unseren Patienten beobachten. Die Arroganz unseres Bewusstseins, die im Allgemeinen zu den stärksten Abwehrmechanismen gehört, blockiert die unbewussten Komplexe. Aus diesem Grund ist es schwierig, die Menschen vom Unbewussten zu überzeugen und ihnen wiederum das zu lehren, was ihrem bewussten Wissen widerspricht. (Sigmund Freud, Die Entstehung und Entwicklung der Psychoanalyse)","Es fällt schwer, bei unseren Mitmenschen nicht dieselbe durch Gefühle geschwächte Intelligenz festzustellen, die wir täglich bei unseren Patienten beobachten.","Die Arroganz unseres Bewusstseins, die im Allgemeinen zu den stärksten Abwehrmechanismen gehört, blockiert die unbewussten Komplexe.","Aus diesem Grund ist es schwierig, die Menschen vom Unbewussten zu überzeugen und ihnen wiederum das zu lehren, was ihrem bewussten Wissen widerspricht.","Es ist schwierig, die Menschen vom Unbewussten zu überzeugen und ihnen wiederum das zu lehren, was ihrem bewussten Wissen widerspricht.",D
+Wählen Sie die beste Übersetzung in die Prädikatenlogik. David unterrichtet Chris. (c: Chris; d: David; Txy: x unterrichtet y),Tdc,Tcd,Tcc,dTc,A
+Wählen Sie die beste englische Interpretation des gegebenen Vorschlags aus und verwenden Sie dabei folgenden Übersetzungsschlüssel: Ax: x ist eine Wohnung Hx: x ist ein Haus Lx: x ist groß Bxy: x ist größer als y (∃x)[(Ax • Lx) • (∃y)(Hy • Bxy)],Einige große Häuser sind größer als einige Wohnungen.,Einige Häuser sind größer als alle großen Wohnungen.,Einige große Wohnungen sind größer als einige Häuser.,Einige Häuser sind größer als einige große Wohnungen.,C
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie anschließend mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es können auch andere Gegenbeispiele existieren.)
+~G ⊃ H
+~H / G",Gültig,Ungültig. Gegenbeispiel wenn G und H wahr sind,Ungültig. Gegenbeispiel wenn G wahr ist und H falsch ist,Ungültig. Gegenbeispiel wenn H wahr ist und G falsch ist,A
+"Verwenden Sie den folgenden Schlüssel, um die gegebene Formel von PL in natürliche englische Sätze zu übersetzen.
+A: Marina liest ein Percy-Jackson-Buch.
+B: Izzy spielt Minecraft.
+C: Emily hört auf zu arbeiten.
+D: Russell kocht Abendessen.
+E: Ashleigh schaut vorbei.
+(~B • E) ⊃ D","Wenn es nicht der Fall ist, dass Izzy Minecraft spielt und Ashleigh vorbeikommt, dann kocht Russell Abendessen.","Wenn es nicht der Fall ist, dass sowohl Izzy Minecraft spielt als auch Ashleigh vorbeikommt, dann kocht Russell Abendessen.","Wenn Izzy Minecraft spielt und Ashleigh vorbeikommt, dann bedeutet das, dass Russell Abendessen macht.","Russells Abendessenmachen ist eine hinreichende Bedingung dafür, dass Izzy nicht Minecraft spielt und Ashleigh vorbeikommt.",B
+"Wähle die beste englische Interpretation der gegebenen Aussage aus, unter Verwendung des folgenden Übersetzungsschlüssels: Ax: x ist eine Wohnung Hx: x ist ein Haus Lx: x ist groß Bxy: x ist größer als y (∃x) [Hx • (∀y) (Ay ⊃ Bxy)]",Einige Häuser sind kleiner als alle Wohnungen.,Jedes Haus ist größer als jede Wohnung.,Einige Apartments sind kleiner als jedes Haus.,Einige Häuser sind größer als jede Wohnung.,D
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Verwenden Sie anschließend die Wahrheitstabelle, um zu bestimmen, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel präsentiert. (Es können noch weitere Gegenbeispiele vorhanden sein).
+~K ≡ L / (K · L) ∨ (K · ~L)",Gültig,"Ungültig. Ein Gegenbeispiel besteht, wenn K und L wahr sind.","Ungültig. Ein Gegenbeispiel besteht, wenn K wahr ist und L falsch ist.","Ungültig. Ein Gegenbeispiel besteht, wenn L wahr ist und K falsch ist.",D
+"Identifizieren Sie das Antezedenz der folgenden bedingten Aussage: Wenn die Universität die finanzielle Unterstützung nicht erhöht, entweder scheitert der Präsident daran, diese zu genehmigen, oder der Verwaltungsrat verhindert diese.",Die Universität erhöht die finanzielle Unterstützung.,Die Universität erhöht die finanzielle Unterstützung nicht.,Der Verwaltungsrat verhindert dies.,"Der Präsident scheitert daran, dies zu genehmigen.",B
+"Welche der folgenden Formeln ist die beste Symbolisierung des folgenden Satzes in PL?
+Jeder liebt Raymond, oder nicht.",L,~L,L • ~L,L ∨ ~L,D
+Wählen Sie die beste Übersetzung in die Prädikatenlogik. Alle Könige sind glücklicher als alle Bettler. (Kx: x ist ein König; Px: x ist ein Bettler; Lxy: x ist glücklicher als y),(∀x)[Kx ⊃ (∀y)(Py ⊃ Lxy)],(∀x)[Kx ⊃ (∀y)(Lxy ⊃ Py)],(∀x)(∀y)[(Kx • Py) ⊃ Lyx],(∀x)[(Kx • (∀y)(Py)) ⊃ Lxy],A
+"Erstellen Sie eine vollständige Wahrheitstabelle für die folgenden Propositionspaare. Bestimmen Sie dann anhand der Wahrheitstabellen, ob die Aussagen logisch äquivalent oder widersprüchlich sind. Wenn weder noch, bestimmen Sie, ob sie konsistent oder inkonsistent sind. Begründen Sie Ihre Antworten.
+(~M ⊃ ~N) ∨ (O ≡ N) und (~M · N) · [(~O ∨ ~N) · (O ∨ N)]",Logisch äquivalent,Widersprüchlich,"Weder logisch äquivalent noch widersprüchlich, aber konsistent",Inkonsistent,B
+"Welche der folgenden Aussagen ist eine unmittelbare (ein-Schritt) Konsequenz in PL der gegebenen Prämissen?
+E ⊃ ~F
+~F ⊃ G
+~G",E ⊃ F,F ⊃ G,G ⊃ E,~~F,D
+"Verwenden Sie indirekte Wahrheitstabellen, um festzustellen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es können auch andere Gegenbeispiele vorhanden sein.)
+E ⊃ (F ∨ ~G)
+F ⊃ (~E ∨ ~G) / ~(E ≡ F)",Gültig,"Ungültig. Gegenbeispiel wenn E, F und G wahr sind",Ungültig. Gegenbeispiel wenn E und F wahr sind und G falsch ist,"Ungültig. Gegenbeispiel wenn E, F und G falsch sind",C
+"Verwenden Sie indirekte Wahrheitstabellen, um zu bestimmen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel präsentiert. (Es kann auch andere Gegenbeispiele geben.)
+H ≡ (~I ∨ J)
+H ∨ ~J / ~I",Gültig,"Ungültig. Gegenbeispiel, wenn H, I und J falsch sind","Ungültig. Gegenbeispiel, wenn H und I wahr sind und J falsch ist","Ungültig. Gegenbeispiel, wenn I wahr ist und H und J falsch sind",D
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus. Einige Feuerwehrleute retten Opfer vor Gefahr. (Dx: x ist Gefahr; Fx: x ist Feuerwehrmann; Vx: x ist Opfer; Rxyz: x rettet y aus z),(∃x){Fx • (∀y)[Dy ⊃ (∃z)(Vz • Rxyz)]},(∃x){Fx • (∃y)[Vy • (∃z)(Dz • Rxyz)]},(∃x){Fx • (∃y)(∃z)[(Vy • Dz) • Rxzy]},(∀x){Fx ⊃ (∃y)[Vy . (∃z)(Dz • Rxyz)]},B
+"Bestimmen Sie das Antecedent des folgenden bedingten Vorschlags: Die Universität erhöht die Studiengebühren, wenn und nur wenn sowohl der Gouverneur zustimmt als auch der Vorstand es empfiehlt.",Die Universität erhöht die Studiengebühren.,Der Gouverneur stimmt zu.,Der Vorstand empfiehlt es.,Keiner der oben genannten,D
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus. Alle Planeten sind kleiner als Jupiter. (j: Jupiter; Px: x ist ein Planet; Sxy: x ist kleiner als y),(∃x)(Px • Sxj),(∀x)(Px • Sxj),(∀x)(Px ⊃ Sjx),(∀x)(Px ⊃ Sxj),D
+Wähle die beste Übersetzung in Prädikatenlogik aus. José stellt Wilma Kevin vor. (j: José; k: Kevin; w: Wilma; Ixyz: x stellt y z vor),Iwkj,Ijwk,Iwjk,Ijkw,B
+Wählen Sie die beste Übersetzung in die Prädikatenlogik: Keine Artefakte sind Menschen.,~Pa,(∀x)(Ax ⊃ ~Px),~Ap,(∀x)(Ax • ~Px),B
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie dann mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es können auch andere Gegenbeispiele vorhanden sein.)
+P ⊃ Q
+Q · R / ~P · R",Gültig,"Ungültig. Gegenbeispiel, wenn P, R und Q wahr sind","Ungültig. Gegenbeispiel, wenn P und Q wahr sind und R falsch ist","Ungültig. Gegenbeispiel, wenn R und Q wahr sind und P falsch ist",B
+Wählen Sie die beste Übersetzung in Prädikatenlogik aus. Marco zieht von Italien nach Spanien. (i: Italien; m: Marco; s: Spanien; Mxyz: x zieht von z nach y),Msim,Mmis,Mims,Mmsi,D
+Wählen Sie die beste englische Interpretation des gegebenen Satzes anhand des folgenden Übersetzungsschlüssels aus: Ax: x ist eine Wohnung Hx: x ist ein Haus Lx: x ist groß Bxy: x ist größer als y (∀x){Ax ⊃ (∀y)[(Hy • Ly) ⊃ ∼Bxy]},Alle Wohnungen sind nicht größer als einige große Häuser.,Keine Wohnung ist größer als irgendein großes Haus.,Alle großen Häuser sind nicht größer als einige Wohnungen.,Kein großes Haus ist größer als alle Wohnungen.,B
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie anschließend mit Hilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel angibt. (Es kann weitere Gegenbeispiele geben.)
+J ≡ ~K
+J ∨ L
+~K / L",Gültig,"Ungültig. Gegenbeispiel, wenn J und K wahr sind und L falsch ist","Ungültig. Gegenbeispiel, wenn J wahr ist und K und L falsch sind","Ungültig. Gegenbeispiel, wenn K wahr ist und J und L falsch sind",C
+"Welche der gegebenen PL-Formeln ist die beste Symbolisierung des folgenden Satzes?
+Pablo wird in den Laden gehen, wenn und nur wenn sein Bruder ihn fährt und für das Gas zahlt.",(P ≡ D) ≡ G,(D • G) ⊃ P,P ⊃ (D • G),P ≡ (D • G),D
+Welche der gegebenen PL-Formeln ist die beste Symbolisierung des folgenden Satzes? Das Restaurant serviert Kuchen oder Käsekuchen oder Eiscreme als Nachtisch.,P ∨ (C ∨ I),(P ∨ C) ∨ I,P ∨ C ∨ I,Optionen A und B,D
+Wähle die beste Übersetzung in die Prädikatenlogik: Entweder Taylor oder Eric ist ein Latte-Junge.,Lt ∨ Le,Lx ∨ Ly,tL ∨ eL,Tl ⊃ El,A
+"Verwenden Sie indirekte Wahrheitstabellen, um festzustellen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es können auch andere Gegenbeispiele vorliegen.)
+E ⊃ F
+G ⊃ ~F / ~G ∨ ~E",Gültig,"Ungültig. Gegenbeispiel, wenn E, F und G wahr sind","Ungültig. Gegenbeispiel, wenn E und G wahr sind und F falsch ist","Ungültig. Gegenbeispiel, wenn F und G wahr sind und E falsch ist",A
+"Verwenden Sie indirekte Wahrheitstabellen, um festzustellen, ob jede Propositionsmenge konsistent ist. Wenn die Menge konsistent ist, wählen Sie eine Option mit einer konsistenten Bewertung aus. (Es gibt möglicherweise andere konsistente Bewertungen.)
+A ⊃ (~B ∨ C)
+C ⊃ D
+A ∨ (B · ~D)
+A ≡ (B ⊃ D)",Inkonsistent,"Konsistent. Konsistente Bewertung, wenn A und D wahr und B und C falsch sind.","Konsistent. Konsistente Bewertung, wenn A, B und D wahr sind und C falsch ist.","Konsistent. Konsistente Bewertung, wenn C und D wahr sind und A und B falsch sind.",B
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Verwenden Sie dann die Wahrheitstabelle, um zu bestimmen, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es kann auch andere Gegenbeispiele geben.)
+M ∨ N
+~M · O / N",Gültig,"Ungültig. Gegenbeispiel, wenn M und O wahr sind und N falsch ist","Ungültig. Gegenbeispiel, wenn M wahr ist und O und N falsch sind","Ungültig. Gegenbeispiel, wenn O wahr ist und M und N falsch sind",A
+"Welche der folgenden Aussagen ist eine unmittelbare (ein-Schritt) Konsequenz in PL aus den gegebenen Prämissen?
+U ⊃ W
+W ⊃ (X ≡ ~Y)
+(X ≡ ~Y) ⊃ Z
+~Z",U ⊃ Z,U ∨ W,~W,~(X ≡ ~Y),D
+"Identifizieren Sie das Antezedens des folgenden Bedingungssatzes: Wenn die Bienen ihr erstes Spiel nicht gewinnen, dann gewinnen die Ameisenbären und die Streifenhörnchen ihre ersten Spiele.",Die Ameisenbären gewinnen ihr erstes Spiel.,Die Bienen gewinnen ihr erstes Spiel nicht.,Die Streifenhörnchen gewinnen ihr erstes Spiel.,Sowohl die Ameisenbären als auch die Streifenhörnchen gewinnen ihre ersten Spiele.,B
+Wählen Sie die beste Übersetzung in Prädikatenlogik aus. Holly liebt Frances. (f: Frances; h: Holly; Lxy: x liebt y),hLf,fLh,Lfh,Lhf,D
+"Verwenden Sie indirekte Wahrheitstabellen, um zu bestimmen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es können auch andere Gegenbeispiele vorliegen.)
+P ⊃ (Q ∨ R)
+(Q · S) ⊃ ~P
+~(~Q ∨ R) / ~P",Gültig,"Ungültig. Gegenbeispiel: Wenn P, Q, R und S wahr sind",Ungültig. Gegenbeispiel: Wenn P und Q wahr sind und R und S falsch sind,"Ungültig. Gegenbeispiel: Wenn P, R und S wahr sind und Q falsch ist",C
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie anschließend mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel präsentiert. (Es kann auch andere Gegenbeispiele geben.)
+T ∨ U
+W · T / U",Gültig,Ungültig. Gegenbeispiel: T und W sind wahr und U ist falsch,Ungültig. Gegenbeispiel: T ist wahr und W und U sind falsch,Ungültig. Gegenbeispiel: W ist wahr und T und U sind falsch,B
+"Bestimmen Sie das Antezedenten der folgenden Bedingungssätze: Die Universität erhöht die Studiengebühren, falls der Gouverneur es befürwortet und der Direktor es empfiehlt.",Die Universität erhöht die Studiengebühren.,Der Gouverneur befürwortet es.,Der Direktor empfiehlt es.,Der Gouverneur befürwortet es und der Direktor empfiehlt es.,D
+"Identifizieren Sie das Antezedens der folgenden Bedingung: Das Restaurant hat keine Erbsen, deshalb servieren sie stattdessen Mais und Kartoffeln.",Das Restaurant hat Erbsen.,Das Restaurant hat keine Erbsen.,Das Restaurant serviert Mais.,Das Restaurant serviert Kartoffeln.,B
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus. Alle Gummibärchen sind süßer als alle Früchte. (Fx: x ist eine Frucht; Jx: x ist ein Gummibärchen; Sxy: x ist süßer als y),(∀x)[Fx ⊃ (∀y)(Jy ⊃ Sxy)],(∀x)(∀y)[(Fx • Jy) • Sxy],(∀x)(∀y)[Sxy ⊃ (Fy • Jx)],(∀x)[Jx ⊃ (∀y)(Fy ⊃ Sxy)],D
+"Identifizieren Sie die Schlussfolgerung des folgenden Arguments. Dass die Welt meine Idee ist, ist eine Wahrheit, die für jedes lebende Wesen gültig ist, obwohl nur der Mensch sie kontemplieren kann. Indem er dies tut, erlangt er philosophische Weisheit. Keine Wahrheit ist absolut sicherer als die, dass alles, was für das Wissen existiert, und daher diese Welt nur Objekt in Beziehung zum Subjekt, zur Wahrnehmung eines Wahrnehmers ist. Die Welt ist eine Idee. (Arthur Schopenhauer, Die Welt als Wille und Vorstellung)",Die Welt ist eine Idee.,"Dass die Welt meine Idee ist, ist eine Wahrheit, die für jedes lebende Wesen gültig ist, obwohl nur der Mensch sie kontemplieren kann.","Indem er dies tut, erlangt er philosophische Weisheit.","Keine Wahrheit ist absolut sicherer als die, dass alles, was für das Wissen existiert, und daher diese Welt nur Objekt in Beziehung zum Subjekt, zur Wahrnehmung eines Wahrnehmers ist.",A
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus. Leo ist größer als Cathy. (c: Cathy; l: Leo; Txy: x ist größer als y),Tlc,Tcl,lTc,cTl,A
+"Erstellen Sie eine vollständige Wahrheitstafel für die folgenden Aussagenpaare. Entscheiden Sie dann anhand der Wahrheitstafeln, ob die Aussagen logisch äquivalent oder widersprüchlich sind. Wenn nicht, entscheiden Sie, ob sie konsistent oder inkonsistent sind. Begründen Sie Ihre Antworten. 
+C ⊃ (D ∨ C) und C · ~D",Logisch äquivalent,Widersprüchlich,"Weder logisch äquivalent noch widersprüchlich, aber konsistent",Inkonsistent,C
+"Erstellen Sie eine vollständige Wahrheitstafel für die folgenden Aussagenpaare. Bestimmen Sie dann mithilfe der Wahrheitstafeln, ob die Aussagen logisch äquivalent oder widersprüchlich sind. Wenn keines von beidem zutrifft, bestimmen Sie, ob sie konsistent oder inkonsistent sind. Begründen Sie Ihre Antworten. 
+~O ⊃ P und O ∨ P",Logisch äquivalent,Widersprüchlich,"Weder logisch äquivalent noch widersprüchlich, aber konsistent",Inkonsistent,A
+"Verwenden Sie indirekte Wahrheitstafeln, um zu bestimmen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option, die ein Gegenbeispiel präsentiert. (Es können auch andere Gegenbeispiele existieren.)
+(T · ~U) ⊃ ~W
+~W ⊃ X
+~Z ⊃ W
+~(X · Z) / T ⊃ U",Gültig,"Ungültig. Gegenbeispiel, wenn T, X und Z wahr sind und U und W falsch sind","Ungültig. Gegenbeispiel, wenn T und X wahr sind und U, W und Z falsch sind","Ungültig. Gegenbeispiel, wenn T, W und Z wahr sind und U und X falsch sind",A
+"Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Cecilia bricht mir das Herz, wenn und nur wenn Maria entweder ein Problem oder ein Mädchen ist.",Bc ≡ (Pm ∨ Gm),Bc ≡ (Pm • Gm),Bc ⊃ (Pm ∨ Gm),Cb ⊃ (Pm • Gm),A
+"Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Wenn Delilah in New York City ist, ist Juana in Bogota oder Layla ist in San Juan.",Dl ⊃ (Bg • Sj),Dn ≡ (Bx • Ly),Dl ≡ (Bg • Sj),Dl ⊃ (Bg ∨ Sj),D
+"Verwenden Sie den folgenden Schlüssel, um die gegebene Formel von PL in natürliche, englische Sätze zu übersetzen.
+A: Marina liest ein Percy Jackson Buch.
+B: Izzy spielt Minecraft.
+C: Emily hört auf zu arbeiten.
+D: Russell kocht Abendessen.
+E: Ashleigh kommt vorbei.
+~(A ⊃ B) • (B ⊃ ~E)","Es ist nicht der Fall, dass wenn Marina ein Percy Jackson Buch liest, Izzy Minecraft spielt, aber Izzy's Spielen von Minecraft bedeutet, dass Ashleigh nicht vorbeikommt.","Wenn Marina kein Percy Jackson Buch liest, dann spielt Izzy Minecraft, was bedeutet, dass Ashleigh nicht vorbeikommt.","Marinas Lesen eines Percy Jackson Buches bedeutet nicht, dass Izzy Minecraft spielt, aber Izzy spielt Minecraft, vorausgesetzt Ashleigh kommt nicht vorbei.","Es stimmt nicht, dass Marina ein Percy Jackson Buch liest, nur wenn Izzy Minecraft spielt, aber Izzy spielt Minecraft nur, wenn Ashleigh vorbeikommt.",A
+"Verwenden Sie indirekte Wahrheitstabellen, um zu bestimmen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option, die ein Gegenbeispiel vorlegt. (Es kann auch andere Gegenbeispiele geben.)
+(A ∨ B) ⊃ C
+C ⊃ ~D / D ⊃ A",Gültig,"Ungültig. Gegenbeispiel wenn B, C und D wahr sind und A falsch ist",Ungültig. Gegenbeispiel wenn B und D wahr sind und A und C falsch sind,"Ungültig. Gegenbeispiel wenn A, B und C falsch sind und D wahr ist",D
+Wählen Sie die beste englische Interpretation der gegebenen Argumente in Prädikatenlogik aus. Dh ⊃ ~Pt (∀x)Px ∨ (∀x)Mx ~Mb / ~Dh,"Wenn meine Kopfschmerzen ein dualistischer Zustand sind, dann ist Ihr Kitzeln ein physischer Zustand. Entweder ist alles physisch oder alles mental. Aber mein gebrochener Zeh ist kein mentaler Zustand. Also sind meine Kopfschmerzen kein dualistischer Zustand.","Wenn meine Kopfschmerzen ein dualistischer Zustand sind, dann ist Ihr Kitzeln kein physischer Zustand. Entweder ist alles physisch oder alles mental. Aber mein gebrochener Zeh ist kein mentaler Zustand. Also sind meine Kopfschmerzen kein dualistischer Zustand.","Wenn meine Kopfschmerzen ein dualistischer Zustand sind, dann ist Ihr Kitzeln kein physischer Zustand. Wenn alles physisch ist, dann ist alles mental. Aber mein gebrochener Zeh ist kein mentaler Zustand. Also sind meine Kopfschmerzen kein dualistischer Zustand.","Wenn meine Kopfschmerzen ein dualistischer Zustand sind, dann ist Ihr Kitzeln kein physischer Zustand. Alles ist entweder physisch oder mental. Aber mein gebrochener Zeh ist kein mentaler Zustand. Also sind meine Kopfschmerzen kein dualistischer Zustand.",B
+"Welche der folgenden Aussagen ist eine unmittelbare (einstufige) Folgerung in PL aus den gegebenen Prämissen?
+A ⊃ (B • C)
+~(B • C)
+A ∨ (D ∨ B)",A,~A,B,~B,B
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus. Die Erde ist nicht größer als Jupiter. (e: Erde; j: Jupiter; Bxy: x ist größer als y),~Bje,Bej,Bje~,~Bej,D
+"Identifizieren Sie das Antezedens der folgenden Bedingungssätze: Der Gewinn des ersten Spiels durch die Bienen ist notwendig, damit entweder die Ameisenbären oder die Streifenhörnchen nicht ihr erstes Spiel gewinnen.",Die Ameisenbären gewinnen ihr erstes Spiel nicht.,Die Bienen gewinnen ihr erstes Spiel.,Die Streifenhörnchen gewinnen ihr erstes Spiel nicht.,Entweder die Ameisenbären oder die Streifenhörnchen gewinnen nicht ihr erstes Spiel.,D
+"Identifizieren Sie das Antezedens der folgenden bedingten Aussage: Die Bienen gewinnen ihr erstes Spiel nur, wenn entweder die Ameisenbären oder die Streifenhörnchen ihr erstes Spiel nicht gewinnen.",Die Ameisenbären gewinnen ihr erstes Spiel nicht.,Die Bienen gewinnen ihr erstes Spiel.,Die Streifenhörnchen gewinnen ihr erstes Spiel nicht.,Entweder die Ameisenbären oder die Streifenhörnchen gewinnen ihr erstes Spiel nicht.,B
+Wählen Sie die beste Übersetzung in die Prädikatenlogik: Einige Athleten werden nicht verletzt.,~Ia,(∃x)(Ax • ~Ix),~Ai,(∃x)(Ix ∨ ~Ax),B
+"Verwenden Sie indirekte Wahrheitstabellen, um festzustellen, ob jede Menge von Aussagen konsistent ist. Wenn die Menge konsistent ist, wählen Sie eine Option mit einer konsistenten Bewertung. (Es können andere konsistente Bewertungen geben.)
+(T ⊃ U) ⊃ (W ⊃ U)
+T ⊃ ~(U ⊃ X)
+(T ⊃ ~X) ⊃ W",Inkonsistent,"Konsistent. Konsistente Bewertung, wenn U, W und X wahr sind und T falsch ist","Konsistent. Konsistente Bewertung, wenn W und X wahr sind und T und U falsch sind","Konsistent. Konsistente Bewertung, wenn T und U wahr sind und W und X falsch sind",B
+"Wählen Sie die beste Übersetzung in Prädikatenlogik aus: Caroline ist süß, wenn und nur wenn, Janet mit Brad verlobt ist.",Cs ⊃ Ej,Sc ≡ Ej,sC ≡ eJ,Sx ≡ Jy,B
+"Welche der gegebenen Formeln von PL ist die beste Symbolisierung des folgenden Satzes?
+Entweder ist Englands Einfuhr von Rindfleisch eine hinreichende Bedingung für Frankreichs Subventionierung der Landwirtschaft, oder China fördert die Menschenrechte dann und nur dann nicht, wenn Südafrika Diamanten liefert.",(E ⊃ F) ∨ (~C ⊃ S),(F ⊃ E) ∨ (S ⊃ ~C),(E ⊃ F) ∨ ~(S ≡ C),(E ⊃ F) ∨ (~C ≡ S),D
+"Verwenden Sie den folgenden Schlüssel, um die gegebene Formel von PL in natürliche, englische Sätze zu übersetzen.
+A: Marina liest ein Percy-Jackson-Buch.
+B: Izzy spielt Minecraft.
+C: Emily hört auf zu arbeiten.
+D: Russell macht Abendessen.
+E: Ashleigh schaut vorbei.
+(~A ∨ ~B) ⊃ C","Wenn weder Marina ein Percy-Jackson-Buch liest noch Izzy Minecraft spielt, hört Emily auf zu arbeiten.","Wenn nicht der Fall ist, dass Marina ein Percy-Jackson-Buch liest und Izzy Minecraft spielt, hört Emily auf zu arbeiten.","Entweder führt das Nichtlesen eines Percy-Jackson-Buchs durch Marina oder das Nichtspielen von Minecraft durch Izzy dazu, dass Emily aufhört zu arbeiten.","Wenn Emily aufhört zu arbeiten, ist entweder Marina, die kein Percy-Jackson-Buch liest, oder Izzy, der kein Minecraft spielt, eine ausreichende Bedingung.",C
+"Identifizieren Sie die Schlussfolgerung des folgenden Arguments. Es gibt Personen, die Prädikatsvariablen verwenden; die Werte dieser Variablen sind Attribute. Prädikate werden in allen Sätzen gewünscht, unabhängig davon, ob es Attribute gibt, auf die verwiesen werden kann. Das Platzhalter Prädikat 'F' wird im Allgemeinen aus expositorischen Gründen verwendet. Wenn wir über Attribute quantifizieren und auf sie verweisen werden, dann wird die Klarheit durch die Verwendung erkennbarer Variablen und eindeutiger Namen für die Zwecke sichergestellt und nicht mit den Prädikaten vermischt. (Quine, Philosophy of Logic)","Es gibt Personen, die Prädikatsvariablen verwenden; die Werte dieser Variablen sind Attribute.","Prädikate werden in allen Sätzen gewünscht, unabhängig davon, ob es Attribute gibt, auf die verwiesen werden kann.",Das Platzhalter Prädikat 'F' wird im Allgemeinen aus expositorischen Gründen verwendet.,"Wenn wir über Attribute quantifizieren und auf sie verweisen werden, dann wird die Klarheit durch die Verwendung erkennbarer Variablen und eindeutiger Namen für die Zwecke sichergestellt und nicht mit den Prädikaten vermischt.",D
+"Verwenden Sie den folgenden Schlüssel, um die gegebene Formel von PL in natürliche englische Sätze zu übersetzen.
+A: Marina liest ein Percy-Jackson-Buch.
+B: Izzy spielt Minecraft.
+C: Emily hört auf zu arbeiten.
+D: Russell macht Abendessen.
+E: Ashleigh schaut vorbei.
+~C ∨ D","Wenn Emily nicht aufhört zu arbeiten, macht Russell Abendessen.","Emily hört auf zu arbeiten, es sei denn, Russell macht Abendessen.","Emily hört auf zu arbeiten, es sei denn, Russell macht kein Abendessen.","Emily hört nicht auf zu arbeiten, es sei denn, Russell macht Abendessen.",D
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Abdul und Kleopatra sind Ägypter.,Ea • Ec,Ea • c,Ae ∨ Ce,Ex • Ey,A
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Sheena ist eine Punk-Rockerin.,Sx,xS,sP,Ps,D
+Wählen Sie die beste Übersetzung in Prädikatenlogik aus. Kevin wird von Wilma José vorgestellt. (j: José; k: Kevin; w: Wilma; Ixyz: x stellt y z vor),Iwjk,Ijkw,Ikjw,Iwkj,D
+"Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Wenn Eileen Fidel spielt, dann singt Sherri.",Fe ∨ Ss,eF ⊃ Ss,Fe ∨ Es,Fe ⊃ Ss,D
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie anschließend mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option, die eine Gegenbeispiel präsentiert. (Es können auch andere Gegenbeispiele vorhanden sein.)
+~C ⊃ D
+D ⊃ C / C",Gültig,"Ungültig. Gegenbeispiel, wenn C und D wahr sind","Ungültig. Gegenbeispiel, wenn C wahr ist und D falsch ist","Ungültig. Gegenbeispiel, wenn D wahr ist und C falsch ist",A
+Wähle die beste Übersetzung in die Prädikatenlogik aus: Einige blaue Reiher wandern.,(∀x)[(Hx • Bx) • Mx],(∃x)[(Hx • Bx) ⊃ Mx],(∀x)[(Hx • Bx) ⊃ Mx],(∃x)[(Hx • Bx) • Mx],D
+"Wählen Sie die beste Englisch-Interpretation der gegebenen Argumente in der Prädikatenlogik aus.
+(∃x)(Cx • Ox)
+(∀x)[(~Cx ⊃ ~Bx) ⊃ ~Og]	/ ~Og","Einige Kekse haben Haferflocken. Wenn etwas kein Keks ist und keine Schokoladensplitter hat, hat es keine Haferflocken. Also hat dieser Keks keine Haferflocken.","Einige Kekse haben Haferflocken. Wenn etwas kein Keks ist und keine Schokoladensplitter hat, hat es keine Haferflocken. Also hat dieser Keks keine Haferflocken.","Einige Kekse haben Haferflocken. Wenn etwas keine Haferflocken hat, ist es kein Keks und hat keine Schokoladensplitter. Also hat dieser Keks keine Haferflocken.","Einige Kekse haben Haferflocken. Wenn der Verzicht auf Schokoladensplitter bedeutet, dass es sich nicht um einen Keks handelt, hat es keine Haferflocken. Also hat dieser Keks keine Haferflocken.",A
+"Identifizieren Sie die Schlussfolgerung des folgenden Arguments. Die gesamte Psychologie ist in moralischen Vorurteilen und Ängsten stecken geblieben. Niemand ist in die Nähe gekommen, sie als die Entwicklung des Willens zur Macht zu verstehen. Wenn jedoch eine Person selbst die Auswirkungen von Hass, Neid, Habgier und dem Drang zu herrschen als Lebensbedingungen betrachtet und darüber hinaus als wesentliche Faktoren für die allgemeine Wirtschaft des Lebens ansieht, wird sie seekrank. An diesem Punkt beginnt sie, sich selbst zu verlieren und über die Moral hinwegzusegeln. So wird die Psychologie wieder zum Weg zu grundlegenden Problemen. (Friedrich Nietzsche, Jenseits von Gut und Böse)",Die gesamte Psychologie ist in moralischen Vorurteilen und Ängsten stecken geblieben.,"Niemand ist in die Nähe gekommen, sie als die Entwicklung des Willens zur Macht zu verstehen.","Wenn jedoch eine Person selbst die Auswirkungen von Hass, Neid, Habgier und dem Drang zu herrschen als Lebensbedingungen betrachtet und darüber hinaus als wesentliche Faktoren für die allgemeine Wirtschaft des Lebens ansieht, wird sie seekrank.",Die Psychologie wird wieder zum Weg zu grundlegenden Problemen.,D
+"Verwenden Sie indirekte Wahrheitstabellen, um festzustellen, ob jeder Satz von Aussagen konsistent ist. Wenn der Satz konsistent ist, wählen Sie eine Option mit einer konsistenten Bewertung aus. (Es können andere konsistente Bewertungen geben.)
+~N ≡ (O · P)
+~O ⊃ Q
+N · ~Q",Inkonsistent,"Konsistent. Konsistente Bewertung, wenn N, O und P wahr und Q falsch sind","Konsistent. Konsistente Bewertung, wenn N und O wahr und P und Q falsch sind","Konsistent. Konsistente Bewertung, wenn N und P wahr sind und O und Q falsch sind",C
+"Welche der gegebenen Formeln von PL ist die beste Symbolisierung des folgenden Satzes?
+Eine Person wird für das ganze Jahr als mit Ihnen zusammenlebend betrachtet, wenn die Person im aktuellen Jahr geboren oder gestorben ist und Ihr Zuhause die gesamte Zeit, in der die Person lebte, das Zuhause dieser Person war.",[(B ∨ D) • H] ⊃ L,[L ⊃ (B ∨ D)] • H,L ⊃ [(B ∨ D) • H],(B ∨ D • H) ⊃ L,A
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie dann mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel präsentiert. (Es kann auch andere Gegenbeispiele geben.)
+(O ≡ P) ∨ P / P ∨ ~O",Gültig,Ungültig. Gegenbeispiel wenn O und P wahr sind,Ungültig. Gegenbeispiel wenn O wahr ist und P falsch ist,Ungültig. Gegenbeispiel wenn P wahr ist und O falsch ist,A
+Wähle die beste Übersetzung in Prädikatenlogik aus: Leroy ist schlecht nur wenn DJ Khaled seinen Namen schreit.,Sk ≡ Bl,Bl ≡ Sk,Bx ⊃ Sy,Bl ⊃ Sk,D
+"Welche der gegebenen Formeln von PL ist die beste Symbolisierung des folgenden Satzes?
+Wenn entweder George sich einschreibt oder Harry sich einschreibt, schreibt sich Ira nicht ein.",(G ⊃ H) ∨ I,(G ∨ H) ⊃ I,(G ⊃ H) ∨ ~I,(G ∨ H) ⊃ ~I,D
+"Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Ms. Jackson hat mir etwas Zucker ausgeliehen, aber weder Janet noch Latoya haben es getan.",Lm ∨ ~(Jl ∨ Ll),Lm • ~(Lj • Ll),Lm • ~(Lj ∨ Ll),Lm ∨ ~(Lj • Ll),C
+Wählen Sie die beste Übersetzung in die prädikatenlogik aus. Einige Tiere werden von grausamen Menschen vernachlässigt. (Ax: x ist ein Tier; Cx: x ist grausam; Px: x ist eine Person; Nyx: x vernachlässigt y),(∃x)[(Ax • Cx) • (∃y)(Py • Nyx)],(∃x)[(Cx • Px) • (∃y)(Ay • Nxy)],(∃x)[(Ax • Px) • (∃y)(Cy • Nxy)],(∃x)(∃y){[(Ax • Cy) • Py] • Nxy)]},B
+"Verwenden Sie indirekte Wahrheitstabellen, um zu bestimmen, ob jeder Satz von Aussagen konsistent ist. Wenn der Satz konsistent ist, wählen Sie eine Option mit einer konsistenten Bewertung aus. (Es können sich andere konsistente Bewertungen ergeben.)
+(E ⊃ F) ⊃ G
+(~E ∨ F) ≡ (H ∨ I)
+I ⊃ (J ⊃ ~H)
+~G ⊃ ~J",Inkonsistent,"Konsistent. Konsistente Bewertung, wenn E wahr und F, G, H, I und J falsch sind","Konsistent. Konsistente Bewertung, wenn E und H wahr sind und F, G, I und J falsch sind","Konsistent. Konsistente Bewertung, wenn E und I wahr sind und F, G, H und J falsch sind",B
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Einige Schüler arbeiten hart.,(∃x)(Wx ∨ Sx),(∃x)(Sx ∨ Wx),(∃x)(Sx • Wx),(∃x)(Sx ⊃ Wx),C
+"Welche der gegebenen Formeln von PL ist die beste Symbolisierung des folgenden Satzes? Entweder ist der Import von Rindfleisch nach England keine notwendige Bedingung dafür, dass Frankreich die Landwirtschaft subventioniert, oder China fördert die Menschenrechte, wenn Südafrika Diamanten liefert.",(~F ⊃ E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ S),(~F ⊃ E) ∨ (C ≡ S),~(F ⊃ E) ∨ (S ⊃ C),D
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Anschließend sollen Sie mithilfe der Wahrheitstabelle ermitteln, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es können weitere Gegenbeispiele existieren.)
+~A · ~B
+(A ∨ C) ∨ B / C",Gültig,Ungültig. Gegenbeispiel: A und B sind wahr und C ist falsch.,Ungültig. Gegenbeispiel: A ist wahr und B und C sind falsch.,Ungültig. Gegenbeispiel: B ist wahr und A und C sind falsch.,A
+Wählen Sie die beste Übersetzung in die Prädikatenlogik. Alle Vögel leben in einigen Nestern (Bx: x ist ein Vogel; Nx: x ist ein Nest; Lxy: x lebt in y),(∀x)(∀y)[(Bx • Ny) ⊃ Lxy],(∀x)[Bx ⊃ (∃y)(Ny • Lxy)],(∀x)[(∃y)(Ny • Bx) ⊃ Lxy],(∀x)(∃y)[(Bx • Ny) ⊃ Lxy],B
+"Identifizieren Sie die Schlussfolgerung des folgenden Arguments. Die utilitaristische Theorie wird durch die Möglichkeit von Nutzenmonstern in Verlegenheit gebracht. Ein Nutzenmonster erzielt enorme Gewinne an Nutzen, die größer sind als der durch die Opfer anderer verlorene Nutzen. Die Opfer selbst großer Gruppen von Menschen werden durch die Gewinne des Nutzenmonsters aufgewogen. Die Theorie scheint zu erfordern, dass wir alle im Maul des Monsters geopfert werden, um die Gesamtnützlichkeit zu erhöhen. (Robert Nozick, Anarchy, State und Utopia)",Die utilitaristische Theorie wird durch die Möglichkeit von Nutzenmonstern in Verlegenheit gebracht.,Ein Nutzenmonster erzielt enorme Gewinne an Nutzen.,"Ein Nutzenmonster erzielt Gewinne an Nutzen, die größer sind als der durch die Opfer anderer verlorene Nutzen.",Die Opfer selbst großer Gruppen von Menschen werden durch die Gewinne des Nutzenmonsters aufgewogen.,A
+"Verwenden Sie den folgenden Schlüssel, um die gegebene Formel von PL in natürliche, englische Sätze zu übersetzen.
+A: Marina liest ein Percy Jackson Buch.
+B: Izzy spielt Minecraft.
+C: Emily hört auf zu arbeiten.
+D: Russell kocht Abendessen.
+E: Ashleigh schaut vorbei.
+(A ∨ ~E) ≡ (D • ~B)","Entweder liest Marina ein Percy Jackson Buch oder Ashleigh schaut nicht vorbei, ist eine notwendige Bedingung für Russell, um Abendessen zu kochen und für Izzy, um nicht Minecraft zu spielen.","Entweder Marina liest ein Percy Jackson Buch oder Ashleigh schaut nicht vorbei, ist eine notwendige und ausreichende Bedingung dafür, dass Russell Abendessen kocht und Izzy Minecraft spielt.","Marina liest ein Percy Jackson Buch, es sei denn Ashleigh schaut vorbei, wenn und nur wenn Russell Abendessen kocht und Izzy kein Minecraft spielt.","Entweder Marina liest ein Percy Jackson Buch oder Ashleigh schaut nicht vorbei, nur für den Fall, dass Russell Abendessen kocht und Izzy kein Minecraft spielt.",D
+"Welche der gegebenen PL-Formeln ist das beste Symbolisierung der folgenden Aussage?
+Brittany mag Fische und Echsen, aber keine Katzen.",F • L • ~C,(F • L) • ~C,(F • L) ∨ ~C,C • (F • L),B
+"Welche der folgenden Formeln von PL ist die beste Symbolisierung des folgenden Satzes?
+Wenn entweder Harry sich anmeldet oder George sich nicht anmeldet, dann meldet sich Jim an.",H ∨ (~G ⊃ J),~(H ∨ G) ⊃ J,(H ∨ ~G) ⊃ J,(H ⊃ ~G) ∨ J,C
+"Konstruieren Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie dann mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die einen Gegenbeispiel darstellt. (Es kann auch andere Gegenbeispiele geben.)
+~X ⊃ Y
+Y ⊃ Z
+~Z / ~X",Gültig,"Ungültig. Gegenbeispiel, wenn X, Y und Z wahr sind","Ungültig. Gegenbeispiel, wenn Y und Z wahr sind und Z falsch ist","Ungültig. Gegenbeispiel, wenn X wahr ist und Y und Z falsch sind",D
+Wählen Sie die beste Übersetzung in Prädikatenlogik aus. Einige freundliche Menschen helfen einigen bedrohten Arten. (Bsp: x ist bedroht; Kx: x ist freundlich; Px: x ist eine Person; Sx: x ist eine Art; Hxy: x hilft y),(∃x){(Kx • Px) • (∃y)[(Ey • Sy) • Hxy]},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hxy},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hyx},(∃x)(∃y){[(Kx • Px) • (Ey • Sy)] ⊃ Hxy},A
+Wählen Sie die beste englische Interpretation der gegebenen Aussage unter Verwendung des folgenden Übersetzungsschlüssels aus: Ax: x is eine Wohnung Hx: x ist ein Haus Lx: x ist groß Bxy: x ist größer als y (∀x)[Ax ⊃ (∃y)(Hy • Bxy)],Jede Wohnung ist größer als manches Haus.,Jedes Haus ist größer als alle Wohnungen.,Jedes Haus ist größer als manche Wohnung.,Manches Haus ist größer als jede Wohnung.,A
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Mit der Wahrheitstabelle soll entschieden werden, ob das Argument Gültig oder Ungültig ist. Falls das Argument ungültig ist, wählen Sie eine Option aus, welche ein Gegenbeispiel präsentiert. (Es können auch andere Gegenbeispiele existieren). 
+Q ≡ R
+~(S ∨ Q) / R",Gültig,"Ungültig. Gegenbeispiel, wenn Q und S wahr sind und R falsch ist.","Ungültig. Gegenbeispiel, wenn Q wahr ist und S und R falsch sind.","Ungültig. Gegenbeispiel, wenn Q, S und R falsch sind.",D
+"Identifizieren Sie das Antezedens der folgenden bedingten Aussage: Die Universität erhöht die Studiengebühren nur, wenn sowohl der Gouverneur zustimmt als auch der Verwaltungsrat dies empfiehlt.",Die Universität erhöht die Studiengebühren.,Der Gouverneur stimmt zu.,Der Verwaltungsrat empfiehlt es.,Der Gouverneur stimmt zu und der Verwaltungsrat empfiehlt es.,A
+"Welche der folgenden Aussagen ist eine unmittelbare (einstufige) Konsequenz in PL aus den gegebenen Voraussetzungen?
+(A ∨ B) ⊃ (C ∨ D)
+A ∨ B
+~C",~A ∨ ~B,~~C,C ∨ D,(A ∨ B) ⊃ D,C
+"Identifizieren Sie das Antezedent der folgenden bedingten Aussage: Wenn die Universität die Studiengebühren erhöht, dann entweder genehmigt es der Gouverneur oder der Verwaltungsrat verhindert es.",Die Universität erhöht die Studiengebühren.,Der Gouverneur genehmigt es.,Der Verwaltungsrat verhindert es.,Der Verwaltungsrat verhindert es nicht.,A
+Wählen Sie die beste Übersetzung in der Prädikatenlogik aus. Marco zieht nicht von Spanien nach Italien. (i: Italien; m: Marco; s: Spanien; Mxyz: x bewegt sich von z nach y),~Mmsi,M~mis,~Mmis,M~msi,C
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie dann mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die einen Gegenbeispiel präsentiert. (Es kann auch andere Gegenbeispiele geben.)
+~S ∨ T
+~S · U
+~T ∨ U / T · U",Gültig,"Ungültig. Gegenbeispiel wenn S, T und U wahr sind",Ungültig. Gegenbeispiel wenn S und U wahr sind und T falsch ist,Ungültig. Gegenbeispiel wenn U wahr ist und S und T falsch sind,D
+"Welche der gegebenen Formeln von PL ist das beste Symbolisierung der folgenden Aussage?
+Ärzte sind hilfsbereit, es sei denn, ihre Patienten sind unhöflich.",H ≡ R,H • R,H ∨ ~R,H ∨ R,D
+"Verwenden Sie indirekte Wahrheitstabellen, um zu bestimmen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option, die ein Gegenbeispiel darstellt. (Es kann auch andere Gegenbeispiele geben.)
+L ⊃ [(M ∨ ~N) ⊃ O]
+(N ⊃ O) ⊃ (~P ⊃ Q)
+R ⊃ ~Q / L ⊃ (R ⊃ P)",Gültig,"Ungültig. Gegenbeispiel: Wenn L, M, O, Q und R wahr sind und N und P falsch sind","Ungültig. Gegenbeispiel: Wenn L, N, O, Q und R wahr sind und M und P falsch sind","Ungültig. Gegenbeispiel: Wenn L, N und R wahr sind und M, O, P und Q falsch sind",D
+"Identifizieren Sie die Schlussfolgerung des folgenden Arguments. Der Sinn eines Begriffs soll dessen Referenz bestimmen. Aber die Referenz kann sich ohne Unterschied im Denken ändern. Daher müssen die Sinne von Begriffen variieren können, ohne dass sich das Denken ändert. Daher bestimmen unsere Gedanken nicht die Bedeutungen unserer Begriffe; Bedeutungen sind nicht im Kopf. (Hilary Putnam)",Der Sinn eines Begriffs soll dessen Referenz bestimmen.,Aber die Referenz kann sich ohne Unterschied im Denken ändern.,Die Referenz kann sich ohne Unterschied im Denken ändern.,"Unsere Gedanken bestimmen nicht die Bedeutungen unserer Begriffe, Bedeutungen sind nicht im Kopf.",D
+"Erstellen Sie eine vollständige Wahrheitstabelle für die folgenden Paare von Aussagen. Bestimmen Sie dann mithilfe der Wahrheitstabellen, ob die Aussagen logisch äquivalent oder widersprüchlich sind. Wenn keine der beiden, bestimmen Sie, ob sie konsistent oder inkonsistent sind. Begründen Sie Ihre Antworten.
+(G ∨ ~H) ⊃ G und ~G ≡ (~H · G)",Logisch äquivalent,Widersprüchlich,"Weder logisch äquivalent noch widersprüchlich, aber konsistent",Inkonsistent,C
+"Wählen Sie die beste englische Interpretation der gegebenen Argumente in Prädikatenlogik aus.
+Wn ∨ Wm
+(∀x)[Lx ⊃ (Dx ⊃ ~Wx)]
+Ln • Dn	/ ~(∀x)~Wx","Entweder Nancy oder Marvin arbeiten. Alle Anwälte sind nicht bei der Arbeit, wenn sie zum Abendessen ausgehen. Nancy ist Anwältin und zum Abendessen. Also ist nicht alles nicht bei der Arbeit.","Entweder Nancy oder Marvin arbeiten. Alle Anwälte gehen zum Abendessen, wenn sie nicht arbeiten. Nancy ist Anwältin und zum Abendessen. Also ist nicht alles bei der Arbeit.","Entweder Nancy oder Marvin arbeiten. Alle Anwälte gehen zum Abendessen, wenn sie nicht arbeiten. Nancy ist Anwältin und zum Abendessen. Also ist alles bei der Arbeit.","Entweder Nancy oder Marvin arbeiten. Alle Anwälte sind nicht bei der Arbeit, wenn sie zum Abendessen ausgehen. Nancy ist Anwältin und zum Abendessen. Also ist alles bei der Arbeit.",A
+"Identifizieren Sie die Schlussfolgerung des folgenden Arguments. Denken Sie daran, alle Schlussindikatoren zu entfernen. Es ist falsch für die Gesellschaft, einen Mörder zu töten. Dies folgt daraus, dass wenn ein Mörder falsch liegt, wenn er sein Opfer tötet, dann ist die Gesellschaft auch falsch, wenn sie den Mörder tötet. Und ein Mörder liegt falsch, wenn er sein Opfer tötet.","Es ist falsch für die Gesellschaft, einen Mörder zu töten.","Dies folgt daraus, dass wenn ein Mörder falsch liegt, wenn er sein Opfer tötet, dann ist die Gesellschaft auch falsch, wenn sie den Mörder tötet.","Wenn ein Mörder falsch liegt, wenn er sein Opfer tötet, dann ist die Gesellschaft auch falsch, wenn sie den Mörder tötet.","Und ein Mörder liegt falsch, wenn er sein Opfer tötet.",A
+"Welche der folgenden Aussagen ist keine unmittelbare Konsequenz (einstufig) in PL der gegebenen Prämissen?
+I ⊃ (J ≡ K)
+(J ≡ K) ⊃ (L ∨ M)
+I ⊃ ~L",~L,J ≡ K,I ⊃ (L ∨ M),~L ⊃ (J ≡ K),D
+"Konstruieren Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie dann mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel darstellt. (Es kann auch andere Gegenbeispiele geben.)
+I ≡ ~J
+I ∨ J / I",Gültig,Ungültig. Gegenbeispiel wenn I und J wahr sind,Ungültig. Gegenbeispiel wenn I wahr und J falsch ist,Ungültig. Gegenbeispiel wenn J wahr und I falsch ist,D
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Einige Leute haben Glück.,(∃x)(Fx • Lx),Fl,Lf,(∀x)(Fx • Lx),A
+Wählen Sie die beste Übersetzung in die Prädikatenlogik. Alexis wird von Ben begrüßt. (a: Alexis; b: Ben; Gxy: x begrüßt y),Gab,~Gba,aGb,Gba,D
+Wählen Sie die beste Übersetzung in Prädikatenlogik aus: Nicht alle Hummer sind rot.,~(∀x)(Lx ⇒ Rx),~(∃x)(Lx ⇒ Rx),~(∃x)(Lx ∧ ¬Rx),~(∀x)(Lx ∧ ¬Rx),A
+"Verwenden Sie indirekte Wahrheitstabellen, um festzustellen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option, die ein Gegenbeispiel darstellt. (Es gibt möglicherweise auch andere Gegenbeispiele.)
+H ≡ (I · ~J)
+K ≡ ~H
+~(K ⊃ J) / I ≡ J",Gültig,"Ungültig. Gegenbeispiel, wenn I, H und K wahr sind und J falsch ist","Ungültig. Gegenbeispiel, wenn I und H wahr sind und J und K falsch sind","Ungültig. Gegenbeispiel, wenn K wahr ist und I, H und J falsch sind",A
+"Erstellen Sie eine vollständige Wahrheitstabelle für die folgenden Aussagepaare. Bestimmen Sie dann mithilfe der Wahrheitstabellen, ob die Aussagen logisch äquivalent oder widersprüchlich sind. Wenn keines von beiden der Fall ist, bestimmen Sie, ob sie konsistent oder inkonsistent sind. Begründen Sie Ihre Antworten. 
+~(J ∨ K) · L und (L ⊃ J) · K",Logisch äquivalent,Widersprüchlich,"Weder logisch äquivalent noch widersprüchlich, aber konsistent",Inkonsistent,D
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Alle Erstklässler machen einen Schwimmtest.,(∀x)(Sx ⊃ Fx),(∀x)(Fx ⊃ Sx),(∀x)(Fx ∨ Sx),(∀x)(Fx ≡ Sx),B
+Wählen Sie die beste Übersetzung in die Prädikatenlogik aus: Johnny kam zu spät.,jL,Lj,Cj ∨ Lj,Lx,B
+ Wählen Sie die beste Übersetzung in Prädikatenlogik aus: Kein Senior schließt ohne Hauptfach ab.,(∀x)(Sx ⊃ ~Gx),~(∀x)(Sx ⊃ Gx),(∀x)( ~Sx ⊃ ~Gx),(∀x) ~(Sx ⊃ ~Gx),A
+"Identifizieren Sie die Schlussfolgerung des folgenden Arguments. Aus historischer Sicht ist die Genetik eine junge Wissenschaft. Die Prinzipien, die Vererbungseigenschaften regeln, wurden vor weniger als 150 Jahren beschrieben. Außerdem wurden um die Wende zum 20. Jahrhundert die Gesetze der Vererbung wiederentdeckt. Aber selbst dann wurde die Bedeutung von DNA erst in den 1950er Jahren wirklich verstanden.",Aber selbst dann wurde die Bedeutung von DNA erst in den 1950er Jahren wirklich verstanden.,Die Bedeutung von DNA wurde erst in den 1950er Jahren wirklich verstanden.,Aus historischer Sicht ist die Genetik eine junge Wissenschaft.,"Die Prinzipien, die Vererbungseigenschaften regeln, wurden vor weniger als 150 Jahren beschrieben.",C
+"Welche der gegebenen Formeln von PL ist die beste Symbolisierung des folgenden Satzes?
+Entweder ist Englands Import von Rindfleisch eine notwendige Bedingung dafür, dass Frankreich die Landwirtschaft subventioniert, oder China fördert die Menschenrechte unter der Voraussetzung, dass Südafrika keine Diamanten liefert.",(E ⊃ F) ∨ (C ≡ ~S),(F ⊃ E) ∨ (~S ≡ C),(E ⊃ F) ∨ (S ⊃~C),(F ⊃ E) ∨ (~S ⊃ C),D
+"Welche der gegebenen PL-Formeln ist das beste Symbolisieren des folgenden Satzes?
+Entweder ist Englands Einfuhr von Rindfleisch eine ausreichende Bedingung für die Subventionierung der Landwirtschaft in Frankreich oder die Förderung der Menschenrechte in China ist eine notwendige Bedingung für die Bereitstellung von Diamanten durch Südafrika.",(E ⊃ F) ∨ (S ⊃ C),(F ⊃ E) ∨ (C ⊃ S),(E ⊃ F) ∨ (C ⊃ S),(F ⊃ E) ∨ (S ⊃ C),A
+"Welche der gegebenen Formeln von PL ist die beste Symbolisierung des folgenden Satzes?
+Dylan mag weder Mathematik noch Wissenschaft.",M ∨ S,~(M • S),~(M ∨ S),~M ∨ ~S,C
+Wählen Sie die beste Übersetzung in die Prädikatenlogik: Alle Roboter sind Artefakte.,(∀x)(Ax ∨ Rx),(∀x)(Ax • Rx),(∀x)(Rx ⊃ Ax),(∀x)(Rx • Ax),C
+"Welche der angegebenen Formeln von PL ist die beste Symbolisierung des folgenden Satzes?
+Seit die Universität die Studiengebühren erhöht hat, hat der Präsident es gebilligt und der Vorstand hat es nicht verhindert.",(P • ~B) ⊃ U,(U ⊃ P) • B,U ⊃ (P • ~B),U ⊃ (P ∨ ~B),C
+"Welche der gegebenen PL-Formeln ist das beste Symbol für den folgenden Satz?
+Entweder ist es eine notwendige Bedingung dafür, dass England kein Rindfleisch importiert, dass Frankreich die Landwirtschaft subventioniert, oder aber China fördert die Menschenrechte genau dann, wenn Südafrika keine Diamanten liefert.",(F ⊃ ~E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ ~S),~(F ⊃ E) ∨ (~S ⊃ C),(F ⊃ E) ∨ (C ≡ ~S),A
+"Verwenden Sie indirekte Wahrheitstabellen, um festzustellen, ob das folgende Argument gültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die einen Gegenbeispiel präsentiert. (Es kann auch andere Gegenbeispiele geben.)
+(K · L) ⊃ M
+N ⊃ ~M
+N ∨ K / L ⊃ K",Gültig,"Ungültig. Gegenbeispiel, wenn L, M und N wahr sind und K falsch ist.","Ungültig. Gegenbeispiel, wenn L und M wahr sind und K und N falsch sind.","Ungültig. Gegenbeispiel, wenn L und N wahr sind und K und M falsch sind.",D
+"Erstellen Sie eine vollständige Wahrheitstabelle für das folgende Argument. Bestimmen Sie dann mithilfe der Wahrheitstabelle, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option aus, die ein Gegenbeispiel präsentiert. (Es können auch andere Gegenbeispiele vorliegen.)
+(G ≡ H) · ~I
+~G ∨ (~H ∨ I) / G",Gültig,"Ungültig. Gegenbeispiel, wenn H und I wahr sind und G falsch ist","Ungültig. Gegenbeispiel, wenn H wahr ist und I und G falsch sind","Ungültig. Gegenbeispiel, wenn H, I und G falsch sind",D
+"Konstruieren Sie eine vollständige Wahrheitstabelle für das folgende Argument. Verwenden Sie dann die Wahrheitstabelle, um festzustellen, ob das Argument gültig oder ungültig ist. Wenn das Argument ungültig ist, wählen Sie eine Option, die einen Gegenbeispiel präsentiert. (Es können auch andere Gegenbeispiele vorliegen.)
+~(M ≡ ~N)
+M / N",Gültig,Ungültig. Gegenbeispiel wenn M und N wahr sind,Ungültig. Gegenbeispiel wenn M wahr ist und N falsch ist,Ungültig. Gegenbeispiel wenn N wahr ist und M falsch ist,A
+Wählen Sie die beste Übersetzung in Prädikatenlogik aus. Einige CEOs sind wohlhabender als jeder andere. (Cx: x ist ein CEO; Px: x ist eine Person; Wxy: x ist wohlhabender als y),(∃x)[Cx • (∀y)(Py • Wxy)],(∃x)[Cx ⊃ (∀y)(Py ⊃ Wxy)],(∃x)[Cx • (∀y)(Py ⊃ Wxy)],(∀x)[Px ⊃ (∃y)(Cy ⊃ Wxy)],C
+Wählen Sie die beste Übersetzung in die Prädikatenlogik. Alle Kinder gehen in irgendeine Schule. (Cx: x ist ein Kind; Sx: x ist eine Schule; Gxy: x geht zu y),(∀x)(∃y)[(Cx • Sy) • Gxy),(∀x)[Sx ⊃ (∃y)(Cy • Gxy)],(∀x)[Cx ⊃ (∃y)(Sy • Gxy)],(∀x)[Sx • (∃y)(Cy • Gxy)],C

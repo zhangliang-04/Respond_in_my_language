@@ -1,0 +1,8 @@
+"Hãy để V là tập hợp của tất cả các đa thức đều p(x). Hãy định nghĩa biến đổi T, S trên V bằng T: p(x) -> xp(x) và S: p(x) -> p'(x) = d / dx p(x), và hiểu (ST)(p(x)) như S(T(p(x))). Câu nào sau đây là đúng?",ST = 0,ST = T,ST = TS,ST - TS là bản đồ đồng nhất của V với chính nó.,D
+"Một bể chứa ban đầu một dung dịch muối gồm 3 gam muối tan trong 100 lít nước. Một dung dịch muối chứa 0.02 gam muối trên mỗi lít nước được phun vào bể với tốc độ 4 lít mỗi phút. Dung dịch phun vào được liên tục trộn với dung dịch muối trong bể và hỗn hợp chảy ra khỏi bể với tốc độ 4 lít mỗi phút. Nếu quá trình trộn lẫn xảy ra ngay lập tức, có bao nhiêu gam muối trong bể sau khi đã trôi qua 100 phút?",2,2 - e^-2,2 + e^-2,2 + e^-4,D
+"Hãy cho A là một ma trận thực 2x2. Câu nào sau đây phải đúng?
+I. Tất cả các phần tử của A^2 đều không âm.
+II. Định thức của A^2 là không âm.
+III. Nếu A có hai giá trị riêng phân biệt, thì A^2 có hai giá trị riêng phân biệt.",Chỉ có I,Chỉ có II,Chỉ có III,Chỉ có II và III,B
+"Giả sử f(1 + x) = f(x) đối với tất cả các số thực x. Nếu f là đa thức và f(5) = 11, thì f(15/2)",-11,0,11,33/2,C
+"Cho A là tập hợp tất cả các cặp số nguyên (m, n) sao cho 7m + 12n = 22. Tìm số âm lớn nhất trong tập B = {m + n : (m, n) thuộc A}?",-5,-4,-3,-2,B

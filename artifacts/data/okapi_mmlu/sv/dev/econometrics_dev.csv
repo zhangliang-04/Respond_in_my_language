@@ -1,0 +1,16 @@
+"Överväg följande AR(1)-modell med störningarna som har nollmedel och enhetsvarians
+
+yt = 0.2 + 0.4 yt-1 + ut
+
+(Motorvägen)medelvärdet av y kommer att ges av",0.2,0.4,0.5,0.33,D
+"Anta att en teststatistik har en associerad P-värde på 0,08. Vilket av följande påståenden är sant?
+
+(i) Om storleken på testet var exakt 8% skulle vi vara likgiltiga mellan att acceptera och inte acceptera nollhypotesen
+
+(ii) Nollhypotesen skulle förkastas om en teststorlek på 10% användes
+
+(iii) Nollhypotesen skulle inte förkastas om en teststorlek på 1% användes
+
+(iv) Nollhypotesen skulle förkastas om en teststorlek på 5% användes.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",C
+Vilka konsekvenser skulle det få för OLS-estimatorn om heteroskedasticitet finns i en regressionsmodell men ignoreras?,Den kommer att vara partisk,Den kommer att vara inkonsekvent,Den kommer att vara ineffektiv,"Alla i (a), (b) och (c) kommer att vara sanna.",C
+"Anta nu att en forskare vill använda informationskriterier för att bestämma den optimala fördröjningen för en VAR. 500 observationer finns tillgängliga för den bi-variata VAR:n, och värdena av determinanten för varians-kovariansmatrisen för resterna är 0,0336, 0,0169, 0,0084 och 0,0062 för 1, 2, 3 och 4 fördröjningar respektive. Vad är den optimala modellordningen enligt Akaike's informationskriterium?",1 fördröjning,2 fördröjningar,3 fördröjningar,4 fördröjningar,C

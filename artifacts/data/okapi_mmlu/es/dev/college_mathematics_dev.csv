@@ -1,0 +1,8 @@
+"Sea V el conjunto de todos los polinomios reales p(x). Sean las transformaciones T, S definidas en V por T:p(x) -> xp(x) y S:p(x) -> p'(x) = d/dx p(x), e interpreta (ST)(p(x)) como S(T(p(x))). ¿Cuál de las siguientes afirmaciones es verdadera?",ST = 0,ST = T,ST = TS,ST - TS es la transformación identidad de V a sí mismo.,D
+"Un tanque contiene inicialmente una solución salina de 3 gramos de sal disueltos en 100 litros de agua. Una solución salina que contiene 0.02 gramos de sal por litro de agua se rocía en el tanque a un ritmo de 4 litros por minuto. La solución rociada se mezcla continuamente con la solución salina en el tanque, y la mezcla fluye fuera del tanque a un ritmo de 4 litros por minuto. Si la mezcla es instantánea, ¿cuántos gramos de sal hay en el tanque después de transcurrir 100 minutos?",2,2 - e^-2,2 + e^-2,2 + e^-4,D
+"Sea A una matriz real 2x2. ¿Cuál de las siguientes afirmaciones debe ser verdadera?
+I. Todas las entradas de A^2 son no negativas.
+II. El determinante de A^2 es no negativo.
+III. Si A tiene dos valores propios distintos, entonces A^2 tiene dos valores propios distintos.",Solo I,Solo II,Solo III,Solo II y III,B
+"Suponga que f(1 + x) = f(x) para todo x real. Si f es un polinomio y f(5) = 11, entonces f(15/2)",-11,0,11,33/2,C
+"Sea A el conjunto de todos los pares ordenados de números enteros (m, n) tales que 7m + 12n = 22. ¿Cuál es el número negativo más grande en el conjunto B = {m + n: (m, n) \ in A}?",-5,-4,-3,-2,B

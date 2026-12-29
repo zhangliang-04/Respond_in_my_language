@@ -1,0 +1,145 @@
+Barkhausens kriterium för en oscillator,Slingförstärkningen ska vara enhetlig,Slingförstärkningen ska vara mindre än enhet,Fasen av en återkopplingssignal med hänsyn till insignalen ska vara 0° eller 360°,Både A och C,D
+Metoden med potentiometer för mätning av likspänning är mer exakt än direkt mätning med en voltmeter eftersom,Den belastar kretsen måttligt.,Den belastar kretsen till maximal omfattning.,Den använder center-noll galvanometer istället för voltmeter.,Den belastar inte kretsen alls.,D
+Vilka av dessa uppsättningar av logikgrindar betecknas som universella grindar?,"NOR, NAND.","XOR, NOR, NAND.","OR, NOT, AND.","NOR, NAND, XNOR.",A
+Enfasstyrning med enda puls har en resistans R och counter emf E last 400 sin(314 t) som källspänning. För en last counter emf på 200 V är området för styrningsvinkeln,30° till 150°.,30° till 180°.,60° till 120°.,60° till 180°.,A
+En ruta som visar effekten av inmatningar på styrenhetsdelsystemet kallas,Dataruta.,Logisk ruta.,Beslutande ruta.,Tillståndsruta.,C
+Två oändliga parallella metallplattor laddas med lika ytladdningstäthet av samma polaritet. Det elektriska fältet i gapet mellan plattorna är,samma som det som produceras av en platta.,dubbelt så stort som fältet som produceras av en platta.,beroende av koordinaterna för fältets punkter.,noll.,D
+Motståndet i kretsen för rörliga spolen i en dynamometerwattmätare bör vara,Lågt.,Mycket lågt.,Högt.,Nästan noll.,C
+Följande är de nödvändiga kraven för en oscillator,Amplitudstabilitet,Frekvensstabilitet,Effektstabilitet,Både A och B,D
+Den normala spänningen som används i riktad uppvärmning är,"1,5 KV.",15 KV.,33 KV.,66 KV.,A
+LC-oscillator används för att producera en vågform med en frekvens som varierar från,1 MHz till 500 MHz,100 kHz till 500 MHz,1 kHz till 1 MHz,1 MHz till 100 GHz,A
+En fungerande diod måste ha,Hög resistans när den skjuts framåt eller bakåt,"Låg resistans när den skjuts framåt, medan hög resistans när den skjuts bakåt","Hög resistans när den skjuts framåt, medan låg resistans när den skjuts bakåt",Låg resistans när den skjuts framåt eller bakåt,B
+Vad är namnet på det fluorescerande materialet som ger röd färgfluorescens?,Zinksilikat.,Kalciumsilikat.,Zinksulfid.,Magnesiumsilikat.,D
+Hur många bitar krävs för att lagra en BCD-siffra?,1,2,3,4,D
+Vad används kommutatorn i en likströmsgenerator för?,att samla ström,att minska förluster,att öka effektiviteten,att omvandla växelströmsrotorns ström till likström,D
+1 F är teoretiskt likvärdigt med,1 ohm resistans,förhållandet 1 V till 1 C,förhållandet 1 C till 1 V,inget av dessa,C
+Hur många poster kommer att finnas i sanningstabellen för en NAND-port med 3 ingångar?,3,6,8,9,C
+"I decimaltalet, vad är MSD?",Första siffran från vänster till höger,Första siffran från höger till vänster,Mittersta siffran,Medelvärdet av alla siffror,A
+I digitala logikkonstruktioner förkortas GAL som,Allmän Avancerad Logik,Allmän Array Logik,Generisk Avancerad Logik,Generisk Array Logik,D
+När ALE-signalen är hög i Intel 8085A-mikroprocessorn,aktiveras databussen för att användas som låg-order adressbuss,latches data D0-D7 från databussen,inaktiveras databussen,uppfylls alla funktioner ovan,A
+"För en SCR-port är katodkarakteristisk en rak linje på 130. För utlöst källvolym på 15 V och tillåten effektförlust på grinden på 0,5 W, beräkna grindens källmotstånd?","111,9 ohm","11,19 ohm",108 ohm,115 ohm,A
+Konceptet av V/f-styrning av omriktare som driver induktionsmotorer leder till,konstant momentoperation,hastighetsomvändning,reducerad magnetisk förlust,eliminering av harmonisk,A
+Energin som lagras i det magnetiska fältet i en solenoid på 30 cm längd och 3 cm diameter med 1000 varv tråd som bär en ström på 10 ampere är,"0,015 joule.","0,15 joule.","0,015 joule.","1,15 joule.",B
+Vid användning av variabelfrekvenssupplies kräver AC-motorn variabel spänning för att,skydda isoleringen.,undvika mättnadseffekten.,förbättra omvandlarens prestanda.,skydda thyristorn från dV / dt.,B
+Vilka av följande lindningar är nödvändiga för alla likströmsmaskiner?,sluten lindning,varvlindning,våglindning,öppen typ av lindning,A
+Spänningsstyrda oscillatorer för avkoppling används för att generera,Sinusvåg,Triangelvåg,Sågvåg,Både B och C,D
+Den tillförsel frekvens som vanligtvis används för högfrekvent virvelström uppvärmning är,1 KHz.,5 KHz.,10 MHz.,10 KHz till 400 KHz.,D
+I växlingsläget har en JK-flipflop,"J = 0, K = 0.","J = 1, K = 1.","J = 0, K = 1.","J = 1, K = 0.",B
+Elmotorn blir alltmer populär på grund av,alla ovanstående.,det ger smidig och enkel kontroll.,det är billigare i kostnad.,det är enkelt och tillförlitligt.,A
+En steg upp-konverterare har en inmatningsspänning på 110 V och en utmatningsspänning på 150 V. Värdet av driftcykeln är,"0,32.","0,67.","0,45.","0,27.",B
+Hur många siffror har ett binärt talsystem?,0,1,2,10,C
+"Lägsta kritiska frekvensen beror på pol och den kan finnas vid ursprunget eller närmare ursprunget, då är nätverkstypen",LC.,RL.,RC.,Någon av ovanstående.,C
+Fördelarna med ett öppet slingekontrollsystem är,enkel och ekonomisk.,noggrann.,pålilitlig.,alla ovanstående.,A
+"Spänningen som induceras i en induktor representeras som,",produkt av dess induktans och ström genom den.,kvot av dess induktans till ström genom den.,kvot av ström genom den till dess induktans.,produkt av dess induktans och hastighet av förändringar av ström genom den.,D
+Om ett hexadecimalt nummer behöver konverteras till binärt. För varje hexadecimal siffra finns det hur många bitar,1,2,4,8,C
+Induktionsvärmning sker i,ledande men icke-magnetiska material.,ledande material som kan vara antingen magnetiska eller icke-magnetiska material.,isolermaterial.,ledande och magnetiska material.,B
+I en lappändad likströmsmaskin är antalet ledare 100 och antalet parallella vägar 10. Hitta det genomsnittliga spoltaget.,10,100,50,1,A
+Enheten för magnetisk flödestäthet är,Newton,Ampere-varv,Weber,Tesla,C
+"I en balanserad bro, om positionerna för detektor och källa byts ut, kommer bron fortfarande att förbli balanserad. Detta kan förklaras från vilken sats",Reciprocity-satsen,Thevinin's sats,Norton's sats,Kompensationssatsen,A
+En D-flip-flop sägs vara transparent när,utgången är LÅG,utgången är HÖG,utgången följer klocka,utgången följer ingång,D
+En Lissajous-mönster på en oscilloskop har 5 horisontella tangenser och 2 vertikala tangenser. Frekvensen för den horisontella ingången är 100 Hz. Vilken frekvens kommer den vertikala att ha?,500 Hz.,250 Hz.,400 Hz.,625 Hz.,B
+Hastighetsreglering genom variering av fältflöde resulterar i,drift med konstant effekt.,drift med konstant vridmoment.,drift med variabel effekt.,ingen av ovanstående.,A
+Vilket av följande minnen använder en transistor och en kondensator som grundläggande minnesenhet,SRAM,DRAM,Både SRAM och DRAM,Inget,B
+"Hur många lampor, med 300 lumen per styck, behövs för att uppnå en genomsnittlig belysning på 50 lux i ett rektangulärt rum som är 4m * 3m?",2,4,5,6,A
+Om utmatningen från systemet påverkar ingångsmängden är systemet en,öppen slinga styrningssystem.,sluten slinga styrningssystem.,antingen A eller B.,inget av ovanstående.,B
+En sinusformad signal är en analog signal eftersom,den kan ha ett antal värden mellan de negativa och positiva topparna,den är negativ under en halv cykel,den är positiv under en halv cykel,den har både positiva och negativa värden,A
+FM står för,frekvent modulation.,frekvensmodulation.,frekvensmoderator.,frekvent moderator.,B
+Stack kallas också för,FIFO-minne,Flash-minne,LIFO-minne,LILO-minne,C
+"I Ward-Leonard-systemet, är den nedre gränsen för hastighet påtvingad av",Fältmotstånd.,Ankersmotstånd.,Residual magnetism i generatoren.,Inget av ovanstående.,C
+Colpitts oscillator kallas också ,Tank kretskolator,LC-oscillator,Resonanskrestskolator,Allt ovanstående,D
+En SCR har en halvcykel peakström på 3000 A för 50 Hz försörjning. Spetsströmmen för en hel cykel blir,1500 A.,6000 A.,"2121,32 A.","4242,64 A.",C
+Vilken specialiserad lagringsplats används av både ALU och kontrollsektionen av CPU?,Buffertar,Dekodrar,Ackumulatorer,Register,C
+Systematiska fel är,miljöfel.,observationsfel.,instrumentfel.,alla ovanstående.,D
+Vilka av följande är nackdelar med ett system för öppen slingstyrning?,Opålitlig.,Otillförlitlig.,Både A och B.,Ingen av ovanstående.,C
+När en diod (p-n-övergång) är omvänd polariserad fungerar den som,På-brytare,Zenerdiod,Kondensator,Av-brytare,D
+Piezoelektrisk effekt utförs i,kompositfilter.,kristallfilter.,m-derivat.,konstant k-prototyp.,B
+Motståndskraften hos ledaren beror på,området för ledaren.,ledarens längd.,typ av material.,ingen av dessa.,C
+Den minsta förändringen i den uppmätta variabeln som instrumentet kommer att svara på är,upplösning.,noggrannhet.,precision.,känslighet.,A
+"I elektronisk kommunikation står ""AM"" för",Förstärkningsmodifiering,Amplitudmetod,Amplitudmodulering,Ampere-metod,C
+Vilket system är också känt som automatiskt kontrollsystem?,Öppet sling kontrollsystem,Stängd slinga kontrollsystem,Antingen A eller B,Varken A eller B,B
+En kombinatorisk PLD med en fast AND-array och en programmerbar OR-array kallas för en,PLD,PROM,PAL,PLA,B
+En nolltyps-mätare jämfört med en avvikelse-mätare har,lägre känslighet.,snabbare respons.,högre noggrannhet.,alla ovanstående.,C
+"Om längden på kabeln fördubblas, kommer dess kapacitans C att",bli en fjärdedel.,halveras.,fördubblas.,förbli oförändrad.,C
+Elektroner i p-typ halvledarmaterial kallas för,antingen minoritetsbärare eller majoritetsbärare,minoritetsbärare,majoritetsbärare,valensbärare,B
+________ är den mest skadliga föroreningen i magnetiska material,Kol.,Svavel.,Syre.,Kväve.,A
+Spänningsstyrda oscillatorer används vanligtvis i,Pulsmodulatorer Frekvensmodulatorer Fas synkroniserade slingor,Frekvensmodulatorer,Fas synkroniserade slingor,Alla ovanstående,D
+Lågfrekvent strömförsörjning är nödvändigt för direktkärnans induktionsugnar eftersom,Med normal frekvensströmförsörjning orsakar elektromagnetiska krafter allvarlig rörelse i smältmetallen.,Magnetisk koppling mellan primär- och sekundärkretsen är dålig.,Både A och B.,Ingen av ovanstående.,C
+Rörelsevridmetrar - Dämpning tillhandahålls av,aluminiumramen på spolen.,spiral fjädern som är ansluten till rörlig.,virvelströmskiva.,dämpningsvinge i den lufttäta kammaren.,A
+Vilken av följande är den analoga kvantiteten för mass-element i kraft-spänningsanalogen?,Motstånd.,Induktans.,Kapacitans.,Allt ovanstående.,B
+En latch är ________ känslig,både förändrings- och flankkänslig,flankkänslig,förändringskänslig,Ingen av ovanstående,C
+Vad används för att skydda SCR från överström?,CB och säkring.,Värmesänka.,Snubber-krets.,Spänningsklämningsskydd.,A
+Felen som huvudsakligen orsakas av mänskliga misstag är,grovt fel.,instrumentell fel.,observationsfel.,systematisk fel.,A
+Det elektriska analoga värdet för dämpare i styrströmsanalysen är,motstånd.,konduktans.,induktans.,kapacitans.,B
+Vilken lampa har den bästa färgåtergivningsindexet (CRI)?,LED,Fluorescerande,Glödlampa,Högtrycksnatriumånga,C
+Effektförlust i en idealisk induktor är,Maximal,Minimal,Noll,Ett ändligt värde,C
+"För intermittent arbete, vilken av följande ugnar är lämplig?",Kärnlös ugn.,Indirekt bågugn.,Antingen ovanstående.,Ingen av ovanstående.,B
+Vid elektrisk motståndssvetsning bör elektrodens material ha,högre elektrisk ledningsförmåga.,högre termisk ledningsförmåga.,tillräcklig styrka för att klara högt tryck vid höga temperaturer.,alla ovanstående.,D
+Vilka av följande är passiva element?,Resistor,Glödlampa,Båda,Inga av dessa.,C
+Huvudfördelen med dielektrisk uppvärmning är att,uppvärmning sker i materialet självt.,uppvärmning sker på grund av hög frekvens.,den kan användas för att torka sprängämnen.,Inget av ovanstående.,A
+Material som används i en kylfläns ska ha,hög termisk ledningsförmåga.,stor yta.,hög smältpunkt.,Alla ovanstående.,D
+"Om ledaren är statisk och fältet varierar, uppstår en inducerad spänning. Detta princip kallas",virtuell inducerad spänning.,dynamiskt inducerad spänning.,statiskt inducerad spänning.,inget av dessa,C
+"Fyra identiska generatorer som var och en är märkt för 20 MVA, 11 KV och har en subtransient reaktans på 16% fungerar parallellt. Kortslutningsnivån vid skenorna är",500 MVA,400 MVA,125 MVA,100 MVA,A
+Enligt Bohrs modell får en elektron endast mer eller mindre energi genom att,röra sig snabbare eller långsammare i en tillåten omloppsbana.,hoppa från en tillåten omloppsbana till en annan.,tas helt bort från en atom.,hoppar från en atom till en annan atom.,B
+En buffer med tre lägen har följande utgångslägen,"1, 0, flyta","Hög, Låg, Flyta",Både A och B,"Sätt, Återställ, Stoppa",C
+Genom vilka av följande element får man mekaniska translationsystem?,massa element,fjäder element,dämpningskolv,alla ovanstående,D
+"Fyra kondensatorer, var och en av 40 µF, är anslutna i parallell. Den ekvivalenta kapacitansen i systemet kommer att",160 µF,10 µF,40 µF,5 µF,A
+Motståndet för en ledare med diameter d och längd l är R Ω. Om diametern halveras och längden fördubblas blir motståndet,R Ω,2R Ω,4R Ω,8R Ω,C
+Enfasig fullbrygga inverter kan användas i lastkommuteringsläge om lasten består av,RL.,RLC underdämpat.,RLC överdämpat.,RLC kritiskt dämpat.,B
+En mikroprocessor är en ALU,och kontrollenhet på en enda chip.,och minne på en enda chip.,registerenhet och I/O-enhet på en enda chip.,registerenhet och kontrollenhet på en enda chip.,D
+För att få ett högt kapacitansvärde bör dielektrikumets permittivitet vara,låg,noll,hög,enhetlig,C
+Metoden med direkt avläsning av deflektionsmetoden är den som vanligtvis används eftersom den är,minst tidskrävande.,enkelast.,enkelast och minst tidskrävande.,mest noggrann.,C
+Rent mekaniska instrument kan inte användas för dynamiska mätningar eftersom de har,hög tröghet.,högre svarstid.,stor tidskonstant.,alla ovanstående.,D
+Fördelar med högre transmissionsvolt är,Kapaciteten för överföring av ström ökar,Förluster på transmissionslinjen minskar,Tvärsnittsarea och volym av ledaren minskar,alla ovanstående,D
+Under spänningsspikförhållanden är impedansen som erbjuds av spänningsklampningsenheten,hög.,låg.,måttlig.,oändlighet.,B
+En lång tråd bestående av en slät rund ledare löper ovanför och parallellt med marken (antagen att vara en stor ledande plan). En hög spänning finns mellan ledaren och marken. Den maximala elektriska spänningen uppstår vid,den nedre ytan av ledaren.,den övre ytan av ledaren.,markytan.,mitt emellan ledaren och marken.,A
+I en likströmsmaskin används en 6-polig vågkoppling. Antalet parallella vägar är?,6,4,2,1,C
+Vilken av följande enheter är en digital enhet,Regulator för en fläkt,Mikrofon,Motstånd i ett material,Ljusströmbrytare,D
+Den ögonblickliga effekten i en induktans är proportionell mot,produkten av ögonblicklig ström och strömutationsförändringens hastighet.,kvadraten av ögonblicklig ström.,kvadraten av strömutationsförändringens hastighet.,temperaturen hos induktorn.,A
+Vilket av följande är en variabel förskjutningstransducerare?,varvtalsmätare,potentiometer,synkros,inget av ovanstående,B
+"Fem kondensatorer var och en av 5 µF är anslutna i serie, den ekvivalenta kapacitansen för systemet kommer att vara",5 µF,25 µF,10 µF,1 µF,D
+Mottaglighet är negativ för ,icke-magnetiska ämnen.,diamagnetiska ämnen.,ferromagnetiska ämnen.,ingen av ovanstående.,B
+En av följande är huvudfunktionen hos en oscillator,producerar sinusformade svängningar,genererar icke-sinusformade vågformer,genererar upprätthållna svängningar med konstant amplitud och specifik frekvens,ingen av ovanstående,C
+Metallytorna för elektrisk motståndssvetsning måste vara,grov.,rena.,fuktade,färgade,B
+SCR:s hängström är 20 mA. Dess bibehållningsström blir,23 mA.,40 mA.,10 mA.,60 mA.,C
+I kraft-ström-liknelse är den elektriska motsvarande storheten för förflyttning (x),spänning.,induktans.,kapacitans.,flöde.,D
+En återkopplingskrets i en oscillator kan åstadkommas genom,Resistiv koppling mellan in- och utgång,Kapacitiv koppling mellan in- och utgång,Induktiv koppling mellan in- och utgång,Valfri eller kombination av ovanstående metoder,D
+"Lägsta kritiska frekvensen beror på noll och den kan finnas vid origo eller närmare origo, då är typen av nätverk",LC-krets.,RC-krets.,RLC-krets.,RL-krets.,D
+Vad är värdet på dielektriska konstanten för luft?,Mindre än 1,0.,1.,ingen av dessa.,C
+Temperaturvariation är en,Digital mängd,Analog mängd,Antingen digital eller analog mängd,Ingen,B
+Belysningen på en punkt 5 meter under en lampa är 6 lux. Lampans ljusstyrka är,30,140.,150.,200.,C
+För en likströmsmaskin är shuntmotståndet och ankarresistansvärdet,högt och högt,högt och lågt,lågt och lågt,lågt och högt,B
+Förändringen av tvärsnittsarean av ledaren i magnetfältet påverkar,ledarens reluktans.,ledarens resistans.,(A) och (B) båda på samma sätt.,ingen av ovanstående.,C
+Vad används följande för att skydda från hög dV/dt i SCR?,Dämpningskrets.,Säkring.,Jämningskrets.,Brytare.,A
+Vad kallas de kommandogrupper i ett program som inte översätts till maskininstruktioner under monteringsprocessen?,Mnemonicer,Direktiv,Identifierare,Operand,B
+Hastigheten för datatransmission i telekoms 4G nätverk är,386 kbps - 2 mbps.,2 mbps.,2 mbps – 1 gbps.,100 mbps - 1 gbps.,D
+Vilket av följande är/är aktiva element?,Spänningskälla,Strömkälla,Båda,Ingen av dessa.,C
+Den elektriska analoga storheten för fjäderelement (K) i kraft-spänning analogin är,L,R,1/C,C,C
+En kvartskristalloscillator består av,endast serie-resonant frekvens.,endast parallell-resonant frekvens.,både serie- och parallella frekvenser.,varken serie- eller parallellfrekvens.,C
+Vilka av följande oscillatorer används för lågfrekvent (LF) användning,LC oscillatorer,RC oscillatorer,Både LC- och RC-oscillatorer,Ingen av ovanstående,B
+"Den solida vinkeln subtended av en yta på 2400 cm ^ 2 på ytan av en sfär med diameter 1,2 m är",3/2.,1/3.,2/3.,2/5.,C
+Relativ fel är samma som,kvoten mellan absolut fel och korrekt värde.,absolut fel.,korrekt fel.,inget av ovanstående.,A
+Om fyristorns motsrömsspärrström är 2 mA så ska inlåsningsströmmen vara,"0,01 A.","0,002 A.","0,009 A.","0,004 A.",D
+Vilken är den första maskin cykeln av en instruktion i en intel 8085A?,En op-kods hämtningscykel,En minnesläsningscykel,En minnesskrivningscykel,En I/O-läsning cykel,A
+Vilka är nackdelarna med ett slutet reglersystem?,Minskad total förstärkning.,Komplex och dyr.,Oscillerande respons.,Alla ovanstående.,D
+"Stolpar och nollställen placeras alternerande på den negativa reella axeln, vilken/vilka nätverkstyper är det då?",LC-nätverk.,RC-nätverk.,RL-nätverk.,Både 2 och 3.,D
+Magnetiseringen och den applicerade fältstyrkan i ferromagnetiska material är relaterade.,sinusformigt.,icke-linjärt.,linjärt.,paraboliskt.,B
+Tunna laminat används i en maskin för att minska,Wirbelstromverluste,Hystereseverluste,Både A och B,Kopförluster,A
+En metallisk yta med en radie på 1 meter och ytbelastning på 20 coulomb/m2 är innesluten i en 10 meter stor kub. Den totala utåtriktade elektriska förskjutningen normalt på ytan av kuben är,40π coulomb.,80π coulomb.,10π coulomb.,inget av dessa.,B
+I det binära talsystemet kallas den första siffran (biten) från höger till vänster som,"LSB, Minst Betydande Bit","MSB, Mest Betydande Bit",Första Biten,Sista Biten,A
+"I två-wattmetersmetoden för effektmätning, om den totala effekten endast mäts av en wattmeter, vad blir systemets effektfaktor?",0.,"0,5.",1.,Ingen av ovanstående.,B
+En voltmeter med en mätomfång på 0 - 100 V har en garanterad noggrannhet på 2 % av fullskalig läsning. Spänningen som mäts av voltmeter är 75 V. Felgränsen är i procent,"3,33 %.","2,66 %.",2 %.,1 %.,B
+Vilka av följande metoder används för reaktiv eller spänningskompensation,grenledningskondensator,seriekopplad kondensator,generationsexcitationskontroll,alla ovanstående,D
+Det ROM som programmeras under själva tillverkningsprocessen kallas,MROM,PROM,EPROM,EEPROM,A
+Namnen på 16-bitarsregistren i 8085 är,stackpekare.,programräknare.,både A och B.,ingen av dessa.,C
+Stabiliteten av en transmissionsledning kan ökas genom,shunt-kondensator,serie-kondensator,shunt-reaktor,både A och B,D
+Snubber-krets används med SCR,i serie.,parallellt.,antingen i serie eller parallellt.,antiparallellt.,B
+Hur bestäms antalet ringar i Bohr-modellen av ett element?,Kolumnnummer på periodiska systemet.,Atomvikt.,Radnummer på periodiska systemet.,Atommassa.,C
+Silicon och Germanium är ________ element.,tresam,femsam,sexsam,fyrsam,D
+Antalet utgångspinnar i 8085-mikroprocessorer är,27.,40.,21.,19.,A
+"Om P är effekten för ett stjärna-anslutet system, vad blir effekten för ett ekvivalent delta-anslutet system?",P,3P,P/3,Ingen av ovanstående,A
+Vilka oscillatorer är lätta att tillverka i en monolitisk IC-krets?,Kristalloscillator.,Hartley-oscillator.,Wien-brooscillator.,Relaxationsoscillator.,D
+Om alla element i ett visst nätverk är linjära skulle superpositionsprincipen gälla när excitationen är,Endast likström,Endast växelström,Antingen växelström eller likström,En impuls,C
+Återkopplingsfaktorn för en Wien Bridge oscillator med Op-Amp är,1/3,1/4,1/2,1,C
+"Längden på busscykeln i 8086/8088 är fyra klockcykler, T1, T2, T3, T4 och ett obestämt antal väntetidsklockcykler som betecknas av Tw. Väntetiderna sätts alltid in mellan",T1 och T2,T2 och T3,T3 och T4,T4 och T1,C
+Vilken av följande är inte en sinusformad oscillator?,LC-oscillator,RC-fasförskjutningsoscillator,Relaxationsoscillator,Kristalloscillator,C
+En tråd som bär ström böjs i form av en cirkulär slinga. Då kommer det magnetiska fältet runt varje del av tråden att vara,parallellt med trådens plan.,vinkelrätt mot trådens omkrets.,parallellt med hälften av delen och vinkelrätt med den andra halvan.,inget av ovanstående.,A

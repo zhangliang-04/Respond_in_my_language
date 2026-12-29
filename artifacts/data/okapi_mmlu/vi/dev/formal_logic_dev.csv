@@ -1,0 +1,10 @@
+Chọn câu diễn đạt logic phù hợp nhất: Không có người nào lái xe trên Sao Hỏa.,~Pd,(∀x)(Px ∨ ~Dx),(∀x)(Px ⊃ ~Dx),~Dp,C
+Chọn lựa chọn đúng nhất phù hợp với logic phân tử. George mượn máy cắt cỏ của Hector. (g: George; h: Hector; l: Máy cắt cỏ của Hector; Bxyx: x mượn y từ z),Blgh,Bhlg,Bglh,Bghl,C
+"Chọn lựa chọn Tiếng Anh tốt nhất để diễn giải các lập luận trong logic vị từ.
+Dm
+(∀x)(Wx ⊃ ~Dx)
+(∀x)Wx ∨ Ag	/ (∃x)Ax","Marina là một vũ công. Một số kẻ yếu không phải là vũ công. Hoặc mọi thứ đều là kẻ yếu hoặc Georgia chơi bóng chuyền. Vì vậy, có điều gì đó chơi bóng chuyền.","Marina là một vũ công. Không có kẻ yếu nào là vũ công. Mọi thứ đều là kẻ yếu hoặc chơi bóng chuyền. Vì vậy, có điều gì đó chơi bóng chuyền.","Marina là một vũ công. Một số kẻ yếu không phải là vũ công. Mọi thứ đều là kẻ yếu hoặc chơi bóng chuyền. Vì vậy, có điều gì đó chơi bóng chuyền.","Marina là một vũ công. Không có kẻ yếu nào là vũ công. Hoặc mọi thứ đều là kẻ yếu hoặc Georgia chơi bóng chuyền. Vì vậy, có điều gì đó chơi bóng chuyền.",D
+"Xây dựng bảng chân trị đầy đủ cho các cặp mệnh đề sau. Sau đó, sử dụng bảng chân trị, xác định xem các câu trả lời có tương đương logic hay trái ngược. Nếu không phải, xác định xem chúng có nhất quán hay không nhất quán. Cung cấp lý do cho câu trả lời của bạn.
+E ⊃ (F · E) và ~E · F",Tương đương logic,Trái ngược,"Không tương đương logic và trái ngược, nhưng nhất quán",Không nhất quán,C
+"Câu nào trong các công thức đưa ra của PL là biểu tượng tốt nhất cho câu sau đây?
+Con rùa sống lâu và là những sinh vật hạnh phúc, trừ khi chúng bị thương.",(L • H) ≡ I,(L • H) ∨ I,L • (H ∨ I),L • (H ⊃ R),B

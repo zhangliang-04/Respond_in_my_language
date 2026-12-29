@@ -1,0 +1,17 @@
+"Đối với quá trình tự hồi quy tĩnh, các cú sốc sẽ",Dần dần tắt dần,Tồn tại mãi mãi,Tăng một cách mũ nhân,Không bao giờ xảy ra,A
+"Xem xét mô hình AR(1) sau đây với các rối loạn có trung bình bằng không và phương sai đơn vị
+
+yt = 0.2 + 0.4 yt-1 + ut
+
+Trung bình (vô điều kiện) của y sẽ được cho bởi","0,2","0,4","0,5","0,33",D
+"Giả sử rằng một thống kê kiểm định có giá trị p-value là 0.08. Câu nào sau đây là đúng?
+
+(i) Nếu kích thước kiểm định chính xác là 8%, chúng ta sẽ không quan tâm đến việc từ chối hoặc không từ chối giả thuyết không
+
+(ii) Giả thuyết không được chấp nhận nếu sử dụng kích thước kiểm định là 10%
+
+(iii) Giả thuyết không được từ chối nếu sử dụng kích thước kiểm định là 1%
+
+(iv) Giả thuyết sẽ bị từ chối nếu sử dụng kích thước kiểm định là 5%.",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",C
+"Nếu việc không chú ý sự không đồng nhất phương sai trong một mô hình hồi quy, ước lượng OLS sẽ có hậu quả gì?",Nó sẽ bị sai lệch,Nó sẽ không nhất quán,Nó sẽ không hiệu quả,"Tất cả đều đúng (a), (b) và (c).",C
+"Giả sử một nhà nghiên cứu muốn sử dụng tiêu chí thông tin để xác định chiều dài trễ tối ưu cho một VAR. Có 500 quan sát cho VAR hai biến và giá trị của định thức của ma trận phương sai-covariance của sai số là 0,0336, 0,0169, 0,0084 và 0,0062 cho 1, 2, 3 và 4 lần trễ tương ứng. Theo tiêu chí thông tin của Akaike, mô hình trật tự tối ưu là gì?",1 lần trễ,2 lần trễ,3 lần trễ,4 lần trễ,C

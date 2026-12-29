@@ -1,0 +1,455 @@
+0,1,2,3,4,5,correct,choiceA_probs,choiceB_probs,choiceC_probs,choiceD_probs
+Qual é a definição mais apropriada de um intervalo de confiança de 99%?,"99% das vezes em amostras repetidas, o intervalo conteria o valor verdadeiro do parâmetro","99% das vezes em amostras repetidas, o intervalo conteria o valor estimado do parâmetro","99% das vezes em amostras repetidas, a hipótese nula será rejeitada","99% das vezes em amostras repetidas, a hipótese nula não será rejeitada quando falsa",A,False,0.26179349422454834,0.3022325038909912,0.19392158091068268,0.2386641502380371
+Qual é a principal diferença entre as abordagens de teste de raiz unitária de Dickey Fuller (DF) e Phillips-Perron (PP)?,"ADF é uma abordagem de equação simples para teste de raiz unitária, enquanto PP é uma abordagem de sistemas","Os testes PP invertem as hipóteses nula e alternativa do DF, de modo que há estacionariedade sob a hipótese nula do teste PP",O teste PP incorpora uma correção automática para resíduos autocorrelacionados na regressão de teste,"Os testes PP têm boa capacidade de detecção em amostras pequenas, enquanto os testes DF não têm.",C,False,0.19353806972503662,0.34246066212654114,0.19086380302906036,0.26708534359931946
+"Se houvesse um efeito de alavancagem na prática, qual seria o formato da curva de impacto de notícias para um modelo que contabilizasse essa alavancagem?",Ela subiria mais rapidamente para perturbações negativas do que para as positivas da mesma magnitude,Seria simétrica em relação a zero,Ela subiria menos rapidamente para perturbações negativas do que para as positivas da mesma magnitude,Seria zero para todas as perturbações positivas,A,False,0.27089306712150574,0.3738833963871002,0.1857994794845581,0.1661612093448639
+Qual das seguintes afirmações é falsa em relação ao modelo de probabilidade linear?,Não há nada no modelo que garanta que as probabilidades estimadas estejam entre zero e um.,"Mesmo que as probabilidades sejam truncadas em zero e um, provavelmente haverá muitas observações para as quais a probabilidade é exatamente zero ou exatamente um.",Os termos de erro serão heteroscedásticos e não normalmente distribuídos.,O modelo é muito mais difícil de estimar do que um modelo de regressão padrão com uma variável dependente contínua.,D,False,0.2218867987394333,0.33132749795913696,0.1267177164554596,0.3077756464481354
+Qual das seguintes afirmações sobre a população e a amostra de regressão está INCORRETA?,A população é a coleção total de todos os itens de interesse,A população pode ser infinita,"Em teoria, a amostra pode ser maior do que a população",Uma amostra aleatória é aquela em que cada item individual da população tem a mesma chance de ser escolhido.,C,False,0.11899743229150772,0.3150961697101593,0.19494697451591492,0.3610335886478424
+"Qual das afirmações a seguir é INCORRETA, considerando uma comparação entre as estatísticas Box-Pierce Q e Ljung-Box Q* para dependência linear em séries temporais?","Asymptoticamente, os valores das duas estatísticas de teste serão iguais",O teste Q possui melhores propriedades em amostras pequenas do que o Q*,O teste Q às vezes é demasiado grande para amostras pequenas,"À medida que o tamanho da amostra tende para o infinito, ambos os testes mostrarão uma tendência para sempre rejeitar a hipótese nula de coeficientes de autocorrelação zero.",B,False,0.12646348774433136,0.31341955065727234,0.13370053470134735,0.4195041060447693
+Um modelo parcimonioso é aquele que,Inclui muitas variáveis,Inclui o menor número possível de variáveis para explicar os dados,É um modelo bem especificado,É um modelo mal especificado,A,False,0.24353311955928802,0.2832754850387573,0.18161125481128693,0.289616197347641
+"Qual das seguintes NÃO é uma característica dos retornos continuamente compostos (isto é, log-retornos)?",Podem ser interpretados como mudanças contínuas compostas nos preços,Podem ser adicionados ao longo do tempo para fornecer retornos para períodos mais longos,Podem ser adicionados a um portfólio de ativos para fornecer retornos do portfólio,Geralmente têm cauda gordurosa,C,False,0.1685006320476532,0.3701794147491455,0.1842544674873352,0.27024132013320923
+"Quais das seguintes características das séries temporais dos retornos de ativos financeiros podem ser capturadas usando um modelo padrão GARCH(1,1)?
+
+i) Caudas gordas na distribuição de retorno
+
+
+ii) Efeitos alavancagem
+
+
+iii) Agrupamento de volatilidade
+
+
+iv) Volatilidade afetando retornos",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",B,True,0.18132486939430237,0.35407888889312744,0.1852453500032425,0.27482908964157104
+"Considere a estimativa de um modelo GARCH-M. Se os dados utilizados foram uma série temporal de retornos percentuais diários de títulos corporativos, qual seria o valor esperado da estimativa do parâmetro GARCH-in-mean?",Menor que -1,Entre -1 e 0,Entre 0 e 1,Maior que 1,C,False,0.19345597922801971,0.32437968254089355,0.2619202136993408,0.2172558754682541
+"Em qual das seguintes situações o bootstrapping seria preferido à simulação pura?
+
+i) Se for desejado que as propriedades distribucionais dos dados no experimento
+
+sejam as mesmas que as de alguns dados reais
+
+
+ii) Se for desejado que as propriedades distribucionais dos dados no experimento
+
+sejam conhecidas exatamente
+
+
+iii) Se as propriedades distribucionais dos dados reais forem desconhecidas
+
+
+iv) Se a amostra de dados reais disponível for muito pequena",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iv) apenas","(i), (ii), (iii) e (iv)",B,False,0.11430022865533829,0.3085717558860779,0.19320502877235413,0.37009477615356445
+"Quais das seguintes podem ser consequências da violação de uma ou mais das suposições do modelo de regressão linear clássica?
+
+i) As estimativas dos coeficientes não são ótimas
+
+
+ii) As estimativas dos erros padrão não são ótimas
+
+
+iii) As distribuições assumidas para as estatísticas de teste são inadequadas
+
+
+iv) As conclusões relativas à força das relações entre as variáveis dependentes e independentes podem ser inválidas.",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii), e (iii) apenas","(i), (ii), (iii), e (iv)",D,True,0.11661310493946075,0.3287707567214966,0.18908439576625824,0.36197495460510254
+Qual das seguintes afirmações é verdadeira sobre previsão em econometria?,Previsões só podem ser feitas para dados de séries temporais,Modelos mal especificados são certos de produzir previsões imprecisas,Previsões estruturais são mais simples de produzir do que aquelas dos modelos de séries temporais,Habilidade de previsão dentro da amostra não é um bom teste de adequação do modelo,D,False,0.20155851542949677,0.33387038111686707,0.1719496250152588,0.28839895129203796
+O PACF é necessário para distinguir entre,um modelo AR e um modelo MA,um modelo AR e um modelo ARMA,um modelo MA e um modelo ARMA,diferentes modelos dentro da família ARMA,B,True,0.28704679012298584,0.324484646320343,0.1870608627796173,0.19788528978824615
+Qual das seguintes opções indica a autocorrelação residual negativa?,Um padrão cíclico nos resíduos,Um padrão alternado nos resíduos,Uma aleatoriedade completa nos resíduos,Resíduos que estão todos próximos de zero,B,True,0.2595863342285156,0.32019558548927307,0.17668788135051727,0.24127717316150665
+"Quais das seguintes afirmações são verdadeiras em relação a uma comparação entre os modelos ARCH(q) e GARCH(1,1)?
+
+i) O modelo ARCH(q) provavelmente será mais parcimonioso.
+
+
+ii) O modelo ARCH(q) é mais propenso a violar as restrições de não-negatividade
+
+
+iii) O modelo ARCH(q) pode permitir que um número infinito de lags anteriores de retornos ao quadrado afetem a variância condicional atual
+
+
+iv) O modelo GARCH(1,1) geralmente será suficiente para capturar todas as dependências na variância condicional",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",A,False,0.13554437458515167,0.3708789348602295,0.18523575365543365,0.3048056364059448
+"Quais das seguintes afirmações são verdadeiras em relação a um sistema triangular ou recursivo?
+
+i) Os parâmetros podem ser validamente estimados usando aplicações separadas de OLS para
+
+cada equação
+
+
+ii) As variáveis independentes podem estar correlacionadas com os termos de erro em outras
+
+equações
+
+
+iii) Uma aplicação de 2SLS levaria a estimativas de parâmetros sem tendência, mas ineficientes
+
+
+iv) As variáveis independentes podem estar correlacionadas com os termos de erro nas equações
+
+em que aparecem como variáveis independentes",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",C,False,0.11455390602350235,0.31408897042274475,0.20338566601276398,0.3640938997268677
+Qual das seguintes afirmações descreve melhor a representação algébrica da linha de regressão ajustada?,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + u_t,y_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,B,True,0.2636733651161194,0.3200748562812805,0.16453054547309875,0.24972712993621826
+Quais são as dimensões de $\hat{u}^t \hat{u}?,T x k,T x 1,k x 1,1 x 1,D,False,0.13324694335460663,0.2946535646915436,0.2920278310775757,0.2760142982006073
+"Os valores característicos do processo MA
+
+$y_t = -3u_{t-1} + u_{t-2} + u_t$
+
+são",1 e 2,1 e 0.5,2 e -0.5,1 e -3,B,True,0.301349937915802,0.3753688335418701,0.13603180646896362,0.18507611751556396
+"Qual das seguintes expressões é equivalente para dizer que a variável explicativa é ""não estocástica""?",A variável explicativa é parcialmente aleatória,A variável explicativa é fixa em amostras repetidas,A variável explicativa está correlacionada com os erros,A variável explicativa sempre tem um valor de um,B,True,0.26137134432792664,0.29897233843803406,0.17894931137561798,0.25709348917007446
+"Suponha que o teste Durbin Watson seja aplicado a uma regressão contendo duas variáveis explicativas mais uma constante com 50 pontos de dados. A estatística de teste assume um valor de 1,53. Qual é a conclusão apropriada?",Os resíduos parecem estar positivamente autocorrelacionados,Os resíduos parecem estar negativamente autocorrelacionados,Os resíduos parecem não estar autocorrelacionados,O resultado do teste é inconclusivo,D,False,0.1897217333316803,0.2973502278327942,0.22350077331066132,0.28715646266937256
+"Se OLS for usado na presença de autocorrelação, quais das seguintes consequências serão prováveis?
+
+i) As estimativas dos coeficientes podem ser enganosas
+
+
+ii) Os testes de hipóteses podem chegar a conclusões erradas
+
+
+iii) As previsões feitas a partir do modelo podem estar enviesadas
+
+
+iv) Os erros padrão podem ser inapropriados",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",A,False,0.1283383071422577,0.29462844133377075,0.19221928715705872,0.3777220547199249
+Quais serão as propriedades do estimador OLS na presença de multicolinearidade?,"Será consistente, imparcial e eficiente","Será consistente e imparcial, mas não eficiente","Será consistente, mas não imparcial",Não será consistente,A,False,0.22485463321208954,0.3724796772003174,0.18526966869831085,0.2152513563632965
+"Se uma série, y, segue um passeio aleatório, qual é a previsão ótima de um passo adiante de y?",O valor atual de y,Zero,Um,O valor médio de y durante o período de amostra,A,True,0.3051038086414337,0.25890517234802246,0.2528844475746155,0.17833788692951202
+A condição da ordem é,Uma condição necessária e suficiente para identificação,"Uma condição necessária, mas não suficiente para identificação","Uma condição suficiente, mas não necessária para identificação",Uma condição que não é nem necessária nem suficiente para identificação,B,True,0.2684512436389923,0.3594200611114502,0.2085833102464676,0.15977118909358978
+"Se um estimador é dito ter variância mínima, qual das seguintes afirmações NÃO é implícita?",A probabilidade de que a estimativa esteja longe do seu valor verdadeiro é minimizada,O estimador é eficiente,"Tal estimador seria chamado de ""melhor""",Esse estimador nem sempre será não tendencioso,D,True,0.1484948694705963,0.3320360779762268,0.14082103967666626,0.37169185280799866
+"Quais das seguintes são desvantagens da abordagem Dickey-Fuller / Engle-Granger para testar cointegração e modelar relacionamentos cointegrados?
+
+i) Apenas um relacionamento cointegrado pode ser estimado
+
+ii) Especialmente para amostras pequenas. Existe uma alta probabilidade dos testes sugerirem que as variáveis ​​não são cointegradas quando realmente são
+
+iii) Não é possível fazer inferências sobre a regressão cointegrada
+
+iv) O procedimento força o pesquisador a especificar qual é a variável dependente e quais são as variáveis independentes.",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",D,False,0.09656362235546112,0.35259783267974854,0.19679826498031616,0.3504703640937805
+Qual das seguintes afirmações é verdadeira em relação à função de regressão populacional (PRF) e função de regressão de amostra (SRF)?,A PRF é o modelo estimado,A PRF é usada para inferir valores prováveis do SRF,Se o modelo é bom pode ser determinado comparando o SRF e a PRF,A PRF é uma descrição do processo considerado para gerar os dados.,D,False,0.19801336526870728,0.3498193621635437,0.19377240538597107,0.2533707320690155
+"Quais das seguintes afirmações são verdadeiras em relação à estimação da máxima verossimilhança (MV) no contexto de modelos GARCH?
+
+i) A estimação da máxima verossimilhança seleciona os valores dos parâmetros que maximizam a
+
+probabilidade de que teríamos realmente observado os valores da série y que nós
+
+observamos na realidade.
+
+
+ii) Modelos GARCH só podem ser estimados pela MV e não pela OLS
+
+
+iii) Para estimação de um modelo linear padrão (sem GARCH), as estimativas OLS e MV
+
+para os parâmetros de inclinação e interceptação serão idênticas, mas o estimador
+
+para a variância dos distúrbios é ligeiramente diferente
+
+
+iv) A maioria dos pacotes de computador usa procedimentos numéricos para estimar modelos GARCH
+
+em vez de um conjunto de fórmulas analíticas",(ii) e (iv) somente,(i) e (iii) somente,"(i), (ii), e (iii) somente","(i), (ii), (iii), (iv)",D,False,0.12970249354839325,0.3529440462589264,0.18287982046604156,0.327778697013855
+Incluir valores relevantes atrasados da variável dependente no lado direito de uma equação de regressão poderia levar a qual das seguintes opções?,"Estimativas de coeficientes enviesadas, porém consistentes",Estimativas de coeficientes enviesadas e inconsistentes,"Estimativas de coeficientes sem enviesamento, porém inconsistentes","Estimativas de coeficientes sem enviesamento porém consistentes, porém ineficientes.",A,False,0.22014909982681274,0.3253052830696106,0.20406146347522736,0.2457084059715271
+Qual dos seguintes fatores provavelmente levará a um grau relativamente alto de precisão de previsão fora da amostra?,Um modelo baseado em teoria financeira,Um modelo que contém muitas variáveis,Um modelo cuja variável dependente recentemente exibiu uma mudança estrutural,"Um modelo que é inteiramente de natureza estatística, sem espaço para modificação julgamental das previsões",A,False,0.23844128847122192,0.3332679271697998,0.20470844209194183,0.21896633505821228
+"Quais são as abordagens plausíveis para lidar com a autocorrelação residual?
+
+i) Tirar os logaritmos de cada uma das variáveis
+
+ii) Adicionar valores defasados das variáveis à equação de regressão
+
+iii) Usar variáveis dummy para remover observações atípicas
+
+iv) Experimentar um modelo em forma de primeira diferença em vez de em níveis.",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii), e (iii) apenas","(i), (ii), (iii), e (iv)",A,False,0.1529979109764099,0.34677058458328247,0.17033708095550537,0.32324299216270447
+Para que um processo autorregressivo seja considerado estacionário,As raízes da equação característica devem estar todas dentro do círculo unitário,As raízes da equação característica devem estar todas no círculo unitário,As raízes da equação característica devem estar todas fora do círculo unitário,As raízes da equação característica devem ser todas menores do que um em valor absoluto,C,False,0.3430928587913513,0.275470495223999,0.1951877474784851,0.18382835388183594
+"Quais das seguintes afirmações são verdadeiras em relação aos critérios de informação?
+
+(i) R-quadrado ajustado é um critério de informação
+
+(ii) Se a soma dos resíduos das quadrados diminui quando um termo adicional é adicionado, o valor do critério de informação diminuirá
+
+(iii) O critério de informação de Akaike sempre leva a ordens de modelo que são pelo menos tão grandes quanto as do critério de informação de Schwarz
+
+(iv) O critério de informação de Akaike é consistente",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",B,False,0.11678511649370193,0.31482821702957153,0.21030482649803162,0.35499587655067444
+"O ""transformar dentro de"" envolve",Tirar a média dos valores das variáveis,Subtrair a média de cada entidade de cada observação na entidade,Estimar um modelo de dados em painel usando variáveis fictícias de mínimos quadrados,Usar tanto variáveis temporais quanto fictícias em um modelo de efeitos fixos em painel,B,False,0.3495369255542755,0.3014777600765228,0.16724233329296112,0.17831192910671234
+"O objetivo de ""aumentar"" a regressão do teste Dickey-Fuller é",garantir que não haja heterocedasticidade nos resíduos da regressão de teste.,garantir que os resíduos da regressão do teste sejam distribuídos normalmente,garantir que não haja autocorrelação nos resíduos da regressão de teste,garantir que toda a não-estacionariedade seja levada em consideração.,C,False,0.3015449643135071,0.29726433753967285,0.18293535709381104,0.21460045874118805
+"Se uma série, y, segue um passeio aleatório com drift b, qual é a melhor previsão de um passo à frente da mudança em y?",O valor atual de y,Zero,Um,O valor médio da mudança em y durante o período de amostra,D,False,0.29788365960121155,0.28570637106895447,0.25014516711235046,0.16052678227424622
+"Quais das seguintes abordagens são plausíveis para lidar com um modelo que apresenta heteroscedasticidade?
+
+i) Tire os logaritmos de cada uma das variáveis
+
+ii) Use erros padrão adequadamente modificados
+
+iii) Use um procedimento de mínimos quadrados generalizados
+
+iv) Adicione valores defasados das variáveis na equação de regressão.",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",C,False,0.1228303387761116,0.3196360468864441,0.20252613723278046,0.35079315304756165
+"Quais das seguintes afirmações são verdadeiras sobre os resíduos padronizados (resíduos divididos por seus respectivos desvios padrão condicionais) de um modelo GARCH estimado?
+
+i) Supõe-se que eles tenham distribuição normal
+
+ii) Se o modelo GARCH for adequado, seus quadrados estarão relacionados com seus valores quadrados defasados
+
+iii) Na prática, é provável que eles tenham caudas gordas
+
+iv) Se o modelo GARCH for adequado, os resíduos padronizados e os resíduos brutos serão idênticos",Somente (ii) e (iv),Somente (i) e (iii),"Somente (i), (ii) e (iii)","(i), (ii), (iii) e (iv)",B,False,0.11178477853536606,0.3254253566265106,0.20370270311832428,0.34710466861724854
+Qual das seguintes declarações é verdadeira em relação aos VARs?,As estimativas dos coeficientes têm interpretações teóricas intuitivas,As estimativas dos coeficientes geralmente têm o mesmo sinal para todos os atrasos de uma variável específica em uma equação específica,Os VARs frequentemente produzem previsões melhores do que os modelos estruturais de equações simultâneas,Todos os componentes de um VAR devem ser estacionários antes de serem usados para previsão,C,False,0.24686606228351593,0.33056578040122986,0.19126790761947632,0.2245311588048935
+Qual das seguintes declarações é INCORRETA em relação ao quadro de teste de hipóteses clássico?,"Se a hipótese nula for rejeitada, a alternativa é aceita",A hipótese nula é a declaração sendo testada enquanto a alternativa abrange os resultados restantes de interesse,As abordagens de teste de significância e intervalo de confiança sempre darão as mesmas conclusões,Testes de hipóteses são usados ​​para fazer inferências sobre os parâmetros da população.,A,False,0.2138451337814331,0.3574489653110504,0.14044488966464996,0.27727824449539185
+"Um modelo ARMA(p, q) (p, q são inteiros maiores do que zero) terá",Um acf e um pacf que declinam geometricamente,Um acf que declina geometricamente e um pacf que é zero após p defasagens,Um acf que declina geometricamente e um pacf que é zero após q defasagens,Um acf que é zero após p defasagens e um pacf que é zero após q defasagens,A,False,0.260796457529068,0.3406620919704437,0.1864151656627655,0.20895753800868988
+"Suponha que a seguinte regressão seja estimada usando 27 observações trimestrais:
+
+$y_t = \beta_1 + \beta_2 x_2 + \beta_3 x_{3t} + u_t$
+
+Qual é o valor crítico apropriado para um teste bilateral de tamanho 5% com $H_0: \beta_3 = 1$?","1,64","1,71","2,06","1,96",C,False,0.19776414334774017,0.3022833466529846,0.18913054466247559,0.30877789855003357
+"Suponha que dois pesquisadores, usando as mesmas 3 variáveis e as mesmas 250 observações em cada variável, estimam um VAR. Um estima um VAR(6), enquanto o outro estima um VAR(4). Os determinantes das matrizes de variância-covariância dos resíduos para cada VAR são 0,0036 e 0,0049, respectivamente. Qual é o valor da estatística de teste para realizar um teste para determinar se o VAR(6) pode ser restringido a um VAR(4)?","77,07","0,31","0,33","4,87",A,False,0.17922243475914001,0.28334471583366394,0.22513684630393982,0.31064173579216003
+Qual das seguintes afirmativas é uma DESVANTAGEM do uso de modelos puros de série temporal (em relação a modelos estruturais)?,Eles não são teoricamente motivados,Eles não conseguem produzir previsões facilmente,Eles não podem ser usados para dados de frequência muito alta,É difícil determinar as variáveis explicativas apropriadas para uso em modelos puros de série temporal,A,False,0.18007901310920715,0.3329356014728546,0.1852443814277649,0.2919710874557495
+"Quais dos seguintes são nomes alternativos para a variável dependente (geralmente denotada por y) na análise de regressão linear?
+
+(i) O regressando
+
+(ii) O regressor
+
+(iii) A variável explicada
+
+(iv) A variável explicativa",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",B,False,0.12171494960784912,0.33043426275253296,0.18319068849086761,0.3622588515281677
+"Quais das seguintes são vantagens da abordagem VAR para modelar a relação entre variáveis ​​em relação à estimação de modelos estruturais completos?
+
+i) Os VARs recebem forte motivação da teoria financeira e econômica
+
+
+ii) Os VARs em suas formas reduzidas podem ser facilmente usados ​​para produzir previsões de séries temporais
+
+
+iii) Os modelos VAR são tipicamente altamente parcimoniosos
+
+
+iv) O método OLS pode ser aplicado separadamente a cada equação em um VAR em forma reduzida.",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",A,False,0.12866149842739105,0.3581269085407257,0.20176267623901367,0.308701753616333
+Qual das seguintes afirmações é VERDADEIRA em relação ao modelo de regressão padrão?,y tem uma distribuição de probabilidades,x tem uma distribuição de probabilidades,Assume-se que o termo de perturbação está correlacionado com x,"Para um modelo adequado, o resíduo (u-cap) será zero para todos os pontos de dados da amostra",A,False,0.15880440175533295,0.3381793797016144,0.23517537117004395,0.261139452457428
+"Considere o seguinte modelo para $y_t$:
+
+$y_t = \mu + \lambda t + u_t$
+
+Qual das seguintes opções descreve com mais precisão o processo para $y_t$?",Um processo de raiz unitária,Um processo estacionário,Um processo de tendência determinística,Um passeio aleatório com deriva,C,False,0.28283122181892395,0.3067633807659149,0.1872151494026184,0.22068721055984497
+Qual das seguintes é correta em relação aos modelos logit e probit?,Eles usam um método diferente de transformação do modelo para garantir que as probabilidades fiquem entre zero e um,O modelo logit pode resultar em muitas observações caindo exatamente em zero ou exatamente em um,"Para o modelo logit, o efeito marginal de uma mudança em uma das variáveis explicativas é simplesmente a estimativa do parâmetro atribuído a essa variável, enquanto isso não é o caso para o modelo probit",O modelo probit é baseado em uma função logística cumulativa,A,False,0.21533453464508057,0.3588314652442932,0.16705365478992462,0.25431957840919495
+Qual é a desvantagem mais importante da abordagem diagonal VECH para construir modelos GARCH multivariados que é superada pela formulação BEKK?,O modelo diagonal VECH é difícil de interpretar intuitivamente,O modelo diagonal VECH contém muitos parâmetros,O modelo diagonal VECH não garante uma matriz de variância-covariância positiva definida,O modelo BEKK reduz o problema de dimensionalidade que surge quando um número de séries são modeladas juntas.,C,False,0.17054252326488495,0.3299812972545624,0.19882577657699585,0.2931267023086548
+"Se uma variável relevante é omitida de uma equação de regressão, as consequências seriam que:
+
+i) Os erros padrão seriam enviesados.
+
+ii) Se a variável excluída não está correlacionada com todas as variáveis incluídas, todos os coeficientes de inclinação serão inconsistentes.
+
+iii) Se a variável excluída não está correlacionada com todas as variáveis incluídas, o coeficiente de interceptação será inconsistente.
+
+iv) Se a variável excluída não está correlacionada com todas as variáveis incluídas, todos os coeficientes de inclinação e interceptação serão consistentes e sem viés, mas ineficientes.",apenas (ii) e (iv),apenas (i) e (iii),"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",C,False,0.10514603555202484,0.3237076997756958,0.2440553456544876,0.3202526569366455
+"Quais dos seguintes são nomes alternativos para a variável independente (geralmente denotada por x) na análise de regressão linear?
+
+(i) O regressor
+
+(ii) O regressando
+
+(iii) A variável causal
+
+(iv) A variável de efeito",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",B,False,0.1278158575296402,0.32989540696144104,0.18077777326107025,0.3595702648162842
+"Considere o estimador de Mínimos Quadrados Ordinários para o erro padrão do coeficiente de inclinação. Quais das seguintes afirmações é/são verdadeira(s)?
+
+(i) O erro padrão será positivamente relacionado com a variância residual
+
+(ii) O erro padrão será negativamente relacionado com a dispersão das observações na variável explicativa em torno de seu valor médio
+
+(iii) O erro padrão será negativamente relacionado com o tamanho da amostra
+
+(iv) O erro padrão fornece uma medida da precisão da estimativa do coeficiente.",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",D,True,0.10242866724729538,0.32324326038360596,0.18088778853416443,0.38519570231437683
+"Qual é o significado do termo ""heteroscedasticidade""?",A variância dos erros não é constante,A variância da variável dependente não é constante,Os erros não são linearmente independentes um do outro,Os erros têm média não nula,A,False,0.2630547881126404,0.2991611659526825,0.1858792006969452,0.2487514168024063
+"Se a estatística de Durbin Watson assume um valor próximo a zero, qual será o valor do coeficiente de autocorrelação de primeira ordem?",Próximo a zero,Próximo a mais um,Próximo a menos um,Próximo a menos um ou mais um,C,False,0.2091103345155716,0.33996185660362244,0.1770581603050232,0.26983219385147095
+"Sob a hipótese nula de um teste Bera-Jarque, a distribuição possui",Assimetria zero e curtose zero,Assimetria zero e uma curtose de três,Assimetria de um e curtose zero,Assimetria de um e curtose de três.,B,True,0.27773067355155945,0.35257357358932495,0.12200406938791275,0.24571242928504944
+"Se um estimador é considerado consistente, isso implica que","Em média, os valores estimados ​​dos coeficientes serão iguais aos valores verdadeiros",O estimador OLS não possui viés e nenhum outro estimador não tendencioso possui uma variância menor,As estimativas convergirão para os valores verdadeiros à medida que o tamanho da amostra aumenta,As estimativas dos coeficientes serão o mais próximas possível dos seus valores verdadeiros para amostras pequenas e grandes.,C,False,0.28845474123954773,0.272688090801239,0.1927862912416458,0.23907262086868286
+Qual dos seguintes é uma característica típica de séries temporais de retornos de ativos financeiros?,Suas distribuições têm caudas finas,Elas não são fracamente estacionárias,Elas são altamente autocorrelacionadas,Elas não têm tendência,D,False,0.24981242418289185,0.3222470283508301,0.1858198195695877,0.23961852490901947
+Qual dos seguintes é uma desvantagem da abordagem de efeitos fixos para estimar um modelo de painel?,O modelo provavelmente será técnico para estimar,A abordagem pode não ser válida se o termo de erro composto estiver correlacionado com uma ou mais das variáveis explicativas,"O número de parâmetros para estimar pode ser grande, resultando em uma perda de graus de liberdade",A abordagem de efeitos fixos só pode capturar heterogeneidade transversal e não variação temporal na variável dependente.,C,False,0.24647006392478943,0.3421010375022888,0.1638781577348709,0.24014511704444885
+"Considere uma situação idêntica à da pergunta 21, exceto que agora uma alternativa de 2 lados é usada. Qual seria a conclusão apropriada?",H0 é rejeitada,H0 não é rejeitada,H1 é rejeitada,Não há informação suficiente na pergunta para chegar a uma conclusão,A,False,0.16908524930477142,0.3609233796596527,0.2199905812740326,0.2475346177816391
+Como o preço de uma casa pode ser melhor descrito?,Discreto,Cardinal,Ordinal,Nominal,B,True,0.22520650923252106,0.31839877367019653,0.28245609998703003,0.17204129695892334
+"Se um teste de Johansen ""trace"" para uma hipótese nula de 2 vetores de cointegração for aplicado a um sistema contendo 4 variáveis, quais autovalores seriam usados ​​no teste?",Todos eles,Os 2 maiores,Os 2 menores,O segundo maior,C,False,0.22466687858104706,0.3686966896057129,0.1961849480867386,0.2074827253818512
+"Qual das seguintes afirmações é verdadeira em relação à análise de decomposição de variância dos VARs?
+
+i) As decomposições de variância medem o impacto de um choque unitário em cada uma das variáveis no VAR
+
+ii) As decomposições de variância podem ser consideradas como medindo a proporção da variância do erro de previsão que é atribuível a cada variável
+
+iii) A ordem das variáveis é importante para calcular as respostas de impulso, mas não as decomposições de variância
+
+iv) É comum que a maior parte da variância do erro de previsão para uma variável dada seja atribuível a choques nessa variável",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",A,False,0.11051854491233826,0.3899843990802765,0.16118985414505005,0.3348360061645508
+"Suponha que nós tenhamos estimado um modelo GARCH para retornos diários de ações, e estamos interessados em produzir uma previsão de 10 dias da volatilidade (medida pelo desvio padrão dos retornos) para uso em um modelo de valor em risco. Como essa previsão poderia ser calculada de forma mais válida?","Produzir previsões de variância condicional de 1, 2, 3, ..., 10 passos à frente e somá-las","Produzir previsões de variância condicional de 1, 2, 3, ..., 10 passos à frente, somá-las e tirar a raiz quadrada","Produzir previsões de variância condicional de 1, 2, 3, ..., 10 passos à frente, tirar a raiz quadrada de cada uma e somá-las","Produzir uma previsão de variância condicional de 1 passo à frente, tirar sua raiz quadrada e multiplicá-la pela raiz quadrada de 10",B,True,0.23718175292015076,0.2793618142604828,0.24036143720149994,0.2405623197555542
+"Suponha que o valor de $R^2$ para um modelo de regressão estimado é exatamente zero. Quais das afirmações abaixo são verdadeiras?
+
+i) Todas as estimativas de coeficiente nas inclinações serão zero
+
+ii) A linha ajustada será horizontal em relação a todas as variáveis explicativas
+
+iii) A linha de regressão não explicou nenhuma das variabilidades de y em relação ao seu valor médio
+
+iv) A estimativa do coeficiente de interceptação deve ser zero.",(ii) e (iv) somente,(i) e (iii) somente,"(i), (ii), e (iii) somente","(i), (ii), (iii), e (iv)",C,False,0.06936223804950714,0.3209958076477051,0.17115987837314606,0.4319322109222412
+"Um processo de ruído branco terá
+
+(i) Média zero
+
+(ii) Variância constante
+
+(iii) Autocovariâncias constantes
+
+(iv) Autocovariâncias nulas, exceto no retardo zero",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",A,False,0.2003863900899887,0.3268556296825409,0.13622355461120605,0.3338921070098877
+"Quais das seguintes afirmações são verdadeiras sobre a abordagem Box-Jenkins para testes diagnósticos em modelos ARMA?
+
+(i) Os testes mostram se o modelo identificado é muito grande ou muito pequeno
+
+(ii) Os testes envolvem a verificação dos resíduos do modelo para autocorrelação, heteroscedasticidade e não normalidade
+
+(iii) Se o modelo sugerido na fase de identificação for adequado, a acf e pacf para os resíduos não devem mostrar estrutura adicional
+
+(iv) Se o modelo sugerido na fase de identificação for adequado, os coeficientes das variáveis adicionais sob a abordagem de sobreajuste serão estatisticamente insignificantes",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",A,False,0.12647080421447754,0.3378767967224121,0.18139168620109558,0.3522367477416992
+Qual das seguintes respostas pode ser plausível para um achado de não-normalidade residual?,Utilize uma forma funcional logarítmica em vez de uma linear.,Adicione defasagens das variáveis no lado direito do modelo de regressão.,Estime o modelo em termos de primeira diferença.,Remova quaisquer pontos discrepantes grandes dos dados.,D,False,0.25722476840019226,0.3166689872741699,0.1917341649532318,0.22987964749336243
+O modelo de painel de efeitos fixos às vezes é chamado de,Um modelo de regressão aparentemente não relacionado,A abordagem de variáveis dummy de mínimos quadrados,O modelo de efeitos aleatórios,Consistente de heterocedasticidade e autocorrelação,B,True,0.27255263924598694,0.2882053554058075,0.19767998158931732,0.23804043233394623
+Qual das seguintes afirmações é VERDADEIRA em relação à estimativa OLS?,OLS minimiza a soma das distâncias verticais dos pontos em relação à linha,OLS minimiza a soma dos quadrados das distâncias verticais dos pontos em relação à linha,OLS minimiza a soma das distâncias horizontais dos pontos em relação à linha,OLS minimiza a soma dos quadrados das distâncias horizontais dos pontos em relação à linha.,B,True,0.2128448635339737,0.31997600197792053,0.17411333322525024,0.2906094491481781
+"Se duas variáveis, $x_t$ e $y_t$, são consideradas cointegradas, quais das seguintes afirmações são verdadeiras?
+
+i) Tanto $x_t$ quanto $y_t$ devem ser estacionárias
+
+
+ii) Apenas uma combinação linear de $x_t$ e $y_t$ será estacionária
+
+
+iii) A equação de cointegração para $x_t$ e $y_t$ descreve a relação de curto prazo
+
+entre as duas séries
+
+
+iv) Os resíduos de uma regressão de $y_t$ em $x_t$ devem ser estacionários",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii), e (iii) apenas","(i), (ii), (iii), e (iv)",A,False,0.11326690018177032,0.30850979685783386,0.18873290717601776,0.38183751702308655
+"Uma variável dependente cujos valores não são observáveis fora de uma determinada faixa, mas cujos valores correspondentes das variáveis independentes ainda estão disponíveis seria mais precisamente descrita como que tipo de variável?",Censurado,Truncado,Variável multinomial,Escolha discreta,A,False,0.16950801014900208,0.297024130821228,0.25376859307289124,0.2764553427696228
+Um teste de Hausman seria usado para,Determinar se uma equação que faz parte de um sistema simultâneo está identificada,Determinar se um framework simultâneo é necessário para uma variável específica,Determinar se 2SLS ou ILS é o mais adequado,Determinar se as equações de forma estrutural podem ser obtidas por substituição das formas reduzidas,B,True,0.23104393482208252,0.28649264574050903,0.24489830434322357,0.23381109535694122
+"Sob a notação da matriz para o modelo clássico de regressão linear, $y = X \beta + u$, quais são as dimensões de $u$?",T x k,T x 1,k x 1,1 x 1,B,False,0.128597229719162,0.28739452362060547,0.25795117020606995,0.32278138399124146
+"Quantos parâmetros serão necessários para serem estimados no total para todas as equações de uma forma padrão, irrestrita, VAR trivariada (tri-variate) de ordem 4, ignorando as interceptações?",12,4,3,36,D,True,0.06846428662538528,0.342122346162796,0.20993852615356445,0.3773214519023895
+"Um pesquisador testa a estabilidade estrutural no seguinte modelo de regressão:
+
+$y_t = \beta_1 + \beta_2 x_{2t} + \beta_3 x_{3t} + u_t$
+
+O total da amostra de 200 observações é dividido exatamente ao meio para as regressões de subamostras. Qual seria a soma dos quadrados dos resíduos irrestritos?",A soma dos quadrados dos resíduos para toda a amostra,A soma dos quadrados dos resíduos para a primeira subamostra,A soma dos quadrados dos resíduos para a segunda subamostra,A soma das somas de quadrados de resíduos para a primeira e a segunda subamostras,D,True,0.22139805555343628,0.26010555028915405,0.19700832664966583,0.3182038962841034
+"Suponha que estamos interessados em testar a hipótese nula de que um modelo GARCH(2,2) pode ser restrito a um processo com uma variância condicional constante usando a abordagem do teste de razão de verossimilhança. Quais das seguintes afirmações são verdadeiras?",A estatística de teste seguirá uma distribuição qui-quadrado com 2 graus de liberdade sob a hipótese nula,O valor da função de log-verossimilhança quase sempre será maior para o modelo restrito do que para o modelo irrestrito,"Se os valores relevantes das funções de log-verossimilhança forem -112,3 e -118,4, o valor da estatística de teste é 12,2",O teste de razão de verossimilhança compara as inclinações da função de log-verossimilhança no máximo e no valor do parâmetro restrito.,C,False,0.2730357050895691,0.3035343289375305,0.17232367396354675,0.2463061511516571
+Qual dos seguintes NÃO é um remédio plausível para multicolinearidade?,Utilizar análise de componentes principais,Eliminar uma das variáveis colineares,Utilizar um período mais longo de dados,Aplicar logaritmo a cada uma das variáveis,D,True,0.17094367742538452,0.3157525062561035,0.18909402191638947,0.32109519839286804
+"Considere o seguinte processo AR(2):
+
+yt = 1,5 yt-1 - 0,5 yt-2 + ut
+
+Este é um",Processo estacionário,Processo com raiz unitária,Processo explosivo,Processo estacionário e com raiz unitária,B,False,0.3476349115371704,0.2918131351470947,0.17225958406925201,0.1859138011932373
+Qual dos seguintes poderia ser usado como teste para autocorrelação até a terceira ordem?,O teste de Durbin Watson,O teste de White,O teste RESET,O teste de Breusch-Godfrey,D,False,0.24813181161880493,0.3014640808105469,0.19999805092811584,0.24815692007541656
+O resíduo de um modelo de regressão padrão é definido como,"A diferença entre o valor real, y, e a média, y-bar","A diferença entre o valor ajustado, y-hat, e a média, y-bar","A diferença entre o valor real, y, e o valor ajustado, y-hat","O quadrado da diferença entre o valor ajustado, y-hat, e a média, y-bar",C,False,0.31951451301574707,0.26042425632476807,0.16645103693008423,0.2503448724746704
+"Se OLS for aplicado separadamente a cada equação que faz parte de um sistema simultâneo, as estimativas resultantes serão",Imparciais e consistentes,"Parciais, mas consistentes",Parciais e inconsistentes,É impossível aplicar OLS a equações que fazem parte de um sistema simultâneo,C,False,0.2644845247268677,0.3362615406513214,0.19023925065994263,0.204642653465271
+Qual das seguintes opções NÃO é um exemplo de má especificação da forma funcional?,Utilizar uma especificação linear quando y varia como uma função dos quadrados de x.,Utilizar uma especificação linear quando um modelo duplo-logarítmico seria mais apropriado.,Modelar y como uma função de x quando na verdade varia como uma função de 1/x,Excluir uma variável relevante de um modelo de regressão linear,D,True,0.16349932551383972,0.3249240815639496,0.1572459638118744,0.3473972678184509
+Suponha que desejássemos avaliar os fatores que afetam a probabilidade de um investidor escolher um fundo de ações em vez de um fundo de títulos ou um investimento em dinheiro. Qual classe de modelo seria mais apropriada?,Um modelo logit,Um modelo logit multinomial,Um modelo tobit,Um modelo logit ordinal,B,True,0.26402637362480164,0.3308589458465576,0.19982245564460754,0.20320239663124084
+"O que será verdadeiro se o número de replicas utilizadas em um estudo de Monte Carlo for pequeno?
+
+i) A estatística de interesse pode ser estimada imprecisamente
+
+
+ii) Os resultados podem ser afetados por combinações não representativas de sorteios aleatórios
+
+
+iii) Os erros padrão nas quantidades estimadas podem ser inaceitavelmente grandes
+
+
+iv) Técnicas de redução de variância podem ser usadas para reduzir os erros padrão",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iv) apenas","(i), (ii), (iii) and (iv)",D,True,0.11032687872648239,0.29023218154907227,0.22452014684677124,0.36675700545310974
+Qual dos seguintes é uma desvantagem da abordagem de efeitos aleatórios para estimar um modelo de painel?,A abordagem pode não ser válida se o termo de erro composto estiver correlacionado com uma ou mais das variáveis explicativas.,"O número de parâmetros a ser estimado pode ser grande, resultando em uma perda de graus de liberdade.",A abordagem de efeitos aleatórios pode capturar apenas a heterogeneidade transversal e não a variação temporal na variável dependente.,Todas as opções (a) a (c) são potenciais desvantagens da abordagem de efeitos aleatórios.,A,False,0.21120423078536987,0.3009987473487854,0.1838628351688385,0.2550516724586487
+"Qual dos seguintes pode resultar em resíduos autocorrelacionados?
+
+i) Lentidão da resposta da variável dependente às mudanças nos valores das variáveis independentes
+
+ii) Reações exageradas da variável dependente às mudanças nas variáveis independentes
+
+iii) Omissão de variáveis explicativas relevantes que estão autocorrelacionadas
+
+iv) Outliers nos dados",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",C,False,0.16403037309646606,0.3781954348087311,0.13397909700870514,0.30741092562675476
+"Quais das seguintes afirmações são verdadeiras sobre o acf e o pacf?
+
+(i) O acf e o pacf são frequentemente difíceis de interpretar na prática
+
+(ii) O acf e o pacf podem ser difíceis de calcular para alguns conjuntos de dados
+
+(iii) Os critérios de informação representam uma abordagem alternativa para determinação da ordem do modelo
+
+(iv) Se aplicados corretamente, o acf e o pacf sempre fornecerão seleções de modelo exclusivas",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",C,False,0.08769603073596954,0.3329246938228607,0.1733424812555313,0.4022415578365326
+"Quais das seguintes condições são necessárias para que uma série seja classificada como um processo de estacionariedade fraca?
+
+(i) Deve ter média constante
+
+(ii) Deve ter variância constante
+
+(iii) Deve ter autocovariâncias constantes para defasagens específicas
+
+(iv) Deve ter distribuição de probabilidade constante.",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",C,False,0.15059566497802734,0.3332665264606476,0.17194269597530365,0.34102460741996765
+"Considere a seguinte equação e determine a classe de modelo que ela melhor representa
+
+$y_{it} = \alpha + \beta_{it} + \mu_i + \nu_{it}$",Um modelo de efeitos fixos de entidade,Um modelo de efeitos fixos de tempo,Um modelo de efeitos aleatórios,Um modelo de séries temporais puras,A,False,0.30943140387535095,0.3126528263092041,0.17679698765277863,0.19894738495349884
+"Note que tabelas estatísticas não são necessárias para responder a esta pergunta. Para uma amostra de 1000 observações, os valores estatísticos do teste de Dickey-Fuller são","Mais negativos do que (ou seja, maiores em valor absoluto do que) aqueles na cauda esquerda de uma distribuição normal","Menos negativos do que (ou seja, menores em valor absoluto do que) aqueles na cauda esquerda de uma distribuição normal",Obtidos a partir de uma fórmula analítica para a densidade da distribuição Dickey-Fuller,"Mais negativos (ou seja, maiores em valor absoluto) para um teste de tamanho 10% do que um teste de 5%.",A,True,0.319941908121109,0.28800496459007263,0.15564672648906708,0.23111943900585175
+"Suponha que um teste de hipótese seja conduzido usando um nível de significância de 5%. Quais das seguintes afirmações estão corretas?
+
+(i) O nível de significância é igual ao tamanho do teste
+
+(ii) O nível de significância é igual ao poder do teste
+
+(iii) 2,5% da distribuição total estarão em cada região de rejeição da cauda para um teste bilateral
+
+(iv) 5% da distribuição total estarão em cada região de rejeição da cauda para um teste bilateral.",(ii) e (iv) somente,(i) e (iii) somente,"(i), (ii) e (iii) somente","(i), (ii), (iii) e (iv)",B,False,0.09255685657262802,0.29498445987701416,0.19095060229301453,0.4155966341495514
+Qual dessas críticas do método Dickey-Fuller/Engle-Granger para lidar com variáveis co-integradas é superada pelo procedimento de Engle-Yoo (EY)?,"No contexto de amostras pequenas, os testes Dickey-Fuller tendem a concluir que há uma raiz unitária em uma série quando não há","O método Engle-Granger (EG) pode detectar apenas uma relação de co-integração, embora possa haver mais de uma",As variáveis são tratadas de forma assimétrica nos testes de co-integração,Não é possível realizar testes sobre a relação de co-integração,D,False,0.18041536211967468,0.3653433918952942,0.17802733182907104,0.26951634883880615
+"Considere uma série que segue um MA(1) com média zero e um coeficiente de média móvel de 0,4. Qual é o valor da autocovariância no lag 1?","0,4",1,"0,34",Não é possível determinar o valor das autocovariâncias sem conhecer a variância do distúrbio.,D,False,0.25896281003952026,0.3150511682033539,0.2532236576080322,0.16808049380779266
+"Quais das seguintes técnicas de estimativa estão disponíveis para a estimativa de sistemas sobreidentificados de equações simultâneas?
+
+i) OLS
+
+ii) ILS
+
+iii) 2SLS
+
+iv) IV",só (iii),(iii) e (iv) apenas,"(ii), (iii) e (iv) apenas","(i), (ii), (iii) e (iv)",B,False,0.1185002252459526,0.2895357608795166,0.17080703377723694,0.40161579847335815
+Qual dos seguintes seria o mais apropriado como intervalo de confiança de 95% (bidirecional) para o termo do intercepto do modelo dado na questão 21?,"(-4.79,2.19)","(-4.16,4.16)","(-1.98,1.98)","(-5.46,2.86)",D,False,0.25698038935661316,0.31606537103652954,0.190744087100029,0.2337009757757187
+"Quais das seguintes são características de um processo estacionário?
+
+i) Cruza frequentemente seu valor médio
+
+
+ii) Tem média e variância constantes
+
+
+iii) Não contém componente de tendência
+
+
+iv) Será estacionário na primeira diferença",(ii) e (iv) somente,(i) e (iii) somente,"(i), (ii) e (iii) somente","(i), (ii), (iii) e (iv)",D,True,0.15735653042793274,0.3296625018119812,0.16736559569835663,0.33806973695755005
+Considere novamente o modelo VAR da equação 16. Quais das seguintes condições devem ser atendidas para que se possa dizer que há um feedback bidirecional?,Os coeficientes b e d são significativos e os coeficientes a e c são insignificantes,Os coeficientes a e c são significativos e os coeficientes b e d são insignificantes,Os coeficientes a e c são significativos,Os coeficientes b e d são significativos,D,False,0.2147735357284546,0.3340663015842438,0.24469734728336334,0.2032163292169571
+"Considere as seguintes estimativas de autocorrelação de amostra obtidas usando 250 pontos de dados:
+
+1) Lag 1 2 3
+
+2) Coeficiente 0.2 -0.15 -0.1
+
+3) Supondo que os coeficientes são aproximadamente distribuídos normalmente, quais desses coeficientes são estatisticamente significativos no nível de 5%?",Apenas 1,1 e 2 apenas,"1, 2 e 3","Não é possível determinar a significância estatística, já que nenhum erro padrão foi fornecido",B,True,0.1824093759059906,0.3494264781475067,0.2848358750343323,0.17467950284481049
+Qual das seguintes opções é examinada ao olhar para uma estatística de ajuste?,Qualidade do ajuste da função de regressão da população aos dados.,Qualidade do ajuste da função de regressão da amostra à função de regressão da população.,Qualidade do ajuste da função de regressão da amostra aos dados.,Qualidade do ajuste da função de regressão da população à função de regressão da amostra.,C,False,0.2704709470272064,0.33062463998794556,0.16712820529937744,0.23009057343006134
+"Quais das seguintes afirmações estão corretas sobre o uso de variáveis antitéticas como parte de um experimento de Monte Carlo?
+
+i) Variáveis antitéticas funcionam reduzindo o número de replicação necessárias para cobrir todo o espaço de probabilidade.
+
+ii) Variáveis antitéticas envolvem o uso de uma variável semelhante à utilizada na simulação, mas cujas propriedades são conhecidas analiticamente.
+
+iii) Variáveis antitéticas envolvem o uso do negativo de cada uma das seleções aleatórias e repetir o experimento usando esses valores como seleções.
+
+iv) Variáveis antitéticas envolvem a divisão de cada uma das seleções aleatórias e repetir o experimento usando esses valores como seleções.",(ii) e (iv) somente,(i) e (iii) somente,"(i), (ii) e (iv) somente","(i), (ii), (iii) e (iv)",B,True,0.11531079560518265,0.39649906754493713,0.15669666230678558,0.32757705450057983
+Qual uma das seguintes afirmações é verdadeira em relação às medidas alternativas de acurácia de previsão?,O erro quadrático médio geralmente tem alta correlação com a lucratividade de regras de negociação,O erro absoluto médio fornece uma função de perda quadrática,O erro percentual absoluto médio é uma medida útil para avaliar previsões de retorno de mercado,O erro quadrático médio penaliza erros de previsão grandes desproporcionalmente mais do que erros de previsão pequenos,D,False,0.2393803894519806,0.3291690945625305,0.20175430178642273,0.22469572722911835
+"Quais das seguintes críticas dos modelos GARCH padrão (""vanilla"") podem ser resolvidas pelos modelos EGARCH?
+
+i) Os valores dos coeficientes estimados dos modelos GARCH podem ser negativos
+
+ii) Os modelos GARCH não conseguem explicar os efeitos de alavancagem
+
+iii) A resposta futura da volatilidade a choques positivos e negativos é simétrica sob uma formulação GARCH
+
+iv) Os modelos GARCH não conseguem permitir um feedback da volatilidade para os retornos",(ii) e (iv) apenas,(i) e (iii) apenas,"(i), (ii) e (iii) apenas","(i), (ii), (iii) e (iv)",C,False,0.14981462061405182,0.3544747531414032,0.18577037751674652,0.30612584948539734
+"Suponha que 100 empresas separadas foram testadas para determinar quantas delas ""venceram o mercado"" usando uma regressão do tipo de Jensen, e foi descoberto que 3 gerentes de fundos o fazem significativamente. Isso sugere evidência prima facie de ineficiência do mercado de ações?",Sim,Não,"Para responder a esta pergunta, seria necessário testar todos os gerentes de fundos negociando nesse mercado",Não há informações suficientes dadas na pergunta para tirar uma conclusão sobre a eficiência do mercado.,B,True,0.19846846163272858,0.4271000027656555,0.2282341718673706,0.14242567121982574
+"Quais das seguintes são vantagens do uso de dados em painel em relação a modelagens puramente de seção cruzada ou puramente de séries temporais?
+
+(i) O uso de dados em painel pode aumentar o número de graus de liberdade e, portanto, o poder dos testes
+
+(ii) O uso de dados em painel permite que o valor médio da variável dependente varie tanto em seção cruzada quanto ao longo do tempo, ou em ambos
+
+(iii) O uso de dados em painel permite que o pesquisador permita que a relação estimada entre as variáveis independentes e dependentes varie tanto em seção cruzada quanto ao longo do tempo, ou em ambos",(i) somente,(i) e (ii) apenas,(ii) apenas,"(i), (ii) e (iii)",B,True,0.157720685005188,0.3078012764453888,0.22708140313625336,0.30473968386650085
+"Se o teste de Engle-Granger for aplicado aos resíduos de uma regressão potencialmente cointegrada, qual seria a interpretação da hipótese nula?",As variáveis são cointegradas,As variáveis não são cointegradas,Ambas as variáveis são estacionárias,Ambas as variáveis são não-estacionárias,B,True,0.23305721580982208,0.31730589270591736,0.20651228725910187,0.23877564072608948
+"Quais das seguintes afirmações são verdadeiras sobre a função de autocorrelação (acf) e função de autocorrelação parcial (pacf)?
+
+i) A acf e pacf serão sempre idênticas em lag um, qualquer que seja o modelo
+
+ii) A pacf para um modelo MA(q) geralmente será não nula além do atraso q
+
+iii) A pacf para um modelo AR(p) será zero além do atraso p
+
+iv) A acf e pacf serão iguais em lag dois para um modelo MA(1)",Somente (ii) e (iv),Somente (i) e (iii),"Somente (i), (ii) e (iii)",Todas as anteriores,C,False,0.1096302717924118,0.3619813323020935,0.1881788820028305,0.3291448652744293

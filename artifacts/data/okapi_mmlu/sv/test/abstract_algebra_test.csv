@@ -1,0 +1,95 @@
+"Hitta graden för det givna fälttillägget Q(sqrt(2), sqrt(3), sqrt(18)) över Q.",0,4,2,6,B
+"Låt p = (1, 2, 5, 4)(2, 3) i S_5 . Hitta indexet för <p> i S_5.",8,2,24,120,C
+Hitta alla nollor i den angivna ändliga kroppen av den givna polynomen med koefficienter i den kroppen. x^5 + 3x^3 + x^2 + 2x i Z_5,0,1,"0,1","0,4",D
+"Uttalande 1 | En faktorgrupp av en icke-abelsk grupp är icke-abelsk. Uttalande 2 | Om K är en normal delgrupp av H och H är en normal delgrupp av G, är K en normal delgrupp av G.","Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",B
+"Hitta produkten av de givna polynomen i den givna polynomringen. f(x) = 4x - 5, g(x) = 2x^2 - 4x + 2 i Z_8[x].",2x^2 + 5,6x^2 + 4x + 6,0,x^2 + 1,B
+"Uttalande 1 | Om en grupp har ett element av ordning 15 måste den ha minst 8 element av ordning 15. Uttalande 2 | Om en grupp har fler än 8 element av ordning 15, måste den ha minst 16 element av ordning 15.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+Uttalande 1 | Varje homomorfisk avbildning av en grupp G är isomorfisk med en faktorgrupp av G. Uttalande 2 | De homomorfiska avbildningarna av en grupp G är desamma (upp till isomorfi) som faktorgrupperna av G.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+Hitta graden för det givna fälttillägget Q(sqrt(2) + sqrt(3)) över Q.,0,4,2,6,B
+"Utsaga 1 | Om H är en delgrupp till G och a tillhör G, då |aH| = |Ha|. Utsaga 2 | Om H är en delgrupp till G och a och b tillhör G, då är aH och Hb antingen identiska eller disjunkta.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+"Om A = {1, 2, 3} så är relationen S = {(1, 1), (2, 2)}",endast symmetrisk,endast antisymmetrisk,både symmetrisk och antisymmetrisk,en ekvivalensrelation,C
+"Hitta ordningen på faktorgruppen (Z_11 x Z_15)/(<1, 1>)",1,2,5,11,A
+Polynomet x^3 + 2x^2 + 2x + 1 kan faktoriseras till linjära faktorer i Z_7[x]. Hitta denna faktorisering.,(x − 2)(x + 2)(x − 1),(x + 1)(x + 4)(x − 2),(x + 1)(x − 4)(x − 2),(x - 1)(x − 4)(x − 2),C
+Hitta den maximala möjliga ordningen för ett element i S_n för n = 10.,6,12,30,105,C
+Uttalande 1 | R är en spridningsfält av någon polynom över Q. Uttalande 2 | Det finns ett fält med 60 element.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",B
+"Den omvända av -i i den multiplikativa gruppen, {1, -1, i, -i}, är",1,-1,i,-i,C
+"Beräkna produkten i den givna ringen. (2,3)(3,5) i Z_5 x Z_9","(1,1)","(3,1)","(1,6)","(3,6)",C
+Mängden av alla reella tal under den vanliga multiplikationsoperationen är inte en grupp eftersom,multiplikation inte är en binär operation,multiplikation är inte associativ,identitetselementet finns inte,noll har ingen invers,D
+"Uttalande 1| Varje grupp av ordning p^2, där p är ett primtal, är Abelsk. Uttalande 2 | För en fastställd primtal p är en Sylow-p-delgrupp av en grupp G en normal delgrupp av G om och endast om den är den enda Sylow-p-delgruppen av G","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+"Uttalande 1 | För ändliga grupper G och H, |G + H| = |G||H|. (G + H är en intern direkt produkt.) Uttalande 2 | Om r delar m och s delar n, då har Z_m + Z_n en delgrupp isomorfisk till Z_r + Z_s.","Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",A
+"Hitta summan av de angivna polynomen i den angivna polynomringen. f(x) = 4x - 5, g(x) = 2x^2 - 4x + 2 i Z_8[x].",2x^2 + 5,6x^2 + 4x + 6,0,x^2 + 1,A
+"Uttalande 1 | Alla par av vektorer i R² är linjärt oberoende. Uttalande 2 | Om V = span(v1, ... , vk) och {v1, ... , vk} är linjärt oberoende, då är dim(V) = k.","Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",D
+Mängden av alla n-te rötter av enhet under multiplikation av komplexa tal bildar en,semigrupp med identitet,kommutativa semigrupper med identitet,grupp,abelsk grupp,D
+"Uttalande 1 | Varje maximal ideal är en primideal. Uttalande 2 | Om I är ett maximalt ideal av en kommutativ ring R, så är R/I en kropp.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",B
+Låt G beteckna mängden av alla n x n icke-singulära matriser med rationella tal som entréer. Sedan är G under multiplikation en/an,undergrupp,ändlig abelsk grupp,"oändlig, icke-abelsk grupp","oändlig, abelsk",C
+Uttalande 1 | Varje grupp av ordning 42 har en normal delgrupp av ordning 7. Uttalande 2 | Varje grupp av ordning 42 har en normal delgrupp av ordning 8.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Bestäm om polynomet i Z[x] uppfyller Eisensteins kriterium för ickedelbarhet över Q. 8x^3 + 6x^2 - 9x + 24,"Ja, med p=2.","Ja, med p=3.","Ja, med p=5.",Nej.,B
+Uttalande 1 | Bilden av en grupp med 6 element under en homomorfism kan ha 12 element. Uttalande 2 | Det finns en homomorfism av någon grupp med 6 element till någon grupp med 12 element.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+Uttalande 1 | Den homomorfa bilden av en cyklisk grupp är cyklisk. Uttalande 2 | Den homomorfa bilden av en abelsk grupp är abelsk.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+"Uttalande 1 | Om H är en undergrupp till en grupp G och a tillhör G, då gäller aH = Ha. Uttalande 2 | Om H är normal till G och a tillhör G, då gäller ah = ha för alla h i H.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",B
+"Om (G, .) är en grupp sådan att (ab)^-1 = a^-1b^-1, för alla a, b i G, då är G en",kommunikativ halvgrupp,abelsk grupp,icke-abelsk grupp,Ingen av dessa,B
+"Uttalande 1 | I en ändligdimensionell vektorrymd är varje linjärt oberoende mängd vektorer en delmängd av en bas. Uttalande 2 | Om B_1 och B_2 är baser för samma vektorrum, då är |B_1| = |B_2|.","Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",A
+"En viss grupp (G, 0) är känd för att vara abelsk. Vilket av följande är SANT för G?",g = g^-1 för varje g i G,g = g^2 för varje g i G,"(g o h)^2 = g^2 o h^2 för varje g,h i G",G har ändlig ordning,C
+"Uttalande 1 | Om T: V -> W är en linjär transformation och dim (V) < dim (W) < 1, måste T vara injektivt. Uttalande 2 | Låt dim (V) = n och anta att T: V -> V är linjär. Om T är injektivt, är det då en bijektion.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+"Hitta graden för det givna fälttillägget Q(sqrt(2), sqrt(3)) över Q.",0,4,2,6,B
+Avgör om polynomet i Z [x] uppfyller Eisensteins kriterium för oundviklighet över Q. x ^ 2 - 12,"Ja, med p = 2.","Ja, med p = 3.","Ja, med p = 5.",Nej.,B
+Hitta generatorn för det ändliga fältet Z_7.,1,2,3,4,C
+Uttalande 1 | Varje permutation är en cykel. Uttalande 2 | Varje cykel är en permutation.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+"Mängden av heltal Z med den binära operationen ""*"" definierad som a*b = a + b + 1 för a, b i Z är en grupp. Det neutrala elementet i denna grupp är",0,1,-1,12,C
+Hitta egenskapen hos ringen Z_3 x 3Z.,0,3,12,30,A
+Uttalande 1 | En abelsk grupp med ordning 45 har en delgrupp av ordning 10. Uttalande 2 | En delgrupp H av en grupp G är en normal delgrupp om och endast om antalet vänsterkvot av H är lika med antalet högerkvot av H.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",B
+Uttalande 1 | Varje integralt domän med karakteristisk 0 är oändlig. Uttalande 2 | Varje integralt domän med primär karakteristisk är ändlig.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+"Låt A och B vara mängder, f: A -> B och g: B -> A vara funktioner så att för all a \in A, g(f(a)) = a. Påstående 1 | Funktionen f måste nödvändigtvis vara injektiv. Påstående 2 | Funktionen f måste nödvändigtvis vara surjektiv.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Uttalande 1 | För vilka två grupper G och G' som helst finns det en homomorfism från G till G'. Uttalande 2 | Varje homomorfism är en-enkelt avbildning.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Påstående 1 | En homomorfism kan ha en tom kärna. Påstående 2 | Det är inte möjligt att ha en icke-trivial homomorfism av någon ändlig grupp into någon oändlig grupp.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",B
+Hitta alla c i Z_3 sådana att Z_3[x]/(x^3 + x^2 + c) är en kropp.,0,2,1,3,B
+"Uttalande 1 | Om R är en integral domän, så är R[x] en integral domän. Uttalande 2 | Om R är en ring och f(x) och g(x) är i R[x], så är deg (f(x)g(x)) = deg f(x) + deg g(x).","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Hitta den maximala möjliga ordern för någon del av Z_8 x Z_10 x Z_24.,8,120,240,24,B
+Uttalande 1 | Varje lösbart grupp har ordning av primtalshöjd. Uttalande 2 | Varje grupp av primtalshöjd är lösbart.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+Hitta alla c i Z_3 sådana att Z_3[x]/(x^3 + cx^2 + 1) är en kropp.,0,2,1,3,B
+"I gruppen G = {2, 4, 6, 8} under multiplikation modulo 10 är identitetselementet",6,8,4,2,A
+"Uttalande 1 | Om G, H och K är grupper av ordning 4, är åtminstone två av dem isomorfa. Uttalande 2 | Om Z_r + Z_s är isomorfiskt med en delgrupp Z_m + Z_n, då dividerar r m och s n.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Hitta graden för det givna fältet Q(sqrt(2)) över Q.,0,2,1,3,B
+Uttalande 1 | Varje fri abelsk grupp är torsionsfri. Uttalande 2 | Varje ändligt genererad torsionsfri abelsk grupp är en fri abelsk grupp.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+Uttalande 1 | 4x - 2 är odelbar över Z. Uttalande 2 | 4x - 2 är odelbar över Q.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+Hitta generatoren för den ändliga kroppen Z_11.,1,2,3,4,B
+"Uttalande 1 | Om H och K är undergrupper till G och en av H eller K är en normal undergrupp till G, då är HK en undergrupp till G. Uttalande 2 | Alla grupper av ordning p^2 där p är ett primtal är abelska.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+Uttalande 1 | En delring måste ha samma enhetselement som ringen. Uttalande 2 | Varje fält är ett integritetsområde.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+Uttalande 1 | Mängden av 2 x 2 matriser med heltalskomponenter och icke noll determinanter är en grupp under matrismultiplikation. Uttalande 2 | Mängden av 2 x 2 matriser med heltalskomponenter och determinanten 1 är en grupp under matrismultiplikation.,"Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",D
+Uttalande 1 | Varje kvotring av varje kommutativ ring är igen en kommutativ ring. Uttalande 2 | En ideal N i en ring R med enhet 1 är hela R om och endast om 1 är i N.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+"Om A = (1, 2, 3, 4). Låt ~= {(1, 2), (1, 3), (4, 2)}. Då är ~",inte antisymmetrisk,transitiv,reflexiv,symmetrisk,B
+Hur många homomorfier finns det från Z till Z_2?,1,2,oändligt många,0,B
+Uttalande 1 | Varje fält är också en ring. Uttalande 2 | Varje ring har en multiplikativ identitet.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+"Utsaga 1 | Om R är en ring och f(x) och g(x) är i R[x], då är deg (f(x) + g(x)) = maximum (deg f(x), deg g(x)). Utsaga 2 | Om F är en kropp, då är varje idel i F[x] principaliell.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+"En delmängd H av en grupp (G, *) är en grupp om","a, b i H => a * b i H",a i H => a^-1 i H,"a, b i H => a * b^-1 i H",H innehåller enhetselementet,C
+Polynomet x^4 + 4 kan faktoriseras med linjära faktorer i Z_5[x]. Hitta denna faktorisering.,(x − 2)(x + 2)(x − 1)(x + 1),(x+1)^4,(x-1)(x+1)^3,(x-1)^3(x+1),A
+Uttalande 1 | Det existerar en fri abelsk grupp av varje positivt heltalsrank. Uttalande 2 | En ändligt genererad abelsk grupp är fri abelsk om dess Betti-tal är lika med antalet element i någon generator.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+"(Z,*) är en grupp med a*b = a+b+1 för alla a, b i Z. Inversen av a är",0,-2,a-2,(2+a)*-1,D
+Hitta graden för den givna fält utvidgningen Q(sqrt(2)*sqrt(3)) över Q.,0,4,2,6,C
+Använd Fermats sats för att hitta resten när 3 ^ 47 delas med 23.,1,2,3,4,D
+"Uttalande 1 | Om a och b är element i en grupp och a inte är lika med b, så är a ^ 2 inte lika med b ^ 2. Uttalande 2 | Mängden rotationer i en dihedralgrupp bildar en cyklisk undergrupp.","Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",D
+Uttalande 1 | I en grupp (ab)^{-2} = b^{-2}a^{-2}. Uttalande 2 | I en grupp (ab)^n = a^nb^n.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",B
+"Påstående 1 | S_n är icke-abelsk för alla n ≥ 3. Påstående 2 | Om a är en permutation som är en m-cykel och b är en permutation som är en n-cykel, då |ab| = lcm(m,n).","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Hitta karaktären för ringen Z x Z.,0,3,12,30,A
+"För n>1 är mängden {1,2, ..., n-1} en grupp under multiplikation modulo n. Det finns ett heltal x sådant att 63x mod 100 = 1","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+"Påstående 1 | Om K är en icke-noll delgrupp av en ändligt genererad fri abelsk grupp, då är K fri abelsk. Påstående 2 | Om K är en icke-noll delgrupp av en ändligt genererad fri abelsk grupp, då är G / K fri abelsk.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Uttalande 1 | Den externa direkta produkten av cykliska grupper är cyklisk. Uttalande 2 | Den externa direkta produkten av D_3 och D_4 är isomorfiskt med D_12.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",B
+Uttalande 1 | Varje icke-noll fri abelsk grupp har ett oändligt antal baser. Uttalande 2 | Varje fri abelsk grupp av rang minst 2 har ett oändligt antal baser.,"Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",D
+Uttalande 1 | För varje positivt heltal n finns en cyklisk grupp av ordning n. Uttalande 2 | Varje ändlig cyklisk grupp innehåller ett element av varje ordning som delar gruppens ordning.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+"Uttalande 1 | Om en grupp har ett element av ordning 10, har den element med ordningarna 1, 2 och 5. Uttalande 2 | Om en grupp har ett element av ordning 2 och ett element av ordning 3, har den ett element av ordning 6.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+"Låt A och B vara mängder, f: A -> B och g: B -> A vara funktioner sådana att för alla a \in A, g(f(a)) = a. Uttalande 1 | Funktionen g måste nödvändigtvis vara injektiv. Uttalande 2 | Funktionen g måste nödvändigtvis vara surjektiv.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+Uttalande 1 | En homomorfism är injektiv om och endast om kärnan endast består av identitetselementet. Uttalande 2 | Bilden av en grupp med 6 element under någon homomorfism kan ha 4 element.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+"Uttalande 1 | Om H och K är undergrupper till en grupp G, då |HK| = |H||K|/|H skär K|. Uttalande 2 | En grupp av ordning 2p där p är ett udda primtal är cyklisk eller isomorfiskt med D_p.","Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+"För T: Z x Z -> Z där T(1, 0) = 3 och T(0, 1) = -5, hitta T(-3,2).",-19,-10,19,10,A
+Beräkna produkten i den givna ringen. (12)(16) i Z_24,0,1,4,6,A
+Uttalande 1 | Varje permutation är en one-to-one-funktion. Uttalande 2 | Varje funktion är en permutation endast om den är en till en.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Påstående 1 | Om en ändlig grupp har ordning n innehåller gruppen en delgrupp av ordning d för varje positiv divisor d av n. Påstående 2 | Om a tillhör en ändlig grupp så delar |a| |G|.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+Hitta alla coseter av undergruppen 4Z i 2Z.,4Z,"4Z, 2 + 4Z",2Z,Z,B
+Vilket av följande påståenden är sant?,Varje ekvivalensrelation är en delvis beställningsrelation.,"Antalet relationer från A = {x, y, z} till B = (1, 2) är 64.",Tom relation _ är reflexiv,Egenskaperna att en relation är symmetrisk och o-symmetrisk är motsatta till varandra.,B
+Hitta den högsta möjliga ordningen för ett element i S_n för n = 6.,6,12,30,105,A
+Uttalande 1 | Q är en förlängningsfält av Z_2. Uttalande 2 | Varje icke-konstant polynom över ett fält har en nolla i något förlängningsfält.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",D
+Uttalande 1 | Om H är en undergrupp till G och a tillhör G då är aH en undergrupp till G om och endast om a är i H. Uttalande 2 | Om H är en undergrupp till G och a och b tillhör G då gäller aH = bH om och endast om ab är i H.,"Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",C
+Hitta alla nollor i den angivna ändliga fältet av det givna polynomet med koefficienter i detta fält. x ^ 2 + 1 i Z_2,0,1,"0,1",2,B
+Hitta antalet element i den angivna cykliska gruppen: Den cykliska delgruppen av Z_30 som genereras av 25.,25,5,6,30,C
+"Elementet (4, 2) av Z_12 x Z_8 har ordning",4,8,12,6,C
+Uttalande 1 | Varje ideal i en ring är en delring av ringen. Uttalande 2 | Varje delring av varje ring är ett ideal av ringen.,"Sant, sant","Falskt, falskt","Sant, falskt","Falskt, sant",C

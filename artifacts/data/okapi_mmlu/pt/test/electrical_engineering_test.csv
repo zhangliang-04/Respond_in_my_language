@@ -1,0 +1,145 @@
+O critério de Barkhausen para um oscilador,O ganho do circuito de realimentação deverá ser unitário,O ganho do circuito de realimentação deve ser menor que unitário,A fase do sinal de retroalimentação em relação à entrada deve ser 0° ou 360°,Ambas as opções A e C,D
+O método do potenciômetro de medição de tensão CC é mais preciso do que a medição direta usando um voltímetro porque,Ele carrega o circuito moderadamente.,Ele carrega o circuito ao máximo.,Ele usa um galvanômetro de centro zero em vez de voltímetro.,Ele não carrega o circuito de forma alguma.,D
+Qual desses conjuntos de portas lógicas são designados como portas universais?,"NOR, NAND.","XOR, NOR, NAND.","OR, NOT, AND.","NOR, NAND, XNOR.",A
+"Um circuito controlado por pulso de uma única fase e um pulso tem uma resistência R e um carregamento de fem contra-eletromotriz E 400 sin (314 t) como voltagem da fonte. Para uma carga com contra-fem de 200 V, a faixa de controle do ângulo de disparo é",30° a 150°.,30° a 180°.,60° a 120°.,60° a 180°.,A
+Uma caixa que informa o efeito das entradas no subsistema de controle é conhecida como,Caixa de dados.,Caixa lógica.,Caixa de decisão.,Caixa de estado.,C
+Duas placas metálicas paralelas infinitas são carregadas com igual densidade superficial de carga da mesma polaridade. O campo elétrico no espaço entre as placas é,igual ao produzido por uma placa.,duas vezes o campo produzido por uma placa.,dependente das coordenadas dos pontos do campo.,zero.,D
+A resistência no circuito da bobina móvel de um wattímetro de dinamômetro deve ser,Baixa.,Muito baixa.,Alta.,Quase zero.,C
+Os seguintes são os requisitos necessários de um oscilador,Estabilidade de amplitude,Estabilidade de frequência,Estabilidade de potência,Ambos A e B,D
+A voltagem normalmente utilizada no aquecimento direcional é,"1,5 KV.",15 KV.,33 KV.,66 KV.,A
+Os osciladores LC são usados ​​para produzir uma forma de onda com frequência variando de,1MHz a 500 MHz,100 KHz a 500 MHz,1 KHz a 1 MHz,1MHz a 100 GHz,A
+Um diodo funcional deve possuir,Alta resistência quando polarizado para frente ou para trás,"Baixa resistência quando polarizado para frente, enquanto alta resistência quando polarizado para trás","Alta resistência quando polarizado para trás, enquanto baixa resistência quando polarizado para frente",Baixa resistência quando polarizado para frente ou para trás,B
+Qual é o nome do material fluorescente que dá fluorescência na cor vermelha?,Silicato de zinco.,Silicato de cálcio.,Sulfeto de zinco.,Silicato de magnésio.,D
+Quantos bits são necessários para armazenar um dígito BCD?,1,2,3,4,D
+Para que serve o comutador em um gerador DC?,coletar corrente,reduzir perdas,aumentar a eficiência,converter corrente de armadura AC em DC,D
+1 F é teoricamente igual a,1 ohm de resistência,razão de 1 V para 1 C,razão de 1 C para 1 V,nenhum desses,C
+Quantas entradas terá a tabela verdade de uma porta NAND de 3 entradas?,3,6,8,9,C
+"No sistema de números decimais, o que significa MSD?",Primeiro dígito da esquerda para a direita,Primeiro dígito da direita para a esquerda,Dígito do meio,Média de todos os dígitos,A
+"Nos Designs Lógicos Digitais, GAL é abreviado como",Lógica de Avanço Geral,Lógica de Matriz Geral,Lógica de Avanço Genérico,Lógica de Matriz Genérica,D
+"No microprocessador Inintel 8085A, o sinal ALE é elevado para",habilitar o barramento de dados para ser utilizado como barramento de endereços de baixa ordem,latchear dados D0-D7 do barramento de dados,desabilitar o barramento de dados,realizar todas as funções listadas acima,A
+"Para um caraterística de cátodo de porta SCR é uma linha reta de 130. Para um volume de fonte disparado de 15 V e uma dissipação de potência de porta de 0,5 W permitida, calcule a resistência da porta da fonte?","111,9 ohm","11,19 ohm",108 ohm,115 ohm,A
+O conceito de controle V/f de inversores que acionam motores de indução resulta em,operação de torque constante,inversão de velocidade,redução de perda magnética,eliminação de harmônicas,A
+A energia armazenada no campo magnético em um solenoide de 30 cm de comprimento e diâmetro de 3 cm enrolado com 1000 voltas de fio transportando uma corrente de 10 ampères é,"0,015 joule.","0,15 joule.","0,015 joule.","1,15 joule.",B
+"Ao operar com fontes de frequência variável, o motor AC requer voltagem variável para",proteger a isolação.,evitar o efeito de saturação.,melhorar as capacidades do inversor.,proteger o tiristor de dV / dt.,B
+Quais são as seguintes bobinas necessárias em todos os motores DC?,Bobina fechada,Bobina lap,Bobina de onda,Bobina tipo aberto,A
+Os osciladores controlados por tensão de relaxamento são usados para gerar,onda senoidal,onda triangular,onda dente de serra,Ambas as opções B e C,D
+A frequência de fornecimento geralmente usada para aquecimento por correntes parasitas de alta frequência é,1 KHz.,5 KHz.,10 MHz.,10 KHz a 400 KHz.,D
+"No modo de alternância, um flip-flop JK tem","J = 0, K = 0.","J = 1, K = 1.","J = 0, K = 1.","J = 1, K = 0.",B
+A propulsão elétrica está se tornando cada vez mais popular porque,todas as opções abaixo.,ela oferece controle suave e fácil.,ela é mais barata em custo.,ela é simples e confiável.,A
+Um chopper elevador tem uma tensão de entrada de 110 V e uma tensão de saída de 150 V. O valor do ciclo de trabalho é,"0,32.","0,67.","0,45.","0,27.",B
+Quantos dígitos tem o sistema de números binários.,0,1,2,10,C
+"A frequência crítica mais baixa é devida ao polo e pode estar presente na origem ou mais próxima dela, então o tipo de rede é",LC.,RL.,RC.,Qualquer um dos acima.,C
+As vantagens do sistema de controle em malha aberta são:,simples e econômico.,preciso.,confiável.,todas as alternativas acima.,A
+"A voltagem induzida em um indutor é representada como,",produto de sua indutância e corrente através dele.,razão de sua indutância para corrente através dele.,razão da corrente através dele para sua indutância.,produto de sua indutância e taxa de variação da corrente através dela.,D
+Se for preciso converter um número hexadecimal para binário. Quantos bits haverá para cada dígito hexadecimal?,1,2,4,8,C
+O aquecimento por indução ocorre em,"materiais condutores, mas não magnéticos.",materiais condutores que podem ser materiais magnéticos ou não magnéticos.,materiais isolantes.,materiais condutores e magnéticos.,B
+"Em uma máquina CC com enrolamento em espiral simples, o número de condutores é 100 e o número de caminhos paralelos é 10. Encontre o arqueamento médio.",10,100,50,1,A
+O fluxo magnético tem a unidade de,Newton,Ampere-volta,Weber,Tesla,C
+"No bridge balanceada, se as posições do detector e da fonte são invertidas, a ponte ainda permanecerá equilibrada. Isso pode ser explicado por qual teorema",Teorema da reciprocity,Teorema de Thevinin,Teorema de Norton,Teorema de compensação,A
+Um flip-flop D é dito ser transparente quando,a saída está BAIXA,a saída está ALTA,a saída segue o CLOCK,a saída segue a ENTRADA,D
+Um padrão Lissajous em um osciloscópio tem 5 tangências horizontais e 2 tangências verticais. A frequência de entrada horizontal é de 100 Hz. A frequência do vertical será,500 Hz.,250 Hz.,400 Hz.,625 Hz.,B
+O controle de velocidade pela variação do fluxo de campo resulta em,acionamento de potência constante.,acionamento de torque constante.,acionamento de potência variável.,nenhum dos acima.,A
+Qual das seguintes memórias usa um transistor e um capacitor como unidade básica de memória,SRAM,DRAM,Ambos SRAM e DRAM,Nenhum,B
+"Qual será o número de lâmpadas, cada uma com 300 lúmens, necessárias para obter uma iluminância média de 50 lux em uma sala retangular de 4m * 3m?",2,4,5,6,A
+"Se a saída do sistema tem um efeito sobre a quantidade de entrada, então o sistema é um",sistema de controle em malha aberta.,sistema de controle em malha fechada.,tanto A quanto B.,nenhum dos acima.,B
+"Um sinal sinusoidal é um sinal analógico, porque",ele pode ter uma série de valores entre os picos negativos e positivos,ele é negativo por metade de seu ciclo,ele é positivo por metade de seu ciclo,ele tem valores positivos e negativos,A
+FM significa,modulação frequente.,modulação de frequência.,moderador de frequência.,moderador frequente.,B
+O stack também é conhecido como,memória FIFO,memória Flash,memória LIFO,memória LILO,C
+"No sistema Ward-Leonard, o limite inferior de velocidade imposto por",Resistência de campo.,Resistência do induzido.,Magnetismo residual do gerador.,Nenhum dos acima.,C
+O oscilador de Colpitts também é chamado de,Oscilador de circuito tanque,Oscilador LC,Oscilador de circuito ressonante,Todos os itens acima,D
+Um SCR tem uma classificação de corrente de surto de meio ciclo de 3000 A para alimentação de 50 Hz. A corrente de surto de um ciclo será,1500 A.,6000 A.,2121.32 A.,4242.64 A.,C
+Qual local de armazenamento de propósito especial é empregado tanto pela ALU quanto pela seção de controle da CPU?,Buffers,Decodificadores,Acumuladores,Registradores,C
+Erros sistemáticos são,erros ambientais.,erros de observação.,erros instrumentais.,todos os mencionados acima.,D
+Quais das seguintes são desvantagens de um sistema de controle em malha aberta?,Inexato.,Não confiável.,Ambos A e B.,Nenhuma das opções acima.,C
+"Quando polarizada reversamente, uma diodo (junção p-n) atua como",Interruptor Desligado,Diodo Zener,Capacitor,Interruptor Ligado,D
+O efeito piezoelétrico é realizado em,filtro composto.,filtro de cristal.,m derivado.,protótipo k constante.,B
+A resistividade do condutor depende de,área do condutor.,comprimento do condutor.,tipo de material.,nenhuma destas.,C
+A menor alteração na variável medida à qual o instrumento responderá é,resolução.,precisão.,acurácia.,sensibilidade.,A
+"Nas comunicações eletrônicas, ""AM"" representa",Modificação de Amp,Método de Amplitude,Modulação de Amplitude,Método Ampere,C
+Qual sistema também é conhecido como sistema de controle automático?,Sistema de controle de malha aberta,Sistema de controle de malha fechada,Qualquer um dos dois,Nem A nem B,B
+Um PLD combinacional com uma matriz AND fixa e uma matriz OR programável é chamado de,PLD,PROM,PAL,PLA,B
+"Um instrumento do tipo nulo, em comparação com um instrumento do tipo defletor, tem",uma sensibilidade mais baixa.,uma resposta mais rápida.,uma maior precisão.,todas as alternativas acima.,C
+"Se o comprimento do cabo for dobrado, sua capacitância C será",um quarto.,metade.,dobrada.,inalterada.,C
+Os elétrons no material tipo p de um semicondutor são chamados de,portadores minoritários ou majoritários,portadores minoritários,portadores majoritários,portadores de valência,B
+________ é a impureza mais prejudicial nos materiais magnéticos,Carbono.,Enxofre.,Oxigênio.,Nitrogênio.,A
+Os osciladores controlados por tensão são comumente usados em,Moduladores de pulso Moduladores de frequência Malhas de travamento de fase,Moduladores de frequência,Malhas de travamento de fase,Todas as opções acima,D
+O fornecimento de baixa frequência é necessário para fornos de fusão por indução tipo núcleo direto porque,"Com fornecimento de frequência normal, as forças eletromagnéticas causam uma ação de agitação severa no metal líquido.",O acoplamento magnético entre o circuito primário e secundário é fraco.,Ambos A e B.,Nenhum dos anteriores.,C
+"Nos medidores de bobina móvel, o amortecimento é fornecido por",o quadro de alumínio da bobina.,a mola da bobina presa à parte móvel.,disco de correntes parasitas.,pá de amortecimento na câmara hermética.,A
+Qual das seguintes quantidades é o análogo da massa na analogia força-tensão?,Resistência.,Indutância.,Capacitância.,Todas as opções acima.,B
+Um latch (trava) é sensível a __________,ambos nível e borda,borda,nível,Nenhum,C
+O que é usado para proteger o SCR de corrente excessiva?,Disjuntor e fusível.,Disipador de calor.,Circuito snubber.,Dispositivo de limitação de tensão.,A
+Os erros causados principalmente por falhas humanas são,erro grosseiro.,erro instrumental.,erro observacional.,erro sistemático.,A
+A quantidade análoga elétrica para um amortecedor no efeito de força - corrente é,resistência.,condutância.,indutância.,capacitância.,B
+Qual lâmpada tem o melhor Índice de Renderização de Cor (IRC)?,LED,Fluorescente,Incandescente,Vapor de sódio de alta pressão,C
+A dissipação de energia em um indutor ideal é,Máxima,Mínima,Zero,Um valor finito,C
+"Para trabalhos intermitentes, qual dos seguintes fornos é adequado?",Forno sem núcleo.,Forno de arco indireto.,Qualquer um dos acima.,Nenhum dos acima.,B
+"No processo de soldagem por resistência elétrica, o material do eletrodo deve ter",maior condutividade elétrica.,maior condutividade térmica.,suficiente resistência para suportar alta pressão em temperaturas elevadas.,todas as opções acima.,D
+Quais dos seguintes são os elementos passivos?,Resistor,Lâmpada,Ambos,Nenhum deles.,C
+A principal vantagem do aquecimento dielétrico é que,o aquecimento ocorre no próprio material.,o aquecimento ocorre devido a alta frequência.,pode ser usado para secagem de explosivos.,Nenhuma das opções acima.,A
+Os materiais usados no dissipador de calor devem ter,alta condutividade térmica.,grande área de superfície.,ponto de fusão elevado.,Todas as opções acima.,D
+"Se o condutor está estático e o campo está variando, então será induzida uma força eletromotriz. Este princípio é chamado de",força eletromotriz virtualmente induzida.,força eletromotriz dinamicamente induzida.,força eletromotriz estática induzida.,nenhuma das alternativas,C
+"Quatro alternadores idênticos, cada um com capacidade nominal de 20 MVA, 11 KV, tendo uma reatância subtransiente de 16%, estão operando em paralelo. O nível de curto-circuito no barramento é",500 MVA,400 MVA,125 MVA,100 MVA,A
+"De acordo com o modelo de Bohr, um elétron ganha ou perde energia apenas por",se mover mais rápido ou mais devagar em uma órbita permitida.,saltar de uma órbita permitida para outra.,ser completamente removido de um átomo.,saltar de um átomo para outro átomo.,B
+Um buffer de três estados tem os seguintes estados de saída,"1, 0, flutuar","Alto, Baixo, Flutuar",Ambos A e B,"Definir, redefinir, pausar",C
+Por meio de qual destes elementos seguintes se obtêm sistemas de translação mecânica?,elemento de massa,elemento de mola,elemento amortecedor,todos os acima,D
+"Quatro capacitores, cada um com 40 µF, são conectados em paralelo. A capacitância equivalente do sistema será",160 µF,10 µF,40 µF,5 µF,A
+"A resistência de um condutor de diâmetro d e comprimento l é R Ω. Se o diâmetro do condutor for reduzido pela metade e seu comprimento for duplicado, a resistência será",R Ω,2R Ω,4R Ω,8R Ω,C
+Um inversor de ponte completa de fase única pode ser operado no modo de comutação de carga no caso em que a carga consiste em,RL.,RLC subamortecido.,RLC superamortecido.,RLC criticamente amortecido.,B
+Um microprocessador é uma ALU,e unidade de controle em um único chip.,e memória em um único chip.,unidade de registro e dispositivo de E/S em um único chip.,unidade de registro e unidade de controle em um único chip.,D
+"Para obter um valor elevado de capacitância, a permissividade do meio dielétrico deve ser",baixa,zero,elevada,unidade,C
+"Os métodos de medição direta do método da Deflexão são os mais amplamente usados, pois estes são",os menos demorados.,os mais simples.,os mais simples e menos demorados.,os mais precisos.,C
+Instrumentos puramente mecânicos não podem ser usados para medições dinâmicas porque eles têm,alta inércia.,tempo de resposta mais alto.,constante de tempo grande.,todas as anteriores.,D
+Vantagens de uma tensão de transmissão mais elevada são,A capacidade de transferência de potência da linha de transmissão é aumentada,As perdas na linha de transmissão são reduzidas,A área da secção transversal e o volume do condutor são reduzidos,todas as opções acima,D
+"Sob condição de sobretensão ou subtensão, a impedância oferecida pelo dispositivo de limitação de tensão é",alta.,baixa.,moderada.,infinita.,B
+Um fio longo composto por um condutor redondo suave corre acima e paralelo ao solo (assumido como sendo um grande plano condutor). Existe uma alta tensão entre o condutor e o solo. O máximo estresse elétrico ocorre em,inferior da superfície do condutor.,superior da superfície do condutor.,a superfície do solo.,ponto intermediário entre o condutor e o solo.,A
+"Em uma máquina DC, o enrolamento de onda de 6 polos é usado. Quantos caminhos paralelos existem?",6,4,2,1,C
+Qual dos seguintes é um dispositivo digital,Regulador de um ventilador,Microfone,Resistência de um material,Interruptor de luz,D
+A potência instantânea no indutor é proporcional a,o produto da corrente instantânea e a taxa de mudança da corrente.,o quadrado da corrente instantânea.,o quadrado da taxa de mudança da corrente.,a temperatura do indutor.,A
+Qual destes é um transdutor de deslocamento variável?,tacômetro,potenciômetro,sincros,nenhuma das alternativas acima,B
+"Cinco capacitores de 5 µF cada um são conectados em série, a capacitância equivalente do sistema será",5 µF,25 µF,10 µF,1 µF,D
+A susceptibilidade é negativa para,substâncias não magnéticas.,substâncias diamagnéticas.,substâncias ferromagnéticas.,nenhuma das anteriores.,B
+Qual dos seguintes é a função principal de um oscilador?,produz oscilações sinusoidais,gera formas de onda não senoidais,gera oscilações sustentadas em amplitude constante e frequência específica,nenhuma das alternativas anteriores,C
+As superfícies metálicas para soldagem por resistência elétrica devem estar,rugosas.,limpas.,umedecidas.,coloridas.,B
+A corrente de travamento do SCR é de 20 mA. Sua corrente de manutenção será,23 mA.,40 mA.,10 mA.,60 mA.,C
+"Na analogia entre força-corrente, a grandeza análoga elétrica para o deslocamento (x) é",tensão.,indutância.,capacitância.,fluxo.,D
+O circuito de feedback em um oscilador pode ser realizado por,Acoplamento resistivo entre entrada e saída,Acoplamento capacitivo entre entrada e saída,Acoplamento indutivo entre entrada e saída,Qualquer um ou combinações dos métodos acima,D
+"A frequência crítica mais baixa é devida a zero e pode estar presente na origem ou mais perto da origem, então o tipo de circuito é",Circuito LC.,Circuito RC.,Circuito RLC.,Circuito RL.,D
+Qual é o valor da constante dielétrica do ar?,Menor que 1,0.,1.,nenhum destes.,C
+A variação da temperatura é uma,Quantidade digital,Quantidade analógica,Uma quantidade digital ou analógica,Nenhuma,B
+A iluminação em um ponto a 5 metros abaixo de uma lâmpada é de 6 lux. A potência nominal da lâmpada é de,30,140.,150.,200.,C
+"Para uma máquina de corrente contínua, os valores de resistência em derivação e resistência de armadura são",altos e altos,altos e baixos,baixos e baixos,baixos e altos,B
+A mudança da área de seção transversal do condutor em um campo magnético afetará,a relutância do condutor.,a resistência do condutor.,(A) e (B) de maneira igual.,nenhuma das anteriores.,C
+Qual dos seguintes é usado no SCR para proteger contra alto dV / dt?,Circuito de snubber.,Fusível.,Circuito de equalização.,Disjuntor.,A
+Como são chamados os conjuntos de comandos em um programa que não são traduzidos em instruções de máquina durante o processo de montagem?,Mnemônicos,Diretivas,Identificadores,Operadores,B
+Velocidade de transmissão de dados na rede 4G da telecom é,386 kbps - 2 mbps.,2 mbps.,2 mbps – 1 gbps.,100 mbps - 1 gbps.,D
+Qual dos seguintes é/são um elemento ativo?,Fonte de voltagem,Fonte de corrente,Ambos,Nenhum destes.,C
+A quantidade análoga elétrica para o elemento de mola (K) na analogia de força-tensão é,L,R,1/C,C,C
+Um oscilador de cristal de quartzo consiste em,apenas na frequência de ressonância em série.,apenas na frequência de ressonância em paralelo.,tanto na frequência de ressonância em série quanto em frequência de ressonância em paralelo.,nem na frequência de ressonância em série e nem na frequência de ressonância em paralelo.,C
+Quais dos seguintes osciladores são usados para aplicações de baixa frequência (LF),Osciladores LC,Osciladores RC,Ambos os Osciladores LC e RC,Nenhum,B
+"O ângulo sólido subtendido por uma área de 2400 cm^2 na superfície de uma esfera de diâmetro de 1,2 m é",3 / 2.,1 / 3.,2 / 3.,2 / 5.,C
+O erro relativo é o mesmo que,razão entre o erro absoluto e o valor verdadeiro.,erro absoluto.,erro verdadeiro.,nenhum dos anteriores.,A
+"Se a corrente de retenção de um tiristor for de 2 mA, qual deve ser a corrente de travamento?",0.01 A.,0.002 A.,0.009 A.,0.004 A.,D
+"No intel 8085A, qual é o primeiro ciclo de máquina de uma instrução?",Um ciclo de busca de op-code,Um ciclo de leitura de memória,Um ciclo de escrita de memória,Um ciclo de leitura de E/S,A
+Quais dos seguintes são as desvantagens de um sistema de controle de malha fechada?,Reduz o ganho geral.,Complexo e caro.,Resposta oscilatória.,Todas as anteriores.,D
+"Os polos e zeros são arranjados alternadamente no eixo real negativo, então qual é o tipo de rede?",Rede LC.,Rede RC.,Rede RL.,Ambos 2 e 3.,D
+A magnetização e o campo aplicado em materiais ferromagnéticos estão relacionados,de forma senoidal.,não linearmente.,linearmente.,de forma parabólica.,B
+Lâminas finas são utilizadas em uma máquina para reduzir,Perdas por corrente de Foucault,Perdas por histerese,Ambas A e B,Perdas por cobre,A
+Uma superfície de metal com raio de 1 metro e densidade de carga superficial de 20 coulombs / m2 é contida em um cubo de lado 10 m. O deslocamento elétrico total para fora normal à superfície do cubo é,40π coulombs.,80π coulombs.,10π coulombs.,nenhuma destas.,B
+"No sistema de números binários, o primeiro dígito (bit) da direita para a esquerda é chamado de","LSB, Bit Menos Significativo","MSB, Bit Mais Significativo",Primeiro Bit,Último Bit,A
+"No método de medição de potência com dois wattímetros, se a potência total for medida por apenas um wattímetro, fator de potência do sistema é",0.,0.5.,1.,nenhum dos anteriores.,B
+Um voltímetro de 0 a 100 V tem uma precisão garantida de 2% da leitura em escala total. A voltagem medida pelo voltímetro é de 75 V. O erro limite é em porcentagem,"3,33%.","2,66%.",2%.,1%.,B
+Quais dos seguintes métodos são usados para compensação reativa ou de tensão,capacitor shunt,capacitor em série,controle de excitação de geração,todos os acima,D
+O ROM programado durante o próprio processo de fabricação é chamado de,MROM,PROM,EPROM,EEPROM,A
+"Em 8085, o nome/nomes dos registradores de 16 bits é/são",ponteiro de pilha.,contador de programa.,ambos A e B.,nenhum destes.,C
+A estabilidade de uma linha de transmissão pode ser aumentada por,capacitor shunt,capacitor série,reator shunt,ambos A e B,D
+O circuito Snubber é usado com SCR,em série.,em paralelo.,tanto em série quanto em paralelo.,anti paralelo.,B
+O número de anéis no modelo de Bohr de qualquer elemento é determinado por qual fator?,Número da coluna na tabela periódica.,Massa atômica.,Número da linha na tabela periódica.,Número atômico.,C
+Silício e Germânio são elementos ________.,trivalentes,pentavalentes,hexavalentes,tetravalentes,D
+O número de pinos de saída no microprocessador 8085 é,27.,40.,21.,19.,A
+"Se P é a potência de um sistema conectado em estrela, qual será a potência de um sistema equivalente conectado em delta?",P,3P,P/3,Nenhuma das anteriores,A
+Quais osciladores são fáceis de fabricar em um CI monolítico?,Oscilador de cristal.,Oscilador de Hartley.,Oscilador de ponte Wien.,Oscilador de relaxamento.,D
+"Se todos os elementos em uma rede específica forem lineares, então o teorema da superposição seria válido quando a excitação for",Apenas CC,Apenas CA,Tanto CA quanto CC,Um Impulso,C
+O fator de feedback de um oscilador ponte de Wien usando Op-Amp é,1/3,1/4,1/2,1,C
+"O comprimento do ciclo de ônibus no 8086/8088 é de quatro ciclos de relógio: T1, T2, T3, T4 e um número indeterminado de ciclos de relógio de espera indicados por Tw. Os tempos de espera são sempre inseridos entre",T1 e T2,T2 e T3,T3 e T4,T4 e T1,C
+Qual das opções a seguir não é um oscilador sinusoidal?,Oscilador LC,Oscilador de deslocamento de fase RC,Oscilador de relaxação,Oscilador de cristal,C
+"Um fio que conduz corrente é dobrado na forma de um laço circular. Nesse caso, o campo magnético ao redor de cada porção do fio será",paralelo ao plano do fio.,perpendicular ao diâmetro do fio.,paralelo à metade da porção e perpendicular à outra metade.,nenhum dos acima.,A

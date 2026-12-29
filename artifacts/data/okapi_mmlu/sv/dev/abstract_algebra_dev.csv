@@ -1,0 +1,4 @@
+Hitta alla c i Z_3 så att Z_3[x]/(x^2 + c) är en kropp.,0,1,2,3,B
+Uttalande 1 | Varje element i en grupp genererar en cyklisk delgrupp av gruppen. Uttalande 2 | Symmetriska gruppen S_10 har 10 element.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",C
+Uttalande 1| Varje funktion från en ändlig mängd till sig själv måste vara en till en. Uttalande 2| Varje undergrupp till en abelsk grupp är abelsk.,"Sant, Sant","Falskt, Falskt","Sant, Falskt","Falskt, Sant",A
+Hitta egenskapen för ringen 2Z.,0,3,12,30,A

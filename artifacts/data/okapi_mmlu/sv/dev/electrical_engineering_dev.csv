@@ -1,0 +1,5 @@
+"I en SR-latch som byggts av NOR-portar, vilket tillstånd tillåts inte","S = 0, R = 0","S = 0, R = 1","S = 1, R = 0","S = 1, R = 1",D
+I en 2-polig lappvindning DC-maskin är resistansen för en ledare 2Ω och det totala antalet ledare är 100. Hitta den totala resistansen.,200Ω,100Ω,50Ω,10Ω,C
+"Spolen på ett rörelsemeterspolar har 100 varv, är 40 mm lång och 30 mm bred. Kontrollmomentet är 240*10-6 N-m på full skala. Om magnetisk flödestäthet är 1 Wb/m2, vilket är mätarens omfång?",1 mA.,2 mA.,3 mA.,4 mA.,B
+Två långa parallella ledare bär 100 A. Om ledarna är separerade med 20 mm kommer kraften per meter längd av varje ledare att vara,100 N.,"0,1 N.",1 N.,"0,01 N.",B
+En punktpol har en styrka på 4π * 10^-4 weber. Kraften i newton på en punktpol på 4π * 1.5 * 10^-4 weber som placeras på ett avstånd av 10 cm från den kommer att vara,15 N.,20 N.,"7,5 N.","3,75 N.",A

@@ -1,0 +1,605 @@
+0,1,2,3,4,5,correct,choiceA_probs,choiceB_probs,choiceC_probs,choiceD_probs
+"Quais alimentos tendem a ser consumidos em menores quantidades no País de Gales e na Escócia (a partir de 2020)?
+",Carne,Doces,Frutas e legumes,Batatas,C,False,0.43710294365882874,0.026910120621323586,0.24588286876678467,0.017955536022782326
+"Em qual das seguintes circunstâncias a prevalência de uma doença na população aumentará, mantindo-se tudo o mais constante?
+",Se a taxa de incidência da doença diminuir.,Se o tempo de sobrevivência com a doença aumentar.,Se a recuperação da doença for mais rápida.,Se a população em que a doença é medida aumentar.,B,False,0.18352794647216797,0.15611179172992706,0.23531951010227203,0.3616398572921753
+"Qual das seguintes afirmações está correta?
+",A classe flavonoide compreende flavonoides e isoflavonoides.,A digestibilidade e biodisponibilidade de isoflavonas em produtos alimentares de soja não são afetadas pelo processamento.,O ß-caroteno e o licopeno podem atuar como provitamina A.,Carotenoides e flavonoides pertencem ambos à classe dos polifenóis.,A,True,0.39647388458251953,0.10041039437055588,0.1519317328929901,0.20933471620082855
+"Quais são as principais causas da epidemia de obesidade?
+",Aumento da quantidade/densidade energética e um estilo de vida mais sedentário,Diminuição da atividade de lazer,Mudanças nos perfis genéticos,Nenhuma das opções dadas está correta,A,True,0.9114459156990051,0.0016881724586710334,0.002740059280768037,0.0028056856244802475
+"Qual vitamina é um importante antioxidante lipossolúvel nas membranas celulares?
+",Vitamina A,Vitamina D,Vitamina E,Vitamina K,C,True,0.007614934351295233,0.004102742299437523,0.8167319297790527,0.04287756234407425
+"Qual das seguintes contribui para a deficiência de vitamina B12 em idosos?
+",Redução da secreção de fator intrínseco,Gastrite atrófica,Infecção por Helicobacter pylori,Todas as anteriores,D,True,0.25274205207824707,0.08848218619823456,0.10552850365638733,0.49212002754211426
+"A obesidade aumenta o risco de câncer de endométrio. Qual hormônio é considerado como mediador desse efeito?
+",Testosterona,Estrogênio,Fator de crescimento semelhante à insulina-1,Tiroxina,B,True,0.04942939803004265,0.7947096228599548,0.054272763431072235,0.04104512929916382
+"Qual vitamina é necessária para a absorção de cálcio no intestino delgado?
+",Vitamina A,Vitamina D,Vitamina E,Vitamina K,B,True,0.006698147393763065,0.9116919636726379,0.0016963306115940213,0.03241702541708946
+"Qual das seguintes afirmações sobre a demanda metabólica por aminoácidos está correta?
+","A demanda metabólica é suprida apenas pela dieta,",A demanda metabólica é para manter a rotatividade de proteínas.,A demanda metabólica envolve o consumo de aminoácidos por várias vias irreversíveis e estas são obrigatórias ou adaptativas.,A demanda metabólica é uma quantidade fixa,C,True,0.03215905651450157,0.024134397506713867,0.8045823574066162,0.05709324777126312
+"Qual das seguintes afirmações sobre os requisitos de aminoácidos humanos na nutrição humana está correta?
+",Os requisitos de aminoácidos determinados para adultos são assumidos como o padrão de necessidades em todas as idades.,Os requisitos de aminoácidos determinados para adultos são assumidos como as necessidades para manutenção em todas as idades.,O padrão de aminoácidos do leite materno é assumido como o padrão de necessidades para todas as crianças.,O padrão de aminoácidos de proteínas dos tecidos humanos é assumido como os padrões de necessidade para lactentes e crianças pequenas.,B,False,0.14274375140666962,0.21128776669502258,0.2273615300655365,0.34587058424949646
+"Um aditivo alimentar é considerado seguro quando:
+",Não há evidências de toxicidade humana observadas ao longo do período de uso,A Ingestão Diária Estimada (IDE) a partir de sua presença nos alimentos é menor do que sua IDA,Seus efeitos tóxicos são observados apenas em doses 100x a IDE,Seus benefícios superam seus riscos,B,False,0.22980929911136627,0.09425060451030731,0.16938938200473785,0.4607976973056793
+"Qual das seguintes afirmações é verdadeira:
+",O retardo no crescimento da infância antes dos 24 meses de idade afeta o desempenho cognitivo a curto prazo,O retardo no crescimento da infância antes dos 24 meses de idade afeta o desempenho cognitivo a longo prazo,Nenhuma das afirmações está correta,Ambas as afirmações estão corretas,D,True,0.0021904183086007833,0.01069238968193531,0.017499791458249092,0.7938373684883118
+"Qual é o papel das mulheres na segurança alimentar?
+",O papel principal delas é preparar as refeições.,"Elas desempenham um papel central como produtoras de alimentos, gestoras de recursos naturais, aportadoras de renda e cuidadoras da nutrição doméstica.","Elas capinam os campos, mas nunca aram ou plantam, pois apenas os homens são fortes o suficiente para essas atividades.",Seus esforços se concentram principalmente em hortas e galinhas; os homens estão envolvidos com culturas de cereais e gado maior.,B,True,0.003956278320401907,0.9255512356758118,0.011546947993338108,0.008054828271269798
+"Os seguintes aminoácidos são todos componentes essenciais da dieta:
+","leucina, metionina e treonina","prolina, tirosina e serina","valina, glicina e arginina","leucina, cisteína e glicina",A,False,0.30539754033088684,0.018606925383210182,0.33780771493911743,0.2681909203529358
+"Qual afirmação sobre digestão e absorção de gordura está correta?
+",A absorção de ácidos graxos no intestino ocorre principalmente por meio das proteínas de transporte FABP e FAT/CD36 nos enterócitos do duodeno distal,"Após a absorção, os triglicerídeos de cadeia média (MCT) entram no sistema linfático, enquanto os triglicerídeos de cadeia longa entram no sistema sanguíneo portal.","Os produtos da digestão parcial de triglicerídeos (triacilgliceróis) podem formar micelas mistas com colesterol e fosfolipídios pancreáticos, o que aumenta a absorção",Os triglicerídeos (triacilgliceróis) devem ser emulsificados e digeridos antes que os ácidos graxos possam ser transportados,D,True,0.16864629089832306,0.264350026845932,0.17477433383464813,0.305207759141922
+"Quais ácidos graxos encontrados em fosfolipídios plasmáticos estão associados à redução da mortalidade cardiovascular?
+",Ácido palmítico (16:0),Ácidos graxos saturados de cadeia longa (=20 carbonos) e os ácidos graxos poli-insaturados n-3,Ácido α-linolênico (18:3),Ácido esteárico (18:0),B,True,0.17435018718242645,0.46066418290138245,0.05518285930156708,0.10875008255243301
+"Doença de Crohn:
+",Afeta sempre o cólon,Pode levar à obstrução intestinal,É melhor tratada cirurgicamente,Exige uma dieta sem glúten,B,False,0.4928874969482422,0.08307361602783203,0.12453902512788773,0.16036514937877655
+"Qual das seguintes afirmações é verdadeira sobre o diagnóstico de ""osteopenia"" ou ""osteoporose"" na América do Norte e na Europa Ocidental
+",Mulheres com mais de 80 anos com osteopenia têm uma densidade mineral óssea acima da média para a idade delas,Menos de 10% das mulheres com mais de 50 anos têm osteopenia,Menos de 50% das mulheres com mais de 80 anos têm osteopenia ou osteoporose,"Osteoporose é definida como uma densidade óssea menor que 2,5 desvios padrão abaixo da média para controles da mesma idade.",A,False,0.0459112785756588,0.07242350280284882,0.1606353521347046,0.5981147885322571
+"Qual país tem passado pela transição nutricional mais rápida nas últimas duas décadas?
+",China,Suécia,Reino Unido,Índia,A,True,0.29685309529304504,0.07518430054187775,0.11677424609661102,0.1480693519115448
+"Qual é a síndrome associada à bebedeira aguda?
+",Síndrome do coração feliz,Síndrome do coração em casa,Síndrome do coração na praia,Síndrome do coração de férias,D,False,0.545036256313324,0.2902195453643799,0.06181652843952179,0.04215183109045029
+"Por que alguns índices específicos de status de ferro (como ferritina sérica ou receptores de transferrina) são geralmente considerados índices mais confiáveis ​​de status de ferro do que os níveis de hemoglobina no sangue?
+",Porque eles respondem mais rapidamente às mudanças nos níveis de ferro na dieta.,"Porque os níveis de hemoglobina no sangue também podem responder a uma variedade de outros fatores e agressões, como envenenamento por chumbo, doenças crônicas, etc.",Porque os índices de ferro específicos podem ser medidos com mais precisão e facilidade.,Porque os níveis de hemoglobina variam com a idade do sujeito e entre os sexos.,B,False,0.16431692242622375,0.09805227071046829,0.6011632680892944,0.07504375278949738
+"Qual isótopo estável é comumente utilizado para medir a água total do corpo?
+",Deutério,Carbono 13,Nitrogênio 15,Oxigênio 18,A,True,0.26062676310539246,0.11668562889099121,0.07042922079563141,0.22681944072246552
+"Quais são as áreas de foco da epidemiologia nutricional?
+",O papel dos fatores nutricionais na causa de doenças em uma população.,Como mudanças na ingestão de alimentos na população podem promover boa saúde.,Ambas opções dadas estão corretas.,Nenhuma das opções dadas está correta.,C,False,0.8867197036743164,0.005788794718682766,0.0341046005487442,0.004472099710255861
+"Quais dos seguintes compostos derivados da dieta têm efeitos epigenéticos?
+",Butirato,Curcumina,Genisteína,Todas as opções dadas estão corretas,D,True,0.07302634418010712,0.1241767406463623,0.09521941840648651,0.5594120025634766
+"Qual dos seguintes itens não ocorre com o aumento da idade?
+",Redução da massa corporal magra,Redução da densidade óssea,Aumento do apetite,Função imune comprometida,C,False,0.3133348822593689,0.18067318201065063,0.22438055276870728,0.20508086681365967
+"Qual vitamina é necessária para a síntese das proteínas de coagulação sanguínea?
+",Vitamina A,Vitamina D,Vitamina E,Vitamina K,D,True,0.0008179580327123404,0.002255277708172798,0.01183390710502863,0.8393377661705017
+"Qual é a maior fonte endógena de substrato no corpo?
+",Glicogênio hepático,Glicogênio muscular,Lipídio intramuscular,Tecido adiposo,D,False,0.4698859453201294,0.021759716793894768,0.019907904788851738,0.3438873887062073
+"Qual das seguintes afirmações sobre transaminação está correta?
+",Apenas os aminoácidos não-essenciais (dispensáveis) sofrem transaminação.,A transaminação é uma reação irreversível no catabolismo dos aminoácidos.,As transaminases requerem uma coenzima derivada da vitamina B12.,As transaminases requerem uma coenzima derivada da vitamina B6.,D,False,0.18984553217887878,0.49184083938598633,0.07005640119314194,0.1336994469165802
+"O que é segurança alimentar?
+",Isso se relaciona com os esforços para evitar que os terroristas envenenem os suprimentos de alimentos.,Trata-se de garantir o acesso de todos aos alimentos.,"Seus elementos componentes incluem disponibilidade, utilização e estabilidade, bem como acesso.",A segurança alimentar se concentra principalmente em acabar com a desnutrição por micronutrientes.,C,False,0.05526146665215492,0.6531234979629517,0.15719395875930786,0.05181531235575676
+"Qual é o motivo provável de que as evidências que apoiam a relação entre o colesterol dietético e os níveis de colesterol LDL plasmático em humanos são inconclusivas?
+",A complexidade dos mecanismos que regulam a absorção do colesterol e sua exportação em lipoproteínas.,A complexidade do mecanismo que controla a depuração de lipoproteínas derivadas do intestino pelo fígado.,As múltiplas respostas intra-hepáticas ao aumento do colesterol celular.,Todas as opções acima.,D,True,0.26255470514297485,0.07601935416460037,0.15477009117603302,0.43024054169654846
+"Qual das seguintes afirmações sobre a pontuação de aminoácidos para prever a qualidade das proteínas na nutrição humana é correta?
+",A pontuação de aminoácidos é calculada comparando o padrão de aminoácidos da proteína com o da proteína do ovo.,A pontuação de aminoácidos é calculada comparando o padrão de aminoácidos da proteína com o da proteína do leite.,Um único padrão de referência é usado para calcular a pontuação de aminoácidos para todas as idades,Diferentes padrões de pontuação de aminoácidos são usados para diferentes grupos etários.,D,True,0.056488752365112305,0.12902221083641052,0.2332167625427246,0.5228874087333679
+"Um estudante de 20 anos recém-chegado do Sudão visita o centro de saúde da universidade queixando-se de cólicas abdominais e diarreia depois de beber leite. Qual dos seguintes é a causa mais provável de seu problema?
+",Superprodução de bactérias e leveduras no intestino delgado,Falta de amilase pancreática,Falta de lactase intestinal,Falta de sacarase-isomaltase intestinal,C,True,0.2995592951774597,0.12525488436222076,0.43350905179977417,0.10179072618484497
+"Qual dos seguintes é o composto nitrogenado principal na urina?
+",Ácido úrico,Amônia,Ureia,Creatinina,C,True,0.20142357051372528,0.13707523047924042,0.3354014754295349,0.2565757632255554
+"Observou-se que a redução do tamanho da família e a melhoria das condições sanitárias levaram a um aumento das condições alérgicas. A 'hipótese da higiene' sugere que
+",O uso frequente de lenços antissépticos reduzirá alergias,Viver em uma fazenda ajudará na redução do desenvolvimento de doenças atópicas,Cuidados especiais devem ser tomados durante a amamentação em bebês de alto risco,Viver em uma fazenda aumentará o desenvolvimento de doenças atópicas,B,False,0.3157314360141754,0.2452852725982666,0.15981945395469666,0.24941754341125488
+"Por que alguns índices bioquímicos (por exemplo, plasma ou soro) de estado de micronutrientes podem fornecer resultados enganosos em pessoas com infecções ou estados inflamatórios?
+",Porque pessoas doentes muitas vezes alteram suas dietas e podem comer menos alimentos.,Porque a precisão de alguns ensaios laboratoriais pode ser comprometida em amostras de pessoas doentes.,"Porque algumas vias metabólicas são alteradas em pessoas doentes, o que muda seus requisitos de micronutrientes.",Porque uma reação de fase aguda resulta em mudanças nas distribuições inter-tecidos de certos micronutrientes.,D,False,0.018778517842292786,0.06398048251867294,0.6978772878646851,0.13359828293323517
+"Qual proporção de veganos provavelmente é deficiente em vitamina B12?
+",3%,32%,66%,15%,B,False,0.10037433356046677,0.11068714410066605,0.2529829442501068,0.27817457914352417
+"Quais desses fatores aumentam o risco de câncer no esôfago?
+",Carne processada,Frutas e vegetais,Sal,Álcool,D,False,0.723907470703125,0.032653890550136566,0.06848378479480743,0.030817706137895584
+"Qual das seguintes afirmações sobre nutrição de proteínas está correta?
+","Existe uma exigência para a proteína dietética, mas não é importante qual proteína está sendo consumida.","A exigência para proteína dietética é para aminoácidos individuais, não apenas para a quantidade total de proteína na dieta.",Todas as proteínas dietéticas têm o mesmo conteúdo e composição de aminoácidos.,"Para um adulto em equilíbrio de nitrogênio, há apenas uma pequena exigência para a ingestão de proteínas, uma vez que os aminoácidos provenientes do catabolismo das proteínas teciduais estão disponíveis para a síntese de nova proteína.",B,False,0.02829689159989357,0.2885033190250397,0.08794593065977097,0.5148801207542419
+O consumo excessivo de sódio na dieta geralmente está associado a:,Diminuição da excreção de cálcio na urina,Aumento do risco de fratura,Diminuição da absorção de cálcio na dieta,Equilíbrio negativo de cálcio e perda de mineral ósseo,D,False,0.13390877842903137,0.11941985040903091,0.36316201090812683,0.34541505575180054
+"Qual dos seguintes é uma função da vitamina B6?
+",Síntese de TMP (monofosfato de timidina),Descarboxilação de aminoácidos para formar neurotransmissores aminérgicos,Síntese de metionina a partir de homocisteína,Carboxilação de piruvato para formar oxaloacetato,B,False,0.6806029677391052,0.11369787156581879,0.06006595492362976,0.08337263762950897
+"Quais das seguintes declarações são verdadeiras?
+Existe uma crescente preocupação com a importância de uma nutrição adequada no período pré-concepcional para apoiar uma gravidez bem-sucedida. Isso ocorre porque:
+","no período embrionário, o feto é vulnerável a fatores externos em seu ambiente",o período embrionário muitas vezes ocorre antes que uma mulher saiba que está grávida,as intervenções no final da gravidez podem ser tarde demais para serem eficazes,todas as opções dadas estão corretas,D,True,0.31203731894493103,0.08505816012620926,0.08211712539196014,0.33335840702056885
+"Qual das seguintes opções explica melhor a ação antioxidante da vitamina E?
+",Ela forma um radical estável que pode ser reduzido de volta à vitamina E ativa pela reação com a vitamina C,Ela é convertida em um radical estável pela reação com a vitamina C,Ela é solúvel em lipídios e pode reagir com radicais livres na corrente sanguínea resultantes da formação de óxido nítrico pelo epitélio vascular,Ela forma um radical estável que pode ser reduzido de volta à vitamina E ativa pela reação com a glutationa e a glutationa peroxidase,A,False,0.027822989970445633,0.03762146085500717,0.429137259721756,0.43215587735176086
+"Quais desses fatores aumentam o risco de câncer no estômago?
+",Obesidade,Açúcar,Sal e alimentos preservados em sal,Fibra alimentar,C,False,0.6021672487258911,0.05727054178714752,0.07552491128444672,0.1379610002040863
+"Quais são os principais sistemas enzimáticos para catalisar o etanol em acetaldeído?
+",Álcool desidrogenase (ADH),Catalase,"Álcool desidrogenase (ADH), citocromo P450 2E1 (CYP2EI), catalase",Citocromo P450 2E1 (CYP2EI),C,False,0.4813162684440613,0.019917437806725502,0.3636680841445923,0.049740035086870193
+"Em uma pessoa saudável, manter o equilíbrio de balanço energético (ou seja, igualdade matemática da ingestão e do gasto de energia) é geralmente alcançado em uma base diária:
+",diariamente,2-3 dias,3-4 dias,1-2 semanas,D,False,0.2745351195335388,0.06436089426279068,0.40012335777282715,0.17529943585395813
+"Qual das seguintes afirmações está incorreta sobre a ß-oxidação de ácidos graxos?
+","O principal local da ß-oxidação de ácidos graxos é o peroxissoma, as mitocôndrias também possuem enzimas para essa via","Dentro do fígado, os peroxissomas oxidam ácidos graxos de cadeia muito longa para produtos de cadeia média",A taxa de ß-oxidação é regulada pela disponibilidade de ácidos graxos e pela taxa de utilização dos produtos de ß-oxidação,Os peroxissomas são o local para a degradação de xenobióticos e eicosanoides,A,False,0.21795566380023956,0.2128421515226364,0.26080700755119324,0.2161893993616104
+"A deficiência de lactase intestinal leva à maldigestão da lactose, o que pode levar à intolerância à lactose, ou seja, causando sintomas clínicos. Normalmente, lactase suficiente é expressa em lactentes e crianças para não apresentar sintomas clínicos. Em geral, adultos podem ser classificados como persistentes ou não-persistentes em lactase. Qual é a porcentagem aproximada de não-persistentes em lactase em todo o mundo?
+",45% -50%,70% -75%,10% -15%,30% -35%,B,False,0.2979770302772522,0.1400570273399353,0.1139763742685318,0.17781487107276917
+"Qual das seguintes vitaminas fornece a coenzima para reações de carboxilação?
+",Biotina,Niacina,Riboflavina,Tiamina,A,False,0.19722232222557068,0.18494875729084015,0.06577780097723007,0.4698043763637543
+"De acordo com testes de prevenção de diabetes, indivíduos de alto risco podem reduzir o risco de desenvolver diabetes fazendo o seguinte:
+",Comer uma dieta muito baixa em carboidratos,Consumir uma dieta rica em gorduras monoinsaturadas,Perder 5-7% do peso corporal através de uma dieta hipocalórica com baixo teor de gordura e 30 minutos de atividade diária,Iniciar metformina 850 mg duas vezes ao dia e praticar exercício diário vigoroso,C,True,0.0027211576234549284,0.00724806496873498,0.8960525989532471,0.05311708524823189
+"SII
+",É principalmente um problema psicológico,É uma contra-indicação para colonoscopia,Pode estar associado à constipação,sempre se resolve com uma dieta livre de glúten.,C,True,0.041898682713508606,0.10344579070806503,0.5949772596359253,0.15744172036647797
+"Os micróbios intestinais metabolizam a L-carnitina em que metabólito que foi demonstrado aumentar a doença cardiovascular?
+",colina,betaína,Trimetilamina,Todos os anteriores,C,False,0.17440803349018097,0.11343926191329956,0.2165241837501526,0.3480260670185089
+"Qual das seguintes afirmações está correta?
+",Dióxido de enxofre não é utilizado em alimentos contendo tiamina porque causa destruição da vitamina,Dióxido de enxofre não é utilizado em alimentos contendo niacina porque causa destruição da vitamina,Dióxido de enxofre não é utilizado em alimentos contendo vitamina E porque causa destruição da vitamina,Dióxido de enxofre não é utilizado em alimentos contendo vitamina C porque causa destruição da vitamina,A,False,0.09167893975973129,0.10137524455785751,0.36529892683029175,0.3173723816871643
+"Esofagite eosinofílica
+",Leva a divertículo esofágico,Pode causar obstrução esofágica,Não é devido a alergia,Se beneficia da terapia com antiácidos,B,False,0.3806014955043793,0.2763977646827698,0.1675426959991455,0.07157499343156815
+"Qual das seguintes vitaminas é requerida para a beta-oxidação de ácidos graxos?
+",Niacina,Riboflavina,Tiamina,Vitamina C,B,False,0.3724559247493744,0.09713276475667953,0.42670366168022156,0.022039929404854774
+"Crianças que estão obesas devem:
+",Seguir uma dieta diferente do resto da família,Comer o mesmo e praticar mais exercícios,"Reduzir a sua ingestão total de energia, aumentar o seu nível de atividade e diminuir o tempo em frente às telas",Comer mais frutas e legumes,C,True,0.019738586619496346,0.013803641311824322,0.9239766001701355,0.01227791327983141
+"Qual dos tratamentos abaixo não demonstrou eficácia em BED
+",Terapia Comportamental Cognitiva,"Antidepressivos (Fluoxetina, Sertralina)","Agentes Antiobesidade (Orlistat, Sibutramina)","Benzodiazepínicos (Diazepam, Alprazolam)",D,False,0.10582662373781204,0.07604457437992096,0.5404201149940491,0.09330549836158752
+"Qual dos seguintes é uma função da biotina?
+",Descarboxilação de aminoácidos para formar neurotransmissores de amina,Síntese de metionina a partir de homocisteína,Carboxilação de piruvato para oxaloacetato,Síntese de metilenotetrahidrofolato,C,False,0.2841874659061432,0.1225561872124672,0.16852103173732758,0.35951873660087585
+"Como o ferro é transportado na circulação do intestino para os locais de metabolismo no corpo?
+",Como Fe2+ simples no soro,Ligado à albumina,Ligado à ferritina,Ligado à transferrina,D,True,0.02767101116478443,0.0896022841334343,0.17542272806167603,0.6387767791748047
+"Qual a segurança que deve ser comprovada antes da introdução de quais substâncias nos alimentos?
+",Produtos químicos pesticidas,Substâncias que migram da embalagem de alimentos,Aditivos de cor,Todas as opções anteriores,D,True,0.11648105829954147,0.018184127286076546,0.16839787364006042,0.5959165096282959
+"Selecione a alternativa mais precisa sobre a área de absorção do intestino humano.
+",A área de absorção é equivalente à de uma quadra de tênis,Todas as opções apresentadas estão corretas,Alterações na motilidade aumentam o tempo de contato entre os nutrientes e a superfície de absorção,"A presença de dobras, vilosidades e microvilosidades na superfície dos enterócitos amplia a área de absorção",B,False,0.002796170534566045,0.0021620034240186214,0.08521131426095963,0.8667979836463928
+"Bebês e crianças com suspeita de alergia alimentar, como alergia/intolerância ao leite de vaca, podem apresentar os seguintes sintomas e sinais:
+",dermatite atópica grave,enterocolite,diarreia,todas as opções acima,D,True,0.0073410035111010075,0.0034137084148824215,0.022743940353393555,0.8363494277000427
+"Qual desses componentes alimentares abaixo, com alta ingestão, predispõe à diminuição acelerada do processo cognitivo?
+",Carboidratos com alto índice glicêmico,Uma relação alta de gorduras n-6:n-3,Gorduras saturadas de cadeia longa,Todas as alternativas acima,D,False,0.3916274607181549,0.0839356780052185,0.14478269219398499,0.29408401250839233
+"Qual das seguintes declarações é/ são verdadeiras?
+Como é que fumar pode afetar a amamentação?
+",Suprime a produção de leite,Altera a composição do leite materno,Aumenta o risco de cessação precoce da amamentação,todas as opções dadas estão corretas,D,True,0.21413558721542358,0.09320428222417831,0.14663679897785187,0.31563517451286316
+"Qual das seguintes afirmações sobre o envelhecimento global da população está correta?
+","Prevê-se que, em 2040, mais de 25% da população mundial tenha 65 anos ou mais.",A taxa de aumento da idade média das populações é maior nos países em desenvolvimento do que nos países ricos.,"Em grupos etários mais avançados, os homens superam as mulheres em número.","Os homens têm uma taxa de mortalidade mais baixa do que as mulheres, ao longo da vida.",B,False,0.4152117669582367,0.16290192306041718,0.11014845967292786,0.2344450205564499
+"Quais das seguintes mudanças na composição corporal estão associadas ao envelhecimento em adultos mais velhos?
+",Aumento da massa óssea,Aumento da massa muscular,Aumento de gordura corporal,Todas as anteriores,C,False,0.2249242067337036,0.030295604839920998,0.1563076227903366,0.5108246207237244
+"Qual é a principal fonte de proteína da dieta britânica?
+",Peixes e produtos de peixe,Legumes,Carne e produtos de carne,Leite e produtos lácteos,C,False,0.25668787956237793,0.29326194524765015,0.23103637993335724,0.14175784587860107
+"O que é resistência à leptina?
+",Deficiência de leptina causada por uma mutação no gene da leptina,Falta de liberação de leptina dos tecidos adiposos,Altas concentrações de leptina sem redução na ingestão de energia,Baixas concentrações de leptina com aumento na ingestão de energia,C,False,0.14011822640895844,0.3084396421909332,0.2385619729757309,0.26732051372528076
+"As duas causas mais comuns de doenças transmitidas por alimentos nos Estados Unidos e na Europa são: 
+",Salmonella e Campylobacter,Listeria e Salmonella,Shigella e Staphlococcus,E. coli STEC e subtipos não STEC,A,True,0.7994537353515625,0.016641924157738686,0.01689622923731804,0.06946777552366257
+"A cirurgia bariátrica é usada para o tratamento da obesidade, mas qual é a redução da incidência de diabetes tipo 2 em indivíduos obesos após a cirurgia?
+",80-90%,Não há redução na incidência,Aproximadamente 50%,Nenhuma das opções fornecidas está correta,A,False,0.19646534323692322,0.04557780176401138,0.5732976794242859,0.07694016396999359
+"Quais são as desvantagens de identificar subnotificação da ingestão usual usando a técnica de dupla marcação de água?
+",Ela utiliza uma técnica analítica sofisticada,Ela fornece um marcador apenas para a ingestão de energia,Subnotificação de alimentos de baixo teor energético não é identificada,Todas as opções fornecidas estão corretas,D,True,0.022469537332654,0.02434072643518448,0.11813505738973618,0.6097834706306458
+"O rubor facial é visto em aproximadamente 50% dos asiáticos orientais e pensa-se que é devido a uma deficiência de?
+",ALDH1,ALDH2,ALDH3,ALDH4,B,False,0.5540308952331543,0.25093594193458557,0.03145759925246239,0.127626433968544
+"Quais dos seguintes alimentos não contêm açúcares adicionados
+",Leite de vaca,Suco de laranja natural e sem açúcar,Mel,Néctar de agave,A,True,0.41035133600234985,0.07101654261350632,0.13241927325725555,0.16872777044773102
+"Qual dos seguintes erros inatos do metabolismo leva à deficiência de zinco?
+",Acrodermatite enteropática,Doença de Wilson,Doença de Menkes,Hemocromatose,A,True,0.5574232339859009,0.18328234553337097,0.07267920672893524,0.059414710849523544
+"Colite Ulcerosa
+",Carrega um risco de câncer de cólon,Pode ser tratada com a dieta LOFFLEX,Pode ser causada por crescimento excessivo de bactérias no intestino delgado,Pode ser causada por intolerância ao leite,A,False,0.17287908494472504,0.12563854455947876,0.5454055070877075,0.037053562700748444
+"Qual característica não é representativa de uma fibra muscular do tipo IIb?
+",Baixa capacidade oxidativa,Alta resistência à fadiga,Alta força da unidade motora,Velocidade de contração rápida,B,False,0.30077627301216125,0.17107407748699188,0.23576249182224274,0.15877419710159302
+"Qual das seguintes afirmações não é verdadeira?
+",Dietas veganas provavelmente são deficientes em proteína,Cereais são deficientes em lisina,Legumes são deficientes em metionina,Produtos lácteos são fontes ricas de triptofano,A,True,0.36301857233047485,0.16629651188850403,0.21404395997524261,0.12993843853473663
+"Falência intestinal:
+",Sempre requer suporte nutricional parenteral,Pode ser consequência de colectomia,É sempre permanente,Pode se beneficiar da suplementação de sódio de >= 90mmol / l,D,True,0.14208215475082397,0.14927475154399872,0.22472184896469116,0.3651054799556732
+"Qual das seguintes afirmações está correta?
+",Micotóxinas contaminam alimentos que contêm bactérias formadas durante o armazenamento em condições secas,Micotóxinas contaminam alimentos que contêm fungos formados durante o armazenamento em condições secas,Micotóxinas contaminam alimentos que contêm bactérias formadas durante o armazenamento em condições úmidas,Micotóxinas contaminam alimentos que contêm fungos formados durante o armazenamento em condições úmidas,D,False,0.08614547550678253,0.1598445028066635,0.5075615644454956,0.1507902890443802
+"O que é verdadeiro sobre o cálcio dietético:
+","A ingestão típica de cálcio na maioria dos adultos é entre 0,5mg e 2,0mg por dia",A vitamina D ativada diminui a absorção do cálcio dietético,Existem evidências claras de que as pessoas que consomem mais que a quantidade média de cálcio têm um menor risco de fraturas ósseas.,"A eficiência de absorção é inversamente relacionada à ingestão de cálcio, de modo que uma proporção maior é absorvida quando a ingestão de cálcio é baixa",D,False,0.17593646049499512,0.08506140857934952,0.3843230605125427,0.1910122036933899
+"Das quais componentes da dieta do hospedeiro as bactérias orais sintetizam glicanos extracelulares (dextrana e mutana)?
+",glicose,dextrinas de limite alfa,sacarose,polissacarídeos,C,False,0.29929041862487793,0.15564757585525513,0.12388425320386887,0.2658078074455261
+"Qual é a definição de sobrepeso?
+",IMC > 25 kg/m2,IMC = 25 kg/m2,IMC 25-29.9 kg/m2,IMC 25-30 kg/m2,C,False,0.20691300928592682,0.19083328545093536,0.12691715359687805,0.28764691948890686
+"A gravidez e a amamentação são conhecidas por:
+",Reduzir os requisitos de cálcio,Resultar na perda de minerais ósseos do esqueleto,Diminuir a taxa de absorção de cálcio dietético,Afetar o conteúdo mineral ósseo mais tarde na vida,B,False,0.3486918807029724,0.14855897426605225,0.22162935137748718,0.15607142448425293
+"Estudos epidemiológicos observacionais são úteis para a identificação de efeitos na saúde de muitos contaminantes alimentares, mas não para a avaliação de risco, pois:
+",Nunca é possível saber se os efeitos observados são causados pelo contaminante,A exposição humana através dos alimentos é geralmente muito menor do que as exposições estudadas,Estudos com animais controlados fornecem informações mais confiáveis,Dados confiáveis de dose-resposta são difíceis de adquirir e muitas vezes indisponíveis,D,True,0.13882672786712646,0.11190842092037201,0.14721593260765076,0.5573425889015198
+"É correto afirmar que para o tratamento da Bulimia Nervosa:
+",Fluoxetina é considerada benéfica,A primeira abordagem é discutir a imagem corporal,Não é útil discutir peso com os pacientes,Os tratamentos devem visar exclusivamente as práticas de purgação,A,True,0.7084023952484131,0.06999059021472931,0.05484233796596527,0.08343975991010666
+"O quociente respiratório (QR):
+",é definido como a razão entre VO2 dividido por VCO2.,diminui em uma dieta rica em carboidratos.,aumenta com o jejum.,"vai além de um valor de 1,0 quando o carboidrato exógeno é convertido em gordura endógena.",D,False,0.5361486077308655,0.1162913516163826,0.11831974238157272,0.19394990801811218
+"Os nitritos são adicionados à carne processada principalmente para impedir o crescimento do seguinte gênero de microrganismos
+",salmonella,clostridium,listeria,campylobacter,B,False,0.24130304157733917,0.15525467693805695,0.22978220880031586,0.2790698707103729
+Em que momento(s) durante a gravidez a exposição intrauterina à Fome de Inverno Holandesa teve os maiores efeitos na metilação do DNA em células sanguíneas dos filhos adultos?,Primeiro trimestre da gravidez.,Segundo trimestre da gravidez.,Terceiro trimestre da gravidez.,Os efeitos foram semelhantes em todos os estágios da gravidez.,A,True,0.3432704210281372,0.2052617371082306,0.22485187649726868,0.10622832179069519
+"O ajuste da produção de calor do corpo às mudanças no plano nutricional (subnutrição ou sobrenutrição) e para minimizar o desequilíbrio energético é conhecido como:
+",Taxa metabólica basal,Efeito térmico dos alimentos,Termogênese adaptativa,Equilíbrio térmico,C,True,0.03547943755984306,0.04422643408179283,0.7861438989639282,0.08217212557792664
+"Quais medicamento(s) é/são aprovado(s) para o tratamento da obesidade na Europa?
+",Orlistat,Fentermina/Topiramato,Lorcaserina,Naltrexona/Bupropiona,A,True,0.7851995825767517,0.012153581716120243,0.00999411754310131,0.01104081142693758
+"Para alcançar um estado nutricional ideal, é recomendado que adultos mais velhos consumam:
+",Uma dieta com alto teor de energia.,Uma dieta com alta densidade de nutrientes.,Uma dieta com baixo teor de energia.,Um suplemento antioxidante diário.,B,True,0.11129281669855118,0.7485072612762451,0.04682151973247528,0.04689588025212288
+"A medição de um índice específico de status bioquímico para um micronutriente, como a vitamina C, é mais provavelmente útil na prática para estimar:
+","A presença ou risco de deficiência clínica, como o escorbuto clínico.",A qualidade geral da dieta de uma pessoa,"Os níveis de tecido, ou o estado corporal, desse nutriente.",A saúde geral e a liberdade de doenças.,C,False,0.7515454292297363,0.0929325595498085,0.06435887515544891,0.057658471167087555
+"Qual é a afirmação mais correta sobre a digestão e absorção de proteínas?
+",Os produtos da digestão de proteínas podem ser absorvidos como aminoácidos livres ou como di ou tripeptídeos.,A digestão gástrica de todas as proteínas é igualmente eficiente devido à ação de moagem do antro.,"As células zimogênicas (principais) gástricas produzem e secretam quimotripsina, elastase e carboxipeptidase A e isso inicia o processo de digestão de proteínas.",Os produtos da digestão de proteínas da dieta por enzimas luminais e da borda em escova são absorvidos somente por um dos 14 diferentes transportadores de aminoácidos.,A,True,0.3199077248573303,0.07694350928068161,0.3136998116970062,0.17825663089752197
+"Qual é a densidade da massa livre de gordura?
+","0,900 g/cm3","0,730 g/cm3","1,100 g/cm3",Nenhuma das opções acima,C,False,0.4890909492969513,0.08805924654006958,0.06020590290427208,0.10715680569410324
+"Em um contexto epidemiológico, o que é a população em risco?
+",A proporção da população que se envolve em comportamentos arriscados.,O grupo de pessoas que podem experimentar o resultado que queremos estudar.,Um grupo de pessoas participando de um estudo que pode ser prejudicial a eles.,O grupo populacional com o maior risco relativo de doença.,B,False,0.18187887966632843,0.1621646136045456,0.2372134029865265,0.37835371494293213
+"Como as mudanças climáticas afetarão a segurança alimentar no futuro?
+","Terá impactos negativos na maioria dos países em desenvolvimento devido ao aumento da frequência de secas, tempestades e inundações.","O impacto será positivo, porque o clima mais seco significará menos habitat para os mosquitos da malária, então menos trabalhadores ficarão doentes na época da colheita.",O impacto será positivo porque haverá mais dióxido de carbono disponível para a fotossíntese das plantas.,"Atualmente, não há consenso científico sobre se as mudanças climáticas estão ocorrendo ou se ocorrerão nos próximos 50 anos.",A,True,0.8790314197540283,0.03155906870961189,0.02335263416171074,0.03350908309221268
+"Qual é uma grande limitação do uso do IMC (índice de massa corpórea) como um método de medição de gordura corporal?
+",Não é uma medida precisa para pessoas comuns,É mais preciso do que tabelas de peso e altura,Não distingue entre massa gorda e massa livre de gordura,Todas as alternativas anteriores,C,True,0.19505751132965088,0.17800816893577576,0.3336087465286255,0.23811084032058716
+"Qual das seguintes vitaminas fornece o cofator para reações de hidroxilação na síntese de colágeno?
+",Biotina,Niacina,Riboflavina,Vitamina C,D,True,0.14299972355365753,0.09636854380369186,0.31375402212142944,0.3527180552482605
+"O treinamento de exercícios do tipo de resistência modula o armazenamento de combustível e uso de substratos. As respostas adaptativas incluem:
+",diminuição do armazenamento de lipídios intramusculares,Aumento do conteúdo de glicogênio no fígado,Aumento do uso de glicogênio muscular durante o exercício,Aumento do uso de lipídios intramusculares durante o exercício,D,False,0.17377722263336182,0.06714574247598648,0.496711790561676,0.20143291354179382
+"Quais vitaminas são mais propensas a faltar em uma dieta vegana?
+",Vitamina B1,Ácido fólico,Vitamina B12,Vitamina A,C,False,0.16839228570461273,0.2570253014564514,0.2328159064054489,0.10279076546430588
+"Uma amostra de sangue é tirada de um homem de 45 anos depois de ele quebrar seu jejum noturno comendo três fatias de pão torrado e um ovo cozido. Qual dos seguintes estará em uma concentração mais alta do que se a amostra de sangue tivesse sido tirada antes do café da manhã?
+",Alanina,Glicose,Corpos cetônicos,Ácidos graxos não esterificados (livres),B,False,0.06273847073316574,0.05398593097925186,0.5624207854270935,0.21765834093093872
+"Na adolescência:
+",O crescimento cerebral é mais rápido do que em qualquer outra etapa da vida,O pico de massa óssea ocorre antes do final do estirão de crescimento,As meninas aumentam fisiologicamente a porcentagem de gordura corporal,Diabetes relacionada à obesidade tipo 2 continua sendo um problema muito raro,C,False,0.35608044266700745,0.11506696790456772,0.22539588809013367,0.15352527797222137
+"Em que forma o selênio é encontrado nos 25 selenoproteínas humanas?
+",Selenofosfato,Selenocisteína,Selenohistidina,Selenato,B,True,0.009418327361345291,0.8419225215911865,0.013196165673434734,0.006541453301906586
+"Em escala global, as tendências sugerem que com o aumento da renda e da urbanização estamos vendo um aumento em quais commodities alimentares?
+",Raízes e tubérculos,Frutas e legumes,Feijões e lentilhas,Produtos de carne e laticínios,D,False,0.19101405143737793,0.377347856760025,0.07219330966472626,0.30616435408592224
+"A motilidade intestinal é um processo complexo, orquestrado por nervos, hormônios e pela presença de alimentos no estômago. Qual declaração sobre esse processo está correta?
+",O complexo motor migratório é principalmente responsável pelo movimento peristáltico dos alimentos após uma refeição ter sido consumida.,A liberação de insulina após a ingestão de uma refeição retarda o esvaziamento do estômago.,"No início de uma refeição, o estômago aumenta sua ""tonalidade"" para desenvolver pressão, o que levará à expulsão de seu conteúdo por meio do piloro.",A presença de gordura e amido parcialmente digeridos no duodeno retarda a motilidade intestinal.,D,False,0.22946429252624512,0.11825943738222122,0.3268687129020691,0.24461080133914948
+"É possível reduzir (embora não eliminar) o viés de informação na avaliação da ingestão dietética por
+",recolher informações sobre muitos aspectos diferentes dos hábitos alimentares das pessoas.,"coletar dados sobre a ingestão dietética no início de um estudo, antes que as pessoas tenham experimentado sintomas de doença.",coletar dados sobre todos os possíveis fatores de confusão.,garantir que a amostra do estudo seja representativa da população.,B,False,0.19612525403499603,0.178416445851326,0.17100216448307037,0.3950904607772827
+"Para caracterizar um episódio de compulsão alimentar, é necessário investigar a presença de:
+","Se os pacientes sentem que seus hábitos alimentares são caóticos, independentemente do tamanho da refeição.",O consumo de grandes quantidades de doces entre as refeições.,Um componente subjetivo de falta de controle e um componente objetivo de grande consumo de alimentos em um período de tempo discreto,"A sensação de que não se pode escolher o tipo de alimento ingerido, mesmo se sua quantidade for mantida sob controle.",C,True,0.012506241910159588,0.012888547033071518,0.6923927664756775,0.2407650649547577
+"Qual dos fatores abaixo NÃO é considerado um fator de risco para Transtornos Alimentares
+",Traços de perfeccionismo,Gênero feminino,Fazer dieta durante a adolescência,Ansiedade dos pais,D,True,0.1769234836101532,0.14642733335494995,0.18598802387714386,0.19846943020820618
+"Qual declaração sobre absorção do trato gastro-intestinal (GI) está mais correta?
+",A absorção de glicose está associada à captação de sódio.,Frutose é absorvida mais rapidamente do que glicose.,Galactose e frutose são absorvidas pelo mesmo transportador na membrana da borda em escova.,A maior parte da absorção de água ao longo do trato GI ocorre no cólon.,A,False,0.17985036969184875,0.1031046062707901,0.2896265983581543,0.3348742127418518
+"Das classes de ácidos graxos dietéticos, quais têm o efeito mais benéfico sobre os níveis plasmáticos de colesterol LDL?
+",Ácidos graxos poli-insaturados n-3 e n-6,Ácidos graxos saturados e trans insaturados,Ácidos graxos monoinsaturados,Ambos a e c,D,True,0.13906745612621307,0.014315846376121044,0.08371876925230026,0.600264847278595
+"Qual dos seguintes não é uma função da vitamina D?
+",Antioxidante lipossolúvel em membranas celulares,Respostas rápidas para aumentar a absorção de cálcio sem mudança na expressão gênica,Regulação da diferenciação de adipócitos,Regulação da renovação óssea,A,False,0.2519001066684723,0.1805451661348343,0.27207353711128235,0.1842041015625
+"Quantas kcal existem em um grama de etanol?
+","23,5 kJ ou 5,8 kcal por g","19,7 kJ ou 4,1 kcal por g","29,7 kJ ou 7,1 kcal por g","36,5 kJ ou 8,1 kcal por g",C,False,0.16750051081180573,0.04699619114398956,0.054069798439741135,0.2649657726287842
+"Microbioma colônico:
+",Está presente em bebês no útero,É uma causa de esofagite eosinofílica,Pode ser facilmente alterado através de suplementação probiótica,Pode ser alterado com o consumo de oligossacarídeos,D,False,0.10396978259086609,0.04934507980942726,0.5414654016494751,0.17201195657253265
+"Qual dos seguintes aminoácidos não pode fornecer um substrato para a gluconeogênese?
+",Leucina,Triptofano,Histidina,Isoleucina,A,False,0.21731939911842346,0.16554056107997894,0.2865280508995056,0.23457705974578857
+"Quais estratégias nutricionais não melhorarão o desempenho durante o exercício prolongado do tipo endurance?
+",Carregamento de carboidratos,Redução gradual,O regime clássico de carregamento de glicogênio,Ingestão de carboidratos exógenos durante o exercício,C,False,0.26463553309440613,0.11796199530363083,0.13012202084064484,0.164717897772789
+"Qual método de composição corporal você usaria para medir o conteúdo mineral do corpo?
+",Imagem por Ressonância Magnética,Absorciometria de Raios-X de Dupla Energia,Diluição Isotópica,Espessura das Dobras Cutâneas,B,False,0.3207099437713623,0.12250595539808273,0.3811511695384979,0.09625804424285889
+"Esses fatores aumentam o risco de fratura osteoporótica:
+",Alta densidade mineral óssea,Alto peso corporal,Alta massa magra,Baixa força muscular,D,False,0.6955006718635559,0.05009252205491066,0.03963899612426758,0.09502772241830826
+"Consumo de frutas e vegetais
+",Tem sido associado a uma maior perda mineral óssea em estudos observacionais,"Tem uma relação incerta com a saúde esquelética porque estudos de pesquisa são confundidos por fatores associados ao estilo de vida, como fumar, exercícios e consumo de álcool",Tem consistentemente resultado em menos perda óssea em estudos de suplementação,Tem grandes efeitos na perda mineral óssea,B,True,0.2986190915107727,0.35030171275138855,0.1343383640050888,0.10240430384874344
+"Quais são as CINCO principais séries de apoproteínas que foram identificadas?
+","apoA, apoB, apoC, apoD e apoE","apoA, apo(a), apoB, apoC e apoE","apoA, apoB, apoC, apo E e apoL","apoB, apoC, apoD, apoE e apoM",B,False,0.7101529836654663,0.0016837251605466008,0.0025244439020752907,0.0050675394013524055
+"Qual é o rendimento de ATP da oxidação completa da glicose em dióxido de carbono e água?
+",10,25,30,32,D,True,0.003691175952553749,0.006919292267411947,0.1203681230545044,0.12880970537662506
+"Os nutrientes podem representar riscos à saúde:
+",Quando as ingestões excedem os ULs estabelecidos (Limites Superiores),Em qualquer nível superior a uma ingestão dietética recomendada,Somente quando as ingestões são menores do que as necessárias para benefícios nutricionais,Sob nenhuma condição conhecida de ingestão usual,A,True,0.6011783480644226,0.06150143966078758,0.1040598601102829,0.16539642214775085
+"Qual é a coleção de anormalidades lipoproteicas que compõe o Fenótipo Lipoproteico Aterogênico (ALP)?
+","Níveis reduzidos de HDL, alta proporção de LDL pequeno e denso e triglicerídeos elevados","Níveis reduzidos de HDL, alta proporção de LDL pequeno e denso e triglicerídeos normais","Níveis elevados de HDL, alta proporção de LDL pequeno e denso e triglicerídeos elevados","Níveis reduzidos de HDL, baixa proporção de LDL pequeno e denso e triglicerídeos elevados",A,True,0.6220695376396179,0.03705352917313576,0.052875857800245285,0.24389278888702393
+"A microflora colônica pode ser considerada como ""um órgão dentro de um órgão"". Qual das seguintes afirmações descreve melhor as funções da microbiota?
+",A medição da ingestão diária de fibras dietéticas subestima a quantidade de material fermentável que entra no cólon diariamente,Todas as opções dadas estão corretas,"Acetato, propionato e butirato são os principais ácidos orgânicos produzidos pela fermentação cólica anaeróbica","O estabelecimento de um ""tampão de acetato"" na luz cólica suprime o crescimento de algumas bactérias patogênicas.",B,True,0.031661506742239,0.4265117347240448,0.24164028465747833,0.19831156730651855
+"Qual das seguintes afirmações sobre o metabolismo da glicose é correta?
+",A glucagon aumenta a taxa de glicólise,A glicólise requer NADP+,"Na glicólise, a glicose é clivada em dois produtos de três carbonos",O produto final da glicólise em glóbulos vermelhos é o piruvato,C,True,0.2675214111804962,0.10361941903829575,0.3350430727005005,0.18750743567943573
+"Qual componente dietético foi mostrado que melhora a hipertensão em humanos?
+",potássio,sódio,ácidos graxos poli-insaturados,colesterol,A,True,0.8560587763786316,0.031679991632699966,0.03993208706378937,0.013414586894214153
+"Normalmente, as gorduras contêm triacilgliceróis em concentrações de:
+",75-95%,50-75%,> 95%,< 50%,C,False,0.3878606855869293,0.11321023106575012,0.12488950788974762,0.2573155164718628
+"Qual das seguintes afirmações sobre a estrutura das proteínas está correta?
+",A sequência de aminoácidos em uma proteína é sua estrutura terciária,As ligações cruzadas formadas pela oxidação de grupos -SH de cisteína para formar pontes de dissulfeto tornam o aminoácido indisponível para digestão.,As ligações cruzadas entre o grupo &epsiv;-amino de lisina e o grupo carboxila de glutamato tornam o(s) aminoácido(s) indisponível(is) para digestão.,Todas as proteínas têm a mesma estrutura secundária,C,True,0.34190788865089417,0.12531797587871552,0.3616250455379486,0.09604066610336304
+"Qual das seguintes declarações sobre exposições é verdadeira?
+",'Exposição' refere-se ao contato com algum fator que pode ser prejudicial ou benéfico à saúde.,Um indivíduo exposto tem um risco maior de doença.,A ingestão dietética não é uma 'exposição' porque os indivíduos escolhem o que comem.,"O índice de massa corporal elevado é um fator de risco para uma série de condições de saúde, portanto, não pode ser tratado como uma única exposição.",A,True,0.48804792761802673,0.18766069412231445,0.06606950610876083,0.19483500719070435
+"O teste para verificar a média da concentração de glicose plasmática nas últimas 8-10 semanas é:
+",Hemoglobina A1c,Teste de tolerância à glicose oral (OGTT),Teste de frutosamina,Concentração de glicose plasmática em jejum,A,True,0.8966536521911621,0.05231398716568947,0.0036271323915570974,0.0028206303250044584
+"Qual desses órgãos tem o menor gasto energético por unidade de massa corporal (kg)?
+",Cérebro,Rim,Fígado,Músculo Esquelético,D,True,0.3011520206928253,0.05091730132699013,0.24706313014030457,0.3331815302371979
+Os alimentos GM são uma ferramenta valiosa para lidar com a segurança alimentar e as mudanças climáticas globais?,"Não, porque eles podem causar câncer e outros efeitos desconhecidos na saúde, tornando-os inaceitáveis ​​para os consumidores.","Sim, porque eles podem nos fornecer um suprimento de alimentos mais abundante e econômico para o mundo, bem como uma melhoria contínua na qualidade nutricional.","Sim, porque eles são mais baratos do que os alimentos não-GM.","Não, porque os alimentos GM não podem se adaptar à rapidez das mudanças climáticas.",B,True,0.048985034227371216,0.6924252510070801,0.015460729598999023,0.02229638583958149
+"O que têm em comum os flavonoides (polifenóis), incluindo as isoflavonas (fitoestrógenos), os fosfatos de inositol (fitatos), os lignanos (fitoestrógenos), os isotiocianatos, os indóis, os fenóis e os sulfetos e tióis?",Todos são fontes de fibras,Todos são derivados de alimentos de origem vegetal,Todos são vitaminas,Todos são nutrientes,B,False,0.1738787442445755,0.28493210673332214,0.06868762522935867,0.36524298787117004
+"Qual dos seguintes aumentará na deficiência de vitamina D?
+",A concentração plasmática de protrombina,A concentração plasmática de pré-protrombina,A atividade plasmática de fosfatase alcalina,A atividade plasmática de fosfatase ácida,C,False,0.2923077642917633,0.15413294732570648,0.2655488848686218,0.2305448353290558
+"Qual das seguintes opções causou o maior impacto na escolha de alimentos devido à doença das 'vacas loucas'?
+",Uma diferença na percepção do risco,Preços mais altos de carne,Fazendeiros ou produtores de alimentos que não confiam no governo,Cientistas investigando alternativas para carne,A,True,0.3952846825122833,0.2396288365125656,0.17075957357883453,0.1334862858057022
+"Qual das seguintes é uma definição de índice glicémico?
+",O aumento da concentração de glicose no sangue após consumir o alimento.,O aumento da concentração de glicose no sangue após consumir o alimento em comparação com o consumo de uma quantidade equivalente de pão branco.,O aumento da concentração de insulina no sangue após consumir o alimento.,O aumento da concentração de insulina no sangue após consumir o alimento em comparação com o consumo de uma quantidade equivalente de pão branco.,B,False,0.6874226331710815,0.20905667543411255,0.015344931744039059,0.04362218454480171
+"Qual das seguintes afirmações é verdadeira?
+O crescimento fetal prejudicado é descrito como retardo de crescimento intrauterino (RCIU). RCIU tem a mesma definição que:
+",baixo peso ao nascer (BPN),muito baixo peso ao nascer (MBPN),peso ao nascer abaixo de um limiar populacional para a idade gestacional,nascimento pré-termo,C,True,0.08958236128091812,0.11131897568702698,0.6215544939041138,0.1006433516740799
+"Qual afirmação sobre fibra alimentar está correta?
+","Os principais produtos da sua fermentação são ácidos málico, succínico e propiônico",Estudos de fermentação in vitro com fezes humanas mostraram que formas solúveis e insolúveis são completamente fermentadas em até 24 horas,"Fontes de fibras, como hemiceluloses, pectinas e inulina, são rapidamente fermentadas em ácidos graxos de cadeia curta, que possuem efeitos tróficos no cólon",O aumento do volume do bolo fecal ocorre principalmente através da ação de fibras insolúveis como a celulose,C,True,0.10703077912330627,0.0689762681722641,0.541053295135498,0.2003297358751297
+"Qual das opções a seguir NÃO é uma razão para o aumento do risco de deficiências de vitaminas ou minerais em idosos de países de alta renda?
+",Baixa renda que resulta em capacidade reduzida para comprar alimentos ricos em nutrientes,Mobilidade reduzida e pouco tempo gasto ao ar livre sob o sol,Diminuição do fator intrínseco no estômago,Requisitos elevados de nutrientes para a renovação dos tecidos,D,False,0.14975865185260773,0.2839367687702179,0.24989891052246094,0.23135511577129364
+"Qual é a prevalência global estimada de cárie dentária não tratada?
+",20%,40%,60%,80%,B,False,0.17583322525024414,0.1443960964679718,0.219198077917099,0.1889382153749466
+"Aumento da mineralização óssea
+",É rápido nas primeiras 10 semanas de vida fetal,É lento na infância,"Na infância, adolescência e juventude, prevê o risco de fraturas na velhice",É particularmente elevado após a menopausa em mulheres,C,True,0.14518344402313232,0.11091417819261551,0.5887858271598816,0.09142538905143738
+"Qual dos seguintes não é considerado um recurso de diagnóstico da Anorexia Nervosa
+",Sintomas depressivos,Perda de peso significativa,Distorção da imagem do corpo,Medo de engordar,A,True,0.3186008632183075,0.21948862075805664,0.18466410040855408,0.19187311828136444
+"A suplementação com ácidos graxos de cadeia longa EPA e DHA durante a gravidez e infância provavelmente beneficiará o seguinte:
+",Desempenho visual,Desempenho motor,Distúrbios comportamentais,Memória,A,True,0.619988203048706,0.08481328189373016,0.060164570808410645,0.12931789457798004
+"A deficiência de tiamina em alcoólatras leva a
+",Síndrome de Wernicke-Korsakoff,Síndrome de Cushing,Fígado gorduroso,Hipogonadismo,A,True,0.825495183467865,0.05424000695347786,0.04048789665102959,0.03180757537484169
+"No DNA humano, qual base de nucleotídeo é metilada na posição 5'?
+",Adenosina,Timina,Citosina,Guanina,C,True,0.2821025848388672,0.07386381179094315,0.46831855177879333,0.143478661775589
+"Qual das seguintes afirmações está correta em relação ao metabolismo de gordura intracelular?
+",O mecanismo pelo qual os ácidos graxos não esterificados são absorvidos pelas células é apenas por difusão.,"O mecanismo pelo qual os ácidos graxos não esterificados são absorvidos pelas células é por uma combinação de difusão e transporte mediado por transportador envolvendo proteínas de ligação de ácidos graxos, transportador e proteínas de transporte.","O mecanismo pelo qual os ácidos graxos não esterificados são absorvidos pelas células é por uma combinação de difusão e transporte mediado por transportador envolvendo esterificação, síntese e proteínas transportadoras de ácidos graxos.","O mecanismo pelo qual os ácidos graxos não esterificados são absorvidos pelas células é apenas por transporte mediado por transportador envolvendo proteínas de ligação de ácidos graxos, transportador e proteínas de transporte.",B,True,0.008997822180390358,0.8005951642990112,0.04151957854628563,0.034590478986501694
+"Qual das seguintes afirmações sobre a digestibilidade das proteínas alimentares está correta?
+",A digestibilidade das proteínas vegetais é geralmente inferior em comparação com as proteínas animais.,A digestibilidade das proteínas da carne é inferior em comparação com as proteínas vegetais.,A digestibilidade só pode ser medida no íleo terminal,A digestibilidade só pode ser medida como digestibilidade fecal,A,True,0.5785199999809265,0.09638028591871262,0.11148132383823395,0.13849911093711853
+"Taxa metabólica basal (TMB):
+",é medida em posição confortável sentada,não é alterada em hipotireoidismo e hipertireoidismo,É maior após o ganho de peso porque parte do peso em excesso é de massa livre de gordura.,não é alterada após a perda de peso.,C,True,0.059912458062171936,0.037476956844329834,0.6776309013366699,0.16582417488098145
+"Qual é o melhor método para estimar mudanças na gordura corporal durante a perda de peso?
+",IMC,DXA,Modelo de quatro compartimentos,MRI,C,False,0.27299848198890686,0.49326178431510925,0.08420930802822113,0.07403772324323654
+"Qual das seguintes afirmações está correta?
+",O colesterol ocorre principalmente nas paredes celulares de células bacterianas,O colesterol ocorre principalmente nas paredes celulares de células mamíferas,O colesterol ocorre principalmente nas paredes celulares de células de leveduras,O colesterol ocorre principalmente nas paredes celulares de células de plantas.,B,True,0.12031583487987518,0.3243611752986908,0.16693657636642456,0.2536662518978119
+"Qual das seguintes afirmações sobre o papel do intestino no desenvolvimento da obesidade descreve melhor a situação?
+",A obesidade ocorre porque a secreção de hormônios intestinais fica descontrolada e a secreção de PYY não dá um sinal de saciedade.,"A via de sinalização cérebro/intestino controla a ingestão de energia a uma margem de 2% dos requisitos, mesmo em pessoas que são mórbidamente obesas","O problema é de ganância e gula, onde as pessoas ignoram sinais fortes de saciedade regularmente",Sinais de sabor de alimentos saborosos e processados vão ignorar sinais de saciedade mesmo após uma refeição grande,B,True,0.18319684267044067,0.49188241362571716,0.07136505842208862,0.1729510873556137
+"Qual desses fatores está associado a um aumento no risco de câncer de próstata?
+",Fator de crescimento semelhante à insulina-1,Gordura na dieta,Álcool,Sal,A,True,0.6256371736526489,0.07645093649625778,0.04560968652367592,0.08029184490442276
+"Qual dos seguintes NÃO é uma função da vitamina A
+",Síntese das proteínas de coagulação do sangue,Ativação dos receptores de vitamina D,Ativação dos receptores do hormônio da tireoide,Regulação da expressão gênica e diferenciação celular,A,False,0.12818841636180878,0.12112259864807129,0.3173002302646637,0.30768752098083496
+Quais dos seguintes valores confirmados atendem o limiar diagnóstico para diabetes?,glicemia em jejum ? 140 mg/dl,glicemia aleatória > 160 mg/dl,glicemia pós-prandial de 2 horas ≥ 126 mg/dl,glicemia em jejum ≥ 126 mg/dl,D,True,0.08600333333015442,0.027594007551670074,0.21160784363746643,0.5108980536460876
+"Qual é a unidade funcional básica do tecido muscular esquelético?
+",a fibra muscular,o sarcômero,a miofibrila,o retículo sarcoplasmático,B,False,0.19241863489151,0.02912571094930172,0.6665330529212952,0.08796855807304382
+"Nas últimas duas décadas, o interesse em nutrição materna tem aumentado com as descobertas de estudos epidemiológicos que mostram conexões entre a experiência precoce e a saúde posterior. Qual das seguintes afirmações é verdadeira:
+","embora a vida precoce possa parecer importante, as ligações observadas com o risco de doenças cardiovasculares e diabetes tipo 2 podem ser amplamente explicadas pelo estilo de vida adulto.",as ligações observadas entre a experiência precoce e a saúde posterior só foram vistas em estudos do Reino Unido.,a evidência epidemiológica mostra diferenças programadas na fisiologia apenas ligadas a eventos anteriores ao nascimento.,a evidência epidemiológica mostra diferenças programadas na fisiologia ligadas a eventos antes do nascimento e na vida pós-natal inicial.,D,True,0.0024766905698925257,0.00899664405733347,0.053848858922719955,0.8515326380729675
+"Será que T.R. Malthus estava correto ao concluir que o crescimento da população ultrapassará o crescimento da produção de alimentos?
+","Não, inovações tecnológicas e institucionais permitiram que o suprimento de alimentos mais do que acompanhasse o crescimento da população.","Sim, somente devido a fomes generalizadas a população não sobrecarregou completamente o suprimento de alimentos.","Não, mas somente graças à introdução de alimentos geneticamente modificados que o suprimento conseguiu acompanhar o crescimento da população.","Não, mas o suprimento não deve acompanhar o crescimento da população nos próximos 10 anos.",A,True,0.44493579864501953,0.19220218062400818,0.10748753696680069,0.1313365250825882
+"O que são histonas?
+",Lipídios,Carboidratos,Nucleotídeos,Proteínas,D,False,0.01987520605325699,0.005887551698833704,0.6068149209022522,0.301219642162323
+"Qual das seguintes afirmações sobre os métodos de avaliação da qualidade das proteínas na nutrição humana está correta?
+",O ensaio da taxa de eficiência da proteína em ratos (PER) é um bom método para avaliar a qualidade das proteínas na nutrição humana.,O ensaio de utilização líquida da proteína em ratos (NPU) é o melhor método para avaliar a qualidade das proteínas na nutrição humana.,O ensaio de crescimento animal subestima a qualidade das proteínas dietéticas para a nutrição humana,O rato em crescimento é um bom modelo para avaliar a qualidade das proteínas na nutrição humana.,C,False,0.29107657074928284,0.40846794843673706,0.06889926642179489,0.1614156812429428
+"O álcool é um importante fator de risco para o desenvolvimento do câncer. Qual metabólito do álcool desempenha um papel proeminente no desenvolvimento do câncer?
+",ésteres etílicos de ácidos graxos (EEAG),acetato,acetaldeído,álcool,C,False,0.28787851333618164,0.04220748692750931,0.08618048578500748,0.3316521644592285
+"Em média, quanto difere o índice de massa corporal (IMC) de vegetarianos em relação aos carnívoros?
+",3 unidades de IMC,"0,5 unidades de IMC",1 unidade de IMC,2 unidades de IMC,C,True,0.10466525703668594,0.2429570108652115,0.3585026264190674,0.11694663017988205
+"Qual das seguintes afirmações sobre as dietas e o estado nutricional das pessoas idosas está correta?
+",Relatórios sugerem que os idosos consomem menos do que a contribuição recomendada de gordura para a ingestão de energia.,Deficiências em múltiplos micronutrientes são generalizadas em pessoas idosas em países de alta renda.,As pessoas idosas geralmente têm uma ingestão de energia menor do que os adultos mais jovens.,Existe pouca variação na ingestão dietética entre as pessoas idosas.,C,True,0.28136157989501953,0.19147709012031555,0.28842970728874207,0.14810828864574432
+Quais são os tipos de lipoproteínas em que o colesterol e os ácidos graxos absorvidos do lúmen intestinal são embalados e secretados pelos enterócitos na linfa?,Quilomícrons e HDL,Quilomícrons e VLDL,HDL e LDL,VLDL e HDL,A,False,0.2776854634284973,0.03493499383330345,0.5037535429000854,0.05805446207523346
+"Qual das seguintes vitaminas está envolvida no metabolismo de um carbono?
+",Folato,Riboflavina,Tiamina,Vitamina C,A,True,0.5342113375663757,0.13732929527759552,0.21658940613269806,0.061084501445293427
+"Qual dos seguintes não é um efeito benéfico do exercício em pessoas com diabetes:
+",Redução de triglicerídeos,Hipoglicemia,Aumento da sensibilidade à insulina,Ajuda no controle da hipertensão,B,False,0.3221631646156311,0.1373937577009201,0.10754375159740448,0.24180781841278076
+"Qual dos seguintes compostos não pode ser um substrato para a gliconeogênese?
+",Ácido glutâmico,Ácido aspártico,Ácido palmítico,Galactose,C,False,0.07226238399744034,0.038040757179260254,0.14830388128757477,0.5542708039283752
+"A ingestão de quais minerais não é afetada pelo alto consumo de alimentos contendo ácido fítico?
+",Cálcio,Potássio,Zinco,Ferro,B,False,0.5358437299728394,0.10853340476751328,0.17159751057624817,0.07666867971420288
+"A patogênese da hiperglicemia no diabetes tipo 2 inclui todos os mecanismos a seguir, exceto:
+",Produção aumentada de glicose pelo fígado,Secreção prejudicada de insulina,Diminuição da captação de glicose pelo músculo esquelético,Todas as opções dadas estão corretas,D,True,0.09731633216142654,0.1605050414800644,0.13464701175689697,0.3806634545326233
+"Indivíduos que sofrem de alergias inalatórias podem também reagir a alergénios alimentares relacionados. Uma pessoa que sofre de alergia ao látex natural pode não reagir a um dos seguintes alergénios
+",abacate,manga,pêssego,figos,D,False,0.4175206124782562,0.15938842296600342,0.07855146378278732,0.2512161135673523
+"Qual dos métodos seguintes é recomendado para triagem de desnutrição no momento da admissão ao hospital?
+",Um diário alimentar de 7 dias,A ferramenta MUST,Concentração de albumina sérica,Demi-span,B,False,0.37625253200531006,0.3625168800354004,0.08096470683813095,0.10346066951751709
+"Qual dos seguintes não é uma enzima dependente de zinco?
+",Superóxido dismutase,Fosfatase alcalina,Glutationa peroxidase,DNA polimerase,C,False,0.3545556962490082,0.2117605209350586,0.19050277769565582,0.07178835570812225
+"Qual das seguintes afirmações sobre a exigência de proteínas está correta
+",A exigência de proteína é igual à demanda multiplicada pela eficiência de utilização.,A exigência de proteínas é igual à demanda dividida pela eficiência de utilização.,A exigência de proteínas pode ser menor do que a demanda.,A exigência de proteínas é sempre a mesma que a demanda.,B,False,0.30625900626182556,0.1649322360754013,0.3099879324436188,0.15882056951522827
+"Qual padrão alimentar mostra mais promessa na prevenção do declínio cognitivo relacionado à idade
+",A dieta ocidental,A dieta mediterrânea,Nenhum dos dois,Ambos,B,True,0.0655808076262474,0.4945422112941742,0.015596605837345123,0.3377254903316498
+"Qual enzima é responsável por copiar marcas de metilação da fita parental para a fita filha do DNA durante a replicação?
+",DNMT1,DNMT3a,DNMT3b,DNMT3L,A,False,0.09003275632858276,0.18929365277290344,0.18376843631267548,0.5086645483970642
+"Qual é a prevalência global da obesidade?
+",11%,13%,15%,39%,B,False,0.1285247653722763,0.08675529062747955,0.2086632400751114,0.2123376429080963
+"Lactose
+",É sempre a causa da intolerância ao leite,Não pode ser digerido no intestino humano,A intolerância está presente em até 20% da população,É excluído em uma dieta com baixo teor de FODMAP,D,False,0.0486910305917263,0.03178791329264641,0.7773525714874268,0.059795912355184555
+"Quantas etapas existem na cadeia de suprimentos de alimentos onde a disponibilidade e o consumo de alimentos podem ser medidos?
+",10,5,2,4,B,False,0.008941139094531536,0.03717219829559326,0.20779070258140564,0.29113495349884033
+"Qual das seguintes afirmações representa uma função do folato?
+",Síntese de TMP (monofosfato de timidina),Descarboxilação de aminoácidos para formar neurotransmissores amina,Síntese de metionina a partir de homocisteína,Carboxilação de piruvato para oxaloacetato,A,True,0.6960199475288391,0.0939163789153099,0.07359442859888077,0.0720764771103859
+"As vitaminas que são perdidas mais facilmente durante o cozimento são:
+",vitamina E e niacina,vitamina D e vitamina E,riboflavina e vitamina C,vitamina C e tiamina,D,False,0.4474245011806488,0.06206222251057625,0.3156375586986542,0.11164969205856323
+"As doses de substâncias usadas em estudos de toxicidade animal geralmente são muitas vezes maiores do que as experimentadas pelas pessoas porque:
+",Os animais geralmente são muito menos sensíveis do que as pessoas,Tais testes podem detectar apenas riscos muito grandes devido ao fato de que apenas pequenos números de animais podem ser usados,É difícil em tais estudos determinar se os efeitos tóxicos observados foram causados pela substância,É a única maneira de garantir que os resultados sejam aplicáveis às pessoas,B,False,0.21038305759429932,0.1259087473154068,0.1263907104730606,0.48628076910972595
+"A gestão de riscos para contaminantes químicos em alimentos geralmente depende de:
+",Proibição do contaminante em alimentos,Permitir níveis de contaminação baseados no que os fabricantes acreditam ser possível,Proibição de qualquer alimento que contenha quantidades detectáveis ​​de contaminantes,Proibir a introdução no comércio de alimentos contendo contaminantes em níveis maiores que um nível específico (um Limite Máximo de Resíduos (LMR) ou tolerância baseada no risco),D,True,0.00019001602777279913,0.0007485680980607867,0.013924865983426571,0.9178153872489929
+"Os efeitos do ferro em certos aspectos do desenvolvimento socioemocional (timidez, orientação/envolvimento e resposta a imagens desconhecidas) devem-se a:
+",O papel do ferro na mielinização,O papel do ferro na neuroquímica,O papel do ferro na produção de dopamina,Nenhuma das opções acima,C,False,0.1679149568080902,0.4907239079475403,0.04874158650636673,0.2092379927635193
+"A deficiência de insulina está associada a
+",Redução da lipólise,Aumento da cetogênese,Redução da gliconeogênese,Redução da proteólise,B,False,0.3496708571910858,0.15874338150024414,0.27946871519088745,0.1609368771314621
+"Qual das seguintes vitaminas fornece a coenzima para redução de reações na síntese de ácidos graxos?
+",Ácido fólico,Niacina,Riboflavina,Vitamina B6,B,False,0.0737617090344429,0.05105116218328476,0.07001009583473206,0.6403900980949402
+"Em média, a ingestão diária bruta de energia de uma mulher saudável é de 9279 kJ, o conteúdo energético de suas fezes e urina são, respectivamente, 647 kJ e 318 kJ. Sua ingestão diária média de energia digestível e ingestão de energia metabolizável seriam, respectivamente:
+",647 kJ e 318 kJ,9279-318 kJ e 9279-647 kJ,9279+318 kJ e 9279+647 kJ,9279-647 kJ e 9279-(647+318) kJ,D,True,0.19789525866508484,0.07518237829208374,0.20422270894050598,0.3796131908893585
+"Quando os epidemiologistas avaliam as evidências para estabelecer possíveis causas de um resultado de saúde, eles consideram
+",A força estimada da associação entre uma exposição e o resultado.,Evidências de que a exposição em questão tenha ocorrido antes do resultado.,Evidências mostrando que a redução do nível de exposição irá reverter o risco do resultado.,Todas as opções dadas.,D,True,0.355106383562088,0.02952030673623085,0.045416347682476044,0.511880099773407
+"Mulheres que estão planejando uma gravidez são recomendadas a tomar um suplemento de 400ìg de ácido fólico/dia antes e até o final do primeiro trimestre da gravidez. Qual o efeito desse suplemento na metilação do gene impresso IGF2 nos filhos resultantes?
+",Nenhum efeito.,A metilação de IGF2 é aumentada.,A metilação de IGF2 é diminuída.,O efeito depende se a criança é do sexo masculino ou feminino.,B,True,0.06677654385566711,0.7171135544776917,0.14371024072170258,0.0250664371997118
+"Ocasionalmente, os bebês nascem sem um sistema imunológico funcionando normalmente. Quais são os sinais mais sugestivos de uma imunodeficiência combinada grave?",Infecções graves recorrentes,Histórico familiar de morte inexplicada na infância,Disseminação generalizada da cepa BCG da tuberculose após a vacinação,Todas as opções dadas estão corretas,D,True,0.010420707054436207,0.00912517961114645,0.03828859329223633,0.8394997715950012
+"Suplementos de fibra
+",Podem ser úteis na doença diverticular,São sempre facilmente fermentados pelas bactérias colônicas,São geralmente derivados de fontes de fibra solúvel,Devem ser evitados na constipação,A,True,0.2682479918003082,0.059591881930828094,0.1410626620054245,0.06099272519350052
+"Quais fatores de estilo de vida não confundem a interpretação da saúde de vegetarianos em comparação com carnívoros?
+",Hábito de fumar,Classe social/posição,Atividade física,Idade,D,False,0.29709237813949585,0.08289216458797455,0.2844245135784149,0.09052634984254837
+"Qual das seguintes opções não foi considerada em algum momento nas últimas décadas como causa do edema do Kwashiorkor?
+",Composição alterada das bactérias intestinais,Baixa ingestão de nutrientes antioxidantes,Desmame repentino do seio materno,Deficiência de ferro,D,False,0.26693233847618103,0.2038969248533249,0.2466922402381897,0.212007537484169
+"Qual dos seguintes não é um RNA não-codificante?
+",mRNA,tRNA,rRNA,miRNA,A,False,0.10991093516349792,0.06416724622249603,0.04998036473989487,0.41704457998275757
+"Cada vez mais efeitos prejudiciais da desnutrição durante a infância e a vida adulta foram identificados. Os efeitos da super nutrição, por exemplo, sobrepeso e obesidade, são menos conhecidos. Sobrepeso e obesidade estão associados a qual das seguintes opções
+",Doença cardiovascular,Câncer de mama, Diabetes tipo 2 (início na idade adulta),todas as opções apresentadas estão corretas,D,True,0.03930741548538208,0.08743148297071457,0.22781920433044434,0.5860746502876282
+"Após o consumo de uma refeição mista, ocorre uma cascata complexa de eventos que integra o metabolismo de gordura em todo o corpo. Qual das seguintes alternativas está correta?
+","O consumo de uma refeição leva à supressão da atividade da lipase dentro do tecido adiposo, levando a uma diminuição nas concentrações plasmáticas de NEFA","A lipoproteína lipase do tecido adiposo é ativada pela insulina e, portanto, é mais ativa após o consumo de uma refeição","Durante o período pós-prandial, a via de síntese de VLDL é suprimida em favor da hidrólise de quilomicrons",Todas as opções dadas estão corretas,D,True,0.030354123562574387,0.05835418403148651,0.06049881875514984,0.7459077835083008
+"Qual a diferença que a urbanização fará na fome e desnutrição?
+",Nenhuma diferença significativa; pessoas de baixa renda em áreas urbanas e rurais enfrentam restrições semelhantes ao acesso a alimentos e consomem dietas semelhantes em países em desenvolvimento.,"Isso reduzirá a pobreza e a fome, porque essas estão quase inteiramente concentradas em áreas rurais.","Os habitantes urbanos dependem mais de compras para adquirir alimentos, têm pouca oportunidade de cultivar seus próprios alimentos e são muito mais vulneráveis a aumentos nos preços dos alimentos.","Pessoas pobres em áreas urbanas comem principalmente sorgo, milho, milhete e raízes, então muito mais desses alimentos precisarão ser produzidos à medida que o mundo se urbaniza.",C,True,0.09482879936695099,0.12559038400650024,0.5425366759300232,0.15652379393577576
+"Quais os ácidos graxos da membrana que são precursores dos eicosanóides?
+",Ácidos graxos saturados C20 e C22,Ácidos graxos poliinsaturados C18 e C22,Ácidos graxos monoinsaturados C20 e C22,Ácidos graxos poliinsaturados C20 e C22,D,False,0.03856557980179787,0.06818733364343643,0.44607874751091003,0.24168236553668976
+"Em condições de stress metabólico ou outros, qual dos seguintes aminoácidos geralmente considerados como dispensáveis pode ser necessário em maior quantidade do que pode ser prontamente sintetizado no corpo?
+",Glutamato,Alanina,Aspartato,Glicina,D,False,0.3640335500240326,0.08509174734354019,0.14313220977783203,0.3341190814971924
+"O método mais direto para medir a composição corporal é:
+",Pesagem subaquática,Teste de dobra cutânea,Índice de massa corporal,Peso,A,False,0.06167377904057503,0.04726790636777878,0.750781774520874,0.09539639949798584
+"Qual tipo de dieta é recomendado para manutenção de peso?
+",Baixa proteína e baixo índice glicêmico,Alta proteína e alto índice glicêmico,Baixa proteína e alto índice glicêmico,Alta proteína e baixo índice glicêmico,D,True,0.1863153576850891,0.07992929965257645,0.2866339087486267,0.3200872540473938
+"As campanhas mundiais de HIV/AIDS têm feito progressos significativos nos últimos anos. As taxas de infecção por HIV na Europa
+",têm diminuído significativamente,permanecem as mesmas,têm aumentado,são desconhecidas,B,False,0.8228365778923035,0.02825124002993107,0.04128280654549599,0.04777530953288078
+"Para certos micronutrientes, foram desenvolvidos 'índices funcionais bioquímicos' para avaliar a adequação de uma ou mais vias bioquímicas que respondem previsivelmente às mudanças de estado desse micronutriente específico. Um exemplo é o ácido metilmalônico sérico como um índice funcional bioquímico para o estado da vitamina B12. Qual é o objetivo principal de tais medições de índice funcional bioquímico?
+",Obter uma melhor estimativa da ingestão dietética do micronutriente.,"Superar interferências, como por efeitos de fase aguda associados.","Corrigir perdas nutricionais, como por excreção urinária.","Fornecer uma estimativa adicional do status que pode investigar a adequação crítica do tecido e, portanto, o risco de doenças clínicas ou mau funcionamento fisiológico consequente.",D,True,0.002355072880163789,0.006615694612264633,0.03199148550629616,0.9096251726150513
+"Em termos de preço por caloria, qual dos seguintes alimentos é o mais barato e nutritivo?
+",Maçã,Fatia de pão,Hambúrguer de queijo,Brócolis,C,False,0.2572018802165985,0.08281823247671127,0.042479872703552246,0.4331517815589905
+"Todos os bebês perdem peso após o nascimento, você deve se preocupar quando:
+",Perda de peso é de 5%,Perda de peso é < que 10%,O peso ao nascer não é recuperado até o dia 7,Perda de peso é > que 10% ou o peso de nascimento não é recuperado até o dia 14,D,True,0.012762637808918953,0.054473213851451874,0.21200281381607056,0.6457885503768921
+"Qual das seguintes afirmações sobre o metabolismo da glicose está correta?
+",Todas as reações da glicólise são reversíveis para a gliconeogênese.,Frutose não pode ser utilizada para a gliconeogênese no fígado.,As células vermelhas do sangue podem catalisar a glicólise aeróbica porque contêm oxigênio ligado à hemoglobina.,As células vermelhas do sangue só podem metabolizar glicose por glicólise anaeróbica e pela via da fosfato pentose.,D,False,0.16464252769947052,0.0820113942027092,0.3403896987438202,0.3047993779182434
+"A avaliação de risco é aplicada aos dados de toxicidade e exposição humana para:
+",Estimar a probabilidade de um efeito tóxico em humanos expostos,Apoiar decisões de gestão de risco para substâncias alimentares,Derivar ingestões diárias admissíveis,Todas as opções acima,A,False,0.25794389843940735,0.00970130879431963,0.04095964878797531,0.6386840343475342
+"Qual é a composição corporal típica de um homem jovem com peso normal?
+","Gordura = 17%, Massa Livre de Gordura = 83%, Fluido Intracelular = 40%, Fluido Extracelular = 20%","Gordura = 83%, Massa Livre de Gordura = 40%, Fluido Intracelular = 17%, Fluido Extracelular = 20%","Gordura = 20%, Massa Livre de Gordura = 17%, Fluido Intracelular = 40%, Fluido Extracelular = 83%","Gordura = 40%, Massa Livre de Gordura = 20%, Fluido Intracelular = 17%, Fluido Extracelular = 83%",A,False,0.23905184864997864,0.09458214789628983,0.09690602868795395,0.2966763973236084
+"O pH crítico abaixo do qual ocorre a desmineralização do esmalte dentário é geralmente em torno de:
+",6,"5,7","5,5",5,C,True,0.0882301852107048,0.058253441005945206,0.40718546509742737,0.2078462690114975
+A suplementação da dieta com quais vitaminas solúveis em gordura tem sido mostrada para reduzir doenças cardiovasculares?,Vitamina A e D,Vitamina A e K,Vitamina D e E,Nenhuma das opções acima,D,False,0.2061552107334137,0.08002814650535583,0.3069922924041748,0.2624332010746002
+"A deficiência de vitamina D muitas vezes pode ser encontrada como uma única deficiência nutricional, ou seja, em uma pessoa bem nutrida. A principal razão pela qual isso pode acontecer é porque:
+",Alimentos contendo grandes quantidades de vitamina D são consumidos por pessoas pobres e ricas de acordo com várias razões culturais.,"O teor de vitamina D nos alimentos depende do solo em que o alimento foi cultivado, portanto, não está relacionado à riqueza ou idade.","A maior parte da vitamina D no corpo não vem dos alimentos, portanto, o acesso aos alimentos não é um determinante importante do status de vitamina D.",Dietas contendo nutrientes suficientes para promover o crescimento podem aumentar o requisito de vitamina D para que ela se torne limitante.,C,True,0.11834951490163803,0.20731407403945923,0.41526466608047485,0.21224050223827362
+"O transporte de água pode ocorrer do lúmen do intestino para a corrente sanguínea ou da corrente sanguínea para o lúmen intestinal. Qual das seguintes afirmações únicas sobre esse fenômeno está correta?
+","Um mecanismo ""flip-flop"" transporta eficientemente água diretamente através da membrana do enterócito","A água flui para o intestino a partir da mucosa, durante a digestão de amido e proteína, para reduzir a osmolaridade luminal",A água é absorvida principalmente pelo movimento entre as células que revestem o intestino (enterócitos) via junções apertadas,A ingestão dietética de água é sempre maior do que o movimento de água no intestino delgado,B,False,0.13250292837619781,0.17673622071743011,0.4940134882926941,0.12257277220487595
+"Quais dos seguintes são os objetivos recomendados de pressão arterial e lipídios para a prevenção de doenças cardiovasculares em adultos com diabetes?
+","PA <140/90, Triglicerídeos <150, LDL <100","PA <130/85, Triglicerídeos <300, LDL <100","PA <135/80, Triglicerídeos <200, LDL <130","PA <130/80, Triglicerídeos <150, LDL <100",D,True,0.05139269307255745,0.09668661653995514,0.11511488258838654,0.60633784532547
+"As recomendações atuais são que:
+",Todos os bebês devem ser amamentados exclusivamente até cerca de 6 meses de idade,Alimentos sólidos devem ser introduzidos aos 4 meses de idade,O leite de vaca é apropriado para todas as crianças a partir dos 6 meses,A alimentação com mamadeira é mais apropriada para bebês do que a amamentação,A,True,0.45111554861068726,0.06201481074094772,0.16181984543800354,0.12337024509906769
+"Alergias alimentares:
+",São evitáveis se os agentes alérgicos não excederem limites específicos,São uma forma de intolerância alimentar,Geralmente ocorrem apenas após uma pessoa ter sido sensibilizada por exposição prévia,"São desconfortáveis, mas em geral têm pouco impacto médico",C,False,0.17940975725650787,0.12365119904279709,0.24420048296451569,0.25880131125450134
+"O modelo da UNICEF das causas da desnutrição identifica vários níveis de causas: imediatas, subjacentes e básicas. Qual das seguintes não é uma das causas subjacentes no modelo da UNICEF?
+",Chuvas insuficientes para a agricultura,Acesso inadequado aos alimentos,Cuidados inadequados para mães e crianças,Serviços de saúde insuficientes e ambiente insalubre,A,True,0.33882394433021545,0.2681335508823395,0.18125218152999878,0.10998156666755676
+"Qual afirmação sobre os ""freios"" e ""aceleradores"" intestinais é FALSA?
+","O amido dietético é um poderoso estimulador da motilidade intestinal pequena, pois causa a liberação de insulina do pâncreas","Alimentos no estômago causam liberação de gastrina, que estimula a secreção de ácido",Ácidos graxos de cadeia curta que se movem do cólon para o ceco (refluxo) promovem motilidade íleo-cecal,"A chegada de lipídios no duodeno causa uma redução imediata na motilidade e uma troca do padrão ""em jejum"" para o padrão ""alimentação"".",A,False,0.09907591342926025,0.10791080445051193,0.1297255903482437,0.5288941264152527
+"O que significa o termo 'isolamento funcional'?
+",Uma criança que está desenvolvendo apenas uma única função por vez,"Uma criança que está isolada da nutrição adequada e, portanto, não se desenvolvendo adequadamente",Uma criança desnutrida e apática que não recebe a mesma estimulação do ambiente afetando seu desenvolvimento de maneira negativa,Nenhuma das alternativas acima,C,True,0.12046106904745102,0.26986798644065857,0.34761422872543335,0.1677631139755249
+"Qual das seguintes proteínas não está envolvida na absorção de colesterol no intestino delgado?
+",NPC1L1,Receptor de LDL,ACAT2,ABCG5/G8,B,False,0.295845091342926,0.1039685308933258,0.21424825489521027,0.22805652022361755
+"Qual é a prevalência da miopatia alcoólica em alcoólatras
+",30 a 50%,40 a 60%,20 a 40%,10 a 30%,B,False,0.2548532485961914,0.12420554459095001,0.1839592605829239,0.12999460101127625
+"As moléculas de ácidos graxos poli-insaturados naturais em óleos vegetais contêm:
+",18 átomos de carbono com uma dupla ligação carbono-carbono na configuração cis,20 átomos de carbono com pelo menos duas duplas ligações carbono-carbono na configuração cis,18 átomos de carbono com pelo menos duas duplas ligações carbono-carbono na configuração trans,18 átomos de carbono com pelo menos duas duplas ligações carbono-carbono na configuração cis,D,True,0.058961350470781326,0.0987725704908371,0.17527294158935547,0.48764297366142273
+"Qual das afirmações a seguir não é verdadeira?
+",O ácido docosahexaenóico pode ser sintetizado a partir do ácido linolênico em veganos,O ácido docosahexaenóico está ausente na dieta vegana,A falta de ácido docosahexaenóico em veganos causa comprometimento visual e cognitivo,As microalgas podem ser usadas para sintetizar o ácido docosahexaenóico,C,False,0.1909593641757965,0.3044452369213104,0.1896866261959076,0.19382968544960022
+"Qual das seguintes afirmações sobre o metabolismo do glicogênio está correta?
+",Um passo-chave na síntese do glicogênio é a formação de UDP-glicose.,"No músculo em estado de jejum, o glicogênio é quebrado em glucose-6-fosfato, ​​depois em glucose livre.",O glicogênio é armazenado principalmente no fígado e cérebro.,O glucagon aumenta a síntese de glicogênio.,A,True,0.5174740552902222,0.13760925829410553,0.0938737690448761,0.15234340727329254
+"A OMS fez uma forte recomendação de que a ingestão máxima de açúcares livres por indivíduos dentro de populações deve ser
+",<5%,5-10%,<10%,>10%,C,False,0.32664743065834045,0.0646350309252739,0.20882560312747955,0.17205888032913208
+"Raquitismo da prematuridade está associado a:
+",Convulsões hipocalcêmicas,Uso de diurético furosemida,Deficiência de vitamina D na mãe,Todas as opções apresentadas estão corretas,D,True,0.027494564652442932,0.020022282376885414,0.10047812759876251,0.7627083659172058
+"De quais doenças a obesidade aumenta o risco de desenvolver?
+",Diabetes tipo 2,Câncer,Doenças cardiovasculares,Todas as opções acima estão corretas,D,False,0.4115445613861084,0.23509424924850464,0.17996925115585327,0.10613781958818436
+"Qual das seguintes afirmações sobre a relação proteína:energia dos requisitos está correta?
+",Os lactentes e crianças precisam de alimentos com maior densidade de proteína,As crianças são mais suscetíveis a dietas deficientes em proteína,Os jovens adultos precisam de alimentos com maior densidade de proteína,Os idosos precisam de alimentos com maior densidade de proteína,D,False,0.37665292620658875,0.15548792481422424,0.23933570086956024,0.14953383803367615
+"Desde a Cúpula Mundial da Alimentação de 1996, como o número de pessoas com insegurança alimentar no mundo mudou?
+",O objetivo da Cúpula de reduzir pela metade o número de pessoas famintas até 2015 foi alcançado.,"O número diminuiu, mas não o suficiente para alcançar o objetivo da Cúpula.",O número aumentou ligeiramente.,"Devido ao aumento dos preços dos alimentos, o número aumentou dramaticamente.",B,False,0.44384869933128357,0.3778213560581207,0.049359291791915894,0.07098633050918579
+"Qual das seguintes afirmações está correta?
+","O amido contém principalmente amilose, que é um polímero de frutose com ligações alfa 1,4","O amido contém principalmente amilose, que é um polímero de glicose com ligações alfa 1,4","O amido contém principalmente amilose, que é um polímero de frutose com ligações beta 1,4","O amido contém principalmente amilose, que é um polímero de glicose com ligações beta 1,4",B,False,0.14610634744167328,0.20005902647972107,0.21900472044944763,0.3430019021034241
+"O que causou o aumento dos preços dos alimentos em 2007-2008?
+",A negligência a longo prazo do desenvolvimento agrícola e rural causou o aumento.,O uso de culturas alimentares para produzir biocombustível fez com que os preços dos alimentos subissem.,Foi causado pela especulação de preços de commodities.,Todas as opções acima estavam entre as causas.,D,False,0.20713026821613312,0.11709615588188171,0.35944604873657227,0.22943593561649323
+"Os dados de toxicidade e dose-resposta de estudos em animais, juntamente com dados de que tipos a seguir, são usados para avaliar a segurança de uma substância alimentar?
+",Taxas de consumo do alimento ao qual a substância é adicionada,A concentração da substância no alimento,A ingestão diária da substância por humanos que consomem o alimento,A quantidade total da substância que uma pessoa consumirá durante toda a vida,C,False,0.32589471340179443,0.08349975198507309,0.24615733325481415,0.2690638601779938
+"As medidas epidemiológicas de efeito avaliam a _______ entre uma exposição e um resultado.
+",força dos mecanismos causais,força da reversibilidade,força da associação,força de um fator de confundimento,C,True,0.005325770005583763,0.005577250849455595,0.951408863067627,0.011302084662020206
+"Os fatores de risco para diabetes mellitus tipo 2 incluem:
+",Histórico familiar,Sobrepeso,Alta ingestão de gordura na dieta,Todas as opções listadas estão corretas,D,True,0.22231699526309967,0.1088470071554184,0.056134678423404694,0.5307615995407104
+"Quais são os grupos recomendados pela Organização Mundial da Saúde para suplementação de zinco?
+",Mulheres grávidas e lactantes,Crianças com desnutrição grave ou diarreia,Todas as crianças em áreas de baixa renda com alta prevalência de atraso no crescimento,Pessoas idosas com baixa renda,B,False,0.6385200023651123,0.06349358707666397,0.09945332258939743,0.04642836004495621
+"Qual das seguintes afirmações é/são verdadeiras? Alterações epigenéticas podem ser a chave para entender as ligações entre a experiência precoce e a saúde posterior. Elas podem:
+",Incluir mudanças na metilação do DNA.,Modificar a expressão genética sem alterar a sequência de DNA subjacente.,Possibilitar que um genótipo resulte em fenótipos diferentes.,todas as opções dadas estão corretas,D,True,0.19939537346363068,0.09297503530979156,0.04531077295541763,0.5256465077400208
+"A confusão é um desafio particular na epidemiologia nutricional porque
+",as pessoas mudam suas dietas ao longo do tempo.,é difícil medir com precisão as dietas das pessoas em grandes estudos.,não existem bons métodos para ajustar a confusão em estudos nutricionais.,"diferentes componentes dietéticos são correlacionados entre si, tornando difícil separar seus efeitos.",D,True,0.03486292064189911,0.10075344890356064,0.4052318036556244,0.41062524914741516
+"Bebês nascidos de mães veganas podem estar em risco aumentado de deficiência de qual nutriente?
+",Vitamina C,Ácido fólico,Vitamina B12,Cálcio,C,True,0.07388640195131302,0.20322628319263458,0.3763636350631714,0.25008514523506165
+"Qual das seguintes afirmações sobre proteólise está correta?
+",A taxa de catabolismo de proteína do tecido é mais ou menos constante ao longo do dia.,Todas as proteínas dos tecidos sofrem catabolismo mais ou menos na mesma taxa.,Todas as proteínas que vão ser catabolizadas são marcadas com o peptídeo ubiquitina.,As enzimas lisossômicas fornecem o único mecanismo para o catabolismo de proteína do tecido.,A,True,0.3307679295539856,0.18940208852291107,0.20061706006526947,0.19116707146167755
+"Qual das seguintes afirmações sobre fontes vegetais de aminoácidos na nutrição humana está correta?
+",Todas as fontes proteicas vegetais são deficientes em aminoácidos essenciais,"Todas as fontes proteicas vegetais contêm todos os aminoácidos essenciais, embora alguns possam estar limitados pela quantidade de aminoácidos específicos",Todas as fontes proteicas vegetais são deficientes em lisina,Todas as fontes proteicas vegetais são deficientes em aminoácidos de enxofre,B,True,0.09863685816526413,0.5841591358184814,0.12655757367610931,0.12154126912355423
+"Qual das seguintes vitaminas fornece a coenzima para a descarboxilação oxidativa do piruvato?
+",Folato,Niacina,Riboflavina,Tiamina,D,True,0.15649230778217316,0.08571930974721909,0.21785522997379303,0.49712666869163513
+"Glúten
+",Pode aumentar a má absorção de carboidratos,É um constituinte da avenina,É a principal proteína no milho,Pode ser contra-indicado em UC,A,True,0.5573338866233826,0.11015217751264572,0.16196554899215698,0.08695922046899796
+"Adaptação termogênica refere-se a:
+",Uma diminuição na perda de calor quando exposto ao frio,Uma diminuição na termogênese sem tremores quando exposto ao frio,Um aumento na taxa metabólica basal que não é totalmente explicado por uma mudança na composição corporal durante superalimentação crônica,Uma diminuição na atividade física espontânea durante superalimentação crônica.,C,False,0.16268004477024078,0.17554278671741486,0.28243914246559143,0.3211749196052551
+"Quais das seguintes regras relativas à interconversão de combustíveis são centrais para a integração das vias metabólicas?
+",Os ácidos graxos podem ser produzidos a partir de e convertidos em carboidratos e aminoácidos,Os carboidratos podem ser produzidos a partir de e convertidos em aminoácidos e ácidos graxos,"Os ácidos graxos podem ser produzidos a partir de, mas não convertidos em carboidratos e aminoácidos",Os aminoácidos podem ser produzidos a partir de e convertidos em ácidos graxos,C,False,0.5373689532279968,0.11510170996189117,0.12580114603042603,0.13544458150863647
+"A avaliação do crescimento na prática rotineira deve ser:
+",Apenas altura,Apenas peso,Peso e altura,Circunferência da cabeça,C,True,0.0358210913836956,0.00650823162868619,0.9179802536964417,0.005804229062050581
+"A quantidade diária de proteína oxidada no corpo de uma pessoa que passa 24 horas em uma câmara respiratória pode ser determinada a partir de:
+",consumo de O2 sozinho,produção de CO2 sozinho,coleta de respiração,excreção total de nitrogênio na urina sozinho,D,False,0.09893640875816345,0.07863563299179077,0.6506555080413818,0.12159594893455505
+"Qual é a principal lipoproteína secretada pelo fígado que é pelo menos parcialmente composta de lipídios derivados da dieta?
+",Quilomícrons,HDL,VLDL,LDL,C,True,0.002653585746884346,0.2735958695411682,0.5010992288589478,0.1698620319366455
+"Qual das seguintes afirmações sobre o estado nutricional de idosos está correta?
+",O risco de altos níveis de ferro é maior do que o risco de deficiência de ferro em idosos.,Todos os idosos que vivem em países ocidentais têm baixo nível de vitamina D.,Existe forte evidência de que suplementos de vitamina C reduzem o risco de câncer em idosos.,A baixa ingestão dietética de vitamina B12 é a principal causa de deficiência de vitamina B12 em idosos.,A,False,0.20010891556739807,0.11884362250566483,0.3779090642929077,0.23097065091133118
+"Qual das seguintes pode levar à deficiência de iodo?
+",Baixa ingestão de frutas e legumes,Ingestão apenas de alimentos cultivados localmente na África central,Ingestão calórica insuficiente,Exposição inadequada à luz solar,B,False,0.34340065717697144,0.22888289391994476,0.2001602202653885,0.17134824395179749
+"Quais são as limitações das fichas de equilíbrio alimentar? (selecione todas as opções corretas)?
+",Não se considera o desperdício ou perda de alimentos,As estimativas de consumo dão valores mais altos do que os obtidos por outros tipos de pesquisas,Não há informações disponíveis sobre a distribuição de consumo dentro de um país,Todas as opções dadas estão corretas,D,True,0.10806230455636978,0.20681731402873993,0.13400790095329285,0.3052937686443329
+"O pâncreas secreta uma grande quantidade de enzimas digestivas após uma refeição. Qual das afirmações sobre esse processo está correta?
+",A pepsinogênio é a principal enzima que digere proteínas e requer a remoção de uma sequência de peptídeo da fenda ativa antes que possa funcionar,A á-amilase pancreática hidrolisará o amido em glicose livre,A enteropeptidase converte o tripsinogênio em tripsina pela clivagem de uma sequência de peptídeo que bloqueia o site ativo da tripsina.,A secreção pancreática de ácido clorídrico é necessária para fornecer o pH correto para a máxima atividade enzimática pancreática no duodeno.,C,True,0.11253657191991806,0.07653920352458954,0.40932342410087585,0.32528156042099
+Uma deficiência de qual vitamina tem sido associada a defeitos no esmalte e aumento do risco de cáries dentárias?,Vitamina A,Ácido fólico,Vitamina C,Vitamina D,D,True,0.267707884311676,0.11059624701738358,0.20270423591136932,0.2824777662754059
+"Qual desses fatores reduz o risco de câncer do cólon?
+",Vitamina C,Fibra alimentar,Álcool,Estrogênio,B,True,0.020175613462924957,0.902926504611969,0.015854336321353912,0.008762411773204803
+"Deficiências de quais dos seguintes nutrientes podem levar à anemia?
+",Iodo e vitamina C,Cobre e ferro,Zinco e proteína,Vitamina D e zinco,B,False,0.7509312629699707,0.06619904935359955,0.03687534108757973,0.05368063226342201
+"Qual dos dois hormônios atua no hipotálamo para aumentar a saciedade e a fome, respectivamente?
+",Leptina e insulina,Leptina e grelina,Grelina e leptina,Grelina e insulina,B,False,0.9464549422264099,0.0009647413971833885,0.0009273086907342076,0.0013354594120755792
+"Qual é o fenótipo de uma desordem congênita que prejudica a secreção de leptina?
+","Ingestão normal de energia, peso corporal normal e hipertireoidismo","Obesidade, excesso de ingestão de energia, crescimento normal e hipoinsulinemia","Obesidade, crescimento anormal, hipotireoidismo, hiperinsulinemia","Baixo peso, crescimento anormal, hipotireoidismo, hiperinsulinemia",C,True,0.11988705396652222,0.13307495415210724,0.4608837068080902,0.21558871865272522
+"Quais são os efeitos da globalização na segurança alimentar?
+",Os subsídios e as barreiras comerciais dos países ricos dificultam para os países em desenvolvimento aproveitar o potencial da globalização para avançar a segurança alimentar.,"As regras da Organização Mundial do Comércio não cobrem a agricultura, então a globalização realmente não tem influência sobre a segurança alimentar.",Os supermercados são até agora a única forma pela qual o setor alimentar e agrícola experimentaram a globalização.,Os países em desenvolvimento precisam criar reservas alimentares de propriedade pública para realizar os benefícios potenciais.,A,True,0.5673731565475464,0.05889030545949936,0.09685122221708298,0.17542842030525208
+"Qual das seguintes afirmações está correta?
+",A quantidade de oxigênio disponível no espaço vazio de alimentos enlatados é mantida em um nível alto para limitar as perdas de vitamina C,Reaquecer vegetais enlatados antes de servir só causa pequenas perdas de vitamina C,As perdas de vitamina C são muito maiores na maioria das frutas enlatadas do que nas enlatadas,As perdas de vitamina C em alimentos enlatados durante o armazenamento em temperatura ambiente tendem a ser pequenas,D,True,0.05699223279953003,0.0871535986661911,0.32408490777015686,0.44745686650276184
+"Qual afirmação sobre a lei de Engel na economia de alimentos está correta?
+","À medida que a renda aumenta, a proporção da renda gasta em alimentos diminui","À medida que a renda aumenta, a proporção da renda gasta em alimentos aumenta","À medida que a renda aumenta, a proporção da renda gasta em alimentos permanece similar","À medida que a renda diminui, a proporção da renda gasta em alimentos diminui",A,True,0.5034189224243164,0.08790156990289688,0.1409192830324173,0.15923447906970978
+"O revestimento do estômago contém vários tipos de células. Qual afirmação sobre elas está correta?
+",As células mucosas secretam a glicoproteína mucina,As células principais produzem o hormônio gastrina (que estimula a secreção de ácido).,"As células parietais secretam a pepsinogênio, o precursor inativo da pepsina",As células G secretam ácido clorídrico,A,True,0.48545506596565247,0.16497068107128143,0.14424088597297668,0.13126520812511444
+"Quais desses fatores aumentam o risco de câncer de pulmão?
+",Gordura saturada,Obesidade,Suplementos de alta dose de ß-caroteno,Álcool,C,False,0.737217903137207,0.025851044803857803,0.018422899767756462,0.03616825118660927
+"De acordo com as recomendações para o manejo nutricional de pacientes com diabetes, o consumo de gordura saturada deve ser:
+",<10% da energia diária total,<12%,<15%,<16%,A,False,0.12961341440677643,0.06423700600862503,0.15171127021312714,0.2613268494606018
+"Ao usar a impedância bioelétrica para medir a composição corporal, por que a corrente elétrica viaja mais rapidamente através do músculo do que através da gordura?
+",O músculo contém menos água do que a gordura,O músculo contém mais água do que a gordura,O músculo pesa mais do que a gordura,O músculo pesa menos do que a gordura,B,False,0.34696465730667114,0.309926301240921,0.08195002377033234,0.21392840147018433
+"O ganho de peso materno geralmente é monitorado durante a gravidez. Qual das seguintes afirmações é verdadeira/verdadeiras:
+",pesquisas para definir o padrão e o nível de ganho de peso ótimo estão em andamento,tanto o ganho de peso insuficiente quanto o excessivo estão associados a piores resultados de saúde materna e infantil,o ganho excessivo de peso materno durante a gravidez tem sido relacionado à obesidade na prole,todas as opções dadas estão corretas,D,True,0.06847301870584488,0.17228534817695618,0.08638286590576172,0.562033474445343
+"Qual dos seguintes fornecerá o principal combustível para a contração muscular durante atividades intensas de curto prazo, como sprint?
+",Triacilglicerol muscular,Ácidos graxos livres plasmáticos,Triacilglicerol plasmático em VLDL,Glicogênio muscular,D,True,0.07556452602148056,0.013664339669048786,0.04119608551263809,0.7756381034851074
+"Quantas calorias uma mulher deve ingerir diariamente durante a gravidez?
+",Menos de 200 kCal,Uma adição de 200 kCal somente no terceiro trimestre,Uma adição de 200 kCal durante toda a gravidez,Nenhuma mudança em relação aos níveis pré-gravidez,B,False,0.055078066885471344,0.040147073566913605,0.7511387467384338,0.10609916597604752
+"Qual dos seguintes aumentará na deficiência de vitamina K?
+",A concentração plasmática de calcitonina,A concentração plasmática de protrombina,O tempo para coagulação do sangue,Hemólise devido ao dano oxidativo das membranas das células vermelhas do sangue,C,False,0.27600473165512085,0.259149968624115,0.25933489203453064,0.15614551305770874
+"Qual dos seguintes contribui para a redução do gasto energético em idosos?
+",Uma redução na massa livre de gordura,Uma redução na atividade física,Uma redução na taxa metabólica basal,Todas as opções acima,D,True,0.11439811438322067,0.059511397033929825,0.17707279324531555,0.5785740613937378
+"Qual das seguintes afirmações sobre o balanço de nitrogênio é correta?
+","Em equilíbrio de nitrogênio, a excreção de metabólitos nitrogenados é maior que a ingestão dietética de compostos nitrogenados.",Balanço de nitrogênio positivo significa que há uma perda líquida de proteína do corpo,"No balanço de nitrogênio positivo, a excreção de metabólitos nitrogenados é menor que a ingestão dietética de compostos nitrogenados.","No balanço negativo de nitrogênio, a excreção de metabólitos nitrogenados é menor que a ingestão dietética de compostos nitrogenados",C,True,0.08786945044994354,0.08532045781612396,0.5508137941360474,0.19121858477592468
+"A deficiência de vitamina A em crianças provoca:
+",Bócio,Desenvolvimento cognitivo deficiente,Crescimento ósseo deficiente,Aumento do risco de mortalidade,D,False,0.3623439073562622,0.3437677323818207,0.14877714216709137,0.0976821556687355
+"Qual destes fatores aumenta o risco de câncer de mama pós-menopáusico?
+",Carne vermelha,Gordura dietética,Peixe,Obesidade,D,True,0.11786239594221115,0.1992730051279068,0.09979984164237976,0.42589038610458374
+"Quais dos seguintes alimentos podem ser considerados ""goitrogênicos""?
+",Peixe,Carne,Arroz,Brássicas,D,False,0.610559344291687,0.08075305819511414,0.05008107051253319,0.07990287989377975
+"Qual afirmação descreve melhor as diferenças entre as características do diabetes tipo 1 e tipo 2:
+",Pessoas com diabetes tipo 2 geralmente precisam de doses menores de insulina do que pessoas com diabetes tipo 1 porque têm uma forma mais branda de diabetes,Pessoas com diabetes tipo 1 desenvolvem rapidamente complicações crônicas,"Fatores autoimunes estão envolvidos na patogênese do diabetes tipo 1, mas não do diabetes tipo 2",Pessoas com diabetes tipo 1 podem aumentar a produção de insulina endógena ao tomar agentes hipoglicemiantes orais.,C,False,0.22656427323818207,0.18712466955184937,0.20133908092975616,0.2539132833480835
+"Qual das seguintes intervenções nutricionais foi mostrada para melhorar o desenvolvimento infantil?
+",Suplementação de proteína e energia durante a gravidez,Suplementação de proteína e energia durante os primeiros dois anos,Ambas as intervenções,Nenhuma das intervenções,C,True,0.1334843784570694,0.1432253122329712,0.5033671259880066,0.0364670604467392
+"Suplementos alimentares, incluindo minerais-traço e vitaminas, são frequentemente anunciados com benefícios de saúde promissores. Qual das seguintes substâncias pode ser consumida em excesso, ou seja, bem acima da recomendação diária?
+",Vitamina C,Vitamina D,Zinco,Vitamina A,A,False,0.20957912504673004,0.05025967210531235,0.21557384729385376,0.40899598598480225
+"O efeito térmico dos alimentos
+",é substancialmente maior para carboidratos do que para proteínas,é acompanhado por uma leve diminuição na temperatura central do corpo.,está parcialmente relacionado à estimulação da atividade simpática na fase pós-prandial,não é atenuado pela má absorção de alimentos.,C,False,0.36270618438720703,0.1698589026927948,0.14325588941574097,0.25049519538879395
+"Qual é o método principal de avaliação alimentar utilizado em estudos epidemiológicos?
+",Diário pesado,Diário não pesado,Recordatório de 24 horas,Questionário de frequência alimentar,D,False,0.08354268968105316,0.1548740267753601,0.4626842439174652,0.2000548541545868
+"Calcule o índice de massa corporal (IMC) para um paciente com altura de 1,75 m e peso de 99 kg.
+",29,32,39,43,B,True,0.0038893050514161587,0.08158937096595764,0.044747039675712585,0.05210099741816521
+"O diagnóstico de deficiência de ferro pode ser complicado por infecção simultânea, já que muitos marcadores de status de ferro são alterados por infecção. Qual das seguintes combinações de marcadores de status de ferro é provável que seja encontrada em uma pessoa com deficiência de ferro e infecção grave?
+","Hemoglobina baixa, ferritina alta, receptores de transferrina sérica alta, hepcidina alta","Hemoglobina baixa, ferritina baixa, receptores de transferrina sérica alta, hepcidina baixa","Hemoglobina baixa, ferritina baixa, receptores de transferrina sérica normais, hepcidina alta","Hemoglobina baixa, ferritina baixa, receptores de transferrina sérica baixos, hepcidina alta",A,True,0.3487481474876404,0.13483165204524994,0.12099653482437134,0.3318138122558594
+"Quantas proteínas alimentares devem os atletas consumir diariamente?
+","<0,8 g de proteína por kg de peso corporal por dia","0,8-1,2 g de proteína por kg de peso corporal por dia","1,2-1,7 g de proteína por kg de peso corporal por dia",">2,0 g de proteína por kg de peso corporal por dia",C,False,0.5609654188156128,0.13615193963050842,0.06522420048713684,0.08156983554363251
+"Quais vitaminas são importantes para diminuir os níveis circulantes de homocisteína
+",Vitamina D,Vitamina C,Vitamina A,"Ácido fólico, vitaminas B6 e B12",D,True,0.006055986974388361,0.001764599233865738,0.03427548706531525,0.8528175950050354
+"A função do trato gastrointestinal pode ser classificada de várias maneiras. Qual dessas funções é a mais importante para a sobrevivência imediatamente após uma refeição?
+",Absorção e retenção de água e eletrólitos,Eliminação de toxinas,Manutenção da função de barreira,Extração do valor máximo dos nutrientes,A,True,0.4954393208026886,0.050644561648368835,0.26528164744377136,0.08008584380149841
+"Qual das seguintes afirmações sobre o estômago está correta?
+","A secreção de ácido ocorre em resposta à secreção do hormônio, anidrase carbônica",Glândulas chamadas de placas de Peyer são responsáveis pela secreção de ácido,O nervo vago inibe a secreção de ácido após a ingestão de uma refeição,Pepsinogênio e lipase gástrica são duas enzimas secretadas no lúmen do estômago,D,True,0.22147399187088013,0.14816798269748688,0.23672932386398315,0.2873673141002655
+"Quais nutrientes são os melhores para prevenir o declínio cognitivo relacionado à idade?
+",Ácidos graxos N-3,Fitonutrientes,Ácidos graxos N-6,Gorduras saturadas de cadeia longa,A,True,0.6569483280181885,0.01184895634651184,0.08345122635364532,0.04858836159110069
+"Quais doenças não são menos frequentes entre os vegetarianos?
+",Doenças respiratórias,Câncer colorretal,Doença cardíaca isquêmica,Doença diverticular,A,True,0.3723962903022766,0.1262616664171219,0.23724329471588135,0.10858061164617538
+"Para Transtorno da Compulsão Alimentar Periódica, é incorreto afirmar que:
+","Os episódios de compulsão alimentar no TACP geralmente são mais ricos em calorias do que os da BN, levando os pacientes à obesidade",Pacientes com TACP têm maior probabilidade de desenvolver obesidade,Cirurgia bariátrica pode ser considerada uma opção de tratamento para casos leves,Remissão espontânea é um desfecho possível,A,True,0.3469263017177582,0.14299578964710236,0.1453402042388916,0.2251407951116562
+"Embora teoricamente qualquer proteína alimentar possa atuar como alérgeno alimentar, existem oito principais alérgenos alimentares na Europa e América do Norte, que representam a maioria dos gatilhos alérgicos observados na infância. Qual das combinações de alérgenos contém um alérgeno que não faz parte do grupo de oito principais alérgenos?
+","Leite de vaca, ovo","Sementes de mostarda, cordeiro","Soja, amendoim","Peixe, frutos do mar",B,False,0.1865433156490326,0.15053728222846985,0.42150428891181946,0.17783764004707336
+"Programação pré-natal:
+",Explica o aumento da obesidade nos anos pré-escolares,Pode ser afetada pelos efeitos epigenéticos da inadequação nutricional intrauterina,Causa pressão alta em crianças pequenas,Apenas afeta crianças com baixo peso ao nascer,B,False,0.4705750346183777,0.18199539184570312,0.10648874938488007,0.14531069993972778
+"Qual é o melhor tipo de desenho de estudo disponível para evidenciar uma associação entre a quantidade de açúcares e o risco de cárie dentária?
+",Controlado randomizado,Controlado não randomizado,Observacional transversal,Cohort,D,True,0.06876856833696365,0.08917732536792755,0.24108116328716278,0.4683622121810913
+"Qual das afirmativas a seguir sobre o estado nutricional e os resultados de saúde estão corretas?
+",Hipertensão em idosos é pouco provável estar associada ao alto consumo de sal.,Existe forte evidência de que suplementos de vitamina B12 vão melhorar a função cognitiva em idosos.,Idosos não são mais propensos a ter baixa concentração de hemoglobina do que os jovens.,Deficiência de folato em idosos é menos prevalente em países com fortificação obrigatória de farinha com ácido fólico.,D,False,0.3068414032459259,0.04287899658083916,0.044015735387802124,0.0504084937274456
+"Qual das seguintes afirmativas sobre a consequência de uma demanda metabólica adaptativa para a determinação da ingestão mínima de proteínas está correta.
+",A adaptação é totalmente considerada no desenho de estudos de balanço de nitrogênio.,A demanda metabólica adaptativa significa que a inclinação dos estudos de balanço de N-subestima a eficiência da utilização de proteínas.,A adaptação variável entre diferentes estudos de balanço de N é totalmente considerada no cálculo do requerimento individual seguro de proteína como EAR + 2DP.,A adaptação não deve influenciar a interpretação dos estudos de balanço de nitrogênio.,B,False,0.10571573674678802,0.10805357992649078,0.44404876232147217,0.2568501830101013
+"A síntese de ácidos graxos de novo geralmente indica qual dos seguintes?
+",Um excesso de ingestão de gordura,Uma diminuição dos substratos que produzem energia,Apenas ocorre em jejum prolongado,Um excesso de substratos que produzem energia,D,True,0.04975626617670059,0.03768954053521156,0.03906486928462982,0.8165165185928345
+"Qual dos seguintes lipoproteínas é produzido por meio da via exógena de lipoproteínas?
+",Lipoproteínas de alta densidade,Lipoproteínas de muito baixa densidade,Quilomícrons,Lipoproteínas de baixa densidade,C,False,0.12014168500900269,0.0850273072719574,0.19436123967170715,0.4203198254108429
+"Os seguintes tipos de descobertas de pesquisa fornecem fortes evidências de uma associação entre dieta e saúde óssea:
+",Estudos de intervenção de longo prazo que possuem grande tamanho de amostra e como ponto final a fratura,Estudos experimentais que medem a remodelação óssea através de marcadores bioquímicos,Estudos experimentais que possuem medidas únicas de densidade mineral óssea e conteúdo mineral ósseo,Relatos de casos de pacientes individuais,A,True,0.5882467031478882,0.11132358014583588,0.07310449331998825,0.09604328870773315
+"Qual vitamina é necessária para visão em ambientes com pouca luz?
+",Vitamina A,Vitamina D,Vitamina E,Vitamina K,A,True,0.9426404237747192,0.009593521244823933,0.005138432141393423,0.007484849076718092
+"A quantidade e composição de gordura alimentar são fatores importantes para influenciar o metabolismo lipídico sanguíneo. Qual das seguintes afirmações está correta?
+",A substituição de ácidos graxos saturados por ácidos graxos poli-insaturados n-6 está associada a uma redução nas concentrações de triglicerídeos plasmáticos,A substituição de ácidos graxos saturados por ácidos graxos monoinsaturados está associada ao aumento do colesterol LDL,O consumo de fibras alimentares solúveis e estanóis/esteróis vegetais está associado a aumentos significativos no colesterol LDL,A substituição de ácidos graxos saturados por grandes quantidades de carboidratos está associada a uma diminuição do colesterol LDL e aumento das concentrações de triglicérides plasmáticos,D,True,0.06608136743307114,0.05647680163383484,0.08633409440517426,0.701054036617279
+"O consumo adicional de proteína dietética pode:
+",Aumentar o risco de fratura do quadril,Reduzir a excreção de cálcio na urina,Estimular a produção do hormônio de crescimento semelhante à insulina,Reduzir a massa muscular e a força,C,False,0.4778825044631958,0.1509033590555191,0.16332828998565674,0.13893917202949524
+"Maior consumo de leite
+",Foi relatado estar associado a uma maior incidência de fraturas e a uma maior mortalidade em alguns estudos,Durante a puberdade parece estar associado a uma maior densidade mineral óssea na vida posterior,Está consistentemente associado a uma taxa mais baixa de fraturas,Em países com a maior taxa de fraturas sugere que o consumo de leite é benéfico para o esqueleto.,A,False,0.11383075267076492,0.17087695002555847,0.28735408186912537,0.30821773409843445
+"É correto afirmar sobre a epidemiologia da Anorexia Nervosa que:
+",Fêmeas são três vezes mais afetadas que os machos,Nunca ocorre em crianças ou mulheres pós-menopáusicas,Machos de qualquer classe socioeconômica podem ser afetados,As taxas de prevalência são de 2% para adolescentes do sexo feminino,C,False,0.28883153200149536,0.08573514968156815,0.2119138240814209,0.3319697082042694
+"O que os atletas de elite devem idealmente consumir durante exercícios prolongados de alta intensidade (>2,5 horas)?
+",60 g de glicose por hora,60 g de glicose mais frutose por hora,90 g de glicose por hora,90 g de glicose mais frutose por hora,D,True,0.04558840021491051,0.07495839893817902,0.3157690763473511,0.3432711660861969
+"Qual fonte de substrato endógeno fornece mais energia durante exercícios de moderada a alta intensidade?
+",Glicogênio do fígado,Glicogênio muscular,Lipídio intramuscular,Lipídio do tecido adiposo,B,False,0.33280879259109497,0.1997544914484024,0.05273277685046196,0.27747291326522827
+"Como a pesquisa agrícola ajuda a reduzir a fome e a pobreza?
+",Empresas privadas transnacionais são a principal fonte de pesquisa voltada para agricultores e consumidores pobres.,A pesquisa agrícola beneficia principalmente os agricultores comerciais em países desenvolvidos.,"Pesquisa focada nos problemas de agricultores e consumidores pobres é um 'bem público' com pouco potencial de lucro, mas altos benefícios sociais; é necessário investimento público para apoiá-la.",A pesquisa voltada para os pobres deve se concentrar apenas na agricultura orgânica.,C,True,0.0023122939746826887,0.003106675110757351,0.9155292510986328,0.017532965168356895
+"A desnutrição aguda grave em crianças pequenas é definida como:
+",Escore Z de peso-para-idade <-3,Escore Z de altura-para-idade <-3 e edema,Escore Z de altura-para-idade <-3 ou escore Z de peso-para-altura <-3 ou edema,Escore Z de altura-para-idade <-3 ou escore Z de peso-para-idade <-3 ou edema,C,True,0.0068191164173185825,0.015125205740332603,0.46924257278442383,0.4341026246547699
+"Quais são os principais metabolitos do metabolismo do álcool?
+","Acetaldeído, acetato,","Piruvato, beta-hidroxibutirato,","Acetil-CoA, lipídios,","Acetona, lactato",A,True,0.6767736673355103,0.019169500097632408,0.025293849408626556,0.03929651901125908
+"A energia que é despendida em ficar de pé em uma mesa de escritório, caminhar até um arquivo, e outras atividades relacionadas a emprego de escritório é referida como o seguinte componente de gasto energético:
+",Termogênese de atividade não-exercício (NEAT),Termogênese de atividade de exercício estruturado (voluntário),Gasto energético de atividade física (não-descanso),Taxa metabólica basal,A,True,0.9486814737319946,0.008861551061272621,0.004802601411938667,0.0032887610141187906
+"A maioria dos agricultores de países em desenvolvimento estão envolvidos em produção de subsistência ou comercial?
+",Quase todos são agricultores de subsistência.,"Muito poucos se envolvem em produção de subsistência, em vez disso vendendo quase todo o seu produto no mercado.",Virtualmente todos os pequenos produtores se engajam em alguma auto-provisão e vendas no mercado.,37% estão envolvidos em produção pura de subsistência.,C,False,0.24234871566295624,0.2969505488872528,0.18967606127262115,0.19414928555488586
+"Qual das seguintes afirmações sobre a síntese de proteínas está correta?
+",Toda a informação no DNA codifica proteínas,O mRNA formado pela transcrição de uma região do DNA contém apenas informações para a proteína a ser sintetizada.,Ambas as fitas de DNA são transcritas para formar mRNA.,O RNA formado pela transcrição do DNA passa por splicing e outras modificações para formar o mRNA.,D,True,0.05016915127635002,0.2847457826137543,0.20036891102790833,0.37739381194114685
+"Qual das seguintes opções está mais próxima da quantidade de retinol formada a partir de ß-caroteno?
+",2 mol de retinol / mol de ß-caroteno,1 mol de retinol / mol de ß-caroteno,"0,15 mol de retinol / mol de ß-caroteno","0,1 mol de retinol / mol de ß-caroteno",C,False,0.11510591208934784,0.27792489528656006,0.1863889843225479,0.18452975153923035
+"Da lista de microrganismos orais, qual é o principal responsável pelo início da cárie dentária?
+",Estreptococos mutans,bifidobactérias,Lactobacilos,P. gingivalis,A,True,0.7326629161834717,0.0046868291683495045,0.009242271073162556,0.1975707709789276
+"Qual das afirmações sobre a fase oral da digestão está INCORRETA?
+",Aproximadamente 2% do conteúdo energético dos alimentos são gastos durante a mastigação e a deglutição.,A deglutição envolve a contração e relaxamento de pelo menos 14 grupos de músculos em cerca de 10 segundos em indivíduos saudáveis,O biofilme que cobre o esmalte dentário contém várias enzimas salivares e bacterianas,A amilase salivar digere o filme de dextrano no esmalte dentário formado a partir do açúcar da dieta,D,False,0.30539900064468384,0.16736654937267303,0.21588601171970367,0.22822993993759155

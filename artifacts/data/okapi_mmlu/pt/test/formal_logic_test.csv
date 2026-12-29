@@ -1,0 +1,279 @@
+"Identifique a conclusão do seguinte argumento. É difícil não verificar em nossos pares a mesma inteligência enfraquecida devido às emoções que observamos em nossos pacientes cotidianos. A arrogância de nossa consciência, que em geral pertence aos mecanismos de defesa mais fortes, bloqueia os complexos inconscientes. Por causa disso, é difícil convencer as pessoas do inconsciente e, por sua vez, ensiná-las o que contradiz seu conhecimento consciente. (Sigmund Freud, The Origin and Development of Psychoanalysis)",É difícil não verificar em nossos pares a mesma inteligência enfraquecida devido às emoções que observamos em nossos pacientes cotidianos.,"A arrogância de nossa consciência, que em geral pertence aos mecanismos de defesa mais fortes, bloqueia os complexos inconscientes.","Por causa disso, é difícil convencer as pessoas do inconsciente e, por sua vez, ensiná-las o que contradiz seu conhecimento consciente.","É difícil convencer as pessoas do inconsciente e, por sua vez, ensiná-las o que contradiz seu conhecimento consciente.",D
+Selecione a melhor tradução para a lógica de predicados. David ensina Chris. (c: Chris; d: David; Txy: x ensina y),Tdc,Tcd,Tcc,dTc,A
+"Selecione a melhor interpretação em inglês da proposição dada, usando a seguinte chave de tradução: Ax: x é um apartamento Hx: x é uma casa Lx: x é grande Bxy: x é maior que y (∃x)[(Ax • Lx) • (∃y)(Hy • Bxy)]",Algumas casas grandes são maiores do que alguns apartamentos.,Algumas casas são maiores do que todos os grandes apartamentos.,Alguns grandes apartamentos são maiores do que algumas casas.,Algumas casas são maiores do que alguns grandes apartamentos.,C
+"Construa uma tabela de verdade completa para o seguinte argumento. Em seguida, usando a tabela de verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresenta um contraexemplo. (Pode haver outros contraexemplos também.)
+~G ⊃ H
+~H / G",Válido,Inválido. Contraexemplo quando G e H são verdadeiros,Inválido. Contraexemplo quando G é verdadeiro e H é falso,Inválido. Contraexemplo quando H é verdadeiro e G é falso,A
+"Use a chave seguinte para traduzir a fórmula de PL dada em frases em inglês natural. 
+A: Marina lê um livro do Percy Jackson. 
+B: Izzy joga Minecraft. 
+C: Emily deixa de trabalhar. 
+D: Russell faz o jantar. 
+E: Ashleigh aparece. 
+(~B • E) ⊃ D","Se não é o caso que Izzy joga Minecraft e Ashleigh aparece, então Russell faz o jantar.","Se ambos Izzy não joga Minecraft e Ashleigh não aparece, então Russell faz o jantar.",Izzy jogando Minecraft e Ashleigh aparecendo implicam que Russell faz o jantar.,Russell fazendo o jantar é uma condição suficiente para Izzy não jogar Minecraft e Ashleigh aparecer.,B
+" Selecione a melhor interpretação em inglês da proposição dada, usando a seguinte chave de tradução: Ax: x é um apartamento Hx: x é uma casa Lx: x é grande Bxy: x é maior que y (∃x)[Hx • (∀y)(Ay ⊃ Bxy)]",Algumas casas são menores do que todos os apartamentos.,Toda casa é maior do que todo apartamento.,Algum apartamento é menor do que todas as casas.,Algumas casas são maiores do que todos os apartamentos.,D
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+~K ≡ L / (K · L) ∨ (K · ~L)",Válido,Inválido. Contraexemplo quando K e L são verdadeiros,Inválido. Contraexemplo quando K é verdadeiro e L é falso,Inválido. Contraexemplo quando L é verdadeiro e K é falso,D
+"Identifique o antecedente da seguinte proposição condicional: Se a universidade não aumentar a ajuda financeira, ou o presidente falha em aprová-la ou o conselho de administração impede isso.",A universidade aumenta a ajuda financeira.,A universidade não aumenta a ajuda financeira.,O conselho de administração impede isso.,O presidente falha em aprová-lo.,B
+"Qual das seguintes proposições é uma consequência imediata (de um passo) em PL das premissas dadas?
+~E ⊃ ~F
+G ⊃ F
+H ∨ ~E
+H ⊃ I
+~I",E ⊃ F,F ⊃ G,H ⊃ ~E,~H,D
+Qual das fórmulas de PL a seguir é a melhor simbolização da seguinte sentença? Todo mundo ama Raymond ou não.,L,~L,L • ~L,L ∨ ~L,D
+Selecione a melhor tradução para a lógica de predicados. Todos os reis são mais sortudos que todos os mendigos. (Kx: x é rei; Px: x é mendigo; Lxy: x é mais sortudo que y),(∀x)[Kx ⊃ (∀y)(Py ⊃ Lxy)],(∀x)[Kx ⊃ (∀y)(Lxy ⊃ Py)],(∀x)(∀y)[(Kx • Py) ⊃ Lyx],(∀x)[(Kx • (∀y)(Py)) ⊃ Lxy],A
+"Construa uma tabela-verdade completa para os seguintes pares de proposições. Em seguida, usando as tabelas verdade, determine se as declarações são logicamente equivalentes ou contraditórias. Se não forem, determine se são consistentes ou inconsistentes. Justifique suas respostas.
+(~M ⊃ ~N) ∨ (O ≡ N) e (~M · N) · [(~O ∨ ~N) · (O ∨ N)]",Logicamente equivalentes,Contraditórias,"Nem logicamente equivalentes nem contraditórias, mas consistentes",Inconsistentes,B
+"Qual das seguintes proposições é uma consequência imediata (de um passo) em LP das premissas dadas?
+E ⊃ ~F
+~F ⊃ G
+~G",E ⊃ F,F ⊃ G,G ⊃ E,~~F,D
+"Use tabelas-verdade indiretas para determinar se o seguinte argumento é válido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+E ⊃ (F ∨ ~G)
+F ⊃ (~E ∨ ~G) / ~(E ≡ F)",Válido,"Inválido. Contraexemplo quando E, F e G são verdadeiros",Inválido. Contraexemplo quando E e F são verdadeiros e G é falso,"Inválido. Contraexemplo quando E, F e G são falsos",C
+"Utilize tabelas de verdade indiretas para determinar se o seguinte argumento é válido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+H ≡ (~I ∨ J)
+H ∨ ~J / ~I",Válido,"Inválido. Contraexemplo quando H, I e J são falsos",Inválido. Contraexemplo quando H e I são verdadeiros e J é falso,Inválido. Contraexemplo quando I é verdadeiro e H e J são falsos,D
+Selecione a melhor tradução para a lógica de predicados. Alguns bombeiros resgatam vítimas do perigo. (Dx: x é perigo; Fx: x é um bombeiro; Vx: x é uma vítima; Rxyz: x resgata y do z),(∃x){Fx • (∀y)[Dy ⊃ (∃z)(Vz • Rxyz)]},(∃x){Fx • (∃y)[Vy • (∃z)(Dz • Rxyz)]},(∃x){Fx • (∃y)(∃z)[(Vy • Dz) • Rxzy]},(∀x){Fx ⊃ (∃y)[Vy . (∃z)(Dz • Rxyz)]},B
+"Identifique o antecedente da seguinte proposição condicional: A universidade aumenta a mensalidade se, e somente se, tanto o governador aprovar quanto o conselho administrativo recomendá-lo.",A universidade aumenta a mensalidade.,O governador aprova isso.,O conselho administrativo o recomenda.,Nenhum dos acima,D
+Selecione a melhor tradução em lógica de predicados. Todos os planetas são menores que Júpiter. (j: Júpiter; Px: x é um planeta; Sxy: x é menor que y),(∃x)(Px • Sxj),(∀x)(Px • Sxj),(∀x)(Px ⊃ Sjx),(∀x)(Px ⊃ Sxj),D
+Selecione a melhor tradução para lógica de predicado. José apresenta Wilma a Kevin. (j: José; k: Kevin; w: Wilma; Ixyz: x apresenta y a z),Iwkj,Ijwk,Iwjk,Ijkw,B
+Selecione a melhor tradução para a lógica de predicados: Nenhum artefato é uma pessoa.,~Pa,(∀x)(Ax ⊃ ~Px),~Ap,(∀x)(Ax • ~Px),B
+"Construa uma tabela verdade completa para o seguinte argumento. Então, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+P ⊃ Q
+Q · R / ~P · R",Válido,"Inválido. Contraexemplo quando P, R e Q são verdadeiros",Inválido. Contraexemplo quando P e Q são verdadeiros e R é falso,Inválido. Contraexemplo quando R e Q são verdadeiros e P é falso,B
+Selecione a melhor tradução para a lógica de predicados. Marco se move da Itália para a Espanha. (i: Itália; m: Marco; s: Espanha; Mxyz: x se move de z para y),Msim,Mmis,Mims,Mmsi,D
+"Selecione a melhor interpretação em inglês da proposição dada, usando a seguinte chave de tradução: Ax: x é um apartamento Hx: x é uma casa Lx: x é grande Bxy: x é maior que y (∀x){Ax ⊃ (∀y)[(Hy • Ly) ⊃ ∼Bxy]}",Todos os apartamentos não são maiores do que alguma casa grande.,Nenhum apartamento é maior do que alguma casa grande.,Todas as casas grandes não são maiores do que algum apartamento.,Nenhuma casa grande é maior do que todos os apartamentos.,B
+"Construir uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determinar se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+J ≡ ~K
+J ∨ L
+~K / L",Válido,Inválido. Contraexemplo quando J e K são verdadeiros e L é falso,Inválido. Contraexemplo quando J é verdadeiro e K e L são falsos,Inválido. Contraexemplo quando K é verdadeiro e J e L são falsos,C
+"Qual das fórmulas de PL a seguir é a melhor simbolização da seguinte frase?
+Pablo irá à loja se, e somente se, seu irmão o levar e pagar o combustível.",(P ≡ D) ≡ G,(D • G) ⊃ P,P ⊃ (D • G),P ≡ (D • G),D
+"Use tabelas de verdade indiretas para determinar se cada conjunto de proposições é consistente. Se o conjunto for consistente, escolha uma opção com uma valoração consistente. (Pode haver outras valorações consistentes.)
+D ≡ E
+F ∨ D
+~E · ~F",Inconsistente,"Consistente. Valoração consistente quando D, E e F são verdadeiros",Consistente. Valoração consistente quando D e E são verdadeiros e F é falso,Consistente. Valoração consistente quando D e F são verdadeiros e E é falso,A
+"Qual das fórmulas de PL abaixo é o melhor simbolização da seguinte sentença?
+O restaurante serve torta ou cheesecake ou sorvete para sobremesa.",P ∨ (C ∨ I),(P ∨ C) ∨ I,P ∨ C ∨ I,Opções A e B,D
+"Qual das fórmulas PL a seguir é a melhor simbolização da seguinte sentença?
+Se Beth anda de bicicleta, ela chega ao trabalho mais cedo.",B ⊃ W,W ⊃ B,B ≡ W,Ambos A e B,A
+Selecione a melhor tradução para lógica de predicados: Ou Taylor ou Eric é um garoto de latte.,Lt ∨ Le,Lx ∨ Ly,tL ∨ eL,Tl ⊃ El,A
+"Use a tabela de verdade indireta para determinar se o seguinte argumento é válido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+E ⊃ F
+G ⊃ ~F / ~G ∨ ~E",Válido,"Inválido. Contraexemplo quando E, F e G são verdadeiros",Inválido. Contraexemplo quando E e G são verdadeiros e F é falso,Inválido. Contraexemplo quando F e G são verdadeiros e E é falso,A
+"Use tabelas de verdade indireta para determinar se cada conjunto de proposições é consistente. Se o conjunto for consistente, escolha uma opção com uma valoração consistente. (Pode haver outras valorações consistentes.)
+A ⊃ (~B ∨ C)
+C ⊃ D
+A ∨ (B · ~D)
+A ≡ (B ⊃ D)",Inconsistente,Consistente. Valoração consistente quando A e D são verdadeiros e B e C são falsos,"Consistente. Valoração consistente quando A, B e D são verdadeiros e C é falso",Consistente. Valoração consistente quando C e D são verdadeiros e A e B são falsos,B
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+M ∨ N
+~M · O / N",Válido,Inválido. Contraexemplo quando M e O são verdadeiros e N é falso,Inválido. Contraexemplo quando M é verdadeiro e O e N são falsos,Inválido. Contraexemplo quando O é verdadeiro e M e N são falsos,A
+"Qual das seguintes proposições é uma consequência imediata (de um passo) na Lógica Proposicional das premissas dadas?
+U ⊃ W
+W ⊃ (X ≡ ~Y)
+(X ≡ ~Y) ⊃ Z
+~Z",U ⊃ Z,U ∨ W,~W,~(X ≡ ~Y),D
+"Identifique o antecedente da seguinte proposição condicional: Se as Abelhas não vencerem o seu primeiro jogo, então tanto os Tamanduás quanto os Esquilos vencem seus primeiros jogos.",Os Tamanduás vencem seu primeiro jogo.,As Abelhas não vencem seu primeiro jogo.,Os Esquilos vencem seu primeiro jogo.,Tanto os Tamanduás quanto os Esquilos vencem seus primeiros jogos.,B
+Selecione a melhor tradução para lógica de predicados. Holly ama Fran. (f: Frances; h: Holly; Lxy: x ama y),hLf,fLh,Lfh,Lhf,D
+"Use tabelas de verdade indiretas para determinar se o seguinte argumento é válido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+P ⊃ (Q ∨ R)
+(Q · S) ⊃ ~P
+~(~Q ∨ R) / ~P",Válido,"Inválido. Contraexemplo quando P, Q, R e S são verdadeiros",Inválido. Contraexemplo quando P e Q são verdadeiros e R e S são falsos,"Inválido. Contraexemplo quando P, R e S são verdadeiros e Q é falso",C
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+T ∨ U
+W · T / U",Válido,Inválido. Contraexemplo quando T e W são verdadeiros e U é falso,Inválido. Contraexemplo quando T é verdadeiro e W e U são falsos,Inválido. Contraexemplo quando W é verdadeiro e T e U são falsos,B
+Identifique o antecedente da seguinte proposição condicional: A universidade aumenta a matrícula se tanto o governador aprova quanto o conselho de administração recomenda.,A universidade aumenta a matrícula.,O governador aprova.,O conselho de administração recomenda.,O governador aprova e o conselho de administração recomenda.,D
+"Identificar o antecedente da seguinte proposição condicional: O restaurante não tem ervilhas, então em vez disso eles servem milho e batatas.",O restaurante tem ervilhas.,O restaurante não tem ervilhas.,O restaurante serve milho.,O restaurante serve batatas.,B
+Selecione a melhor tradução para a lógica de predicados. Todos os feijões de gelatina são mais doces do que todas as frutas. (Fx: x é uma fruta; Jx: x é um feijão de gelatina; Sxy: x é mais doce do que y),(∀x)[Fx ⊃ (∀y)(Jy ⊃ Sxy)],(∀x)(∀y)[(Fx • Jy) • Sxy],(∀x)(∀y)[Sxy ⊃ (Fy • Jx)],(∀x)[Jx ⊃ (∀y)(Fy ⊃ Sxy)],D
+"Identificar a conclusão do seguinte argumento. Que o mundo é a minha ideia é uma verdade válida para todas as criaturas vivas, embora só o homem possa contemplá-la. Ao fazê-lo, ele atinge a sabedoria filosófica. Nenhuma verdade é mais absolutamente certa do que aquela de que tudo o que existe para conhecimento e, portanto, este mundo é apenas objeto em relação ao sujeito, percepção de um percebedor. O mundo é uma ideia. (Arthur Schopenhauer, O mundo como vontade e representação)",O mundo é uma ideia.,"Que o mundo é a minha ideia é uma verdade válida para todas as criaturas vivas, embora só o homem possa contemplá-la.","Ao fazê-lo, ele atinge a sabedoria filosófica.","Nenhuma verdade é mais absolutamente certa do que aquela de que tudo o que existe para conhecimento e, portanto, este mundo é apenas objeto em relação ao sujeito, percepção de um percebedor.",A
+Selecione a melhor tradução em lógica de predicados. Leo é mais alto que Cathy. (c: Cathy; l: Leo; Txy: x é mais alto que y),Tlc,Tcl,lTc,cTl,A
+"Construa uma tabela verdade completa para os seguintes pares de proposições. Em seguida, usando as tabelas verdade, determine se as afirmações são logicamente equivalentes ou contraditórias. Caso não sejam, determine se são consistentes ou inconsistentes. Justifique suas respostas.
+C ⊃ (D ∨ C) e C · ~D",Logicamente equivalentes,Contraditórias,"Nem logicamente equivalentes nem contraditórias, mas consistentes",Inconsistentes,C
+"Construa uma tabela verdade completa para os seguintes pares de proposições. Em seguida, usando as tabelas verdade, determine se as afirmações são logicamente equivalentes ou contraditórias. Se não forem, determine se são consistentes ou inconsistentes. Justifique suas respostas.
+~O ⊃ P e O ∨ P",Logicamente equivalente,Contraditório,"Nem logicamente equivalente nem contraditório, mas consistente",Inconsistente,A
+"Use tabelas de verdade indiretas para determinar se o seguinte argumento é válido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+(T · ~U) ⊃ ~W
+~W ⊃ X
+~Z ⊃ W
+~(X · Z) / T ⊃ U",Válido,"Inválido. Contraexemplo quando T, X e Z são verdadeiros e U e W são falsos","Inválido. Contraexemplo quando T e X são verdadeiros e U, W e Z são falsos","Inválido. Contraexemplo quando T, W e Z são verdadeiros e U e X são falsos",A
+"Selecione a melhor tradução em lógica de predicados: Cecilia parte meu coração se, e somente se, Maria é um problema ou uma garota.",Bc ≡ (Pm ∨ Gm),Bc ≡ (Pm • Gm),Bc ⊃ (Pm ∨ Gm),Cb ⊃ (Pm • Gm),A
+"Selecione a melhor tradução em lógica de predicados: Se Delilah está em Nova York, então Juana está em Bogotá ou Layla está em San Juan.",Nd ⊃ (Bj • Sl),Dn ≡ (Bx • Ly),Nd ≡ (Bj • Sl),Nd ⊃ (Bj ∨ Sl),D
+"Use a seguinte chave para traduzir a fórmula fornecida da Lógica Proposicional para frases naturais em inglês.
+A: Marina lê um livro do Percy Jackson.
+B: Izzy joga Minecraft.
+C: Emily para de trabalhar.
+D: Russell faz o jantar.
+E: Ashleigh aparece.
+~(A ⊃ B) • (B ⊃ ~E)","Não é o caso que Marina lendo um livro do Percy Jackson implica que Izzy joga Minecraft, mas Izzy jogando Minecraft implica que Ashleigh não aparece.","Se Marina não ler um livro do Percy Jackson, então Izzy joga Minecraft, o que implica que Ashleigh não aparece.","A leitura de Marina de um livro do Percy Jackson não implica que Izzy jogue Minecraft, mas Izzy joga Minecraft desde que Ashleigh não apareça.","Não é verdade que Marina lê um livro do Percy Jackson somente quando Izzy joga Minecraft, mas Izzy joga Minecraft somente quando Ashleigh aparece.",A
+"Use tabelas de verdade indiretas para determinar se o argumento seguinte é válido. Em caso de ser inválido, escolha uma opção que apresente um contraexemplo. (Também podem existir outros contraexemplos.)
+(A ∨ B) ⊃ C
+C ⊃ ~D / D ⊃ A",Válido,"Inválido. Contraexemplo: B, C e D são verdadeiros e A é falso",Inválido. Contraexemplo: B e D são verdadeiros e A e C são falsos,"Inválido. Contraexemplo: A, B e C são falsos e D é verdadeiro",D
+"Selecione a melhor interpretação em inglês dos argumentos fornecidos na lógica de predicados.
+Dh ⊃ ~Pt
+(∀x)Px ∨ (∀x)Mx
+~Mb	/ ~Dh","Se minha dor de cabeça é um estado dualista, então sua coceira não é um estado físico. Tudo é físico ou mental. Mas meu dedo do pé quebrado não é um estado mental. Então minha dor de cabeça não é um estado dualista.","Se minha dor de cabeça é um estado dualista, então sua coceira não é um estado físico. Tudo é físico ou mental. Mas meu dedo do pé quebrado não é um estado mental. Então minha dor de cabeça não é um estado dualista.","Se minha dor de cabeça é um estado dualista, então sua coceira não é um estado físico. Se tudo é físico, então tudo é mental. Mas meu dedo do pé quebrado não é um estado mental. Então minha dor de cabeça não é um estado dualista.","Se minha dor de cabeça é um estado dualista, então sua coceira não é um estado físico. Tudo é físico ou mental. Mas meu dedo do pé quebrado não é um estado mental. Então minha dor de cabeça não é um estado dualista.",B
+"Qual das seguintes proposições é uma consequência imediata (de um passo) em LP das premissas dadas?
+A ⊃ (B • C)
+~(B • C)
+A ∨ (D ∨ B)",A,~A,B,~B,B
+"Qual das seguintes proposições é uma consequência imediata (de um passo) na PL das premissas fornecidas?
+(N ⊃ ~O) ⊃ (O ∨ Q)
+P ⊃ (N ⊃ ~O)
+N ⊃ P",P,N ⊃ ~O,O ∨ Q,~P,A
+Selecione a melhor tradução em lógica de predicados. A Terra não é maior que Júpiter. (e: Terra; j: Júpiter; Bxy: x é maior que y),~Bje,Bej,Bje~,~Bej,D
+Identifique o antecedente da seguinte proposição condicional: A vitória dos Bees no seu primeiro jogo é necessária para que ou os Aardvarks ou os Chipmunks não vençam o seu primeiro jogo.,Os Aardvarks não vencem o seu primeiro jogo.,Os Bees vencem o seu primeiro jogo.,Os Chipmunks não vencem o seu primeiro jogo.,Ou os Aardvarks ou os Chipmunks não vencem o seu primeiro jogo.,D
+Identifique o antecedente da seguinte proposição condicional: As Abelhas ganham seu primeiro jogo apenas se os Aardvarks ou os Chipmunks não ganharem seus primeiros jogos.,Os Aardvarks não vencem seu primeiro jogo.,As Abelhas vencem seu primeiro jogo.,Os Chipmunks não vencem seu primeiro jogo.,Os Aardvarks ou os Chipmunks não vencem seus primeiros jogos.,B
+Selecione a melhor tradução para lógica de predicados: Alguns atletas não se machucam.,~Ia,(∃x)(Ax • ~Ix),~Ai,(∃x)(Ix ∨ ~Ax),B
+"Construa uma tabela de verdade completa para os pares de proposições a seguir. Em seguida, usando as tabelas de verdade, determine se as afirmações são logicamente equivalentes ou contraditórias. Se nenhum dos dois, determine se são consistentes ou inconsistentes. Justifique suas respostas. 
+I ≡ ~H e ~(~I ≡ H)",Logicamente equivalente,Contraditório,"Nem logicamente equivalente nem contraditório, mas consistente",Inconsistente,B
+"Use tabelas de verdade indiretas para determinar se cada conjunto de proposições é consistente. Se o conjunto for consistente, escolha uma opção com uma valoração consistente. (Pode haver outras valorações consistentes.)
+(T ⊃ U) ⊃ (W ⊃ U)
+T ⊃ ~(U ⊃ X)
+(T ⊃ ~X) ⊃ W",Inconsistente,"Consistente. Valoração consistente quando U, W e X são verdade e T é falsa",Consistente. Valoração consistente quando W e X são verdade e T e U são falsas,Consistente. Valoração consistente quando T e U são verdade e W e X são falsas,B
+"Selecione a melhor tradução para a lógica de predicados: Caroline é doce se, e somente se, Janet está noiva de Brad.",Cs ⊃ Ej,Sc ≡ Ej,sC ≡ eJ,Sx ≡ Jy,B
+"Qual das fórmulas dadas da PL é o melhor simbolização da seguinte frase?
+Ou a importação de carne da Inglaterra é uma condição suficiente para que a França subsidie a agricultura, ou a China não promove direitos humanos quando e somente quando a África do Sul fornece diamantes.",(E ⊃ F) ∨ (~C ⊃ S),(F ⊃ E) ∨ (S ⊃ ~C,(E ⊃ F) ∨ ~(S ≡ C),(E ⊃ F) ∨ (~C ≡ S),D
+"Use a seguinte chave para traduzir a fórmula dada de PL em frases naturais em inglês.
+A: Marina lê um livro de Percy Jackson.
+B: Izzy joga Minecraft.
+C: Emily para de trabalhar.
+D: Russell faz jantar.
+E: Ashleigh passa por aqui.
+(~A ∨ ~B) ⊃ C","Se nem Marina lê um livro de Percy Jackson, nem Izzy joga Minecraft, então Emily para de trabalhar.","Se não é o caso de Marina ler um livro de Percy Jackson e Izzy jogar Minecraft, então Emily para de trabalhar.","Qualquer que seja a situação, se Marina não estiver lendo um livro de Percy Jackson ou se Izzy não estiver jogando Minecraft, então Emily para de trabalhar.",Emily parando de trabalhar é uma condição suficiente para Marina não estar lendo um livro de Percy Jackson ou Izzy não estar jogando Minecraft.,C
+"Identifique a conclusão do seguinte argumento. Existem aqueles que usam variáveis de predicado; os valores dessas variáveis são atributos. Predicados são desejados em todas as sentenças, independentemente de haver atributos para se referir. O predicado fictício 'F' é geralmente desejado para fins expositivos. Se vamos quantificar os atributos e nos referirmos a eles, então a clareza é servida usando variáveis reconhecíveis e nomes distintos para esses propósitos e não misturando-os com os predicados. (Quine, Filosofia da Lógica)",Existem aqueles que usam variáveis de predicado; os valores dessas variáveis são atributos.,"Predicados são desejados em todas as sentenças, independentemente de haver atributos para se referir.",O predicado fictício 'F' é geralmente desejado para fins expositivos.,"Se vamos quantificar os atributos e nos referirmos a eles, então a clareza é servida usando variáveis reconhecíveis e nomes distintos para esses propósitos e não misturando-os com os predicados.",D
+"Use a seguinte chave para traduzir a fórmula dada de PL para frases em inglês natural:
+A: Marina lê um livro de Percy Jackson.
+B: Izzy joga Minecraft.
+C: Emily para de trabalhar.
+D: Russell faz o jantar.
+E: Ashleigh faz uma visita.
+~C ∨ D","Se Emily não para de trabalhar, então Russell faz o jantar.","Emily para de trabalhar, a menos que Russell faça o jantar.","Emily para de trabalhar, a menos que Russell não faça o jantar.","Emily não para de trabalhar, a menos que Russell faça o jantar.",D
+Selecione a melhor tradução para a lógica de predicados: Abdul e Cleopatra são egípcios.,Ea • Ec,Ea • c,Ae ∨ Ce,Ex • Ey,A
+Selecione a melhor tradução para lógica de predicados: Sheena é uma roqueira punk.,Sx,xS,sP,Ps,D
+Selecione a melhor tradução em lógica proposicional. Kevin é apresentado a José por Wilma. (j: José; k: Kevin; w: Wilma; Ixyz: x apresenta y a z),Iwjk,Ijkw,Ikjw,Iwkj,D
+"Selecione a melhor tradução para a lógica de predicados: Se Eileen toca violino, então Sherri canta.",Fe ∨ Ss,eF ⊃ Ss,Fe ∨ Es,Fe ⊃ Ss,D
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+~C ⊃ D
+D ⊃ C / C",Válido,Inválido. Contraexemplo quando C e D são verdadeiros,Inválido. Contraexemplo quando C é verdadeiro e D é falso,Inválido. Contraexemplo quando D é verdadeiro e C é falso,A
+Selecione a melhor tradução em lógica de predicados: Alguns garças-azuis migram.,(∀x)[(Hx • Bx) • Mx],(∃x)[(Hx • Bx) ⊃ Mx],(∀x)[(Hx • Bx) ⊃ Mx],(∃x)[(Hx • Bx) • Mx],D
+"Selecione a melhor interpretação em inglês dos argumentos dados na lógica de predicados.
+(∃x)(Cx • Ox)
+(∀x)[(~Cx ⊃ ~Bx) ⊃ ~Og]	/ ~Og","Alguns cookies têm aveia. Se algo não é um cookie, isso significa que não tem gotas de chocolate, então esse cookie não tem aveia. Assim, este cookie não tem aveia.","Alguns cookies têm aveia. Se algo não é um cookie e não tem gotas de chocolate, não tem aveia. Então, esse cookie não tem aveia.","Alguns cookies têm aveia. Se algo não tem aveia, então não é um cookie e não tem gotas de chocolate. Então, esse cookie não tem aveia.","Alguns cookies têm aveia. Se algo não tem gotas de chocolate, isso quer dizer que não é um cookie, então não tem aveia. Assim, este cookie não tem aveia.",A
+"Identifica a conclusão do seguinte argumento. Toda a psicologia ficou presa em preconceitos morais e medos. Ninguém chegou perto de entendê-la como o desenvolvimento da vontade de poder. No entanto, se uma pessoa sequer começar a considerar os efeitos do ódio, inveja, cobiça e da luxúria pelo poder como condições de vida e, além disso, como fatores essenciais para a economia geral da vida, ela começará a ficar enjoada. Nesse ponto, ela começa a se perder e a navegar sobre a moralidade. Assim, a psicologia se torna novamente o caminho para problemas fundamentais. (Friedrich Nietzsche, Além do Bem e do Mal)",Toda a psicologia ficou presa em preconceitos morais e medos.,Ninguém chegou perto de entendê-la como o desenvolvimento da vontade de poder.,"Se uma pessoa sequer começar a considerar os efeitos do ódio, inveja, cobiça e da luxúria pelo poder como condições de vida e, além disso, como fatores essenciais para a economia geral da vida, ela começará a ficar enjoada.",A psicologia se torna novamente o caminho para problemas fundamentais.,D
+"Use as tabelas de verdade indiretas para determinar se cada conjunto de proposições é consistente. Se o conjunto é consistente, escolha uma opção com uma valuação consistente. (Pode haver outras valuações consistentes.)
+~N ≡ (O · P)
+~O ⊃ Q
+N · ~Q",Inconsistente,"Consistente. Valuation consistente quando N, O e P são verdadeiros e Q é falso",Consistente. Valuation consistente quando N e O são verdadeiros e P e Q são falsos,Consistente. Valuation consistente quando N e P são verdadeiros e O e Q são falsos,C
+Qual das fórmulas de PL a seguir é a melhor simbolização da seguinte sentença? Uma pessoa é considerada ter morado com você durante todo o presente ano se a pessoa nasceu ou morreu no presente ano e sua casa era a casa desta pessoa durante todo o tempo em que esta pessoa estava viva. ,[(B ∨ D) • H] ⊃ L,[L ⊃ (B ∨ D)] • H,L ⊃ [(B ∨ D) • H],(B ∨ D • H) ⊃ L,A
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+(O ≡ P) ∨ P / P ∨ ~O",Válido,Inválido. Contraexemplo quando O e P são verdadeiros,Inválido. Contraexemplo quando O é verdadeiro e P é falso,Inválido. Contraexemplo quando P é verdadeiro e O é falso,A
+Selecione a melhor tradução em lógica de predicados: Leroy é ruim apenas se DJ Khaled gritar seu nome.,Sk ≡ Bl,Bl ≡ Sk,Bx ⊃ Sy,Bl ⊃ Sk,D
+"Qual das seguintes fórmulas da Lógica Proposicional é a melhor simbolização da seguinte sentença?
+Se George se matricular ou Harry se matricular, então Ira não se matricula.",(G ⊃ H) ∨ I,(G ∨ H) ⊃ I,(G ⊃ H) ∨ ~I,(G ∨ H) ⊃ ~I,D
+"Selecione a melhor tradução em lógica de predicados: Ms. Jackson me emprestou algum açúcar, mas nem Janet nem Latoya o fez.",Lm ∨ ~(Jl ∨ Ll),Lm • ~(Lj • Ll),Lm • ~(Lj ∨ Ll),Lm ∨ ~(Lj • Ll),C
+Selecione a melhor tradução em lógica de predicados. Algumas animais são negligenciados por pessoas cruéis. (Ax: x é um animal; Cx: x é cruel; Px: x é uma pessoa; Nxy: x negligencia y),(∃x)[(Ax • Cx) • (∃y)(Py • Nyx)],(∃x)[(Cx • Px) • (∃y)(Ay • Nxy)],(∃x)[(Ax • Px) • (∃y)(Cy • Nxy)],(∃x)(∃y){[(Ax • Cy) • Py] • Nxy)]},B
+"Use tabelas-verdade indiretas para determinar se cada conjunto de proposições é consistente. Se o conjunto for consistente, escolha uma opção com uma valoração consistente. (Pode haver outras valorações consistentes.)
+(E ⊃ F) ⊃ G
+(~E ∨ F) ≡ (H ∨ I)
+I ⊃ (J ⊃ ~H)
+~G ⊃ ~J",Inconsistente,"Consistente. Valoração consistente quando E é verdadeira e F, G, H, I e J são falsas","Consistente. Valoração consistente quando E e H são verdadeiras e F, G, I e J são falsas","Consistente. Valoração consistente quando E e I são verdadeiras e F, G, H e J são falsas",B
+Selecione a melhor tradução para a lógica de predicados: Alguns alunos trabalham duro.,(∃x)(Wx ∨ Sx),(∃x)(Sx ∨ Wx),(∃x)(Sx • Wx),(∃x)(Sx ⊃ Wx),C
+"Qual das fórmulas de PL fornecidas é a melhor simbolização da seguinte sentença?
+Ou a importação de carne da Inglaterra não é uma condição necessária para o subsídio da agricultura da França, ou a China promove os direitos humanos se a África do Sul fornecer diamantes.",(~F ⊃ E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ S),(~F ⊃ E) ∨ (C ≡ S),~(F ⊃ E) ∨ (S ⊃ C),D
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+~ A · ~ B
+(A ∨ C) ∨ B / C",Válido,Inválido. Contraexemplo quando A e B são verdadeiros e C é falso,Inválido. Contraexemplo quando A é verdadeiro e B e C são falsos,Inválido. Contraexemplo quando B é verdadeiro e A e C são falsos,A
+Selecione a melhor tradução em lógica de predicados. Todos os pássaros vivem em algum ninho. (Bx: x é um pássaro; Nx: x é um ninho; Lxy: x vive em y),(∀x)(∀y)[(Bx • Ny) ⊃ Lxy],(∀x)[Bx ⊃ (∃y)(Ny • Lxy)],(∀x)[(∃y)(Ny • Bx) ⊃ Lxy],(∀x)(∃y)[(Bx • Ny) ⊃ Lxy],B
+"Identifique a conclusão do seguinte argumento. A teoria utilitarista é constrangedora pela possibilidade de monstros de utilidade. Um monstro de utilidade obtém ganhos enormes em utilidade, maiores do que a utilidade perdida pelos sacrifícios dos outros. Os sacrifícios até mesmo de um grande número de outras pessoas são superados pelos ganhos do monstro de utilidade. A teoria parece exigir que todos nós sejamos sacrificados na boca do monstro para aumentar a utilidade total. (Robert Nozick, Anarquia, Estado e Utopia)",A teoria utilitarista é constrangedora pela possibilidade de monstros de utilidade.,Um monstro de utilidade obtém ganhos enormes em utilidade.,Um monstro de utilidade obtém ganhos em utilidade maiores do que a utilidade perdida pelos sacrifícios dos outros.,Os sacrifícios até mesmo de um grande número de outras pessoas são superados pelos ganhos do monstro de utilidade.,A
+"Use a seguinte chave para traduzir a fórmula dada de PL em frases naturais em inglês.
+A: Marina lê um livro de Percy Jackson.
+B: Izzy joga Minecraft.
+C: Emily para de trabalhar.
+D: Russell prepara o jantar.
+E: Ashleigh passa por aqui.
+(A ∨ ~E) ≡ (D • ~B)",Ler um livro de Percy Jackson pela Marina ou Ashleigh não passar aqui são condições necessárias para tanto Russell preparar o jantar quanto Izzy não jogar Minecraft.,Ler um livro de Percy Jackson pela Marina ou Ashleigh não passar aqui é uma condição necessária e suficiente para Russell preparar o jantar e Izzy jogar Minecraft.,"Marina lê um livro de Percy Jackson a menos que Ashleigh passe por aqui se, e somente se, tanto Russell preparar o jantar quanto Izzy não jogar Minecraft.","Ler um livro de Percy Jackson pela Marina ou Ashleigh não passar por aqui se, e somente se, tanto Russell preparar o jantar quanto Izzy não jogar Minecraft.",D
+"Qual das fórmulas de PL a seguir representa melhor a sentença 'Brittany gosta de peixes e lagartos, mas não de gatos.'?",F • L • ~C,(F • L) • ~C,(F • L) ∨ ~C,C • (F • L),B
+"Qual das fórmulas de PL mostradas é a melhor simbolização da seguinte sentença?
+Se Harry se matricular ou George não se matricular, então Jim se matricula.",H ∨ (~G ⊃ J),~(H ∨ G) ⊃ J,(H ∨ ~G) ⊃ J,(H ⊃ ~G) ∨ J,C
+"Construa uma tabela verdade completa para o argumento a seguir. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+~X ⊃ Y
+Y ⊃ Z
+~Z / ~X",Válido,"Inválido. Contraexemplo quando X, Y e Z são verdadeiros",Inválido. Contraexemplo quando Y e Z são verdadeiros e Z é falso,Inválido. Contraexemplo quando X é verdadeiro e Y e Z são falsos,D
+Selecione a melhor tradução em lógica de predicados. Algumas pessoas gentis ajudam algumas espécies ameaçadas. (Ex: x está ameaçado; Kx: x é gentil; Px: x é uma pessoa; Sx: x é uma espécie; Hxy: x ajuda y),(∃x){(Kx • Px) • (∃y)[(Ey • Sy) • Hxy]},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hxy},(∃x)(∃y){[(Kx • Sx) • (Ey • Py)] • Hyx},(∃x)(∃y){[(Kx • Px) • (Ey • Sy)] ⊃ Hxy},A
+"Selecione a melhor interpretação em inglês da proposição dada, usando a seguinte chave de tradução: Ax: x é um apartamento Hx: x é uma casa Lx: x é grande Bxy: x é maior que y (∀x)[Ax ⊃ (∃y)(Hy • Bxy)]",Todo apartamento é maior que alguma casa.,Toda casa é maior que todos os apartamentos.,Toda casa é maior que algum apartamento.,Alguma casa é maior que todo apartamento.,A
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+Q ≡ R
+~(S ∨ Q) / R",Válido,Inválido. Contraexemplo quando Q e S são verdadeiros e R é falso,Inválido. Contraexemplo quando Q é verdadeiro e S e R são falsos,"Inválido. Contraexemplo quando Q, S e R são falsos",D
+Identificar o antecedente da seguinte proposição condicional: A universidade aumenta a mensalidade apenas se tanto o governador aprova quanto o conselho de administração recomenda.,A universidade aumenta a mensalidade.,O governador aprova.,O conselho de administração recomenda.,O governador aprova e o conselho de administração recomenda.,A
+"Qual das seguintes proposições é uma consequência imediata (de um passo) em PL dos premissas fornecidos?
+(A ∨ B) ⊃ (C ∨ D)
+A ∨ B
+~C",~A ∨ ~B,~~C,C ∨ D,(A ∨ B) ⊃ D,C
+"Identifique o antecedente da seguinte proposição condicional: Quando a universidade aumenta a mensalidade, então ou o governador aprova ou o conselho de administração não impede.",A universidade aumenta a mensalidade,O governador aprova,O conselho de administração impede,O conselho de administração não impede,A
+Selecione a melhor tradução em lógica de predicados. Marco não se move da Espanha para a Itália. (i: Itália; m: Marco; s: Espanha; Mxyz: x se move de z para y),~Mmsi,M~mis,~Mmis,M~msi,C
+"Construa uma tabela verdade completa para o argumento a seguir. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+~S ∨ T
+~S · U
+~T ∨ U / T · U",Válido,"Inválido. Contraexemplo quando S, T e U são verdadeiros",Inválido. Contraexemplo quando S e U são verdadeiros e T é falso,Inválido. Contraexemplo quando U é verdadeiro e S e T são falsos,D
+"Qual das fórmulas de PL a seguir melhor simboliza a seguinte sentença?
+Médicos são prestativos a menos que seus pacientes sejam rudes.",H ≡ R,H • R,H ∨ ~R,H ∨ R,D
+"Utilize tabelas indiretas da verdade para determinar se o argumento a seguir é válido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Também podem haver outros contraexemplos.)
+L ⊃ [(M ∨ ~N) ⊃ O]
+(N ⊃ O) ⊃ (~P ⊃ Q)
+R ⊃ ~Q / L ⊃ (R ⊃ P)",Válido,"Inválido. Contraexemplo quando L, M, O, Q e R são verdadeiros e N e P são falsos","Inválido. Contraexemplo quando L, N, O, Q e R são verdadeiros e M e P são falsos","Inválido. Contraexemplo quando L, N e R são verdadeiros e M, O, P e Q são falsos",D
+"Identifique a conclusão do seguinte argumento. O sentido de um termo é suposto determinar sua referência. Mas a referência pode variar sem qualquer diferença no pensamento. Então, os sentidos dos termos devem ser capazes de variar sem variação no pensamento. Então, nossos pensamentos não determinam os significados de nossos termos; significados não estão na cabeça. (Hilary Putnam)",O sentido de um termo é suposto determinar sua referência.,Mas a referência pode variar sem qualquer diferença no pensamento.,A referência pode variar sem qualquer diferença no pensamento.,Nossos pensamentos não determinam os significados de nossos termos; significados não estão na cabeça.,D
+"Construa uma tabela completa de verdade para os pares de proposições a seguir. Em seguida, usando as tabelas de verdade, determine se as afirmações são logicamente equivalentes ou contraditórias. Se nem uma coisa nem outra, determine se elas são consistentes ou inconsistentes. Justifique suas respostas.
+(G ∨ ~H) ⊃ G and ~G ≡ (~H · G)",Logicamente equivalentes,Contraditórias,"Não são logicamente equivalentes nem contraditórias, mas são consistentes",Inconsistentes,C
+"Qual das fórmulas fornecidas na LP é a melhor simbolização da seguinte frase?
+Ou a importação de carne da Inglaterra é uma condição necessária para a França subsidiar a agricultura ou a promoção dos direitos humanos da China não é uma condição suficiente para a África do Sul fornecer diamantes.",(E ≡ F) ∨ ~(C ≡ S),(E ≡ F) ∨ (~C ⊃ S),(E ⊃ F) ∨ ~(C ⊃ S),(F ⊃ E) ∨ ~(C ⊃ S),D
+"Selecione a melhor interpretação em inglês dos argumentos dados na lógica predicativa.
+Wn ∨ Wm
+(∀x)[Lx ⊃ (Dx ⊃ ~Wx)]
+Ln • Dn	/ ~(∀x)~Wx","Ou Nancy ou Marvin estão no trabalho. Todos os advogados não estão no trabalho se estiverem fora para jantar. Nancy é advogada e está fora para jantar. Portanto, nem tudo está sem trabalho.","Ou Nancy ou Marvin estão no trabalho. Todos os advogados saem para jantar se não estiverem no trabalho. Nancy é advogada e está fora para jantar. Portanto, nem tudo está sem trabalho.","Ou Nancy ou Marvin estão no trabalho. Todos os advogados saem para jantar se não estiverem no trabalho. Nancy é advogada e está fora para jantar. Portanto, tudo não está no trabalho.","Ou Nancy ou Marvin estão no trabalho. Todos os advogados não estão no trabalho se estiverem fora para jantar. Nancy é advogada e está fora para jantar. Portanto, tudo não está no trabalho.",A
+"Identifique a conclusão do seguinte argumento. Lembre-se de remover quaisquer indicadores de conclusão. É errado para a sociedade matar um assassino. Isso se segue pelo motivo de que, se um assassino está errado em matar sua vítima, então a sociedade também está errada em matar o assassino. E um assassino está errado em matar sua vítima.",É errado para a sociedade matar um assassino.,"Isso se segue pelo motivo de que, se um assassino está errado em matar sua vítima, então a sociedade também está errada em matar o assassino.","Se um assassino está errado em matar sua vítima, então a sociedade também está errada em matar o assassino.",E um assassino está errado em matar sua vítima.,A
+"Qual das seguintes proposições não é uma consequência imediata (de um passo) em PL das premissas dadas?
+I ⊃ (J ≡ K)
+(J ≡ K) ⊃ (L ∨ M)
+I ⊃ ~L",~L,J ≡ K,I ⊃ (L ∨ M),~L ⊃ (J ≡ K),D
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+I ≡ ~J
+I ∨ J / I",Válido,Inválido. Contraexemplo quando I e J são verdadeiros,Inválido. Contraexemplo quando I é verdadeiro e J é falso,Inválido. Contraexemplo quando J é verdadeiro e I é falso,D
+Selecione a melhor tradução para a lógica de predicados: Some folks are lucky.,(∃x)(Fx • Lx),Fl,Lf,(∀x)(Fx • Lx),A
+Selecione a melhor tradução em lógica de predicados. Alexis é cumprimentado por Ben. (a: Alexis; b: Ben; Gxy: x cumprimenta y),Gab,~Gba,aGb,Gba,D
+Selecione a melhor tradução para a lógica de predicados: Nem todos os lagostas são vermelhos.,~(∀x)(Lx ⊃ Rx),~(∃x)(Lx ⊃ Rx),~(∃x)(Lx • Rx),~(∀x)(Lx • Rx),A
+"Use tabelas de verdade indiretas para determinar se o seguinte argumento é válido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+H ≡ (I · ~J)
+K ≡ ~H
+~(K ⊃ J) / I ≡ J",Válido,"Inválido. Contraexemplo quando I, H e K são verdadeiros e J é falso",Inválido. Contraexemplo quando I e H são verdadeiros e J e K são falsos,"Inválido. Contraexemplo quando K é verdadeiro e I, H e J são falsos",A
+"Construa uma tabela verdade completa para os seguintes pares de proposições. Em seguida, usando as tabelas verdade, determine se as afirmações são logicamente equivalentes ou contraditórias. Se não forem, determine se são consistentes ou inconsistentes. Justifique suas respostas.
+~(J ∨ K) · L e (L ⊃ J) · K",Logicamente equivalentes,Contraditórias,"Não logicamente equivalentes nem contraditórias, mas consistentes",Inconsistentes,D
+Selecione a melhor tradução para a lógica de predicados: Todos os estudantes do primeiro ano fazem um teste de natação.,(∀x)(Sx ⊃ Fx),(∀x)(Fx ⊃ Sx),(∀x)(Fx ∨ Sx),(∀x)(Fx ≡ Sx),B
+Selecione a melhor tradução para a lógica de predicados: Johnny chegou tarde.,jL,Lj,Cj ∨ Lj,Lx,B
+Selecione a melhor tradução para lógica de predicados: Nenhum sênior se forma sem uma especialização.,(∀x)(Sx ⊃ ~Gx),~(∀x)(Sx ⊃ Gx),(∀x)( ~Sx ⊃ ~Gx),(∀x) ~(Sx ⊃ ~Gx),A
+"Identifique a conclusão do seguinte argumento. Do ponto de vista histórico, a genética é uma ciência jovem. Os princípios que governam os traços de herança foram descritos há menos de 150 anos. Além disso, em torno do início do século XX, as leis da herança foram redescobertas. No entanto, somente nos anos 1950 a importância do DNA foi realmente compreendida.","No entanto, somente nos anos 1950 a importância do DNA foi realmente compreendida.",A importância do DNA foi realmente compreendida somente nos anos 1950.,"Do ponto de vista histórico, a genética é uma ciência jovem.",Os princípios que governam os traços de herança foram descritos há menos de 150 anos.,C
+"Qual das fórmulas de PL abaixo é a melhor simbolização para a seguinte sentença?
+A importação de carne da Inglaterra é uma condição necessária para a França subsidiar a agricultura ou a China promover os direitos humanos, desde que a África do Sul não forneça diamantes.",(E ⊃ F) ∨ (C ≡ ~S),(F ⊃ E) ∨ (~S ≡ C),(E ⊃ F) ∨ (S ⊃~C),(F ⊃ E) ∨ (~S ⊃ C),D
+"Qual das seguintes fórmulas da LP é a melhor simbolização da seguinte frase?
+A importação de carne da Inglaterra é uma condição suficiente para a subvenção da agricultura na França ou a promoção dos direitos humanos na China é uma condição necessária para o fornecimento de diamantes da África do Sul.",(E ⊃ F) ∨ (S ⊃ C),(F ⊃ E) ∨ (C ⊃ S),(E ⊃ F) ∨ (C ⊃ S),(F ⊃ E) ∨ (S ⊃ C),A
+"Qual das fórmulas de PL seguintes é o melhor simbolização da seguinte frase?
+Dylan não gosta nem de matemática nem de ciências.",M ∨ S,~(M • S),~(M ∨ S),~M ∨ ~S,C
+Selecione a melhor tradução para a lógica de predicados: Todos os robôs são artefatos.,(∀x)(Ax ∨ Rx),(∀x)(Ax • Rx),(∀x)(Rx ⊃ Ax),(∀x)(Rx • Ax),C
+"Qual das fórmulas de PL dadas é o melhor símbolo da seguinte sentença? Como a universidade aumentou a mensalidade, o presidente aprovou e a diretoria não impediu.",(P • ~B) ⊃ U,(U ⊃ P) • B,U ⊃ (P • ~B),U ⊃ (P ∨ ~B),C
+"Identifique a conclusão do seguinte argumento: Não devemos abolir a pena de morte. Se o fizermos, as prisões ficarão mais lotadas. Se as prisões ficarem mais lotadas, teremos que construir mais prisões. E não queremos construir mais prisões.",Não devemos abolir a pena de morte.,"Se o fizermos, as prisões ficarão mais lotadas.","Se as prisões ficarem mais lotadas, teremos que construir mais prisões.",Teremos que construir mais prisões.,A
+"Qual das fórmulas dadas de PL é a melhor simbolização da seguinte sentença?
+Ou a não importação de carne da Inglaterra é uma condição necessária para o subsídio da agricultura da França, ou a China promove os direitos humanos se e somente se a África do Sul não fornecer diamantes.",(F ⊃ ~E) ∨ (C ≡ ~S),(~E ⊃ F) ∨ (C ⊃ ~S),~(F ⊃ E) ∨ (~S ⊃ C),(F ⊃ E) ∨ (C ≡ ~S),A
+"Use tabelas de verdade indiretas para determinar se o seguinte argumento é válido. Se o argumento é inválido, escolha uma opção que apresenta um contraexemplo. (Pode haver outros contraexemplos também.)
+(K · L) ⊃ M
+N ⊃ ~M
+N ∨ K / L ⊃ K",Válido,"Inválido. Contraexemplo quando L, M e N são verdadeiros e K é falso",Inválido. Contraexemplo quando L e M são verdadeiros e K e N são falsos,Inválido. Contraexemplo quando L e N são verdadeiros e K e M são falsos,D
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+(G ≡ H) · ~I
+~G ∨ (~H ∨ I) / G",Válido,Inválido. Contraexemplo quando H e I são verdadeiros e G é falso,Inválido. Contraexemplo quando H é verdadeiro e I e G são falsos,"Inválido. Contraexemplo quando H, I e G são falsos",D
+"Construa uma tabela verdade completa para o seguinte argumento. Em seguida, usando a tabela verdade, determine se o argumento é válido ou inválido. Se o argumento for inválido, escolha uma opção que apresente um contraexemplo. (Pode haver outros contraexemplos também.)
+~(M ≡ ~N)
+M / N",Válido,Inválido. Contraexemplo quando M e N são verdadeiros,Inválido. Contraexemplo quando M é verdadeiro e N é falso,Inválido. Contraexemplo quando N é verdadeiro e M é falso,A
+Selecione a melhor tradução para a lógica de predicados. Algum CEO é mais rico do que todo mundo. (Cx: x é um CEO; Px: x é uma pessoa; Wxy: x é mais rico do que y),(∃x)[Cx • (∀y)(Py • Wxy)],(∃x)[Cx ⊃ (∀y)(Py ⊃ Wxy)],(∃x)[Cx • (∀y)(Py ⊃ Wxy)],(∀x)[Px ⊃ (∃y)(Cy ⊃ Wxy)],C
+Selecione a melhor tradução para a lógica de predicados. Todas as crianças vão para alguma escola. (Cx: x é uma criança; Sx: x é uma escola; Gxy: x vai para y),(∀x)(∃y)[(Cx • Sy) • Gxy),(∀x)[Sx ⊃ (∃y)(Cy • Gxy)],(∀x)[Cx ⊃ (∃y)(Sy • Gxy)],(∀x)[Sx • (∃y)(Cy • Gxy)],C

@@ -1,0 +1,443 @@
+0,1,2,3,4,5,correct,choiceA_probs,choiceB_probs,choiceC_probs,choiceD_probs
+Hãy chọn định nghĩa thích hợp nhất về khoảng tin cậy 99% sau đây là gì?,"99% thời gian trong các mẫu lặp lại, khoảng sẽ chứa giá trị thực sự của tham số","99% thời gian trong các mẫu lặp lại, khoảng sẽ chứa giá trị ước lượng của tham số","99% thời gian trong các mẫu lặp lại, giả thuyết không được chấp nhận","99% thời gian trong các mẫu lặp lại, giả thuyết không bị từ chối khi nó là sai",A,False,0.22333315014839172,0.28779667615890503,0.20549039542675018,0.2779129147529602
+Cuộc khảo sát đơn vị gốc Dickey Fuller (DF) và Phillips-Perron (PP) khác nhau chủ yếu ở điểm nào?,ADF là phương pháp đơn phương trình tiếp cận đến khả năng gốc đơn vị trong khi PP lại là phương pháp hệ thống tiếp cận,PP thử nghiệm đảo ngược giả thuyết rỗng và thuyết thay thế DF để tạo ra tính không đổi với giả thuyết rỗng của thử nghiệm PP,Kiểm định PP tính sẵn việc sửa lỗi về phần dư tự tương quan trong hồi quy kiểm định,Kiểm định PP có sức mạnh tốt trong mẫu nhỏ trong khi kiểm định DF không có sức mạnh tốt.,C,False,0.16893264651298523,0.3422793745994568,0.1899002194404602,0.29330700635910034
+"Nếu có hiệu ứng đòn bẩy trong thực tế, hình dạng của đường cong tác động tin tức sẽ như thế nào đối với một mô hình tính toán hiệu ứng đòn bẩy đó?",Nó sẽ tăng nhanh hơn đối với các rối loạn tiêu cực so với các rối loạn tích cực cùng với cường độ tương tự,Nó sẽ đối xứng qua trục tọa độ Oy,Nó sẽ tăng chậm hơn đối với các rối loạn tiêu cực so với các rối loạn tích cực cùng với cường độ tương tự,Nó sẽ bằng không với tất cả các rối loạn tích cực,A,False,0.23310573399066925,0.34057876467704773,0.1961304396390915,0.22646062076091766
+Tuyên bố nào sau đây là sai về mô hình xác suất tuyến tính?,Không có gì trong mô hình đảm bảo rằng xác suất ước tính nằm giữa 0 và 1,"Ngay cả khi xác suất được cắt ngắn tại 0 và 1, có thể sẽ có nhiều quan sát cho mà xác suất là hoàn toàn bằng 0 hoặc hoàn toàn bằng 1",Các thuật ngữ lỗi sẽ không đồng nhất về phương sai và không tuân theo phân phối chuẩn,Mô hình này khó ước tính hơn so với mô hình hồi quy tiêu chuẩn với biến phụ thuộc liên tục,D,True,0.22586432099342346,0.30295494198799133,0.13799911737442017,0.3213058114051819
+Hãy cho biết câu nào sau đây liên quan đến quần thể và mẫu hồi quy là SAI?,Quần thể là bộ sưu tập hoàn chỉnh của tất cả các mục đích quan tâm,Quần thể có thể là vô hạn,"Lý thuyết, mẫu có thể lớn hơn quần thể",Mẫu ngẫu nhiên là một mẫu mà mỗi mục từ quần thể có khả năng được lựa chọn một cách bằng nhau.,C,False,0.20197828114032745,0.27452781796455383,0.17614944279193878,0.33389121294021606
+Câu nào SAi trong các câu sau khi so sánh giữa Box-Pierce Q và Ljung-Box Q* thống kê để kiểm tra tính tuyến tính trong chuỗi thời gian?,"Về mặt khả asymptotic, giá trị của hai thống kê kiểm tra sẽ bằng nhau",Kiểm tra Q có tính chất mẫu nhỏ tốt hơn so với Q*,Kiểm tra Q đôi khi có kích thước quá lớn đối với các mẫu nhỏ,"Khi kích thước mẫu tiến tới vô cùng, cả hai kiểm tra sẽ cho thấy sự xu hướng luôn phản bác giả thuyết H0 của hệ số tương quan tự hiệp không bằng không.",B,False,0.18657301366329193,0.2833867371082306,0.2066124677658081,0.3130451738834381
+Một mô hình tiết kiệm là một mô hình,Bao gồm quá nhiều biến số,Chỉ bao gồm ít biến số nhất có thể để giải thích dữ liệu,Là một mô hình được xác định tốt,Là một mô hình được xác định không chính xác,A,False,0.24781474471092224,0.2907744348049164,0.15853095054626465,0.29951345920562744
+"Trong các lựa chọn dưới đây, cái nào không phải là đặc điểm của tỷ suất lợi nhuận tích luỹ liên tục (tức là log-returns)?",Chúng có thể được hiểu là những thay đổi được tích luỹ liên tục về giá cả,Chúng có thể được cộng dồn theo thời gian để tính toán tỷ suất lợi nhuận cho các khoảng thời gian dài hơn,Chúng có thể được cộng dồn cho các tài sản trong danh mục để tính toán tỷ suất lợi nhuận của danh mục đó,Chúng thường có đuôi dày,C,False,0.22565485537052155,0.3283872604370117,0.1617685705423355,0.27606919407844543
+"Các đặc trưng của chuỗi thời gian lợi suất tài sản tài chính nào sau đây có thể được thu thập bằng mô hình GARCH(1,1) tiêu chuẩn?
+
+i) Đuôi đại trong phân phối lợi suất
+
+
+ii) Hiệu ứng đòn bẩy
+
+
+iii) Tập trung biến động
+
+
+iv) Biến động ảnh hưởng đến lợi suất",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",B,False,0.12873288989067078,0.2791212797164917,0.25157850980758667,0.3370128273963928
+"Xem xét ước tính của một mô hình GARCH-M. Nếu dữ liệu được sử dụng là chuỗi thời gian của tỷ lệ lợi nhuận trái phiếu doanh nghiệp hàng ngày, bạn sẽ mong đợi giá trị ước tính tham số GARCH-in-mean sẽ là gì?",Nhỏ hơn -1,Nằm giữa -1 và 0,Nằm giữa 0 và 1,Lớn hơn 1,C,False,0.1990613341331482,0.36319607496261597,0.21874456107616425,0.21600033342838287
+"Dưới điều kiện nào thì bootstrapping được ưa chuộng hơn so với pure simulation?
+
+i) Nếu mong muốn các thuộc tính phân phối của dữ liệu trong thí nghiệm
+
+giống như dữ liệu thực tế
+
+
+ii) Nếu mong muốn các thuộc tính phân phối của dữ liệu trong thí nghiệm
+
+được biết chính xác
+
+
+iii) Nếu các thuộc tính phân phối của dữ liệu thực tế không được biết
+
+
+iv) Nếu mẫu dữ liệu thực tế có sẵn rất nhỏ",(ii) và (iv) only,(i) và (iii) only,"(i), (ii), và (iv) only","(i), (ii), (iii), và (iv)",B,False,0.10444310307502747,0.29970815777778625,0.22048361599445343,0.3486590087413788
+"Phương pháp hồi quy tuyến tính đa biến có một số giả định (CLRM) nào bị vi phạm thì có thể dẫn đến những hậu quả nào sau đây?
+
+i) Các ước lượng hệ số không tối ưu
+
+ii) Ước lượng sai số chuẩn không tối ưu
+
+iii) Phân phối giả định cho các thống kê kiểm định không thích hợp
+
+iv) Nhận xét về mức độ mạnh yếu của mối quan hệ giữa biến phụ thuộc và độc lập có thể không chính xác.",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",D,True,0.1312418282032013,0.27952608466148376,0.21150703728199005,0.3748599886894226
+Câu nào sau đây đúng về dự báo trong kinh tế định lượng?,Chỉ có thể dự báo được cho dữ liệu chuỗi thời gian,Mô hình bị sai không thể tạo ra dự báo chính xác,Dự báo cấu trúc đơn giản hơn so với từ các mô hình chuỗi thời gian,Khả năng dự báo trên mẫu là một rào cản cho tính hợp lý của mô hình,D,False,0.23068441450595856,0.33408984541893005,0.1580825001001358,0.2731577157974243
+Pacf là cần thiết để phân biệt giữa,Một mô hình AR và một mô hình MA,Một mô hình AR và một mô hình ARMA,Một mô hình MA và một mô hình ARMA,Các mô hình khác trong họ ARMA,B,True,0.25665104389190674,0.3184444308280945,0.15655793249607086,0.2638164758682251
+Không tương quan dư âm là chỉ dấu của hiện tượng gì sau đây?,Một mô hình có tính chu kỳ trong các giá trị dư,Một mô hình có tính xen kẽ trong các giá trị dư,Một mô hình có tính ngẫu nhiên hoàn toàn trong các giá trị dư,Các giá trị dư gần bằng không,B,False,0.22500379383563995,0.26801222562789917,0.17978429794311523,0.3235410749912262
+"Hãy cho biết câu nào đúng về so sánh giữa các mô hình ARCH(q) và GARCH(1,1)?
+
+i) Mô hình ARCH(q) có thể sẽ ít thông tin hơn
+
+
+ii) Mô hình ARCH(q) có khả năng vi phạm ràng buộc phi âm
+
+
+iii) Mô hình ARCH(q) có thể cho phép vô số lượng trễ trước của bình phương lỗi trả về ảnh hưởng đến phương sai điều kiện hiện tại
+
+
+iv) Mô hình GARCH(1,1) thường đủ để bắt được toàn bộ sự phụ thuộc trong phương sai điều kiện",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",A,False,0.09763077646493912,0.29559561610221863,0.2635071277618408,0.32303982973098755
+"Các câu sau đây đúng với hệ thống tam giác hoặc đệ quy?
+
+i) Các tham số có thể được ước lượng hợp lệ bằng cách áp dụng riêng lẻ OLS cho mỗi phương trình
+
+ii) Các biến độc lập có thể tương quan với các thuật ngữ lỗi trong các phương trình khác
+
+iii) Một ứng dụng của 2SLS sẽ dẫn đến các ước lượng tham số không chênh lệch nhưng không hiệu quả
+
+iv) Các biến độc lập có thể tương quan với các thuật ngữ lỗi trong các phương trình
+
+trong đó chúng xuất hiện như các biến độc lập",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii) và (iii) duy nhất","(i), (ii), (iii) và (iv)",C,False,0.16575391590595245,0.2510088086128235,0.22038042545318604,0.35357967019081116
+"Trong số câu sau đây, câu nào miêu tả mô hình hóa đại số của đường hồi quy phù hợp nhất?",\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + u_t,y_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,B,True,0.26600030064582825,0.2963714599609375,0.1802300661802292,0.25464653968811035
+Kích thước của $\hat{u}^t \hat{u}? (What are the dimensions of $\hat{u}^t \hat{u}?),T x k,T x 1,k x 1,1 x 1,D,True,0.1518220156431198,0.29256871342658997,0.23229533433914185,0.31839120388031006
+"Các giá trị gốc đặc trưng của quá trình MA
+
+$y_t = -3u_{t-1} + u_{t-2} + u_t$
+
+là",1 và 2,1 và 0.5,2 và -0.5,1 và -3,B,True,0.28631508350372314,0.3139084577560425,0.1258886158466339,0.27164286375045776
+"Câu nào dưới đây tương đương với việc nói rằng biến giải thích là ""không ngẫu nhiên""?",Biến giải thích là một phần ngẫu nhiên,Biến giải thích cố định trong các mẫu lặp lại,Biến giải thích liên quan đến các sai số,Biến giải thích luôn có giá trị bằng một,B,False,0.2260800004005432,0.2872367799282074,0.1733134388923645,0.30687087774276733
+Giả sử kiểm định Durbin Watson được áp dụng vào một phương trình hồi quy chứa hai biến giải thích cộng với một hằng số với 50 điểm dữ liệu. Thống kê kiểm định đưa ra giá trị là 1.53. Kết luận phù hợp là gì?,Các giá trị sai số dường như có tính tương quan dương,Các giá trị sai số dường như có tính tương quan âm,Các giá trị sai số dường như không có tính tương quan,Kết quả kiểm định là không thể kết luận,D,False,0.20663803815841675,0.34424319863319397,0.1968999058008194,0.24898552894592285
+"Nếu OLS được sử dụng khi có sự tương quan tự thân, những kết quả sau đây sẽ có thể xảy ra?
+
+i) Ước lượng hệ số có thể bị đánh lừa
+
+ii) Kiểm định giả thuyết có thể đưa ra những kết luận sai
+
+iii) Những dự báo được thực hiện từ mô hình có thể bị thiên vị
+
+iv) Sai sót chuẩn có thể không thích hợp",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",A,False,0.12655676901340485,0.2700081169605255,0.25894466042518616,0.3389102816581726
+Các tính chất của ước lượng OLS trong trường hợp đa cộng tuyến là gì?,"Nó sẽ đáng tin cậy, không chệch và hiệu quả",Nó sẽ đáng tin cậy và không chệch nhưng không hiệu quả,Nó sẽ đáng tin cậy nhưng không không chệch,Nó sẽ không đáng tin cậy,A,False,0.2584625780582428,0.30032089352607727,0.1898016780614853,0.2476944625377655
+"Trong các đáp án sau, cái nào KHÔNG phải là hậu quả của việc sử dụng dữ liệu không ổn định dưới dạng levels?",Hệ số hồi quy $R^2$ có thể cao một cách giả mạo,Các thống kê kiểm định có thể không tuân theo phân phối chuẩn,Các suy luận thống kê có thể không chính xác,Nghiệm số liệu thống kê có thể sai lệch,D,True,0.20575357973575592,0.3071437478065491,0.132482647895813,0.31542396545410156
+"Nếu một chuỗi, y, tuân theo giai đoạn ngẫu nhiên, thì dự báo tiên đoán một bước tối ưu của y là gì?",Giá trị hiện tại của y,Không,Một,Giá trị trung bình của y trong thời gian mẫu nội,A,False,0.23625968396663666,0.2915348410606384,0.22269727289676666,0.24504084885120392
+Điều kiện đặt hàng là,Điều kiện cần và đủ để xác định,Điều kiện cần nhưng không đủ để xác định,Điều kiện đủ nhưng không cần thiết để xác định,Điều kiện không cần và không đủ để xác định,B,False,0.3004954159259796,0.3001677691936493,0.1428723931312561,0.2538720667362213
+"Nếu một bộ ước tính được nói có phương sai tối thiểu, lời nào sau đây KHÔNG được ngụ ý?",Xác suất cho việc ước tính cách xa giá trị thực là được giảm thiểu,Bộ ước tính là hiệu quả,"Một bộ ước tính như vậy sẽ được gọi là ""tốt nhất""",Một bộ ước tính như vậy sẽ luôn luôn không chệch,D,False,0.1735164374113083,0.3500004708766937,0.1318403035402298,0.3365023136138916
+"Những hạn chế nào của phương pháp Dickey-Fuller / Engle-Granger trong kiểm định sự co-tuyến và mô hình hóa mối quan hệ co-tuyến sau đây?
+
+i) Chỉ có thể ước tính một mối quan hệ co-tuyến
+
+ii) Đặc biệt đối với các mẫu nhỏ. Có khả năng cao các kiểm định cho thấy các biến không co-tuyến khi chúng thực sự là co-tuyến
+
+iii) Không thể suy ra các luận điểm về hồi quy co-tuyến
+
+iv) Phương pháp buộc nghiên cứu viên phải chỉ định biến phụ thuộc và biến độc lập là gì.",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",D,True,0.08960945159196854,0.2668527066707611,0.2450001984834671,0.39335355162620544
+Trong số các câu sau đâu là đúng liên quan đến hàm hồi quy dân số (PRF) và hàm hồi quy mẫu (SRF)?,PRF là mô hình ước tính,PRF được sử dụng để suy ra các giá trị có thể của SRF,Việc xác định xem mô hình có tốt không có thể được thực hiện bằng cách so sánh SRF và PRF,PRF là mô tả của quá trình được cho là tạo ra dữ liệu.,D,False,0.20761026442050934,0.35331258177757263,0.19137485325336456,0.24166449904441833
+"Nhược điểm nào của phương pháp xây dựng mô hình kinh tế lượng từ tổng quát đến cụ thể hay còn gọi là phương pháp ""LSE"" (""Hendry"") so với phương pháp từ cụ thể đến tổng quát?",Một số biến có thể bị loại bỏ ở giai đoạn đầu dẫn đến sai số hệ số,Mô hình cuối cùng có thể thiếu tính giải thích lý thuyết,Mô hình cuối cùng có thể không đủ thống kê,"Nếu mô hình ban đầu không được đặt đúng, tất cả các bước tiếp theo sẽ không hợp lệ.",B,False,0.19054469466209412,0.2667832672595978,0.21163952350616455,0.32430368661880493
+"Trong ngữ cảnh các mô hình GARCH, câu nào sau đây là đúng về ước lượng ML (Maximum Likelihood)?
+
+i) Việc ước lượng ML chọn các giá trị tham số làm tăng cường khả năng xác xuất chúng ta đã quan sát thực tế các giá trị của chuỗi y.
+
+
+ii) Các mô hình GARCH chỉ có thể được ước lượng bằng cách ML và không phải bằng OLS.
+
+
+iii) Đối với việc ước lượng mô hình tuyến tính tiêu chuẩn (không có GARCH), các ước lượng OLS và ML của các tham số góc và giao điểm sẽ giống nhau nhưng ước lượng cho phương sai của các rối loạn lại khác nhau một chút.
+
+
+iv) Hầu hết các gói máy tính sử dụng các thủ tục số để ước lượng các mô hình GARCH thay vì một tập các công thức phân tích.",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",D,True,0.07607196271419525,0.30194777250289917,0.27235814929008484,0.34134140610694885
+Bao gồm các giá trị trễ có liên quan của biến phụ thuộc ở phía bên tay phải của phương trình hồi quy có thể dẫn đến?,Ước lượng hệ số bị thiên vị nhưng nhất quán,Ước lượng hệ số bị thiên vị và không nhất quán,Ước lượng hệ số không thiên vị nhưng không nhất quán,Ước lượng hệ số không thiên vị và nhất quán nhưng không hiệu quả.,A,False,0.1840946525335312,0.28693336248397827,0.2258312702178955,0.2969096004962921
+Yếu tố nào sau đây có khả năng dẫn đến độ chính xác dự báo ngoài mẫu tương đối cao?,Một mô hình dựa trên lý thuyết tài chính,Một mô hình chứa nhiều biến số,Một mô hình mà biến phụ thuộc của nó đã trải qua một sự thay đổi cấu trúc gần đây,Một mô hình được hoàn toàn dựa trên thống kê mà không có chỗ cho sự sửa đổi định kiến trong dự báo,A,False,0.22317638993263245,0.32510271668434143,0.1989641934633255,0.24592801928520203
+"Các cách tiếp cận nào sau đây là hợp lý để xử lý hiện tượng tương quan tự dư residual?.
+
+i) Lấy logarit của từng biến
+
+ii) Thêm các giá trị trễ của các biến vào phương trình hồi quy.
+
+iii) Sử dụng biến nhị phân để loại bỏ các quan sát ngoại lai.
+
+iv) Thử một mô hình ở dạng chênh lệch đầu tiên thay vì ở dạng mức.
+",(ii) và (iv) chỉ,(i) và (iii) chỉ,"(i), (ii) và (iii) chỉ","(i), (ii), (iii) và (iv)",A,False,0.17548716068267822,0.298946738243103,0.2078392207622528,0.3117068409919739
+Để một quá trình tự hồi quy được coi là ổn định,Các nghiệm của phương trình đặc trưng phải nằm bên trong đơn vị đường tròn,Các nghiệm của phương trình đặc trưng phải nằm trên đơn vị đường tròn,Các nghiệm của phương trình đặc trưng phải nằm bên ngoài đơn vị đường tròn,Các nghiệm của phương trình đặc trưng phải có giá trị tuyệt đối nhỏ hơn một,C,False,0.3743230402469635,0.2536267340183258,0.1699012815952301,0.19970141351222992
+"Những câu sau đây nào là đúng liên quan đến tiêu chí thông tin?
+
+(i) R-quadrat được điều chỉnh là một tiêu chí thông tin
+
+(ii) Nếu tổng bình phương sai số giảm khi có thêm một thuật ngữ, giá trị của tiêu chí thông tin sẽ giảm
+
+(iii) Tiêu chí thông tin của Akaike luôn dẫn đến thứ tự mô hình ít nhất là bằng những tiêu chí thông tin của Schwarz
+
+(iv) Tiêu chí thông tin của Akaike là nhất quán",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",B,False,0.08228907734155655,0.22179900109767914,0.26312321424484253,0.4270699620246887
+"Phép ""biến đổi trong phạm vi"" liên quan đến việc",Lấy giá trị trung bình của các biến số,Trừ trung bình của mỗi thực thể khỏi mỗi quan sát trên thực thể đó,Ước lượng mô hình dữ liệu bảng bằng cách sử dụng biến giả giá trị nhỏ nhất,Sử dụng cả biến giả thời gian và biến giả chéo trong một mô hình bảng hiệu chỉnh tĩnh,B,False,0.3329622149467468,0.2725926637649536,0.17761100828647614,0.21216706931591034
+"Mục đích của việc ""tăng cường"" hồi quy kiểm định Dickey-Fuller là để",Đảm bảo rằng không có sự phân hóa không đồng nhất trong sai số của hồi quy kiểm định.,Đảm bảo rằng sai số của hồi quy kiểm định phân phối theo phân phối chuẩn.,Đảm bảo rằng không có sự tương quan tự thời trong sai số của hồi quy kiểm định.,Đảm bảo rằng tất cả các tính phi tuyến đều được xem xét trong quá trình kiểm định.,C,False,0.2719844579696655,0.2896960973739624,0.16203990578651428,0.2724969983100891
+"Nếu một chuỗi, y, theo một bước đi ngẫu nhiên với độ lệch b, thì dự báo tiên đoán một bước ưu tiên tối đa của sự thay đổi trong y là gì?",Giá trị hiện tại của y,Không,Một,Giá trị trung bình của sự thay đổi trong y qua giai đoạn trong mẫu,D,False,0.2654624581336975,0.28889477252960205,0.1920270472764969,0.24616441130638123
+"Các phương pháp nào sau đây có thể sử dụng để đối phó với một mô hình thể hiện tính không đồng nhất của sai số?
+
+i) Lấy logarit của từng biến
+
+ii) Sử dụng sai số chuẩn được điều chỉnh phù hợp
+
+iii) Sử dụng thủ tục bình phương tối thiểu tổng quát
+
+iv) Thêm các giá trị trễ của biến vào phương trình hồi quy.",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",C,False,0.1078888326883316,0.2624526619911194,0.25624048709869385,0.37129274010658264
+"Câu nào sau đây đúng đối với các giá trị dư chuẩn chuẩn hóa (dư chuẩn chia cho độ lệch chuẩn có điều kiện tương ứng) từ một mô hình GARCH được ước lượng?
+
+i) Chúng được giả định tuân theo phân phối chuẩn
+
+ii) Bình phương của chúng sẽ liên quan đến các giá trị bình phương đã trễ của chúng nếu mô hình GARCH được đúng
+
+iii) Trong thực tế, chúng có thể có đuôi dày
+
+iv) Nếu mô hình GARCH là đầy đủ, các giá trị dư chuẩn chuẩn hóa và các giá trị dư thô sẽ giống nhau.",Chỉ có (ii) và (iv),Chỉ có (i) và (iii),"Cả (i), (ii), và (iii)","Cả (i), (ii), (iii), và (iv)",B,True,0.06887324899435043,0.35159793496131897,0.23355136811733246,0.3178762197494507
+Câu nào sau đây đúng về VARs?,Ước lượng hệ số có giải thích lý thuyết trực quan,Các ước lượng hệ số thường có cùng dấu cho tất cả các trễ của biến cốt yếu trong một phương trình cho trước,VARs thường dẫn đến dự báo tốt hơn so với các mô hình cấu trúc phương trình đồng thời,Tất cả các thành phần của một VAR phải ổn định trước khi có thể sử dụng cho dự báo,C,False,0.2193038910627365,0.36966001987457275,0.13245630264282227,0.2707009017467499
+Câu nào SAO lệch về khung kiểm định giả thuyết cổ điển sau đây?,"Nếu giả thuyết không chính xác, thì giả thuyết thay thế được chấp nhận","Giả thuyết không chính xác là khẳng định đang được kiểm tra, trong khi giả thuyết thay thế bao gồm các kết quả còn lại quan tâm",Phương pháp kiểm định tính hiệu quả và khoảng tin cậy luôn đưa ra các kết luận giống nhau.,Kiểm định giả thuyết được sử dụng để suy luận về các tham số của quần thể.,A,False,0.33036285638809204,0.34275004267692566,0.13089218735694885,0.1857580691576004
+"Một mô hình ARMA(p,q) (p, q là số nguyên lớn hơn không) sẽ có",Một acf và pacf đều giảm hình học,Một acf giảm hình học và một pacf bằng không sau p lags,Một acf giảm hình học và một pacf bằng không sau q lags,Một acf bằng không sau p lags và một pacf bằng không sau q lags,A,False,0.23400066792964935,0.30634447932243347,0.1648709923028946,0.29136189818382263
+"Giả sử rằng phương trình hồi quy sau được ước lượng bằng cách sử dụng 27 quan sát quý:
+
+$y_t = \beta_1 + \beta_2 x_2 + \beta_3 x_{3t} + u_t$
+
+Giá trị ngưỡng thích hợp cho một kiểm định kích thước 5% hai phía của $H_0: \beta_3 = 1$ là gì?","1,64","1,71","2,06","1,96",C,False,0.18493641912937164,0.31182631850242615,0.1897960603237152,0.308718204498291
+"Giả sử hai nhà nghiên cứu, sử dụng cùng 3 biến và cùng 250 quan sát trên mỗi biến, ước tính một mô hình VAR. Một nhà nghiên cứu ước tính một VAR (6), trong khi nhà nghiên cứu khác ước tính một VAR (4). Các xác định của ma trận phương sai - hiệp phương sai của các hậu số cho mỗi VAR lần lượt là 0.0036 và 0.0049. Giá trị của thống kê kiểm định để kiểm định xem VAR (6) có thể bị hạn chế thành VAR (4) là gì?","77,07","0,31","0,33","4,87",A,False,0.16955910623073578,0.2646583318710327,0.24717004597187042,0.31429433822631836
+Hãy cho biết ĐIỂM BẤT LỢI của việc sử dụng các mô hình chuỗi thời gian thuần túy (so với các mô hình cấu trúc)?,Chúng không có động lực lý thuyết,Chúng không thể dễ dàng tạo ra dự báo,Chúng không thể được sử dụng cho dữ liệu tần suất rất cao,Việc xác định các biến giải thích phù hợp để sử dụng trong các mô hình chuỗi thời gian thuần túy là khó khăn,A,False,0.1959264725446701,0.30194878578186035,0.19826018810272217,0.29434216022491455
+"Trong phân tích hồi quy tuyến tính, đâu là các tên thay thế khác cho biến phụ thuộc (thường được ký hiệu bằng y)?
+
+(i) Regressand
+
+(ii) Regressor
+
+(iii) Biến giải thích
+
+(iv) Biến lý giải",(ii) và (iv) chỉ,(i) và (iii) chỉ,"(i), (ii), và (iii) chỉ","(i), (ii), (iii), và (iv)",B,False,0.0990704819560051,0.27931174635887146,0.24006091058254242,0.36175283789634705
+"Những lợi ích nào của phương pháp VAR để mô hình hóa mối quan hệ giữa các biến so với việc ước tính các mô hình cấu trúc đầy đủ nhất?
+
+i) Phương pháp VAR nhận được động lực mạnh mẽ từ lý thuyết tài chính và kinh tế
+
+ii) Các biểu thức rút gọn của VAR có thể dễ dàng sử dụng để tạo ra dự báo chuỗi thời gian
+
+iii) Các mô hình VAR thông thường rất kết giản
+
+iv) OLS có thể được áp dụng riêng lẻ cho mỗi phương trình trong một biểu thức rút gọn VAR",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii) và (iii) duy nhất","(i), (ii), (iii) và (iv)",A,False,0.1418091505765915,0.2573976218700409,0.24078692495822906,0.3576946258544922
+Câu nào sau đây đúng đối với mô hình hồi quy tiêu chuẩn?,y có phân bố xác suất,x có phân bố xác suất,Điều kiện rối loạn được cho là tương quan với x,"Đối với một mô hình hợp lý, giá trị còn lại (u-hat) sẽ bằng không cho tất cả các điểm dữ liệu mẫu",A,False,0.26619091629981995,0.2855305075645447,0.16475166380405426,0.2793911397457123
+"Xem xét mô hình sau cho $y_t$:
+
+$y_t = \mu + \lambda t + u_t$
+
+Trong số các câu trả lời sau, câu nào mô tả chính xác quá trình của $y_t$ nhất?",Một quá trình đơn vị gốc,Một quá trình điểm cố định,Một quá trình xu hướng xác định,Một quá trình ngẫu nhiên có độ dịch chuyển,C,False,0.23485706746578217,0.24519146978855133,0.17666509747505188,0.3385588228702545
+Câu nào sau đây đúng về các mô hình logit và probit?,Chúng sử dụng phương pháp biến đổi khác nhau của mô hình để xác định xác suất nằm giữa 0 và 1,Mô hình logit có thể dẫn đến quá nhiều quan sát rơi vào đúng số 0 hoặc đúng số 1,"Đối với mô hình logit, tác động biên của việc thay đổi một trong các biến giải thích chỉ đơn giản là ước tính của tham số được gắn vào biến đó, trong khi điều này không phải là trường hợp đối với mô hình probit",Mô hình probit dựa trên hàm logit tích lũy,A,False,0.283814936876297,0.3349072337150574,0.1584562510251999,0.21667824685573578
+Nhược điểm quan trọng nhất của phương pháp diagonal VECH trong xây dựng mô hình GARCH đa biến mà được khắc phục bởi công thức BEKK là gì?,Mô hình diagonal VECH khó hiểu một cách trực quan,Mô hình diagonal VECH chứa quá nhiều tham số,Mô hình diagonal VECH không đảm bảo ma trận hiệp phương sai phải xác định dương,Mô hình BEKK giảm thiểu vấn đề chiều của các chuỗi khi mô hình cùng lúc một số chuỗi.,C,False,0.17920345067977905,0.3043932318687439,0.1835172027349472,0.3255891799926758
+"Nếu một biến liên quan bị bỏ qua khỏi phương trình hồi quy, các hậu quả sẽ là:
+
+i) Các độ lệch chuẩn sẽ bị thiên vị.
+
+ii) Nếu biến bị bỏ qua không tương quan với tất cả các biến được bao gồm, tất cả các hệ số góc sẽ không nhất quán.
+
+iii) Nếu biến bị bỏ qua không tương quan với tất cả các biến được bao gồm, hệ số giao nhau sẽ không nhất quán.
+
+iv) Nếu biến bị bỏ qua không tương quan với tất cả các biến được bao gồm, tất cả các hệ số góc và hệ số giao nhau sẽ là nhất quán và không thiên vị nhưng không hiệu quả.",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",C,False,0.1378188133239746,0.27582287788391113,0.24360141158103943,0.34053927659988403
+"Các tên thay thế nào sau đây được sử dụng cho biến độc lập (thường được đánh dấu bằng x) trong phân tích hồi quy tuyến tính?
+
+(i) Regressor
+
+(ii) Regressand
+
+(iii) Causal variable
+
+(iv) Effect variable",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii) và (iii) duy nhất","(i), (ii), (iii) và (iv)",B,False,0.14820775389671326,0.289543092250824,0.18714287877082825,0.37326428294181824
+"Xem xét bộ ước lượng OLS cho lỗi tiêu chuẩn của hệ số dốc. Câu nào sau đây là đúng?
+
+(i) Lỗi tiêu chuẩn sẽ có mối quan hệ tích cực với phương sai dư thừa
+
+(ii) Lỗi tiêu chuẩn sẽ có mối quan hệ tiêu cực với sự phân tán của các quan sát trên biến giải thích quanh giá trị trung bình của chúng
+
+(iii) Lỗi tiêu chuẩn sẽ có mối quan hệ tiêu cực với kích thước mẫu
+
+(iv) Lỗi tiêu chuẩn cung cấp một đánh giá về độ chính xác của ước lượng hệ số.",(ii) và (iv) chỉ,(i) và (iii) chỉ,"(i), (ii), và (iii) chỉ","(i), (ii), (iii), và (iv)",D,True,0.11493570357561111,0.28350120782852173,0.23857399821281433,0.3571208417415619
+"Ý nghĩa của thuật ngữ ""heteroscedasticity"" là gì?",Phương sai của lỗi không đều,Phương sai của biến phụ thuộc không đều,Các lỗi không tuyến tính độc lập với nhau,Các lỗi có trung bình không bằng không,A,True,0.3271366357803345,0.2829113006591797,0.15673421323299408,0.22971414029598236
+"Nếu thống kê Durbin Watson có giá trị gần bằng không, giá trị hệ số tự tương quan bậc một sẽ là gì?",Gần bằng không,Gần bằng dương một,Gần bằng âm một,Gần bằng âm một hoặc dương một,C,False,0.19218531250953674,0.258198618888855,0.17957770824432373,0.3657073974609375
+"Trong giả thuyết không, phân phối của bài kiểm tra Bera-Jarque có",Độ lệch chuẩn bằng không và độ nhọn chuẩn bằng không,Độ lệch chuẩn bằng không và độ nhọn chuẩn bằng ba,Độ lệch chuẩn bằng một và độ nhọn chuẩn bằng không,Độ lệch chuẩn bằng một và độ nhọn chuẩn bằng ba.,B,False,0.2641114294528961,0.3041672706604004,0.11710376292467117,0.3120391368865967
+"Nếu một bộ ước lượng được gọi là nhất quán, điều đó ngụ ý rằng","Trung bình, giá trị hệ số ước lượng sẽ bằng giá trị thực sự",Bộ ước lượng OLS là không chệch và không có bộ ước lượng không chệch nào có phương sai nhỏ hơn,Các ước lượng sẽ hội tụ về giá trị thực sự khi kích thước mẫu tăng,Các ước lượng hệ số sẽ gần giá trị thực sự nhất có thể cho các mẫu nhỏ và lớn.,C,False,0.2252599447965622,0.25715339183807373,0.21237635612487793,0.29433169960975647
+Đâu là đặc trưng điển hình của chuỗi thời gian lợi tức tài chính sau đây?,Phân phối của chúng có đuôi nhỏ,Chúng không ổn định yếu,Chúng có độ tương quan tự hồi quy cao,Chúng không có xu hướng,D,True,0.25902462005615234,0.2840166389942169,0.1652548611164093,0.2893003821372986
+"Các giả định nào sau đây được yêu cầu để chứng tỏ tính nhất quán, không chệch và hiệu quả của trình ước lượng OLS?
+
+i) $E(u_t) = 0$
+
+
+ii) $\text{Var}(u_t) = \sigma^2$
+
+
+iii) $\text{Cov}(u_t, u_{t-j}) = 0 \forall j$
+
+
+iv) $u_t \sim N(0, \sigma^2)$",Chỉ có (ii) và (iv),Chỉ có (i) và (iii),"Có (i), (ii), và (iii)","Có (i), (ii), (iii), và (iv)",C,False,0.11268123239278793,0.26105591654777527,0.21350331604480743,0.3895505368709564
+Điều gì sau đây là một nhược điểm của phương pháp ước lượng mô hình panel sử dụng phương pháp hiệu ứng cố định?,Mô hình có thể khó để ước lượng,Phương pháp có thể không hợp lệ nếu các thuật ngữ lỗi tổng hợp có liên quan với một hoặc nhiều biến giải thích,"Số lượng tham số cần ước lượng có thể lớn, dẫn đến mất bớt bậc tự do",Phương pháp hiệu ứng cố định chỉ có thể bắt kịp tính khác biệt gián đoạn và không phải biến thiên theo thời gian trong biến phụ thuộc.,C,False,0.21032804250717163,0.31830841302871704,0.1740085631608963,0.2806464433670044
+"Xem xét một tình huống giống như câu hỏi 21, nhưng lần này sử dụng giả thuyết hai chiều. Kết luận thích hợp lúc này sẽ là gì?",H0 bị bác bỏ,H0 không bị bác bỏ,H1 bị bác bỏ,Không đủ thông tin để đưa ra kết luận,A,False,0.1411411613225937,0.3745373785495758,0.2051219344139099,0.27630671858787537
+Giá của một căn nhà được mô tả tốt nhất bằng loại số nào?,Rời rạc,Kardinal,Thứ tự,Tên gọi,B,False,0.176611065864563,0.2810778319835663,0.22628746926784515,0.3129943311214447
+"Nếu thực hiện kiểm định Johansen ""trace"" cho giả thuyết không có vectơ cointegrating bằng 2 trên hệ thống chứa 4 biến, thì giá trị riêng nào được sử dụng trong kiểm định?",Tất cả,2 giá trị riêng lớn nhất,2 giá trị riêng nhỏ nhất,Giá trị riêng lớn thứ hai,C,False,0.18478545546531677,0.35029417276382446,0.19497884809970856,0.26714828610420227
+"Phát biểu nào sau đây là đúng liên quan đến phân rã phương sai của VARs?
+
+i) Phân rã phương sai đo lường tác động của một đơn vị shock đến từng biến số trên VAR
+
+ii) Phân rã phương sai có thể được xem như đo lường tỷ lệ của phương sai lỗi dự báo được phân bổ cho mỗi biến số
+
+iii) Thứ tự của các biến số là quan trọng để tính toán phản ứng kích thích nhưng không phải là phân rã phương sai
+
+iv) Thông thường hầu hết phương sai lỗi dự báo đối với một biến số cụ thể thuộc về các shock đến từ biến số đó",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), and (iii) duy nhất","(i), (ii), (iii), và (iv)",A,False,0.10558336228132248,0.28861430287361145,0.2342817783355713,0.3549434244632721
+"Cho rằng chúng ta đã ước tính một mô hình GARCH cho các lợi nhuận vốn hàng ngày, và chúng ta quan tâm đến việc sản xuất một dự đoán 10 ngày về độ biến động (được đo bằng độ lệch chuẩn của lợi nhuận) để sử dụng trong một mô hình giá trị rủi ro. Làm thế nào để tính toán một dự đoán như vậy một cách hợp lệ nhất?","Sản xuất dự báo phương sai có điều kiện cho 1, 2, 3, ..., 10 bước tiếp theo và cộng chúng lại","Sản xuất dự báo phương sai có điều kiện cho 1, 2, 3, ..., 10 bước tiếp theo, cộng chúng lại và lấy căn bậc hai","Sản xuất dự báo phương sai có điều kiện cho 1, 2, 3, ..., 10 bước tiếp theo, lấy căn bậc hai của mỗi bước và cộng chúng lại","Sản xuất một dự báo phương sai có điều kiện cho 1 bước tiếp theo, lấy căn bậc hai của nó và nhân với căn bậc hai của 10",B,True,0.18044468760490417,0.3080999255180359,0.22035251557826996,0.2878793776035309
+"Giả sử rằng giá trị của $ R ^ 2 $ cho một mô hình hồi quy ước tính là chính xác bằng không. Câu nào sau đây là đúng?
+
+i) Tất cả các ước lượng hệ số trên các đường dốc đều bằng không
+
+ii) Đường lắp sẽ nằm ngang đối với tất cả các biến giải thích
+
+iii) Đường hồi quy chưa giải thích bất kỳ sự biến động nào của y xung quanh giá trị trung bình của nó
+
+iv) Ước tính hệ số giao của đường chéo phải bằng không.",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",C,False,0.07309520989656448,0.23638080060482025,0.29560989141464233,0.3834753930568695
+"Quá trình nhiễu trắng sẽ có
+
+(i) Trung bình bằng không
+
+(ii) Phương sai hằng định
+
+(iii) Hệ số tự hiệp chưa đổi
+
+(iv) Hệ số tự hiệp bằng không trừ ở lag không",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",A,False,0.16068796813488007,0.29067543148994446,0.17617851495742798,0.36741310358047485
+"Các tuyên bố nào sau đây đúng về phương pháp kiểm tra chẩn đoán Box-Jenkins cho các mô hình ARMA?
+
+(i) Các kiểm tra sẽ cho thấy liệu mô hình được xác định có quá lớn hoặc quá nhỏ hay không
+
+(ii) Các kiểm tra bao gồm kiểm tra dư thừa mô hình để xem có tương quan tự hồi quy, không đồng nhất thuận nghịch, và không phân phối chuẩn hay không
+
+(iii) Nếu mô hình đề xuất ở giai đoạn xác định là thích hợp, acf và pacf cho dư thừa sẽ không có cấu trúc bổ sung nào
+
+(iv) Nếu mô hình đề xuất ở giai đoạn xác định là thích hợp, các hệ số trên các biến bổ sung trong phương pháp overfitting sẽ không đáng kể về mặt thống kê",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",A,False,0.10546824336051941,0.31707334518432617,0.24957062304019928,0.3241044282913208
+Câu trả lời hợp lý nào trong số sau đây sẽ phản ứng với Chưa chuẩn tắc còn sót lại?,Sử dụng một hình thức chức năng logarithmic thay cho hình thức tuyến tính,Thêm hàng đợi của biến trên phía bên phải của mô hình hồi quy,Ước tính mô hình trong hình thức khác biệt đầu tiên,Loại bỏ bất kỳ ngoại lệ lớn nào khỏi dữ liệu.,D,False,0.23696765303611755,0.3125402629375458,0.1950027346611023,0.24970360100269318
+Mô hình bảng hiệu ứng cố định đôi khi còn được gọi là,Mô hình hồi quy có liên quan tưởng như không liên quan,Phương pháp biến số giả theo phương sai nhỏ nhất,Mô hình hiệu ứng ngẫu nhiên,Phù hợp với hiện tượng không đồng nhất về phương sai và tự tương quan,B,True,0.24472303688526154,0.2950369715690613,0.19539397954940796,0.2608060836791992
+Câu nào sau đây ĐÚNG về ước tính OLS?,OLS giảm thiểu tổng khoảng cách dọc từ các điểm đến đường thẳng,OLS giảm thiểu tổng bình phương khoảng cách dọc từ các điểm đến đường thẳng,OLS giảm thiểu tổng khoảng cách ngang từ các điểm đến đường thẳng,OLS giảm thiểu tổng bình phương khoảng cách ngang từ các điểm đến đường thẳng.,B,True,0.19871705770492554,0.3375774621963501,0.16334082186222076,0.29812875390052795
+"Nếu các công cụ tiêu chuẩn để phân tích chuỗi thời gian, như ước lượng acf, pacf và phân tích phổ, không tìm thấy bằng chứng về cấu trúc trong dữ liệu, điều này ngụ ý rằng dữ liệu thuộc loại nào sau đây?",Phân phối chuẩn,Không tương quan,Độc lập,Đuôi dày,B,False,0.20497313141822815,0.27893656492233276,0.20039035379886627,0.31298455595970154
+"Nếu hai biến số $x_t$ và $y_t$ được nói là cointegrated, điều gì trong các tuyên bố sau đây là đúng?
+
+i) $x_t$ và $y_t$ phải đều ổn định
+
+ii) Chỉ có một tổ hợp tuyến tính của $x_t$ và $y_t$ sẽ ổn định
+
+iii) Phương trình cointegrating cho $x_t$ và $y_t$ mô tả mối quan hệ ngắn hạn
+
+giữa hai chuỗi
+
+iv) Phần dư của một phương trình hồi quy $y_t$ trên $x_t$ phải ổn định",(ii) và (iv),(i) và (iii),"(i), (ii), and (iii)","(i), (ii), (iii), and (iv)",A,False,0.12215343862771988,0.26765069365501404,0.22157134115695953,0.37646299600601196
+Biến phụ thuộc mà các giá trị của nó không thể quan sát được bên ngoài một khoảng nhất định nhưng các giá trị tương ứng của các biến độc lập vẫn có sẵn được miêu tả chính xác nhất là loại biến nào?,Được kiểm duyệt (Censored),Bị cắt ngắn (Truncated),Biến đa thức (Multinomial variable),Lựa chọn rời rạc (Discrete choice),A,False,0.16924171149730682,0.27782368659973145,0.22146782279014587,0.32639431953430176
+Sử dụng kiểm tra Hausman để,Xác định xem liệu phương trình nào trong hệ thống đồng thời được nhận dạng,Xác định xem liệu cần phải sử dụng một khung đồng thời cho một biến cụ thể hay không,Xác định xem liệu 2SLS hay ILS là tối ưu,Xác định xem liệu có thể thu được các phương trình hình thức kết cấu thông qua thay thế từ các biểu thức hình thức giảm bớt không,B,True,0.2560026943683624,0.28081396222114563,0.19644472002983093,0.2623482048511505
+"Dưới ký hiệu ma trận cho mô hình hồi quy tuyến tính cổ điển, $y = X \beta + u$, kích thước của $u$ là gì?",T x k,T x 1,k x 1,1 x 1,B,False,0.17779335379600525,0.2422543615102768,0.19222137331962585,0.3831816017627716
+"Tổng số tham số cần được ước lượng cho tất cả các phương trình của một dạng chuẩn, không hạn chế, VAR ba biến, chiều dài là 4, bỏ qua các điểm chặn là bao nhiêu?",12,4,3,36,D,True,0.05311793088912964,0.30115291476249695,0.21643908321857452,0.4259852170944214
+"Một nhà nghiên cứu kiểm tra tính ổn định cấu trúc trong mô hình hồi quy sau:
+
+$y_t = \beta_1 + \beta_2 x_{2t} + \beta_3 x_{3t} + u_t$
+
+Tổng số mẫu là 200 quan sát và được chia đôi chính xác cho các mô hình hồi quy con. Tổng RSS không bị ràng buộc sẽ được tính như thế nào?",RSS cho toàn bộ mẫu,RSS cho mẫu con đầu tiên,RSS cho mẫu con thứ hai,Tổng của RSS cho hai mẫu con đầu và hai,D,True,0.13798338174819946,0.22447209060192108,0.23253418505191803,0.4008224606513977
+"Giả sử chúng ta muốn kiểm tra giả thuyết rằng một mô hình GARCH(2,2) có thể bị hạn chế thành một quá trình với phương sai có điều kiện không đổi bằng cách sử dụng phương pháp kiểm định tỷ lệ hợp lý. Câu nào sau đây đúng?",Thống kê kiểm định sẽ tuân theo phân phối x² với 2 độ tự do trong giả thuyết không,Giá trị của hàm log-tỉ lệ cực đại sẽ gần như luôn lớn hơn cho mô hình bị hạn chế hơn so với mô hình không bị hạn chế,"Nếu các giá trị liên quan của hàm log-tỉ lệ là -112,3 và -118,4, giá trị của thống kê kiểm định là 12,2",Kiểm định tỷ lệ hợp lý so sánh độ dốc của hàm log-tỉ lệ tại giá trị tham số tối đa và tại giá trị tham số bị hạn chế.,C,False,0.20778854191303253,0.30898046493530273,0.20135754346847534,0.2782374918460846
+"Trong các phương pháp dưới đây, phương pháp nào KHÔNG phải là một cách khắc phục đa tuyến tính đáng tin cậy?",Sử dụng phân tích thành phần chính,Loại bỏ một trong các biến tuyến tính,Sử dụng dữ liệu đầu vào lâu hơn,Lấy logarit của từng biến,D,True,0.21768692135810852,0.2587108612060547,0.19497741758823395,0.325286865234375
+"Xem xét quy trình AR(2) sau đây:
+
+yt = 1,5 yt-1 - 0,5 yt-2 + ut
+
+Đây là một",Quy trình ổn định,Quy trình đơn vị gốc,Quy trình bùng nổ,Quy trình ổn định và quy trình đơn vị gốc,B,False,0.30576056241989136,0.2653404772281647,0.16683757305145264,0.2598378658294678
+Có thể sử dụng phương pháp nào sau đây như một phương pháp kiểm định tự tương quan tới bậc ba?,Kiểm định Durbin Watson,Kiểm định White,Kiểm định RESET,Kiểm định Breusch-Godfrey,D,True,0.2010977417230606,0.2920479476451874,0.1899699866771698,0.3145636022090912
+Phần dư từ một mô hình hồi quy chuẩn được xác định như sau,Khác biệt giữa giá trị thực tế y và trung bình y-bar,Khác biệt giữa giá trị dự đoán y-hat và trung bình y-bar,Khác biệt giữa giá trị thực tế y và giá trị dự đoán y-hat,Bình phương khác biệt giữa giá trị dự đoán y-hat và trung bình y-bar,C,False,0.27916043996810913,0.27465635538101196,0.1655530035495758,0.2766358256340027
+"Nếu OLS được áp dụng riêng lẻ cho mỗi phương trình trong hệ phương trình đồng thời, các ước lượng kết quả sẽ là",Không chệch lệch và nhất quán,Chệch lệch nhưng nhất quán,Chệch lệch và không nhất quán,Không thể áp dụng OLS cho các phương trình trong hệ phương trình đồng thời,C,False,0.21110454201698303,0.31974753737449646,0.1772400289773941,0.2881019115447998
+"Trong các lựa chọn dưới đây, cái nào KHÔNG phải là ví dụ về việc điều chỉnh sai hình thức chức năng?",Sử dụng đặc tuyến khi y biến đổi theo hàm bậc hai của x,Sử dụng đặc tuyến khi mô hình log-log sẽ phù hợp hơn,Mô hình y như một hàm của x khi thực tế y biến đổi theo hàm 1/x,Loại bỏ một biến liên quan khỏi một mô hình hồi quy tuyến tính,D,False,0.23109348118305206,0.31716832518577576,0.1660391390323639,0.2709435224533081
+Giả sử chúng ta muốn đánh giá các yếu tố ảnh hưởng đến xác suất mà một nhà đầu tư sẽ chọn quỹ cổ phiếu thay vì quỹ trái phiếu hoặc đầu tư tiền mặt. Lớp mô hình nào là phù hợp nhất?,Một mô hình logit,Mô hình logit đa nhiệm,Một mô hình tobit,Mô hình logit được sắp xếp,B,True,0.19908472895622253,0.3167239725589752,0.1951008141040802,0.28698453307151794
+"Những tuyên bố sau sẽ đúng nếu số lượng lặp lại được sử dụng trong nghiên cứu Monte Carlo là nhỏ?
+
+i) Số liệu thống kê có thể được ước tính một cách không chính xác
+
+
+ii) Kết quả có thể bị ảnh hưởng bởi các kết hợp ngẫu nhiên không đại diện
+
+
+iii) Sai số tiêu chuẩn trên các số liệu ước tính có thể không được chấp nhận
+
+
+iv) Các kỹ thuật giảm phương sai có thể được sử dụng để giảm thiểu sai số tiêu chuẩn",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iv) duy nhất","(i), (ii), (iii), và (iv)",D,True,0.08872848749160767,0.2489311248064041,0.27049320936203003,0.38608261942863464
+"Trong các phương pháp tiếp cận hiệu ứng ngẫu nhiên để ước tính mô hình panel, nhược điểm nào sau đây là đúng?",Phương pháp có thể không hợp lệ nếu thành phần lỗi tổng hợp có tương quan với một hoặc nhiều biến giải thích.,"Số lượng tham số phải ước tính có thể lớn, dẫn đến mất mát các bậc tự do.",Phương pháp hiệu ứng ngẫu nhiên chỉ có thể thu thập được sự đa dạng tức thời và không phải là sự biến động theo thời gian trong biến phụ thuộc.,Tất cả các đáp án (a) đến (c) đều có thể là nhược điểm của phương pháp hiệu ứng ngẫu nhiên.,A,False,0.1417119950056076,0.2753225266933441,0.183115616440773,0.3115994930267334
+"Trong số các tình huống sau, tình huống nào có thể dẫn đến các phần dư tự tương quan?
+
+i) Tốc độ phản ứng chậm của biến phụ thuộc với sự thay đổi của các giá trị của các biến độc lập
+
+ii) Biến phụ thuộc phản ứng quá mức với sự thay đổi của các biến độc lập
+
+iii) Bỏ qua những biến giải thích có liên quan và tự tương quan
+
+iv) Các điểm ngoại lai trong dữ liệu",Chỉ có (ii) và (iv),Chỉ có (i) và (iii),"Cả (i), (ii) và (iii)","Tất cả (i), (ii), (iii) và (iv)",C,False,0.1297476440668106,0.3347938358783722,0.18662075698375702,0.2748591899871826
+"Câu nào sau đây là đúng liên quan đến acf và pacf?
+
+(i) Thực tế thì acf và pacf thường khó đọc
+
+(ii) Tính toán acf và pacf có thể khó khăn đối với một số tập dữ liệu
+
+(iii) Tiêu chuẩn thông tin đại diện cho một phương pháp thay thế để xác định thứ tự mô hình
+
+(iv) Nếu được áp dụng đúng cách, acf và pacf sẽ luôn đưa ra các lựa chọn mô hình duy nhất",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii), và (iii) duy nhất","(i), (ii), (iii), và (iv)",C,False,0.09571799635887146,0.3082062900066376,0.23598702251911163,0.3542875051498413
+"Những điều kiện nào sau đây là cần thiết để một chuỗi dữ liệu được xếp loại là tiến trình lề yếu?
+
+(i) Nó phải có một giá trị trung bình không đổi
+
+(ii) Nó phải có phương sai không đổi
+
+(iii) Nó phải có hiệp phương sai không đổi cho các độ trễ được chỉ định
+
+(iv) Nó phải có phân bố xác suất không đổi",(ii) và (iv) chỉ,(i) và (iii) chỉ,"(i), (ii) và (iii) chỉ","(i), (ii), (iii) và (iv)",C,False,0.15432940423488617,0.324480265378952,0.2147098332643509,0.2990489900112152
+"Xét phương trình sau và xác định lớp mô hình mà nó đại diện tốt nhất
+
+$y_{it} = \alpha + \beta_{it} + \mu_i + \nu_{it}$",Mô hình hiệu ứng cố định thực thể,Mô hình hiệu ứng cố định thời gian,Mô hình hiệu ứng ngẫu nhiên,Mô hình chuỗi thời gian thuần túy,A,False,0.26696068048477173,0.35078269243240356,0.17476247251033783,0.20423735678195953
+"Lưu ý rằng bảng thống kê không cần thiết để trả lời câu hỏi này. Đối với một mẫu gồm 1000 quan sát, giá trị thống kê kiểm định Dickey-Fuller là",Âm hơn (tức là lớn hơn về giá trị tuyệt đối) so với những giá trị ở đuôi trái của phân phối chuẩn,Không âm (tức là nhỏ hơn về giá trị tuyệt đối) so với những giá trị ở đuôi trái của phân phối chuẩn,Được tính từ công thức phân phối Dickey-Fuller,Âm hơn (tức là lớn hơn về giá trị tuyệt đối) đối với mức kiểm định 10% hơn là 5%.,A,False,0.25293996930122375,0.2692989110946655,0.15874777734279633,0.3102853000164032
+"Giả sử rằng một thử nghiệm giả thuyết được tiến hành bằng cấp ý nghĩa 5%. Câu nào sau đây là đúng?
+
+(i) Cấp ý nghĩa bằng với kích thước của thử nghiệm
+
+(ii) Cấp ý nghĩa bằng với sức mạnh của thử nghiệm
+
+(iii) 2,5% của phân phối tổng thể sẽ nằm trong mỗi khu vực từ chối đuôi cho một thử nghiệm 2 mặt
+
+(iv) 5% của phân phối tổng thể sẽ nằm trong mỗi khu vực từ chối đuôi cho một thử nghiệm 2 mặt.",(ii) và (iv) chỉ,(i) và (iii) chỉ,"(i), (ii), và (iii) chỉ","(i), (ii), (iii), và (iv)",B,False,0.08951116353273392,0.263598769903183,0.2658395767211914,0.3649585247039795
+"Trong các phê bình về phương pháp xử lý các biến đồng tính của Dickey-Fuller/Engle-Granger, phê bình nào được khắc phục bởi thủ tục Engle-Yoo (EY)?","Trong ngữ cảnh các mẫu nhỏ, các bài kiểm tra Dickey Fuller dễ dẫn đến kết luận rằng có một đơn vị gốc trong một chuỗi khi thực tế không có","Phương pháp Engle-Granger (EG) chỉ có thể phát hiện tối đa một mối quan hệ đồng tính, mặc dù có thể có nhiều hơn một",Các biến được xử lý không đối xứng trong các bài kiểm tra đồng tính,Không thể thực hiện các bài kiểm tra về mối quan hệ đồng tính,D,False,0.23062866926193237,0.33603861927986145,0.15400147438049316,0.27245956659317017
+"Xét một chuỗi theo sau MA(1) có trung bình bằng không và hệ số trung bình di động là 0,4. Giá trị tự hiệp phương sai tại độ trễ 1 là bao nhiêu?","0,4",1,"0,34",Không thể xác định giá trị tự hiệp phương sai nếu không biết phương sai của các nhiễu.,D,True,0.24964550137519836,0.25094786286354065,0.19305868446826935,0.28788769245147705
+"Phương pháp ước lượng nào sau đây có sẵn để ước lượng hệ thống phương trình đồng thời vượt quá số bậc tự do của phương trình?
+
+i) OLS
+
+ii) ILS
+
+iii) 2SLS
+
+iv) IV",(iii) duy nhất,(iii) và (iv) duy nhất,"(ii), (iii), và (iv) duy nhất","(i), (ii), (iii), và (iv)",B,False,0.08118215203285217,0.25736722350120544,0.25959762930870056,0.3974088728427887
+Câu nào dưới đây là mô tả tốt nhất cho lỗi loại II?,Đó là xác suất từ chối sai giả thiết không,Nó tương đương với sức mạnh của thử nghiệm,Nó tương đương với kích thước của thử nghiệm,Đó là xác suất không từ chối một giả thiết không đúng,D,True,0.19756124913692474,0.3010421395301819,0.15349766612052917,0.3419945240020752
+"Trong số các phương án dưới đây, phần trăm tin cậy 95% (hai mặt) nào sau đây là phù hợp nhất cho thuộc tính giao intercept của mô hình được nêu trong câu hỏi 21?","(-4,79,2,19)","(-4,16,4,16)","(-1,98,1,98)","(-5,46,2,86)",D,False,0.1992044746875763,0.3045307695865631,0.20835794508457184,0.28358063101768494
+"Các thuộc tính nào sau đây là đặc điểm của quá trình tĩnh?
+
+i) Nó thường xuyên cắt qua giá trị trung bình
+
+
+ii) Nó có giá trị trung bình và phương sai không đổi
+
+
+iii) Nó không chứa thành phần xu hướng
+
+
+iv) Nó sẽ tĩnh khi có sự khác biệt đầu tiên",(ii) và (iv) chỉ,(i) và (iii) chỉ,"(i), (ii), và (iii) chỉ","(i), (ii), (iii), và (iv)",D,False,0.18609440326690674,0.3035256564617157,0.21763572096824646,0.2817484736442566
+Xem xét lại mô hình VAR của phương trình 16. Điều kiện nào sau đây phải được đáp ứng để có thể nói rằng có phản hồi hai chiều?,Hệ số b và d đáng kể và hệ số a và c không đáng kể,Hệ số a và c đáng kể và hệ số b và d không đáng kể,Hệ số a và c đáng kể,Hệ số b và d đáng kể,D,False,0.20709076523780823,0.34264513850212097,0.23346857726573944,0.2121283859014511
+"Xem xét các ước lượng tương quan tự động mẫu sau đây được thu được bằng 250 điểm dữ liệu:
+
+1) Lag 1 2 3
+
+2) Hệ số 0.2 -0.15 -0.1
+
+3) Giả sử rằng các hệ số được phân phối chuẩn xấp xỉ, hệ số nào là có ý nghĩa thống kê ở mức 5%?",Chỉ có 1,1 và 2,"1, 2 và 3",Không thể xác định tính ý nghĩa thống kê vì không có độ lỗi chuẩn nào được cho,B,True,0.14772561192512512,0.3094656467437744,0.2484867423772812,0.2821911871433258
+"Khi xem xét một thống kê goodness of fit, điều gì trong số sau đây được xem xét?",Sự phù hợp của hàm phân tích hồi quy dân số với dữ liệu,Sự phù hợp của hàm phân tích hồi quy mẫu với hàm phân tích hồi quy dân số,Sự phù hợp của hàm phân tích hồi quy mẫu với dữ liệu,Sự phù hợp của hàm phân tích hồi quy dân số với hàm phân tích hồi quy mẫu.,C,False,0.29158836603164673,0.2953464388847351,0.17192085087299347,0.23844096064567566
+"Trong các tuyên bố sau, tuyên bố nào là chính xác liên quan đến việc sử dụng biến ngược dấu (antithetic variates) như là một phần của một thí nghiệm Monte Carlo?
+
+i) Biến ngược dấu làm việc bằng cách giảm số lượng lặp lại cần thiết để bao phủ toàn bộ không gian xác suất
+
+ii) Biến ngược dấu liên quan đến việc sử dụng một biến tương tự như đã sử dụng trong mô phỏng, nhưng tính chất của nó được biết đến phân tích
+
+iii) Biến ngược dấu liên quan đến việc sử dụng giá trị âm của mỗi lần rút ngẫu nhiên và lặp lại thí nghiệm bằng cách sử dụng các giá trị đó như là các lần rút
+
+iv) Biến ngược dấu liên quan đến việc lấy nghịch đảo của mỗi lần rút ngẫu nhiên và lặp lại thí nghiệm bằng cách sử dụng các giá trị đó như là các lần rút",(ii) và (iv) only,(i) và (iii) only,"(i), (ii), và (iv) only","(i), (ii), (iii), và (iv)",B,True,0.13994885981082916,0.31638094782829285,0.24853070080280304,0.2837957739830017
+Câu nào dưới đây là đúng về các chỉ số đo lường tính chính xác dự báo thay thế?,Sai số bình phương trung bình thường tương quan cao với tính lợi nhuận của quy tắc giao dịch,Sai số tuyệt đối trung bình cung cấp hàm mất tổng quát,Sai số phần trăm tuyệt đối trung bình là một phép đo hữu ích để đánh giá dự báo lợi tức tài sản,Sai số bình phương trung bình phạt các sai lệch dự báo lớn không cân xứng hơn các sai lệch dự báo nhỏ,D,False,0.2407163828611374,0.30898043513298035,0.18283453583717346,0.2643252909183502
+"Các chỉ trích sau đây về các mô hình GARCH tiêu chuẩn (""vanilla đơn giản"") nào có thể được khắc phục bằng các mô hình EGARCH?
+
+i) Giá trị hệ số ước tính từ các mô hình GARCH có thể là âm
+
+ii) Các mô hình GARCH không thể giải thích được hiệu ứng đòn bẩy
+
+iii) Tính nhạy cảm của biến động tương lai đối với các số dương và số âm là đối xứng trong một công thức GARCH
+
+iv) Các mô hình GARCH không thể cho phép phản hồi từ mức biến động đến tỷ suất lợi nhuận",(ii) và (iv) chỉ,(i) và (iii) chỉ,"(i), (ii), và (iii) chỉ","(i), (ii), (iii), và (iv)",C,False,0.18896327912807465,0.2915465831756592,0.20074447989463806,0.3134329915046692
+"Giả sử rằng đã thử nghiệm 100 công ty riêng biệt để xác định bao nhiêu trong số chúng ""vượt qua thị trường"" bằng cách sử dụng phân tích hồi quy kiểu Jensen, và được phát hiện rằng 3 nhà quản lý quỹ làm được điều đó đáng kể. Liệu điều này có cho thấy bằng chứng sơ bộ cho sự không hiệu quả của thị trường chứng khoán?",Có,Không,"Để trả lời câu hỏi này, bạn cần phải kiểm tra tất cả các nhà quản lý quỹ giao dịch trên thị trường đó",Không đủ thông tin được đưa ra trong câu hỏi để rút ra kết luận về hiệu quả của thị trường.,B,True,0.169673889875412,0.40224841237068176,0.20506197214126587,0.21942946314811707
+"Các lợi ích nào của việc sử dụng dữ liệu panel so với việc mô hình hóa thuần túy dữ liệu phân tán hoặc dữ liệu chuỗi thời gian?
+
+(i) Sử dụng dữ liệu panel có thể tăng số lượng độ tự do và do đó tăng khả năng kiểm định
+
+(ii) Sử dụng dữ liệu panel cho phép giá trị trung bình của biến phụ thuộc thay đổi từng phần hoặc theo thời gian hoặc cả hai
+
+(iii) Sử dụng dữ liệu panel cho phép nghiên cứu viên cho mối quan hệ ước lượng giữa các biến độc lập và biến phụ thuộc thay đổi từng phần hoặc theo thời gian hoặc cả hai",(i) duy nhất,(i) và (ii),(ii) duy nhất,"(i), (ii) và (iii)",B,True,0.14633914828300476,0.3070181906223297,0.24112939834594727,0.30367061495780945
+"Nếu kiểm định Engle-Granger được áp dụng vào các giá trị phần dư của một mô hình hồi quy có thể cointegrated, ý nghĩa của giả thuyết không có tương quan là gì?",Các biến được cointegrated,Các biến không được cointegrated,Cả hai biến đều stationary,Cả hai biến đều non-stationary,B,False,0.17840470373630524,0.296825110912323,0.20632365345954895,0.3135797679424286
+"Câu nào sau đây là đúng về hàm tự tương quan (acf) và hàm tự tương quan riêng (pacf)?
+
+i) Acf và pacf sẽ luôn giống nhau ở chỗ lạc đội số một cho bất kỳ mô hình nào
+
+ii) Pacf cho một mô hình MA(q) sẽ khiến cho lag vượt quá q
+
+iii) Pacf cho một mô hình AR(p) sẽ bằng không vượt quá lag p
+
+iv) Acf và pacf sẽ giống nhau ở chỗ lạc đội số hai cho một mô hình MA(1)",(ii) và (iv) duy nhất,(i) và (iii) duy nhất,"(i), (ii) và (iii) duy nhất","(i), (ii), (iii) và (iv)",C,False,0.11787950992584229,0.3006927967071533,0.23412708938121796,0.3409402072429657

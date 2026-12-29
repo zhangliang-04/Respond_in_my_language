@@ -1,0 +1,17 @@
+Für einen stationären autoregressiven Prozess werden Störungen,schließlich abklingen,unendlich fortbestehen,exponentiell wachsen,niemals auftreten,A
+"Betrachten Sie das folgende AR(1)-Modell mit Unstetigkeiten mit null Durchschnitt und Einheitsvarianz
+
+yt = 0,2 + 0,4 yt-1 + ut
+
+Der (bedingungslose) Mittelwert von y wird gegeben durch","0,2","0,4","0,5","0,33",D
+"Angenommen, ein Teststatistik hat einen zugehörigen p-Wert von 0,08. Welche der folgenden Aussagen ist wahr?
+
+(i) Wenn die Größe des Tests genau 8% beträgt, wären wir unsicher, ob wir die Nullhypothese ablehnen oder nicht.
+
+(ii) Die Nullhypothese würde abgelehnt werden, wenn ein Test der Größe von 10% verwendet würde.
+
+(iii) Die Nullhypothese würde nicht abgelehnt werden, wenn ein Test der Größe von 1% verwendet würde.
+
+(iv) Die Nullhypothese würde abgelehnt werden, wenn ein Test der Größe von 5% verwendet würde.",nur (ii) und (iv),nur (i) und (iii),"nur (i), (ii) und (iii)","(i), (ii), (iii) und (iv)",C
+"Was wären die Konsequenzen für den OLS-Schätzer, wenn in einem Regressionsmodell Heteroskedastizität vorliegt, aber ignoriert wird?",Er wird verzerrt sein,Er wird inkonsistent sein,Er wird ineffizient sein,"Alle Optionen (a), (b) und (c) sind wahr.",C
+"Nehmen wir an, dass ein Forscher Informationskriterien verwendet, um die optimale Verzögerungsdauer für ein VAR-Modell zu bestimmen. Es liegen 500 Beobachtungen für das VAR-Modell mit zwei Variablen vor, und die Werte der Determinante der Varianz-Kovarianz-Matrix der Residuen betragen 0,0336, 0,0169, 0,0084 und 0,0062 für 1, 2, 3 und 4 Verzögerungen. Was ist die optimale Modellordnung nach Akaike-Informationskriterium?",1 Verzögerung,2 Verzögerungen,3 Verzögerungen,4 Verzögerungen,C

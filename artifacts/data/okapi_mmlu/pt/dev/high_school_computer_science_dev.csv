@@ -1,0 +1,39 @@
+Qual das seguintes opções é um exemplo de uso de um dispositivo na Internet das Coisas (IoT)?,Um carro alerta o motorista que está prestes a bater em um objeto.,Um caminhante usa um relógio GPS para acompanhar sua posição.,Uma geladeira solicita leite de um serviço de entrega online quando o leite na geladeira está quase acabando.,Um corredor usa um relógio com sensores ópticos para monitorar sua frequência cardíaca.,C
+"Muitos navegadores da Web permitem que os usuários abram janelas anônimas. Durante uma sessão de navegação em uma janela anônima, o navegador não registra um histórico de navegação ou uma lista de arquivos baixados. Quando a janela anônima é fechada, os cookies criados durante a sessão são excluídos. Qual das seguintes declarações sobre sessões de navegação em uma janela anônima é verdadeira?","As atividades de um usuário navegando em uma janela anônima não serão visíveis para pessoas que monitoram a rede do usuário, como o administrador do sistema.",Itens colocados no carrinho de compras da loja virtual para compra futura durante a sessão de navegação anônima não serão salvos no computador do usuário.,Um usuário não poderá fazer login em contas de e-mail ou mídia social durante a sessão de navegação anônima.,Um usuário navegando em uma janela anônima estará protegido contra vírus lançados de quaisquer sites visitados ou arquivos baixados.,B
+"Qual é a saída de ""abc""[::-1] em Python 3?",Erro,abc,cba,c,C
+"No programa abaixo, o valor inicial de x é 5 e o valor inicial de y é 10.
+ SE (X < O)
+ {
+ EXIBIR (""Foxtrot"")
+ }
+ SENÃO
+ {
+ SE (X > y)
+ {
+   EXIBIR (""Hotel"")
+ }
+ SENÃO 
+ {
+   SE (y > O)
+   {
+   EXIBIR (""November"")
+   }
+   SENÃO
+   {
+   EXIBIR (""Yankee"")
+   }
+ }
+ }
+ 
+ O que é exibido como resultado da execução do programa?",Foxtrot,Hotel,November,Yankee,C
+"Uma lista de números tem n elementos, indexados de 1 a n. O seguinte algoritmo destina-se a exibir o número de elementos na lista que têm um valor maior que 100. O algoritmo utiliza as variáveis contagem e posição. As etapas 3 e 4 estão faltando. 
+ Etapa 1: Defina contagem como 0 e posição como 1. 
+ Etapa 2: Se o valor do elemento no índice da posição for maior que 100, aumente o valor da contagem em 1. 
+ Etapa 3: (etapa faltando) 
+ Etapa 4: (etapa faltando) 
+ Etapa 5: Exibir o valor da contagem. 
+ Qual das seguintes opções poderia ser usada para substituir as etapas 3 e 4 para que o algoritmo funcione conforme o previsto?","Etapa 3: Aumente o valor da posição em 1. 
+ Etapa 4: Repita as etapas 2 e 3 até que o valor da contagem seja maior que 100.","Etapa 3: Aumente o valor da posição em 1. 
+ Etapa 4: Repita as etapas 2 e 3 até que o valor da posição seja maior que n.","Etapa 3: Repita a etapa 2 até que o valor da contagem seja maior que 100. 
+ Etapa 4: Aumente o valor da posição em 1.","Etapa 3: Repita a etapa 2 até que o valor da posição seja maior que n. 
+ Etapa 4: Aumente o valor da contagem em 1.",D

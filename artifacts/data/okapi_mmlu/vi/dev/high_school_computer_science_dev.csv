@@ -1,0 +1,39 @@
+"Hãy cho biết trong các lựa chọn dưới đây, cái nào là ví dụ về việc sử dụng thiết bị trên Internet of Things (IoT)?",Một chiếc xe cảnh báo tài xế rằng nó sắp va chạm vào một vật thể.,Một người đi bộ sử dụng đồng hồ GPS để theo dõi vị trí của mình.,Một tủ lạnh đặt hàng sữa từ dịch vụ giao hàng trực tuyến khi sữa trong tủ lạnh sắp hết.,Một vận động viên sử dụng một chiếc đồng hồ với các cảm biến quang để giám sát nhịp tim của mình.,C
+"Nhiều Trình duyệt Web cho phép người dùng mở cửa sổ ẩn danh. Trong phiên duyệt web ở cửa sổ ẩn danh, trình duyệt không ghi lại lịch sử duyệt web hoặc danh sách các tệp đã tải xuống. Khi thoát khỏi cửa sổ ẩn danh, cookie được tạo trong phiên đó sẽ bị xóa. Câu nào sau đây về phiên duyệt web trong cửa sổ ẩn danh là đúng?","Các hoạt động của người dùng duyệt web ở cửa sổ ẩn danh sẽ không được nhìn thấy bởi những người giám sát mạng của người dùng, chẳng hạn như quản trị hệ thống.",Các mặt hàng được đặt trong giỏ hàng của cửa hàng trực tuyến để mua trong tương lai trong suốt phiên duyệt web ẩn danh không được lưu trữ trên máy tính của người dùng.,Người dùng sẽ không thể đăng nhập vào tài khoản email hoặc mạng xã hội trong phiên duyệt web ẩn danh.,Một người dùng duyệt web ở cửa sổ ẩn danh sẽ được bảo vệ khỏi các virus được phát tán từ bất kỳ trang web đã truy cập hoặc tệp đã tải xuống.,B
+"Kết quả đầu ra của ""abc""[::-1] trong Python 3 là gì?",Lỗi,abc,cba,c,C
+"Trong chương trình dưới đây, giá trị ban đầu của x là 5 và giá trị ban đầu của y là 10.
+ NẾU (X < O)
+ {
+ HIỂN THỊ (""Phốt tơ"")
+ }
+ KHÁC
+ {
+ NẾU (X > y)
+ {
+   HIỂN THỊ (""Khách sạn"")
+ }
+ KHÁC
+ {
+   NẾU (y > O)
+   {
+   HIỂN THỊ (""Tháng mười một"")
+   }
+   KHÁC
+   {
+   HIỂN THỊ (""Yankee"")
+   }
+ }
+ }
+ 
+ Kết quả hiển thị khi thực thi chương trình là gì?",Phốt tơ,Khách sạn,Tháng mười một,Yankee,C
+"Danh sách số có n phần tử được đánh chỉ số từ 1 đến n. Thuật toán sau đây nhằm hiển thị số lượng phần tử trong danh sách có giá trị lớn hơn 100. Thuật toán sử dụng các biến đếm và vị trí. Bước 3 và 4 đã bị thiếu.
+Bước 1: Đặt giá trị của đếm là 0 và vị trí là 1.
+Bước 2: Nếu giá trị của phần tử tại vị trí chỉ số là lớn hơn 100, tăng giá trị của đếm lên 1.
+Bước 3: (Bước bị thiếu)
+Bước 4: (Bước bị thiếu)
+Bước 5: Hiển thị giá trị của đếm.
+Câu nào sau đây có thể được sử dụng để thay thế bước 3 và 4 để thuật toán hoạt động đúng như ý định?","Bước 3: Tăng giá trị của vị trí lên 1.
+ Bước 4: Lặp lại bước 2 và 3 cho đến khi giá trị của đếm lớn hơn 100.","Bước 3: Tăng giá trị của vị trí lên 1.
+ Bước 4: Lặp lại bước 2 và 3 cho đến khi giá trị của vị trí lớn hơn n.","Bước 3: Lặp lại bước 2 cho đến khi giá trị của đếm lớn hơn 100.
+ Bước 4: Tăng giá trị của vị trí lên 1.","Bước 3: Lặp lại bước 2 cho đến khi giá trị của vị trí lớn hơn n.
+ Bước 4: Tăng giá trị của đếm lên 1.",D

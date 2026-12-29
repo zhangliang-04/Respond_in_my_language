@@ -1,0 +1,8 @@
+"Låt V vara mängden av alla reella polynom p(x). Låt transformationerna T, S definieras på V genom T:p(x) -> xp(x) och S:p(x) -> p'(x) = d/dx p(x), och tolka (ST)(p(x)) som S(T(p(x))). Vilket av följande är sant?",ST = 0,ST = T,ST = TS,ST - TS är en identitetsavbildning av V på sig själv.,D
+"En tank innehåller från början en saltlösning med 3 gram salt upplöst i 100 liter vatten. En saltlösning med 0,02 gram salt per liter vatten sprayas in i tanken med en hastighet av 4 liter per minut. Den sprayade lösningen blandas kontinuerligt med saltlösningen i tanken, och blandningen flödar ut ur tanken med en hastighet av 4 liter per minut. Om blandningen sker omedelbart, hur många gram salt finns i tanken efter 100 minuter?",2,2 - e^-2,2 + e^-2,2 + e^-4,D
+"Låt A vara en verklig 2x2-matris. Vilka av följande påståenden måste vara sanna?
+I. Alla insatser i A ^ 2 är icke-negativa.
+II. Determinanten av A ^ 2 är icke-negativ.
+III. Om A har två distinkta egenvärden har A ^ 2 två distinkta egenvärden.",Endast I,Endast II,Endast III,Endast II och III,B
+"Anta att f(1 + x) = f(x) för alla reella x. Om f är en polynom och f(5) = 11, vad blir då f(15/2)?",-11,0,11,33/2,C
+"Låt A vara mängden av alla ordnade par av heltal (m, n) sådana att 7m + 12n = 22. Vad är det största negativa talet i mängden B = { m + n : (m, n) \in A}?",-5,-4,-3,-2,B

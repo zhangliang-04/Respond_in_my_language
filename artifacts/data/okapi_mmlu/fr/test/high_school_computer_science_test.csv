@@ -1,0 +1,259 @@
+Définir x = 1. Quelle est la valeur de x << 3 en Python 3?,1,3,8,16,C
+"En Python 3, quelle fonction suivante convertit une chaîne de caractères en entier ?","int(x [,base])","long(x [,base] )",float(x),str(x),A
+"Un utilisateur entre une adresse Web dans un navigateur, et une demande de fichier est envoyée à un serveur Web. Lequel des éléments suivants décrit le mieux comment le fichier est envoyé à l'utilisateur?",Le fichier est divisé en paquets pour être transmis. Les paquets doivent être réassemblés à la réception.,Le fichier est divisé en paquets pour être transmis. Le navigateur de l'utilisateur doit demander chaque paquet dans l'ordre jusqu'à ce que tous les paquets soient reçus.,"Le serveur tente de se connecter directement à l'ordinateur de l'utilisateur. Si la connexion est réussie, le fichier entier est envoyé. Si la connexion échoue, un message d'erreur est envoyé à l'utilisateur.","Le serveur tente à plusieurs reprises de se connecter directement à l'ordinateur de l'utilisateur jusqu'à ce qu'une connexion soit établie. Une fois la connexion établie, le fichier entier est envoyé.",A
+"Les images numériques sont souvent représentées par les valeurs rouge, vert et bleu (un triplet RGB) de chaque pixel individuel de l'image. Un photographe manipule une image numérique et écrase l'image originale. Lequel des éléments suivants décrit une transformation sans perte de l'image numérique?",Compresser l'image d'une manière qui peut perdre des informations mais ne souffrira que d'une petite perte de qualité d'image.,"Créer l'échelle de gris d'une image en moyennant les quantités de rouge, de vert et de bleu dans chaque pixel et en attribuant cette nouvelle valeur au pixel correspondant dans la nouvelle image. La nouvelle valeur de chaque pixel représente une teinte de gris, allant du blanc au noir.",Créer le négatif d'une image en créant un nouveau triplet RGB pour chaque pixel dans lequel chaque valeur est calculée en soustrayant la valeur originale de 255. Le négatif d'une image est inversé par rapport à l'original; les zones claires apparaissent sombres et les couleurs sont inversées.,Modifier une partie de l'image en prenant les pixels d'une partie de l'image et en les copiant dans les pixels d'une autre partie de l'image.,C
+Un programmeur est en train d'écrire un programme qui est destiné à être capable de traiter de grandes quantités de données. Laquelle des considérations suivantes est la MOINS susceptible d'affecter la capacité du programme à traiter des ensembles de données plus importants ?,Combien de temps le programme prend pour s'exécuter,Combien de déclarations de programmation le programme contient,Combien de mémoire le programme nécessite pendant son exécution,Combien d'espace de stockage le programme nécessite pendant son exécution,B
+"Supposons que les caractères 0,1, . . . ,8,9,A,B,C,D, E, F sont utilisés pour représenter un nombre hexadécimal (base 16). Ici, A = 10, B = 11, . . . ,F = 15. Quel est le plus grand entier en base 10 qui peut être représenté avec un nombre hexadécimal à deux chiffres, comme 14 ou 3A?",32,225,255,256,C
+"Un grand ensemble de données contient des informations sur tous les étudiants se spécialisant en informatique dans les collèges à travers les États-Unis. L'ensemble de données contient les informations suivantes sur chaque étudiant. 
+   ° Le genre de l'étudiant 
+   ° L'État dans lequel l'étudiant fréquente le collège 
+   ° La moyenne de l'étudiant sur une échelle de 4,0
+ Quelle(s) des questions suivantes pourrait (peuvent) être répondues en analysant uniquement les informations de l'ensemble de données?",Les étudiants se spécialisant en informatique ont-ils tendance à avoir de meilleures moyennes que les étudiants se spécialisant dans d'autres matières?,Combien d'États ont un pourcentage plus élevé d'étudiantes en informatique que d'étudiants en informatique fréquentant le collège dans cet État?,Quel pourcentage d'étudiants fréquentant un collège dans un État donné se spécialisent en informatique?,Quel collège a le plus grand nombre d'étudiants se spécialisant en informatique?,B
+"Le segment de code ci-dessous utilise la procédure IsFound (liste, élément), qui renvoie vrai si l'élément apparaît dans la liste et renvoie faux sinon. La liste resultList est initialement vide.
+  POUR CHAQUE élément DANS inputList1{
+ SI (isFound (inputList2, élément) )
+ APPEND (resultList, élément)
+ }
+ Lequel des éléments suivants décrit le mieux le contenu de resultList après l'exécution du segment de code?",Tous les éléments de inputListl suivis de tous les éléments de inputList2,Seuls les éléments qui apparaissent dans inputListl et inputList2,Seuls les éléments qui apparaissent dans inputListl ou inputList2 mais pas dans les deux listes,Seuls les éléments qui apparaissent dans inputListl mais pas dans inputList2,B
+Un programme est exprimé dans un langage de programmation. Laquelle des affirmations suivantes est vraie quant au programme ?,"Le programme peut également être exprimé en code binaire, mais sera plus facilement compris par les humains lorsqu'il est exprimé dans un langage de programmation de niveau supérieur.","Le programme peut également être exprimé en code binaire, ce qui réduira la probabilité d'erreurs.","Le programme ne peut pas être exprimé en code binaire, car le code binaire ne peut être utilisé que pour représenter des données.","Certaines parties du programme peuvent être exprimées en code binaire, mais les opérations doivent être exprimées à l'aide d'un langage de programmation de niveau supérieur.",A
+"En Python 3, quel est le résultat de print tuple[0] si tuple = ( 'abcd', 786 , 2.23, 'john', 70.2 )?","( 'abcd', 786 , 2.23, 'john', 70.2 )",abcd,Erreur,Aucune des réponses précédentes.,B
+"Parmi les avantages potentiels suivants, lequel est le MOINS susceptible d'être fourni par le système mis à niveau?",Des représentants humains ne seront pas nécessaires pour répondre à certaines demandes.,La société sera en mesure de fournir un représentant humain pour tout appel entrant.,Les clients sont susceptibles de passer moins de temps à écouter des informations qui ne sont pas pertinentes pour leur problème.,Les clients ne seront pas en mesure de sélectionner accidentellement le service incorrect pour leur problème particulier.,B
+"Historiquement, il a été observé que les vitesses de traitement des ordinateurs ont tendance à doubler tous les deux ans. Lequel des éléments suivants décrit le mieux comment les entreprises technologiques peuvent utiliser cette observation à des fins de planification ?",Les entreprises technologiques peuvent prédire avec précision les dates auxquelles de nouvelles innovations informatiques seront disponibles à utiliser.,Les entreprises technologiques peuvent planifier de doubler les coûts des nouveaux produits à chaque fois que des avancées sont réalisées en termes de vitesse de traitement.,Les entreprises technologiques peuvent fixer des objectifs de recherche et de développement en fonction des vitesses de traitement anticipées.,Les entreprises technologiques peuvent consacrer moins d'efforts au développement de nouveaux processeurs car la vitesse de traitement s'améliorera toujours selon le taux observé.,C
+"Un programmeur a écrit le programme ci-dessous. Le programme utilise une liste de nombres appelée numList. Le programme vise à afficher la somme des nombres dans la liste.
+ sum ← numList [1]
+ POUR CHAQUE valeur DANS numList
+ sum ← sum + valeur
+ AFFICHER sum
+ Pour tester le programme, le programmeur initialise numList à [0 , 1 , 4 , 5]. Le programme affiche 10, et le programmeur conclut que le programme fonctionne comme prévu. Laquelle des affirmations suivantes est vraie?",La conclusion est correcte : le programme fonctionne comme prévu.,"La conclusion est incorrecte : le programme n'affiche pas la valeur correcte pour le cas de test [0, 1, 4, 5].","La conclusion est incorrecte : utiliser le cas de test [0, 1, 4, 5] n'est pas suffisant pour conclure que le programme est correct.","La conclusion est incorrecte : utiliser le cas de test [0, 1, 4, 5] ne confirme que le programme fonctionne pour les listes dans l'ordre croissant.",C
+Une simulation informatique est créée pour simuler la croissance d'une certaine espèce de plante dans différentes conditions. Quelle(s) action(s) suivante(s) peut/peuvent être utilisée(s) pour valider le modèle utilisé dans la simulation ?,Exprimer le logiciel de simulation à l'aide des algorithmes récursifs et itératifs. Comparer les résultats de l'algorithme récursif à ceux de l'algorithme itératif.,Effectuer des expériences réelles sur la croissance de l'espèce de plante dans différents environnements. Comparer les résultats expérimentaux aux résultats fournis par la simulation.,Supprimer tous les détails inutiles du modèle. Comparer les temps d'exécution de la simulation originale et de la simulation simplifiée.,Exécuter le logiciel de simulation sur plusieurs appareils. Comparer les résultats obtenus sur chacun des appareils.,B
+"Le codage de Huffman attribue des codes de longueur variable uniques aux valeurs d'entrée en fonction de la fréquence d'occurrence de chaque valeur. Les valeurs qui se produisent fréquemment reçoivent des codes qui contiennent moins de bits que les valeurs qui se produisent moins fréquemment, lesquelles reçoivent des codes contenant plus de bits. Laquelle des options suivantes décrit le mieux une utilisation appropriée du codage de Huffman?",Déchiffrement,Tri efficace,Compression sans perte,Compression avec perte,C
+"Le fragment de code ci-dessous est destiné à afficher ""impair"" si le nombre positif num est impair.
+ SI (<CONDITION MANQUANTE>)
+ AFFICHER ""impair""
+
+ Lequel des éléments suivants peut être utilisé pour remplacer <CONDITION MANQUANTE> afin que le fragment de code fonctionne comme prévu?",(num MOD 1) = 0,(num MOD 1) = 1,(num MOD 2) = 0,(num MOD 2) = 1,D
+Un programmeur utilise du code publié en ligne sous licence Creative Commons Attribution (C C B Y) dans un produit commercial. Laquelle des options suivantes décrit le mieux une utilisation acceptable du code ?,Copier le code de la source en ligne dans le produit du programmeur sans aucune autre action,Copier le code de la source en ligne dans le produit du programmeur et limiter le code copié à dix lignes de code,Copier le code de la source en ligne dans le produit du programmeur et changer tous les noms de variables,Copier le code de la source en ligne dans le produit du programmeur et créditer l'auteur original de la manière indiquée par la licence,D
+"Une nouvelle banque prévoit de mettre la commodité des clients au premier plan en minimisant le temps d'attente en ligne. La banque envisage deux options: une seule ligne où le client devant attendre pour le prochain guichetier disponible, ou des files d'attente séparées pour chaque guichetier. La banque décide d'utiliser une simulation informatique de ces deux options pour déterminer le temps d'attente moyen des clients. Lequel des énoncés suivants N'EST PAS vrai concernant le plan de la banque?","La banque peut intégrer d'autres facteurs, tels que le nombre de guichetiers, dans la simulation.",La banque peut utiliser la simulation pour étudier ces deux options sans causer d'inconvénients aux clients.,La banque peut envisager de nouvelles alternatives basées sur les résultats de la simulation.,La simulation ne produira pas de résultats utilisables car les données réelles des clients ne sont pas disponibles.,D
+Quelle est la meilleure explication sur la façon dont les données sont généralement assemblées en paquets pour la transmission sur Internet?,"Chaque paquet contient des données à transmettre, ainsi que des métadonnées contenant des informations utilisées pour acheminer les données.","Chaque paquet contient une version chiffrée des données à transmettre, ainsi que des métadonnées contenant la clé nécessaire pour déchiffrer les données.",Chaque paquet ne contient que les métadonnées utilisées pour établir une connexion directe afin que les données puissent être transmises.,"Chaque paquet contient plusieurs fichiers de données regroupés ensemble, ainsi que des métadonnées décrivant comment classifier chaque fichier de données.",A
+Une méthode doit être écrite pour rechercher dans un tableau une valeur supérieure à une valeur donnée et renvoyer son index. La spécification du problème ne précise pas ce qui doit être renvoyé s'il y a plusieurs valeurs de ce type dans le tableau. Quelle serait la meilleure action à entreprendre ?,La méthode devrait être écrite en supposant qu'il n'y a qu'une seule valeur dans le tableau qui est supérieure à la valeur donnée.,La méthode devrait être écrite de manière à renvoyer l'index de chaque occurrence d'une valeur supérieure.,La spécification devrait être modifiée pour indiquer ce qu'il convient de faire s'il y a plus d'un index de valeurs supérieures.,La méthode devrait être écrite pour afficher un message s'il y a plusieurs valeurs supérieures trouvées.,C
+Quel est le résultat de l'expression « a » + « ab » en Python 3?,Erreur,aab,ab,a ab,B
+"En python 3, lequel des éléments suivants indique une division entière?",/,//,%,|,B
+Quelle est la politique scolaire suivante qui est la plus susceptible d'avoir un impact positif sur la fracture numérique?,Une école permet aux élèves d'apporter une calculatrice graphique de chez eux pour compléter les devoirs de mathématiques en classe.,Une école permet aux élèves d'apporter une tablette à l'école tous les jours pour participer à des quiz notés.,Une école fournit un ordinateur portable ou une tablette à tous les étudiants inscrits à l'école.,Une école recommande à tous les étudiants d'acheter un ordinateur avec le plus de vitesse de traitement possible afin que les projets s'exécutent plus rapidement.,C
+"Dans un certain pays, une personne doit avoir au moins 16 ans pour conduire une voiture et au moins 18 ans pour voter. La variable âge représente l'âge d'une personne en tant qu'entier. Lequel des expressions suivantes est vrai si la personne est assez vieille pour conduire mais pas assez vieille pour voter, et est faux sinon?
+ I. (âge ≥ 16) ET (âge ≤ 18)
+ II. (âge ≥ 16) ET (NON (âge ≥ 18))
+ III. (âge < 18) ET (NON (âge < 16))",Seulement II,I et II seulement,I et III seulement,II et III seulement,D
+Une boutique en ligne utilise des séquences binaires de 6 bits pour identifier chaque article unique à vendre. La boutique prévoit d'augmenter le nombre d'articles qu'elle vend et envisage d'utiliser des séquences binaires de 7 bits. Lequel des éléments suivants décrit le mieux le résultat de l'utilisation de séquences de 7 bits plutôt que de 6 bits?,Il est possible d'identifier 2 articles de plus de manière unique.,Il est possible d'identifier 10 articles de plus de manière unique.,Il est possible d'identifier deux fois plus d'articles de manière unique.,Il est possible d'identifier dix fois plus d'articles de manière unique.,C
+Dans lequel des programmes suivants l'utilisation d'une heuristique est-elle la plus susceptible d'être bénéfique?,Un programme qui calcule la note d'un étudiant en fonction de ses notes de quiz et de devoirs,Un programme qui chiffre un dossier de fichiers numériques,Un programme qui cherche l'itinéraire le plus court entre deux endroits sur une carte,Un programme qui trie une liste de nombres par ordre croissant,C
+"Considérez le segment de code suivant.
+ int num1 = value1, num2 = value2, num3 = value3;
+ while (num1 > num2 || num1 > num3)
+ {
+ /* corps de la boucle */
+ }
+ Vous pouvez supposer que value1, value2 et value3 sont des valeurs int. Lequel des éléments suivants est suffisant pour garantir que /* corps de la boucle */ne sera jamais exécuté ?",num1 < num2,num1 < num3,num1 > num2 && num1 > num3,num1 < num2 && num1 < num3,D
+Les noms de variables Python sont-ils sensibles à la casse?,Oui,Non,Cela dépend de la machine,Aucune des réponses ci-dessus,A
+"Un programme informatique utilise 3 bits pour représenter des entiers. Lorsque le programme ajoute les nombres décimaux (base 10) 5 et 3, le résultat est 0. Quelle est la meilleure explication pour le résultat ?",Une erreur de débordement s'est produite.,Une erreur d'arrondi s'est produite.,Le résultat a été affecté par une compression de données avec perte.,Le résultat a été approximé par une représentation à virgule flottante.,A
+Quel est le plus grand asymptotiquement?,O(1),O(n),O(n^2),O(log n),C
+"Un programmeur a écrit le segment de code ci-dessous pour afficher la moyenne de tous les éléments dans une liste appelée nombres. Il y a toujours au moins un nombre dans la liste.
+ Ligne 1: count ← 0
+ Ligne 2: sum ← 0
+ Ligne 3: POUR CHAQUE valeur DANS les nombres
+ Ligne 4: {
+ Ligne 5: count ← count + 1
+ Ligne 6: sum ← sum + value
+ Ligne 7: moyenne ← sum / count
+ Ligne 8: }
+ Ligne 9: AFFICHER (moyenne)
+
+ Le programmeur veut réduire le nombre d'opérations effectuées lors de l'exécution du programme. Quel changement entraînera un programme correct avec un nombre réduit d'opérations effectuées ?",Interchanger les lignes 1 et 2,Interchanger les lignes 5 et 6,Interchanger les lignes 6 et 7,Interchanger les lignes 7 et 8,D
+Les journaux en ligne et les sites de médias sociaux sont utilisés pour distribuer des informations sur Internet. Lequel des éléments suivants décrit le mieux un avantage que les journaux en ligne ont par rapport aux sites de médias sociaux?,La possibilité de distribuer des informations instantanément,La capacité à fournir une crédibilité à l'information distribuée,La capacité à fournir des informations largement accessibles,La capacité à fournir un contenu riche en médias à faible coût,B
+Un grand programme Java a été testé de manière exhaustive et aucune erreur n'a été trouvée. Que peut-on en conclure?,Toutes les préconditions du programme sont correctes.,Toutes les postconditions du programme sont correctes.,Le programme peut contenir des bugs.,Chaque méthode du programme peut être utilisée en toute sécurité dans d'autres programmes.,C
+Quelle est la valeur de cette expression en Python: 1 + 3 % 3?,0,1,3,4,B
+"Chaque étudiant inscrit dans une école se voit attribuer un numéro d'identification unique, qui est stocké sous forme de nombre binaire. Les numéros d'identification augmentent séquentiellement de 1 à chaque nouvel étudiant inscrit. Si le numéro d'identification attribué au dernier étudiant inscrit était le nombre binaire 1001 0011, quel nombre binaire sera attribué au prochain étudiant qui s'inscrira?",1001 0100,1001 0111,1101 0100,1101 0111,A
+"En Python 3, lequel des opérateurs suivants effectue un calcul exponentiel (puissance) sur les opérandes?",**,//,est,n'est pas dans,A
+Quelle est la représentation hexadécimale du nombre décimal 231_{10} ?,17_{16},E4_{16},E7_{16},F4_{16},C
+Quelle fonction de feuille de calcul suivante serait la plus utile pour détecter des valeurs particulièrement élevées ou basses qui sont devenues partie d'un ensemble de données en raison d'erreurs de saisie de données?,Une fonction qui calcule la moyenne des valeurs numériques dans une colonne ou une ligne,Une fonction qui compte les valeurs dans une colonne ou une ligne,Une fonction qui arrondit une valeur numérique,Une fonction qui trie les valeurs dans une colonne ou une ligne,D
+"Un certain jeu informatique est joué entre un joueur humain et un joueur contrôlé par ordinateur. À chaque tour du joueur contrôlé par ordinateur, le jeu fonctionne lentement car l'ordinateur évalue tous les coups potentiels et sélectionne le meilleur. Lequel des éléments suivants décrit le mieux la possibilité d'améliorer la vitesse de fonctionnement du jeu?",La vitesse de fonctionnement du jeu ne peut être améliorée que si le jeu est joué entre deux joueurs humains plutôt qu'avec le joueur contrôlé par ordinateur.,La vitesse de fonctionnement du jeu pourrait être améliorée en utilisant un processus qui trouve des solutions approximatives à chaque tour du joueur contrôlé par ordinateur.,La vitesse de fonctionnement du jeu ne peut pas être améliorée car les ordinateurs ne peuvent être programmés que pour trouver la meilleure solution possible.,La vitesse de fonctionnement du jeu ne peut pas être améliorée car le jeu est un exemple d'algorithme qui ne s'exécute pas en un temps raisonnable.,B
+"En Python 3, quelle est la sortie de print list[1:3] si list = [ 'abcd', 786 , 2.23, 'john', 70.2 ]?","[ 'abcd', 786 , 2.23, 'john', 70.2 ]",abcd,"[786, 2.23]",Aucune des propositions ci-dessus.,C
+"Considérez le segment de code ci-dessous.
+ Ligne 1: SI (a = 0)
+ Ligne 2: {
+ Ligne 3: b ← a + 10
+ Ligne 4: }
+ Ligne 5: SINON
+ Ligne 6: {
+ Ligne 7: b ← a + 2O
+ Ligne 8: }
+ Quel changement ne changera PAS les résultats lors de l'exécution du segment de code ?",Changer la ligne 3 en b ← 10,Changer la ligne 3 en a ← b + 10,Changer la ligne 7 en b ← 20,Changer la ligne 7 en a ← b + 10,A
+"Une liste triée de 120 entiers doit être recherchée pour déterminer si la valeur 100 est dans la liste. En supposant que l'algorithme de recherche le plus efficace est utilisé, quel est le nombre maximum d'éléments qui doivent être examinés?",7,8,20,100,A
+Quelques informations sur Python sont-elles correctes ?,Il prend en charge la collecte automatique des déchets.,"Il peut être facilement intégré à C, C++, COM, ActiveX, CORBA et Java.",Les deux options ci-dessus.,Aucune des options ci-dessus.,C
+Soit x = 8. Quelle est la valeur de x>>1 en Python 3?,3,4,2,8,B
+"La couleur d'un pixel peut être représentée en utilisant le modèle de couleur RGB (Rouge, Vert, Bleu), qui stocke les valeurs pour le rouge, le vert et le bleu, chacune allant de 0 à 255. Combien de bits (chiffres binaires) seraient nécessaires pour représenter une couleur dans le modèle RGB ?",8,16,24,32,C
+L'expression booléenne a[i] == max || !(max != a[i]) peut être simplifiée en,a[i] == max,a[i] != max,a[i] < max || a[i] > max,FALSE,A
+Un programmeur doit décider s'il va utiliser une recherche linéaire ou une recherche binaire pour trouver une valeur cible dans une liste triée. Quel énoncé est vrai ?,"Dans tous les cas, une recherche binaire sur une liste triée nécessite moins de comparaisons qu'une recherche linéaire.","Généralement, l'avantage d'utiliser une recherche binaire plutôt qu'une recherche linéaire augmente avec la taille de la liste.",Une recherche linéaire s'exécutera généralement plus rapidement qu'une recherche binaire car elle nécessite moins de lignes de code pour être mise en œuvre.,Il est préférable d'utiliser une recherche linéaire plutôt qu'une recherche binaire s'il y a une chance que la cible ne soit pas trouvée dans la liste.,B
+"Un étudiant enregistre une chanson sur son ordinateur. Lorsque l'enregistrement est terminé, elle enregistre une copie sur son ordinateur. L'étudiante remarque que la copie enregistrée est de moins bonne qualité sonore que l'enregistrement original. Laquelle des explications suivantes pourrait être une explication possible de la différence de qualité sonore?",La chanson a été enregistrée avec moins de bits par seconde que la chanson originale.,La chanson a été enregistrée avec plus de bits par seconde que la chanson originale.,La chanson a été enregistrée avec une technique de compression sans perte.,Certaines informations sont perdues à chaque fois qu'un fichier est enregistré d'un emplacement à un autre sur un ordinateur.,A
+"En Python 3, quelle fonction renvoie l'élément de la liste avec la valeur maximale?",cmp(liste) /*non disponnible en Python 3*/,len(liste),max(liste),min(liste),C
+Quel est le plus petit asymptotique?,O(1),O(n),O(n^2),O(log n),A
+Lequel des éléments suivants est le MOINS susceptible d'indiquer une attaque de phishing?,Un e-mail de votre banque vous demande d'appeler le numéro sur votre carte pour vérifier une transaction,Un e-mail d'un marchand demande que vous cliquiez sur un lien pour réinitialiser votre mot de passe,Un e-mail d'une entreprise de services publics vous demande d'entrer votre date de naissance et votre numéro de sécurité sociale à des fins de vérification,Un e-mail indique que vous avez gagné une grande somme d'argent et vous demande d'entrer votre numéro de compte bancaire pour que l'argent vous soit transféré,A
+"L'algorithme ci-dessous est utilisé pour simuler les résultats du lancement d'une pièce de monnaie 4 fois. Considérez l'objectif de déterminer si la simulation a donné un nombre égal de faces et de piles.
+
+   Étape 1 : Initialiser les variables heads_counter et f1ip_counter à 0.
+   Étape 2 : Une variable coin_f1ip reçoit aléatoirement une valeur de 0 ou de l.
+   Si coin_f1ip a la valeur 0, le résultat du lancement de la pièce est face, donc heads_counter est incrémenté de 1.
+   Étape 3 : Incrémenter la valeur de f1ip_counter de 1.
+   Étape 4 : Répéter les étapes 2 et 3 jusqu'à ce que f1ip_counter soit égal à 4.
+
+ À la suite de l'exécution de l'algorithme, quelle expression indique que la simulation a donné un nombre égal de faces et de piles ?",coin_f1ip = 1,flip_counter = 1,flip_counter = 2,heads_counter = 2,D
+Quel pilier de la cybersécurité est compromis lorsqu'une personne se connecte à un système en utilisant un nom d'utilisateur et un mot de passe volés?,Authentification,Confidentialité,Intégrité,Non-répudiation,A
+"La procédure suivante vise à renvoyer le nombre de fois que la valeur «val» apparaît dans la liste «myList». La procédure ne fonctionne pas comme prévu.
+ Ligne 1: PROCÉDURE countNumOccurences(myList, val)
+ Ligne 2: {
+ Ligne 3: POUR CHAQUE article DANS myList
+ Ligne 4: {
+ Ligne 5: compter 0
+ Ligne 6: SI (article = val)
+ Ligne 7: {
+ Ligne 8: compter le count + 1
+ Ligne 9: }
+ Ligne 10: }
+ Ligne 11: RETOUR (compter)
+ Ligne 12:}
+ Quels changements peuvent être apportés pour que la procédure fonctionne comme prévu?",Changer la ligne 6 à SI(article = count),Changer la ligne 6 à SI(myList[article] = val),Déplacer l'instruction de la ligne 5 afin qu'elle apparaisse entre les lignes 2 et 3,Déplacer l'instruction de la ligne 11 afin qu'elle apparaisse entre les lignes 9 et 10,C
+Quelle est une déclaration vraie concernant la documentation de programme ?,La documentation de programme ne doit pas être modifiée après sa première rédaction.,La documentation de programme n'est nécessaire que pour les programmes en cours de développement ; elle n'est pas nécessaire une fois qu'un programme est terminé.,La documentation de programme est utile lorsque les programmeurs collaborent mais pas lorsque un programmeur travaille individuellement sur un projet.,La documentation de programme est utile lors du développement initial du programme et également lorsque des modifications sont apportées à des programmes existants.,D
+"Considérez les trois scénarios suivants, qui pourraient être modélisés à l'aide de trois structures de données : dictionnaire/ carte, file d'attente et pile. Scénario 1 : Les voitures se rangent dans une seule voie à un lavage de voitures. Lorsque chaque conducteur atteint l'entrée du lavage de voitures, le conducteur sort de la voiture. Une poulie automatique déplace la voiture à travers le lavage de voiture pendant que le conducteur se rend à la sortie du lavage pour payer et récupérer la voiture. Scénario 2 : Les candidats auditionnant pour une émission de télévision en direct se voient attribuer un identifiant numérique unique après avoir rempli un formulaire d'inscription. Scénario 3 : Les balles de tennis sont vendues dans une boîte cylindrique qui peut contenir un maximum de 3 balles, où chaque balle sauf la dernière repose sur la balle ci-dessous. Les 3 balles sont placées dans la boîte une par une par une ouverture en haut de la boîte. Les 3 balles sont retirées de la boîte une par une par la même ouverture. Lequel des éléments suivants présente les structures de données qui modélisent le mieux les scénarios? Scénario 1 | Scénario 2 | Scénario 3",Dictionnaire/carte | File d'attente | Pile,Dictionnaire/carte | Pile | File d'attente,File d'attente | Dictionnaire/carte | Pile,Pile | File d'attente | Dictionnaire/carte,C
+"Définissez l = [1,2,3,4]. Quelle est la valeur minimale de l en Python 3 ?",1,2,3,4,A
+"Définir l = [1,2,3,4]. Quel est max(l) en Python3?",1,2,3,4,D
+Quelle est la caractéristique de la nature tolérante aux pannes du routage sur Internet suivante?,La capacité d'utiliser un système de nommage hiérarchique pour éviter les conflits de noms.,La capacité de fournir une transmission de données même lorsque certaines connexions ont échoué.,La capacité de résoudre les erreurs dans les recherches de systèmes de noms de domaine (DNS).,"La capacité d'utiliser plusieurs protocoles tels que le protocole de transfert hypertexte (HTTP), le protocole Internet (LP) et le protocole simple de transfert de courrier (SMTP) pour transférer des données.",B
+"Considérez les chiffres suivants.
+  ° Binaire 1100
+  ° Décimal 11
+  ° Hexadécimal D
+ Lequel des choix suivants présente les chiffres dans l'ordre croissant?","Binaire 1100, Décimal 11, Hexadécimal D","Décimal 11, Binaire 1100, Hexadécimal D","Décimal 11, Hexadécimal D, Binaire 1100","Hexadécimal D, Décimal 11, Binaire 1100",B
+Quel est le rôle du compilateur dans le processus de développement de logiciel exécutable ?,Gérer les fichiers de spécification créés dans le cadre du processus de développement,Exécuter et tester le programme créé par le programmeur,Suivre les anciennes versions du logiciel au cas où une erreur est trouvée et que le logiciel doit être revenu à une version antérieure,Traduire un programme écrit dans un langage de haut niveau abstrait en un programme exprimant le même comportement en langage machine,D
+Quelle est la préoccupation la plus probable en matière de confidentialité des données du système amélioré?,Les informations personnelles des clients pourraient être compromises si une personne non autorisée accède à la base de données de session d'appel.,Le stockage des informations dans la base de données de session d'appel facilite pour les individus la tromperie du système en utilisant des liens malveillants.,La conception du système augmente la possibilité que les clients installent sans le savoir des logiciels malveillants sur leurs appareils qui partageront leurs données avec des personnes non autorisées.,La conception du système permet facilement aux personnes non autorisées d'acquérir les clés de chiffrement privées des clients.,A
+"Quel est le résultat de ""abc""[-1] en Python 3?",Erreur,a,b,c,D
+"Un algorithme sera utilisé pour identifier la valeur maximale dans une liste d'un ou plusieurs entiers. Considérez les deux versions de l'algorithme ci-dessous. 
+
+ Algorithme I : Définissez la valeur d'une variable max à -1. Parcourez la liste de valeurs entières. Si une valeur de données est supérieure à la valeur de la variable max, définissez max sur la valeur de données. 
+ Algorithme II : Définissez la valeur d'une variable max à la première valeur de données. Parcourez les valeurs restantes de la liste d'entiers. Si une valeur de données est supérieure à la valeur de la variable max, définissez max sur la valeur de données. 
+
+ Laquelle des déclarations suivantes décrit le mieux le comportement des deux algorithmes ?",Les deux algorithmes fonctionnent correctement pour toutes les valeurs d'entrée.,"L'algorithme I fonctionne toujours correctement, mais l'algorithme II ne fonctionne correctement que lorsque la valeur maximale n'est pas la première valeur dans la liste.","L'algorithme II fonctionne toujours correctement, mais l'algorithme I ne fonctionne correctement que lorsque la valeur maximale est supérieure ou égale à -l.",Aucun des algorithmes n'identifiera correctement la valeur maximale lorsque l'entrée contient à la fois des valeurs d'entrée positives et négatives.,D
+"Considérez la variable d'instance et les méthodes suivantes dans la même classe.
+ private int[][] matrix;
+ /** Précondition: array.length > 0.
+ * @return le plus grand entier dans le tableau
+ */
+ private int max(int[] array)
+ { / * implémentation non montrée * / }
+ /** @return num1 si num1 >= num2; sinon renvoie num2
+ */
+ public int max(int num1, int num2)
+ { / * implémentation non montrée * / }
+ Supposons que matrix ait une valeur courante de
+ 2 1 4 8
+ 6 0 3 9
+ 5 7 7 6
+ 1 2 3 4
+ Que renverra l'appel de méthode suivant dans la même classe?
+ max(max(matrix[2]), max(matrix[3]))",9,8,7,4,C
+Quelle est la valeur de cette expression Python : 4 + 3 % 2 ?,1,6,4,5,D
+"Les frais de port de la poste aérienne express pour l'expédition des petits colis sont facturés en valeurs entières de poids. Les frais pour un poids w en livres sont les suivants:
+ 0 < w ≤ 2 $4,00
+ 2 < w ≤ 5 $8,00
+ 5 < w ≤ 20 $15,00
+ L'entreprise n'accepte pas les colis qui pèsent plus de 20 livres. Lequel des ensembles de données suivants représente le meilleur ensemble de données (poids) pour tester un programme qui calcule les frais de port?","0, 2, 5, 20","1, 4, 16","−1, 1, 2, 3, 5, 16, 20","−1, 0, 1, 2, 3, 5, 16, 20, 22",D
+"Dans le programme ci-dessous, y est un entier positif (par exemple, l, 2, 3, ...).
+ résultat ← 0
+ RÉPÉTER 3 FOIS {
+ RÉPÉTER y FOIS {
+ résultat ← résultat + 1
+ }
+ }",y+3,3y,y^3,3^y,B
+"Un programmeur conçoit un programme pour cataloguer tous les livres d'une bibliothèque. Il prévoit d'avoir une classe Book qui stocke les caractéristiques de chaque livre: auteur, titre, isOnShelf, et ainsi de suite, avec des opérations telles que getAuthor, getTitle, getShelfInfo et setShelfInfo. Une autre classe, LibraryList, stockera un tableau d'objets Book. La classe LibraryList inclura des opérations telles que listAllBooks, addBook, removeBook et searchForBook. Le programmeur prévoit de mettre en œuvre et de tester d'abord la classe Book, avant de mettre en œuvre la classe LibraryList. Le plan du programmeur d'écrire d'abord la classe Book est un exemple de",Développement top-down,Développement bottom-up,Abstraction procédurale,Cachage d'information,B
+"Définissez l = [1,2,3,4]. Quelle est la somme de l en Python3?",4,1,10,8,C
+Un site Web utilise plusieurs stratégies pour empêcher des personnes non autorisées d'accéder aux comptes utilisateurs. Lequel des éléments suivants n'est PAS un exemple d'authentification multifactorielle?,"Chaque employé d'une entreprise reçoit un dispositif USB contenant un code de jeton unique. Pour se connecter à un ordinateur de l'entreprise, un employé doit insérer le dispositif USB dans l'ordinateur et fournir un mot de passe correct.","Après s'être connecté à un compte à partir d'un nouvel appareil, un utilisateur doit entrer un code qui est envoyé par courrier électronique à l'adresse électronique enregistrée sur le compte.","Pour se connecter à un compte, un utilisateur doit fournir à la fois un mot de passe et une empreinte digitale capturée à l'aide de l'appareil de l'utilisateur.","Lorsqu'un utilisateur saisit un mot de passe incorrect plus de deux fois de suite, l'utilisateur est verrouillé hors du compte pendant 24 heures.",D
+"La procédure ci-dessous vise à afficher l'index dans une liste de noms uniques (nameList) où un nom particulier (targetName) est trouvé. Si targetName n'est pas trouvé dans nameList, le code doit afficher 0.
+ PROCÉDURE FindName (nameList, targetName)
+ {
+  index ← 0
+  POUR CHAQUE nom DANS nameList
+  {
+   index ← index + 1
+   SI (nom = targetName)
+   {
+   foundIndex ← index
+   }
+   ELSE
+   {
+   foundIndex ← 0
+   }
+  }
+  AFFICHER (foundIndex)
+ }
+ Quel appel de procédure suivant peut être utilisé pour démontrer que la procédure NE fonctionne PAS comme prévu?","FindName ([""Andrea"", ""Ben""], ""Ben"" )","FindName ([""Andrea"", ""Ben"" ], ""Diane"" )","FindName ([""Andrea"", ""Ben"", ""Chris""], ""Ben"")","FindName ([""Andrea"", ""Chris"", ""Diane""], ""Ben"")",C
+"Cette question est basée sur les déclarations suivantes: String strA = ""CARROT"", strB = ""Carrot"", strC = ""car""; Étant donné que toutes les lettres majuscules précèdent toutes les lettres minuscules lorsqu'on considère l'ordre alphabétique, laquelle est vraie?",strA.compareTo(strB) < 0 && strB.compareTo(strC) > 0,strC.compareTo(strB) < 0 && strB.compareTo(strA) < 0,strB.compareTo(strC) < 0 && strB.compareTo(strA) > 0,!(strA.compareTo(strB) == 0) && strB.compareTo(strA) < 0,C
+"Dans la procédure Mystery ci-dessous, le paramètre number est un entier positif.
+
+ PROCEDURE Mystery (number)
+ {
+  RÉPÉTER JUSQU'À CE QUE (number <= 0)
+  {
+   number ← number - 2
+  }
+  SI (number = 0)
+  {
+   RETOURNE (vrai)
+  }
+  SINON
+  {
+   RETOURNE (faux)
+  }
+ }
+
+ Laquelle des options suivantes décrit le mieux le résultat de l'exécution de la procédure Mystery?","La procédure renvoie true lorsque la valeur initiale de number est 2, et renvoie false sinon.","La procédure renvoie true lorsque la valeur initiale de number est supérieure à 2, et renvoie false sinon.","La procédure renvoie true lorsque la valeur initiale de number est paire, et renvoie false sinon.","La procédure renvoie true lorsque la valeur initiale de number est impaire, et renvoie false sinon.",C
+"Une classe Insecte doit être écrite, contenant les champs de données suivants : age, qui sera initialisé à 0 lorsqu'un Insecte est construit. nextAvailableID, qui sera initialisé à 0 en dehors du constructeur et incrémenté chaque fois qu'un Insecte est construit. idNum, qui sera initialisé à la valeur actuelle de nextAvailableID lorsqu'un Insecte est construit. position, qui sera initialisé à l'emplacement dans un jardin où l'Insecte est placé lorsqu'il est construit. direction, qui sera initialisé à la direction vers laquelle l'Insecte fait face lorsqu'il est placé dans le jardin. Quelle variable dans la classe Insecte devrait être statique ?",age,nextAvailableID,idNum,position,B
+Une liste triée de nombres contient 500 éléments. Lequel des éléments suivants est le plus proche du nombre maximal d'éléments de liste qui seront examinés lors de l'exécution d'une recherche binaire pour une valeur dans la liste?,10,50,250,500,A
+"En Python 3, quelle est la sortie de ['Salut!'] * 4?","['Salut!', 'Salut!', 'Salut!', 'Salut!']",['Salut!'] * 4,Erreur,Aucune des réponses précédentes.,A
+"Considérez les hypothèses suivantes sur le stockage électronique pour le texte dans tous les livres des bibliothèques d'une université. - Les bibliothèques de l'université contiennent collectivement 3 millions de livres. - Un livre contient en moyenne 400 pages. - Une page contient en moyenne 50 lignes. - Une ligne sur une page contient en moyenne 10 mots. - Un mot contient en moyenne 5 lettres / caractères. - Une lettre / un caractère est représenté par 1 octet. Sur la base des hypothèses données, dans quelle unité la mémoire électronique requise pour le texte dans tous les livres des bibliothèques de l'université serait-elle mieux mesurée?",Megabyte (2^20 ou environ 10^6 octets),Gigabyte (2^30 ou environ 10^9 octets),Terabyte (2^40 ou environ 10^12 octets),Petabyte (2^50 ou environ 10^15 octets),C
+"Un moteur de recherche dispose d'une fonctionnalité de suivi des tendances qui fournit des informations sur la popularité d'un terme de recherche. Les données peuvent être filtrées par région géographique, date et catégorie. Les catégories comprennent les arts et divertissements, les ordinateurs et l'électronique, les jeux, les actualités, les gens et la société, le shopping, les sports et les voyages. Laquelle des questions suivantes est la MOINS susceptible d'être répondue à l'aide de la fonctionnalité de tendances?",Au cours de quel mois un sport particulier reçoit-il le plus de recherches?,Pour quels candidats politiques les gens sont-ils intéressés?,Quel est le coût d'un certain produit électronique?,Quelle région du pays a le plus grand nombre de personnes recherchant des représentations d'opéra?,C
+"En Python 3, que vaut ['a', 'Chimie', 0, 1][1]?",a,Chimie,0,1,B
+Quelle est la principale différence entre une attaque par déni de service distribué (D D o S) et une attaque par déni de service (D o S) ?,L'objectif de l'attaque,Le nombre d'ordinateurs attaqués,Le nombre d'ordinateurs lançant l'attaque,La période de temps pendant laquelle l'attaque se produit,C
+Quel élément suivant a le plus grand potentiel pour compromettre la vie privée d'un utilisateur?,Un groupe de témoins de connexion stockés par le navigateur web de l'utilisateur.,L'adresse du protocole Internet (IP) de l'ordinateur de l'utilisateur.,L'adresse e-mail de l'utilisateur.,La clé publique de l'utilisateur utilisée pour le chiffrement.,A
+Quel est le meilleur choix pour expliquer ce qui se passe lorsqu'un nouveau périphérique est connecté à Internet?,Un pilote de périphérique est assigné au périphérique.,Une adresse de protocole Internet (IP) est assignée au périphérique.,Un numéro de paquet est assigné au périphérique.,Un site Web est assigné au périphérique.,B
+"Si a, b et c sont des entiers, laquelle des conditions suivantes est suffisante pour garantir que l'expression a < c || a < b && !(a == c) évalue à vrai ?",a < c,a < b,a > b,a == b,A
+"Un détaillant qui vend des chaussures possède une base de données unique contenant des dossiers avec les informations suivantes sur chaque article en vente dans le magasin du détaillant.
+
+   ° Numéro d'identification de l'article
+   ° Type de chaussures (baskets, bottes, sandales, etc.)
+   ° Prix de vente (en dollars)
+   ° Taille
+   ° Couleur
+   ° Quantité disponible
+
+ À l'aide de la base de données uniquement, lequel des éléments suivants peut être déterminé ?",Quels articles répertoriés dans la base de données ne sont pas actuellement dans le magasin,Quelles couleurs sont plus populaires parmi les hommes que les femmes,Quel type de chaussures est le plus populaire parmi les adultes,Le nombre total de chaussures vendues au cours d'un mois particulier,A
+Quel est le résultat de l'opération 4*1**4 en python?,4,1,256,16,A
+"Reportez-vous à la méthode nextIntInRange ci-dessous :
+ /** @return un entier aléatoire dans la plage basse à haute, inclusive */
+ public int nextIntInRange(int low, int high)
+ {
+ return /* expression */
+ }
+ Quelle /* expression */ renverra toujours une valeur qui satisfait la postcondition ?",(int) (Math.random() * high) + low;,(int) (Math.random() * (high - low)) + low;,(int) (Math.random() * (high - low + 1)) + low;,(int) (Math.random() * (high + low)) + low;,C
+"En Python 3, b = [11,13,15,17,19,21]; print(b[::2]) renvoie quoi?","[19,21]","[11,15]","[11,15,19]","[13,17,21]",C
+"Un algorithme pour trouver la moyenne de N nombres est la moyenne = somme / N, où N et somme sont tous deux des entiers. Dans un programme utilisant cet algorithme, un programmeur a oublié d'inclure un test qui vérifierait si N était égal à zéro. Si N est zéro, quand l'erreur sera-t-elle détectée?",Au moment de la compilation,Au moment de l'édition,Dès que la valeur de N est entrée,Pendant l'exécution,D
+"Une grande liste de nombres doit être triée par ordre croissant. En supposant qu'un ""mouvement de données"" soit un échange ou une réaffectation d'un élément, quelle est la déclaration vraie suivante ?","Si le tableau est initialement trié par ordre décroissant, alors le tri par insertion sera plus efficace que le tri par sélection.",Le nombre de comparaisons pour le tri par sélection est indépendant de l'arrangement initial des éléments.,Le nombre de comparaisons pour le tri par insertion est indépendant de l'arrangement initial des éléments.,Le nombre de mouvements de données dans le tri par sélection dépend de l'arrangement initial des éléments.,B
+"Considérez le segment de code suivant, qui utilise les variables r, s et t.
+  r ← 1
+   s ← 2
+   t ← 3
+   r ← s
+   s ← t
+   AFFICHER (r)
+   AFFICHER (s)
+
+ Que affiche le résultat de l'exécution du segment de code ?",1 1,1 2,2 3,3 2,C
+"Un fichier photo numérique contient des données représentant le niveau de rouge, de vert et de bleu pour chaque pixel de la photo. Le fichier contient également des métadonnées décrivant la date et le lieu géographique où la photo a été prise. Pour lequel des objectifs suivants l'analyse des métadonnées serait-elle plus appropriée que l'analyse des données ?",Déterminer la probabilité que la photo soit une image du ciel,Déterminer la probabilité que la photo ait été prise lors d'un événement public particulier,Déterminer le nombre de personnes apparaissant sur la photo,Déterminer l'utilisabilité de la photo pour la projection sur un fond de couleur particulier,B
+"En Python 3, que vaut ['a', 'Chemistry', 0, 1][-3]?",a,Chemistry,0,1,B
+Deux ordinateurs sont construits par des fabricants différents. L'un d'eux exécute un serveur Web et l'autre exécute un navigateur Web. Laquelle des options suivantes décrit le mieux la capacité des deux ordinateurs à communiquer entre eux via Internet?,Les ordinateurs ne peuvent pas communiquer car les fabricants différents utilisent différents protocoles de communication.,"Les ordinateurs peuvent communiquer, mais un matériel supplémentaire est nécessaire pour convertir les paquets de données d'un protocole d'ordinateur à l'autre.",Les ordinateurs peuvent communiquer directement uniquement si les messages consistent en texte; les autres formats ne peuvent pas être interprétés entre les ordinateurs.,Les ordinateurs peuvent communiquer directement car la communication Internet utilise des protocoles standard.,D
+Quelle est l'activité suivante qui représente le plus grand risque de cybersécurité personnelle?,Effectuer un achat auprès d'un magasin en ligne qui utilise le chiffrement à clé publique pour transmettre les informations de carte de crédit.,Payer une facture en utilisant un système de paiement électronique sécurisé.,Réserver une chambre d'hôtel en envoyant un e-mail avec un numéro de carte de crédit à l'hôtel.,Retirer de l'argent d'un compte bancaire en utilisant un guichet automatique (GA).,C

@@ -1,0 +1,468 @@
+0,1,2,3,4,5,correct,choiceA_probs,choiceB_probs,choiceC_probs,choiceD_probs
+Vilken av följande är den mest lämpliga definitionen av ett 99% konfidensintervall?,"99% av tiden i upprepade prov, skulle intervallet innehålla det sanna värdet av parametern","99% av tiden i upprepade prov, skulle intervallet innehålla det uppskattade värdet av parametern","99% av tiden i upprepade prov, skulle nollhypotesen förkastas","99% av tiden i upprepade prov, skulle nollhypotesen inte förkastas när den var falsk",A,False,0.16941997408866882,0.145823135972023,0.19422835111618042,0.31768307089805603
+Vad är den huvudsakliga skillnaden mellan Dickey Fuller (DF) och Phillips-Perron (PP) metoder för enhetsrötstestning?,ADF är en enskild ekvationmetod för enhetsrötstestning medan PP är en systemmetod,PP-tester omvänder DF-null och alternativa hypoteser så att det finns stationäritet under nollhypotesen för PP-testet,PP-testet inkluderar automatisk korrigering för autokorrigerande rester i testregressionen,PP-tester har god kraft i små urval medan DF-tester inte har det.,C,False,0.10310209542512894,0.20266112685203552,0.19656644761562347,0.4094991981983185
+"Om det fanns en hävstångseffekt i praktiken, vilken form skulle nyhetspåverkanskurvan ha för en modell som tar hänsyn till den hävstången?",Den skulle stiga snabbare för negativa störningar än för positiva störningar av samma magnitud,Den skulle vara symmetrisk runt noll,Den skulle stiga långsammare för negativa störningar än för positiva störningar av samma magnitud,Den skulle vara noll för alla positiva störningar,A,False,0.18249163031578064,0.14067232608795166,0.5064529180526733,0.08428655564785004
+Vilket av följande påståenden är falskt rörande det linjära sannolikhetsmodellen?,Det finns inget i modellen som säkerställer att de uppskattade sannolikheterna ligger mellan noll och ett.,"Även om sannolikheterna kapas vid noll och ett, kommer det förmodligen finnas många observationer för vilka sannolikheten antingen är exakt noll eller exakt ett.",Felfördelningarna kommer vara heteroskedastiska och inte normalfördelade.,Modellen är mycket svårare att uppskatta än en standard regressionsmodell med en kontinuerlig beroende variabel.,D,True,0.16326946020126343,0.16135379672050476,0.16470828652381897,0.3159003257751465
+Vilket av följande påståenden om regressionspopulation och -prov är FALSKT?,Populationen är den totala samlingen av alla intressanta föremål,Populationen kan vara oändlig,I teorin kan provet vara större än populationen,Ett slumpmässigt urval är ett där varje individuellt föremål från populationen har lika stor chans att dras.,C,False,0.04980465769767761,0.06426898390054703,0.24797628819942474,0.4965367913246155
+Vilken av följande påståenden är FEL med avseende på en jämförelse av Box-Pierce Q och Ljung-Box Q * -statistik för linjär beroende i tidssektorer?,Asymptotiskt sett kommer värdena för de båda teststatistikerna att vara lika,Q-testet har bättre egenskaper för små prov än Q * -testet,Q-testet är ibland överdimensionerat för små prov,När provstorleken tenderar mot oändligheten kommer båda testerna att visa en tendens att alltid förkasta nollhypotesen om nollautokorrelationskoefficienter.,B,False,0.06427599489688873,0.13607175648212433,0.19042766094207764,0.5027800798416138
+En sparsam modell är en som,Inkluderar för många variabler,Inkluderar så få variabler som möjligt för att förklara datan,Är en väl specificerad modell,Är en felaktigt specificerad modell,A,False,0.013323992490768433,0.8420801758766174,0.021387817338109016,0.06663966178894043
+Vilket av följande alternativ är INTE en funktion av kontinuerligt sammansatta avkastningar (dvs logaritmiräntor)?,De kan tolkas som kontinuerligt sammansatta förändringar i priserna.,De kan läggas till över tiden för att ge avkastning för längre tidsperioder.,De kan läggas samman över en portfölj av tillgångar för att ge portföljavkastning.,De är vanligtvis feta-tailed.,C,True,0.17310194671154022,0.2457779198884964,0.27932852506637573,0.19906362891197205
+"Vilka av följande funktioner för avkastningstidsserier för finansiella tillgångar kan fångas med en vanlig GARCH (1,1)-modell?
+
+i) Feta svansar i avkastningsfördelningen
+
+
+ii) Låneeffekter
+
+
+iii) Volatilitetskluster
+
+
+iv) Volatilitet påverkar avkastningen",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",B,False,0.0073608835227787495,0.013382026925683022,0.5173583626747131,0.30659252405166626
+"Överväg uppskattningen av en GARCH-M modell. Om använda data var en tidsserie med dagliga procentuella avkastningar för företagsobligationer, vad förväntar du dig att värdet på GARCH-in-mean parameteruppskattningen ska vara?",Mindre än -1,Mellan -1 och 0,Mellan 0 och 1,Större än 1,C,True,0.030061865225434303,0.10321519523859024,0.5926203727722168,0.18910528719425201
+"Under vilka av följande situationer skulle bootstrap vara föredraget framför ren simulering?
+
+i) Om det önskas att fördelningsmässiga egenskaper hos datan i experimentet
+
+är desamma som de hos viss faktisk data
+
+
+ii) Om det önskas att fördelningsmässiga egenskaper hos datan i experimentet
+
+är kända exakt
+
+
+iii) Om fördelningsmässiga egenskaper hos faktisk data är okända
+
+
+iv) Om urvalet av faktisk data som är tillgänglig är mycket litet",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iv) endast","(i), (ii), (iii), och (iv)",B,False,0.01107991486787796,0.02008718065917492,0.6299716234207153,0.1807468980550766
+"Vilka av följande kan vara konsekvenser av att en eller flera av CLRM-antagandena överträds?
+
+i) Koefficientestimaten är inte optimala
+
+ii) Standardfelpriserna är inte optimala
+
+iii) Fördelningarna som antas för teststatistiken är olämpliga
+
+iv) Slutsatser om styrkan i relationerna mellan den beroende och oberoende variabeln kan vara ogiltiga.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",D,False,0.013830313459038734,0.02177208662033081,0.45370715856552124,0.2880123257637024
+Vilket av följande påståenden är sant angående prognoser i ekonometri?,Prognoser kan endast göras för tidsserie-data,Felaktigt specificerade modeller kommer säkerligen att producera felaktiga prognoser,Strukturella prognoser är enklare att producera än de från tidsseriemodeller,Förmågan att prognostisera in-sample är en dålig test av modellens lämplighet,D,False,0.13533049821853638,0.09463497996330261,0.31914612650871277,0.24984313547611237
+PACF är nödvändigt för att skilja mellan,En AR- och en MA-modell,En AR- och en ARMA-modell,En MA- och en ARMA-modell,Olika modeller inom ARMA-familjen,B,False,0.08566157519817352,0.11249181628227234,0.3972163200378418,0.34213459491729736
+Vilket av följande alternativ indikerar negativ återstående autokorrelation?,En cyklisk mönster i resterna,Ett alternerande mönster i resterna,En fullständig slumpmässighet i resterna,Restvärden som alla är nära noll,B,True,0.2348758429288864,0.3443326950073242,0.1565079241991043,0.18476873636245728
+"Vilka påståenden är sanna när man jämför ARCH(q)- och GARCH(1,1)-modeller?
+
+i) ARCH(q)-modellen är troligtvis mer parsimonisk
+
+
+ii) ARCH(q)-modellen är mer benägen att bryta mot icke-negativitetsbegränsningar
+
+
+iii) ARCH(q)-modellen kan tillåta ett oändligt antal tidigare fördröjningar av kvadrerade returer att påverka den nuvarande betingade variansen
+
+
+iv) GARCH(1,1)-modellen kommer vanligtvis att vara tillräcklig för att fånga allt beroende i den betingade variansen",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",A,False,0.01982656866312027,0.027741510421037674,0.41276997327804565,0.27558785676956177
+"Vilka av följande påståenden är sanna angående ett triangulärt eller rekursivt system?
+
+i) Parametrarna kan giltigt beräknas med separata tillämpningar av OLS på
+
+varje ekvation
+
+
+ii) De oberoende variablerna kan vara korrelerade med feltermerna i andra
+
+ekvationer
+
+
+iii) En tillämpning av 2SLS skulle leda till opåverkade men ineffektiva parameteruppskattningar
+
+
+iv) De oberoende variablerna kan vara korrelerade med feltermerna i de ekvationer
+
+där de förekommer som oberoende variabler",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",C,True,0.015459329821169376,0.02467973344027996,0.44481492042541504,0.28300541639328003
+Vilket av följande påståenden beskriver bäst den algebraiska representationen av den anpassade regressionslinjen?,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + u_t,y_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,B,False,0.06143614277243614,0.07506381720304489,0.19367475807666779,0.4986349046230316
+Vilka är dimensionerna för $\hat{u}^t \hat{u}?,T x k,T x 1,k x 1,1 x 1,D,False,0.23802067339420319,0.21157079935073853,0.24187594652175903,0.18638817965984344
+"De karakteristiska rötterna för MA-processen
+
+$y_t = -3u_{t-1} + u_{t-2} + u_t$
+
+är",1 och 2,1 och 0.5,2 och -0.5,1 och -3,B,False,0.3044126033782959,0.1203363910317421,0.24939915537834167,0.1814398467540741
+"Vilket av följande är ett ekvivalent uttryck för att säga att den förklarande variabeln är ""icke-stokastisk""?",Den förklarande variabeln är delvis slumpmässig,Den förklarande variabeln är konstant i upprepade urval,Den förklarande variabeln är korrelerad med felen,Den förklarande variabeln har alltid ett värde av ett,B,False,0.12432445585727692,0.21046656370162964,0.20133334398269653,0.3793535530567169
+"Anta att Durbin Watson-testet tillämpas på en regression som innehåller två förklarande variabler plus en konstant med 50 datapunkter. Teststatistiken tar ett värde på 1,53. Vilken är den lämpliga slutsatsen?",Residualerna verkar vara positivt autokorrelerade,Residualerna verkar vara negativt autokorrelerade,Residualerna verkar inte vara autokorrelerade,Testresultatet är otillräckligt,D,False,0.2317868173122406,0.2091129571199417,0.3789667785167694,0.09975036978721619
+"Vilka av följande konsekvenser är mest troliga om OLS används i närvaro av autokorrelation?
+
+i) Koefficientestimaten kan vara vilseledande
+
+
+ii) Hypotesprövningar kan nå felaktiga slutsatser
+
+
+iii) Prognoser gjorda från modellen kan vara biaserade
+
+
+iv) Standardfel kan vara olämpliga",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), and (iv)",A,False,0.014528784900903702,0.022810298949480057,0.5404797792434692,0.23517875373363495
+Vilka egenskaper kommer OLS-estimatet ha vid multikollinearitet?,"Den kommer vara konsekvent, opartisk och effektiv",Den kommer vara konsekvent och opartisk men inte effektiv,Den kommer vara konsekvent men inte opartisk,Den kommer inte vara konsekvent,A,True,0.32659196853637695,0.11738432943820953,0.1974882036447525,0.18355894088745117
+Vilket av följande skulle INTE vara en konsekvens av att använda icke-stationära data i nivåform?,Regression $R^2$ kan vara skenbart hög,Teststatistik kan inte följa standardfördelningar,Statistiska slutsatser kan vara ogiltiga,Parametervärden kan vara biaserade,D,True,0.15632769465446472,0.21702666580677032,0.17446202039718628,0.3898281455039978
+"Om en serie, y, följer en slumpmässig vandring, vad är den optimala ett stegs prognosen av y?",Det nuvarande värdet av y,Noll,En,Det genomsnittliga värdet av y under tidsperioden för insamplning,A,False,0.04832330346107483,0.09475746005773544,0.5842764377593994,0.20841166377067566
+Beställningsvillkoret är,En nödvändig och tillräcklig förutsättning för identifiering,En nödvändig men inte tillräcklig förutsättning för identifiering,En tillräcklig men inte nödvändig förutsättning för identifiering,En förutsättning som varken är nödvändig eller tillräcklig för identifiering,B,False,0.23251685500144958,0.06700074672698975,0.14384469389915466,0.24280056357383728
+"Om en uppskattare sägs ha minimal varians, vilket av följande påståenden är INTE underförstått?",Sannolikheten att uppskattningen är långt ifrån sitt sanna värde minimeras.,Uppskattaren är effektiv.,"En sådan uppskattare kallas ""bäst"".",En sådan uppskattare kommer alltid att vara opartisk.,D,True,0.24994675815105438,0.16821938753128052,0.1009335070848465,0.40939828753471375
+"Vilka av följande är nackdelar med Dickey-Fuller / Engle-Granger's metod för att testa sammankoppling och modellering av sammankopplande förhållanden?
+
+i) Endast en sammankopplingsrelation kan uppskattas
+
+ii) Speciellt för små urval. Det finns en hög risk att testerna indikerar att variabler inte är sammankopplade när de är det
+
+iii) Det är inte möjligt att göra slutsatser om sammankopplingsregressionen
+
+iv) Förfarandet tvingar forskaren att specificera vilken variabel som är beroende variabel och vilka som är oberoende variabler.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",D,False,0.018745658919215202,0.03494483232498169,0.41828376054763794,0.29410019516944885
+Vilken av följande påståenden är sant om den populära regressionsfunktionen (PRF) och urvalsregressionsfunktionen (SRF)?,PRF är den uppskattade modellen,PRF används för att dra slutsatser om troliga värden på SRF,Om modellen är bra kan det bestämmas genom att jämföra SRF och PRF,PRF är en beskrivning av processen som tros generera data.,D,False,0.11971689760684967,0.08267057687044144,0.3601163327693939,0.2796688377857208
+"Vilken av följande är en nackdel med den generella till specifika eller ""LSE"" (""Hendry"") metoden att bygga ekonometriska modeller, i jämförelse med den specifika till generella metoden?","En del variabler kan uteslutas i första steget, vilket kan leda till koefficientbias.",Den slutliga modellen kan sakna teoretisk tolkning.,Den slutliga modellen kan vara statistiskt otillräcklig.,"Om den initiala modellen är felaktigt specificerad, kommer alla efterföljande steg att vara ogiltiga.",B,False,0.3054523468017578,0.1325635015964508,0.2504248023033142,0.23332810401916504
+"Vilka av följande påståenden är sanna angående maximum likelihood (ML) uppskattning i sammanhanget av GARCH modeller?
+
+i) Maximum likelihood uppskattning väljer parameter värden som maximerar
+
+sannolikheten att vi faktiskt skulle ha observerat värdena av serien y som vi
+
+verkligen gjorde.
+
+
+ii) GARCH modeller kan endast uppskattas genom ML och inte genom OLS
+
+
+iii) Vid uppskattning av en standard linjär modell (utan GARCH), kommer OLS och ML
+
+uppskattningarna för lutnings- och interceptparametrarna att vara identiska men
+
+estimatorn för variansen hos störningarna är något annorlunda
+
+
+iv) De flesta datorprogram använder numeriska metoder för att uppskatta GARCH modeller
+
+istället för en uppsättning analytiska formler.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",D,False,0.017155326902866364,0.019715894013643265,0.4296053349971771,0.23699326813220978
+Att inkludera relevanta fördröjda värden av den beroende variabeln på höger sida av en regressions ekvation kan leda till vilket av följande?,Biaserade men konsekventa koefficientestimata,Biaserade och inkonsekventa koefficientestimata,Opåverkade men inkonsekventa koefficientestimata,Opåverkade och konsekventa men ineffektiva koefficientestimata.,A,False,0.045368924736976624,0.08723565191030502,0.3348980247974396,0.43959423899650574
+Vilken av följande faktorer är troligt att leda till en relativt hög grad av out-of-sample prognosnoggrannhet?,En modell som är baserad på finansiell teori,En modell som innehåller många variabler,En modell vars beroende variabel nyligen har uppvisat en strukturell förändring,En modell som är helt statistisk till sin natur utan utrymme för bedömningsmässig ändring av prognoser,A,False,0.0765012800693512,0.09675907343626022,0.5242251753807068,0.23056770861148834
+"Vilka av följande är möjliga tillvägagångssätt för att hantera residual autocorrelation?
+
+i) Ta logaritmer av varje variabel
+
+ii) Lägg till fördröjda värden av variablerna i regressionsmodellen
+
+iii) Använd dummyvariabler för att ta bort avvikande observationer
+
+iv) Prova en modell i första differensform istället för i nivåer.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",A,False,0.013515440747141838,0.021180683746933937,0.4599401354789734,0.2884420156478882
+För att en autoregressiv process ska betraktas som stationär,Musterna i den karakteristiska ekvationen måste alla ligga inuti enhetscirklarna,Musterna i den karakteristiska ekvationen måste alla ligga på enhetscirklarna,Musterna i den karakteristiska ekvationen måste alla ligga utanför enhetscirklarna,Musterna i den karakteristiska ekvationen måste alla vara mindre än ett i absolut värde,C,False,0.19538015127182007,0.11517000943422318,0.20821289718151093,0.30260029435157776
+"Vilka av följande påståenden är sanna angående informationskriterier?
+
+(i) Justerad R-talet är ett informationskriterium
+
+(ii) Om residual sum of squares minskar när en ytterligare term läggs till, så minskar också värdet på informationskriteriet
+
+(iii) Akaike's informationskriterium leder alltid till modellordrar som är minst lika stora som de hos Schwarzs informationskriterium
+
+(iv) Akaike's informationskriterium är konsekvent",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",B,False,0.019355617463588715,0.02284218557178974,0.403132826089859,0.25911858677864075
+"Metoden ""within transform"" innebär att",beräkna genomsnittsvärdena för variablerna,subtrahera medelvärdet för varje enhet från varje observation på den enheten,skatta en paneldata-modell med hjälp av minsta kvadratmetoden med dummyvariabler,använda både tidsspecifika och tvärsektoriella dummyvariabler i en fixeffektspanelmodell,B,False,0.10936795920133591,0.21356387436389923,0.17621852457523346,0.364545613527298
+"Syftet med att ""utvidga"" Dickey-Fuller-testets regression är att",Säkerställa att det inte finns någon heteroskedasticitet i testregressionens rester.,Säkerställa att testregressionens rester är normalfördelade.,Säkerställa att det inte finns någon autokorrelation i testregressionens rester.,Säkerställa att all ickestationaritet tas i beaktande.,C,True,0.19067247211933136,0.22090482711791992,0.2903551161289215,0.1919386386871338
+"Om en serie, y, följer en slumpmässig vandring med en drift b, vilken är den optimala prognosen för förändringen i y ett steg framåt?",Det nuvarande värdet av y,Noll,Ett,Det genomsnittliga värdet av förändringen i y över in-sample-perioden,D,False,0.06255543231964111,0.10050701349973679,0.5709531307220459,0.1848049908876419
+"Vilka av följande är möjliga tillvägagångssätt för att hantera en modell som uppvisar heteroskedasticitet?
+
+i) Ta logaritmer av varje variabel
+
+ii) Använd lämpligt modifierade standardfel
+
+iii) Använd en generaliserad minsta kvadrat procedur
+
+iv) Lägg till fördröjda värden av variablerna i regressionslikningen.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",C,True,0.013557525351643562,0.018202176317572594,0.48021820187568665,0.2592238783836365
+"Vilka av följande påståenden är sant om standardiserade residualer (residualer dividerade med sina respektive villkorsbundna standardavvikelser) från en estimerad GARCH-modell?
+
+i) De antas vara normalfördelade
+
+ii) Deras kvadrater kommer att vara relaterade till sina eftersläppta kvadrerade värden om GARCH-modellen är lämplig
+
+iii) I praktiken är det troligt att de har tjocka ändar
+
+iv) Om GARCH-modellen är lämplig, kommer de standardiserade residualerna och de råa residualerna att vara identiska",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",B,False,0.01573157124221325,0.02348526194691658,0.4274900555610657,0.2800282835960388
+Vilken av följande påståenden är sant angående VARs?,Koefficientestimaten har intuitiva teoretiska tolkningar,Koefficientestimaten har vanligtvis samma tecken för alla lagg för en given variabel i en given ekvation,VARs producerar ofta bättre prognoser än samtidiga ekvationssystem med strukturella modeller,Alla komponenter i en VAR måste vara stationära innan den kan användas för prognoser,C,True,0.17753905057907104,0.06583676487207413,0.1864621937274933,0.1743510365486145
+Vilket av följande påståenden OM den klassiska hypotesprövningsramen är INKORREKT?,"Om nollhypotesen förkastas, accepteras alternativet",Nollhypotesen är påståendet som testas medan alternativet omfattar återstående intressanta resultat,Tester av betydelse och förtroendeintervall ger alltid samma slutsatser,Hypotesprövningar används för att göra inferenser om befolkningsparametrar.,A,False,0.06739579141139984,0.13171742856502533,0.17673946917057037,0.44795650243759155
+"En ARMA(p,q) (där p och q är heltal större än noll) modell kommer att ha",En acf och pacf som båda avtar geometriskt,En acf som avtar geometriskt och en pacf som är noll efter p fördröjningar,En acf som avtar geometriskt och en pacf som är noll efter q fördröjningar,En acf som är noll efter p fördröjningar och en pacf som är noll efter q fördröjningar,A,False,0.014532445929944515,0.02957017533481121,0.36201420426368713,0.5029358267784119
+"Anta att följande regression uppskattas med 27 kvartalsvisa observationer:
+
+$y_t = \beta_1 + \beta_2 x_2 + \beta_3 x_{3t} + u_t$
+
+Vilket är det lämpliga kritiska värdet för ett tvåsidigt test med 5% signifikansnivå för $H_0: \beta_3 = 1$?",1.64,1.71,2.06,1.96,C,False,0.10850530117750168,0.15031574666500092,0.27209895849227905,0.2870754599571228
+"Antag att två forskare, med samma 3 variabler och med 250 observationer på varje variabel, uppskattar en VAR. En forskare uppskattar en VAR(6), medan den andra uppskattar en VAR(4). Determinanterna för varians-kovariansmatriserna för residualerna för varje VAR är  0,0036 och 0,0049 respektive. Vad är värdet på teststatistiken för att genomföra en test om huruvida VAR(6) kan begränsas till en VAR(4)?","77,07","0,31","0,33","4,87",A,False,0.06777778267860413,0.2054900974035263,0.27722689509391785,0.25978314876556396
+Vilket av följande är EN NACKDEL med att använda ren tidsperiod modeller (jämfört med strukturella modeller)?,De har ingen teoretisk motivering,De kan inte enkelt producera prognoser,De kan inte användas för mycket högfrekvent data,Det är svårt att bestämma lämpliga förklarande variabler att använda i rena tidsperiodsmodeller,A,False,0.005962343420833349,0.018117276951670647,0.1857801079750061,0.6801117062568665
+"Vilka av följande är alternativa namn för den beroende variabeln (vanligtvis betecknad av y) i linjär regressionsanalys?
+
+(i) Regressanden
+
+(ii) Regressorn
+
+(iii) Den förklarande variabeln
+
+(iv) Den förklarande variabeln",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",B,False,0.010164303705096245,0.022711411118507385,0.522750198841095,0.25620368123054504
+"Vilka fördelar har VAR-metoden för modellering av samband mellan variabler jämfört med uppskattning av fulla strukturella modeller?
+
+i) VARs får stark motivation från finansiell och ekonomisk teori
+
+ii) VARs kan lätt användas för att producera tidsserieprognoser i reducerade former
+
+iii) VAR-modeller är vanligtvis mycket återhållsamma
+
+iv) OLS kan tillämpas separat på varje ekvation i en reducerad form av VAR",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",A,False,0.006710026413202286,0.013912105932831764,0.4694098234176636,0.3005065321922302
+Vilket av följande påståenden är SANT angående standardregressionsmodellen?,y har en sannolikhetsfördelning,x har en sannolikhetsfördelning,Störningstermen antas vara korrelerad med x,För en adekvat modell kommer restertermen (u-hat) att vara noll för alla sampeldata punkter,A,False,0.1839890480041504,0.12683293223381042,0.2638680040836334,0.2979961633682251
+"Överväg följande modell för $y_t$:
+
+$y_t = \mu + \lambda t + u_t$
+
+Vilken av följande beskriver processen för $y_t$ mest korrekt?",En process med enhetsrot,En stationär process,En deterministisk trendprocess,En slumpvandring med driften,C,True,0.06014488637447357,0.15170195698738098,0.48218876123428345,0.2514132857322693
+Vad är korrekt angående logit- och probitmodeller?,De använder en annan metod för att transformera modellen så att sannolikheterna ligger mellan noll och ett.,Logitmodellen kan resultera i att alltför många observationer hamnar exakt på noll eller exakt ett.,"För logitmodellen är den marginella effekten av en förändring i en av förklaringsvariablerna helt enkelt uppskattningen av parametern som är knuten till den variabeln, medan det inte är fallet för probitmodellen.",Probitmodellen är baserad på en kumulativ logistisk funktion.,A,False,0.2048225849866867,0.07596039772033691,0.28394901752471924,0.10874290019273758
+Vilken är den viktigaste nackdelen med den diagonala VECH-metoden för att bygga multivariata GARCH-modeller som övervinns av BEKK-formuleringen?,Den diagonala VECH-modellen är svår att tolka intuitivt,Den diagonala VECH-modellen innehåller för många parametrar,Den diagonala VECH-modellen garanterar inte en positivt definit varians-kovariansmatris,BEKK-modellen minskar dimensionsproblemet som uppstår när ett antal serier modelleras tillsammans.,C,False,0.09290654212236404,0.12043542414903641,0.2678375244140625,0.40450164675712585
+"Om en relevant variabel utelämnas från en regressionsformel skulle konsekvenserna vara att:
+
+i) Standardfelen skulle vara biasade.
+
+
+ii) Om den uteslutna variabeln är okorrelerad med alla de inkluderade variablerna kommer alla lutningskoefficienter vara inkonsekventa.
+
+
+iii) Om den uteslutna variabeln är okorrelerad med alla de inkluderade variablerna kommer konstantkoefficienten vara inkonsekvent.
+
+
+iv) Om den uteslutna variabeln är okorrelerad med alla de inkluderade variablerna kommer alla lutnings- och konstantkoefficienter vara konsekventa och oslutliga.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",C,True,0.012350877746939659,0.025288468226790428,0.48137155175209045,0.3058220148086548
+"Vilka av följande är alternativa namn för den oberoende variabeln (vanligtvis betecknad med x) i linjär regressionsanalys?
+
+(i) Regressorn
+
+(ii) Regressanden
+
+(iii) Orsaksvariabeln
+
+(iv) Effektvariabeln",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",B,False,0.010022176429629326,0.02051234431564808,0.5359600782394409,0.2563894987106323
+"Överväg OLS-estimatorn för standardfelet för sluttalskoefficienten. Vilket/vilka av följande påstående/n är/sant/sanna?
+
+(i) Standardfelet kommer att vara positivt relaterat till residualvariansen
+
+(ii) Standardfelet kommer att vara negativt relaterat till spridningen av observationerna på förklaringsvariabeln kring deras medelvärde
+
+(iii) Standardfelet kommer att vara negativt relaterat till urvalets storlek
+
+(iv) Standardfelet ger en mätning av koefficientuppskattningens precision.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",D,False,0.010688314214348793,0.01704278029501438,0.5179846286773682,0.29863595962524414
+"Vad är betydelsen av termen ""heteroskedasticitet""?",Variansen i felen är inte konstant,Variansen i den beroende variabeln är inte konstant,Felen är inte linjärt oberoende av varandra,Felen har icke-noll medelvärde,A,True,0.5506802201271057,0.1866767704486847,0.04134523868560791,0.15564648807048798
+"Om en Durbin Watson-statistik tar ett värde nära noll, vilket värde kommer den första ordningens autokorrektionskoefficienten att ha?",Nära noll,Nära plus ett,Nära minus ett,Nära antingen minus ett eller plus ett,C,False,0.09964868426322937,0.09538552165031433,0.33501243591308594,0.38277575373649597
+Under nollhypotesen för en Bera-Jarque test har fördelningen,Noll snedhet och noll kurts,Noll snedhet och en kurts på tre,Snedhet på ett och noll kurts,Snedhet på ett och kurts på tre.,B,False,0.16142845153808594,0.0852721557021141,0.4270305931568146,0.2113342136144638
+"Om en uppskattare sägs vara konsistent, innebär det att",I genomsnitt kommer de uppskattade koefficientvärdena att vara lika med de sanna värdena,OLS-estimatoren är opartisk och ingen annan opartisk uppskattare har en mindre variation,Uppskattningarna kommer att närma sig de sanna värdena allt mer ju större stickprovet blir,Koefficientuppskattningarna kommer att vara så nära sina sanna värden som möjligt för små och stora stickprov.,C,False,0.08805228769779205,0.09896813333034515,0.22590000927448273,0.4959433376789093
+Vilken av följande är en vanlig karaktäristik hos tidsserier för avkastning på finansiella tillgångar?,Deras fördelningar är smalt fördelade,De är inte svagt stationära,De är starkt autokorrelerade,De har ingen trend,D,False,0.20038150250911713,0.1997777819633484,0.4108363091945648,0.1349368393421173
+"Vilka av följande antaganden krävs för att visa konsekvens, opartiskhet och effektivitet hos OLS-skattaren?
+
+i) $E(u_t) = 0$
+
+
+ii) $\text{Var}(u_t) = \sigma^2$
+
+
+iii) $\text{Cov}(u_t, u_{t-j}) = 0 \forall j$
+
+
+iv) $u_t \sim N(0, \sigma^2)$",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",C,True,0.007392486557364464,0.01801779866218567,0.4948415756225586,0.3522753417491913
+Vilken av följande är en nackdel med det fasta effekter tillvägagångssättet för att uppskatta en panelmodell?,Modellen kan vara teknisk att uppskatta,Tillvägagångssättet kan inte vara giltigt om den sammansatta felförklarings termen är korrelerad med en eller flera av de förklarande variablerna,Antalet parametrar att uppskatta kan vara stort vilket leder till förlust av frihetsgrader,Det fasta effekter tillvägagångssättet kan bara fånga tvärsektoriell heterogenitet och inte den tidsmässiga variationen i den beroende variabeln.,C,False,0.0256898645311594,0.07212160527706146,0.2846817672252655,0.48016712069511414
+"Överväg en identisk situation som i fråga 21, förutom att nu används en tvåsidig alternativ. Vad skulle nu vara den lämpliga slutsatsen?",H0 förkastas,H0 förkastas inte,H1 förkastas,Det finns otillräcklig information i frågan för att nå en slutsats,A,False,0.15122118592262268,0.287702351808548,0.25930339097976685,0.21571102738380432
+Vilken typ av nummer bäst beskriver priset på ett hus?,Diskret,Kardinal,Ordinal,Nominal,B,False,0.02341124229133129,0.05551588907837868,0.6750924587249756,0.1457369029521942
+"Vid tillämpning av Johansens test för kointegrering på ett system med 4 variabler för en nollhypotes om 2 kointegrerade vektorer, vilka egenvärden används?",Alla egenvärden,De två största egenvärdena,De två minsta egenvärdena,Det näst största egenvärdet,C,True,0.10941263288259506,0.20791321992874146,0.4932255744934082,0.11431144922971725
+"Vilket av följande påståenden är sant om variansdekomponeringsanalys av VAR?
+
+i) Variansdekomponeringar mäter effekten av en enhetsstöt på varje variabel på VAR
+
+ii) Variansdekomponeringar kan betraktas som att mäta andelen av prognosfelvariansen som kan tillskrivas varje variabel
+
+iii) Ordningen av variablerna är viktig för att beräkna impulssvar, men inte variansdekomponeringar
+
+iv) Vanligtvis kan det mesta av prognosfelvariansen för en given variabel tillskrivas störningar till den variabeln",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",A,False,0.01386107038706541,0.0202914010733366,0.46074357628822327,0.2871772050857544
+Anta att vi har uppskattat en GARCH-modell för dagliga aktieavkastningar och är intresserade av att producera en prognos för 10 dagars volatilitet (mätt med standardavvikelsen av avkastningarna) för användning i en modell för värden på risk. Hur skulle en sådan prognos mest giltigt kunna beräknas?,"Producera 1, 2, 3, ..., 10 steg framåt betingade variansprognoser och lägg ihop dem","Producera 1, 2, 3, ..., 10 steg framåt betingade variansprognoser, lägg ihop dem och ta kvadratroten","Producera 1, 2, 3, ..., 10 steg framåt betingade variansprognoser, ta kvadratroten av varje och lägg ihop dem","Producera en 1-stegs framåt betingad variansprognos, ta kvadratroten av den och multiplicera med kvadratroten av 10",B,False,0.03455758094787598,0.0589141808450222,0.3784754276275635,0.4578399658203125
+"Antag att värdet på $R^2$ för en uppskattad regressionsmodell är exakt noll. Vilket av följande är sant?
+
+i) Alla koefficientuppskattningar för lutningarna kommer att vara noll
+
+ii) Den anpassade linjen kommer att vara horisontell med avseende på alla förklarande variabler
+
+iii) Regressionslinjen har inte förklarat någon av variationen i y runt sitt medelvärde
+
+iv) Uppsättningen skattningsvärden för intercept måste vara noll.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",C,True,0.014180941507220268,0.021630944684147835,0.45114779472351074,0.27997130155563354
+"En vit brusprocess kommer att ha
+
+(i) En medelvärde på noll
+
+(ii) En konstant varians
+
+(iii) Autokovarianser som är konstanta
+
+(iv) Autokovarianser som är noll förutom vid fördröjning noll",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",A,False,0.005026151426136494,0.009153935126960278,0.5115687847137451,0.34162887930870056
+"Vilka av följande påståenden är sanna när det gäller Box-Jenkins tillvägagångssätt för diagnostisk testning för ARMA-modeller?
+
+(i) Testerna visar om den identifierade modellen antingen är för stor eller för liten
+
+(ii) Testerna innebär att man kontrollerar modellresiduen för autokorrelation, heteroskedasticitet och icke-normalitet
+
+(iii) Om den föreslagna modellen i identifieringssteget är lämplig, bör acf och pacf för residualerna inte visa någon ytterligare struktur
+
+(iv) Om den föreslagna modellen i identifieringssteget är lämplig, kommer koefficienterna på ytterligare variabler under överanpassningstillvägagångssättet vara statistiskt insignifikanta",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",A,False,0.01236918568611145,0.020522145554423332,0.4056243598461151,0.3070281445980072
+Vilket av följande skulle kunna vara ett rimligt svar på en upptäckt av residual icke-normalitet?,Använd en logaritmisk funktionsform istället för en linjär,Lägg till lags av variablerna på höger sida av regressionsmodellen,Uppskatta modellen i första differensen,Ta bort stora avvikelser från datan.,D,True,0.1287698894739151,0.2166900783777237,0.19528953731060028,0.35979992151260376
+Den fasta effekt-panelmodellen kallas ibland även,En tillsynbart orelaterad regressionsmodell,LS-dummyvariabler,Den slumpmässiga effektmodellen,Konsistent för heteroskedasticitet och autokorrelation,B,False,0.025221260264515877,0.04365130141377449,0.33992576599121094,0.5112398266792297
+Vilket av följande påståenden är TILLRÄCKLIGT angående OLS-estimering?,OLS minimerar summan av de vertikala avstånden från punkterna till linjen.,OLS minimerar summan av kvadraten på de vertikala avstånden från punkterna till linjen.,OLS minimerar summan av de horisontella avstånden från punkterna till linjen.,OLS minimerar summan av kvadraten på de horisontella avstånden från punkterna till linjen.,B,False,0.15699957311153412,0.23880702257156372,0.18225648999214172,0.27586886286735535
+"Om de vanliga verktygen för tidsserieanalys, såsom uppskattning av acf, pacf och spektral analys, inte hittar några bevis för struktur i datan, då betyder det att datan är följande?",Normalfördelad,Okorrelerad,Oberoende,Fettsvansad,B,False,0.23610171675682068,0.22753585875034332,0.22815774381160736,0.20647159218788147
+"Om två variabler, $x_t$ och $y_t$, anses vara kointegrerade, vilka av följande påståenden är sanna?
+
+i) $x_t$ och $y_t$ måste båda vara stationära
+
+
+ii) Endast en linjär kombination av $x_t$ och $y_t$ kommer att vara stationär
+
+
+iii) Kointegreringsekvationen för $x_t$ och $y_t$ beskriver det kortsiktiga förhållandet
+
+mellan de två serierna
+
+
+iv) Resterna av en regression av $y_t$ på $x_t$ måste vara stationära",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",A,False,0.013409970328211784,0.02420274168252945,0.4173852503299713,0.33448919653892517
+"Vilken typ av variabel skulle korrektast beskriva en beroende variabel vars värden inte är observerbara utanför ett visst intervall, men där motsvarande värden för de oberoende variablerna fortfarande är tillgängliga?",Censurerad,Trunkerad,Multinomial variabel,Diskret val,A,False,0.22160328924655914,0.32461220026016235,0.2639586925506592,0.1334896832704544
+En Hausman-test skulle användas för,Att bestämma om en ekvation som är en del av ett samtidigt system är identifierad,Att bestämma om ett samtidigt ramverk behövs för en specifik variabel,Att bestämma om 2SLS eller ILS är optimalt,Att bestämma om de strukturella formekvationerna kan erhållas via substitution från de reducerade formerna,B,False,0.28473100066185,0.12446262687444687,0.11484923213720322,0.30788877606391907
+"Under matrisnotationen för den klassiska linjära regressionsmodellen, $y = X \beta + u$, vad är dimensionerna för $u$?",T x k,T x 1,k x 1,1 x 1,B,False,0.1737857460975647,0.2554740905761719,0.17515110969543457,0.31651952862739563
+"Hur många parametrar behöver uppskattas totalt för alla ekvationer av en standardform, obegränsad, tri-variate VAR(4), utan hänsyn till intercepter?",12,4,3,36,D,False,0.08637422323226929,0.0723104327917099,0.4566996395587921,0.10970894247293472
+"En forskare testar strukturell stabilitet i följande regressionsmodell:
+
+$y_t = \beta_1 + \beta_2 x_{2t} + \beta_3 x_{3t} + u_t$
+
+Den totala provtagningen av 200 observationer delas exakt i hälften för delprovregressionerna. Vilket skulle vara den obegränsade residuala summan av kvadrater?",RSS för hela urvalet,RSS för det första delprovet,RSS för det andra delprovet,Summan av RSS för det första och andra delprovet,D,True,0.01404503919184208,0.04212135821580887,0.3561931550502777,0.5046175122261047
+"Antag att vi är intresserade av att testa nollhypotesen om att en GARCH(2,2)-modell kan begränsas till en process med en konstant villkorad varians med hjälp av testet med sannolikhetskvoträknaren. Vilka av följande påståenden är sanna?",Teststatistiken kommer att följa en chi-två-fördelning med 2 frihetsgrader under nollhypotesen.,Värdet av logaritmen av sannolikhetsfunktionen kommer nästan alltid att vara större för den begränsade modellen än för den obegränsade modellen.,"Om de relevanta värdena av logaritmen för sannolikhetsfunktionen är -112,3 och -118,4, är värdet av teststatistiken 12,2.",Testet med sannolikhetskvoträknaren jämför lutningarna för sannolikhetsfunktionen vid maxima och för begränsade parametervärden.,C,False,0.2242964804172516,0.055672407150268555,0.09315676987171173,0.13399794697761536
+Vilket av följande är INTE en rimlig lösning för att hantera nära multicollinearitet?,Använd huvudkomponentsanalys,Ta bort en av de kollinära variablerna,Använd en längre tidsperiod av data,Ta logaritmen av var och en av variablerna,D,False,0.14334161579608917,0.36927396059036255,0.18308860063552856,0.22412127256393433
+"Överväg följande AR(2)-process:
+
+yt = 1.5 yt-1 - 0.5 yt-2 + ut
+
+Detta är en",Stationär process,Enhetrotprocess,Explosiv process,Stationär och enhetsrot process,B,False,0.058904409408569336,0.10940791666507721,0.48253336548805237,0.3013017773628235
+Vilket av följande kan användas som test för autokorrelation upp till tredje ordning?,Durbin-Watson-testet,Whites test,RESET-testet,Breusch-Godfrey-testet,D,False,0.12473410367965698,0.28745684027671814,0.27124348282814026,0.24107784032821655
+Restprodukten från en standard regressionsmodell definieras som,"Skillnaden mellan det faktiska värdet, y, och medelvärdet, y-streck","Skillnaden mellan det anpassade värdet, y-hatt, och medelvärdet, y-streck","Skillnaden mellan det faktiska värdet, y, och det anpassade värdet, y-hatt","Kvadraten på skillnaden mellan det anpassade värdet, y-hatt, och medelvärdet, y-streck",C,True,0.12555137276649475,0.12767356634140015,0.32935407757759094,0.28928619623184204
+Om OLS tillämpas separat på varje ekvation som ingår i ett simultant system kommer de resulterande uppskattningarna att vara,Opartiska och konsekventa,Partiska men konsekventa,Partiska och inkonsekventa,Det är omöjligt att tillämpa OLS på ekvationer som ingår i ett simultant system,C,True,0.22228854894638062,0.10527580976486206,0.30639827251434326,0.19155892729759216
+Vilket av följande är INTE ett exempel på felaktig specificering av funktionell form?,Använda en linjär specificering när y skalar som en funktion av kvadraten av x,Använda en linjär specificering när en dubbel-logarithmisk modell skulle vara mer lämplig,Modellera y som en funktion av x när den i själva verket skalar som en funktion av 1/x,Utesluta en relevant variabel från en linjär regressionsmodell,D,True,0.08027182519435883,0.17933431267738342,0.28765588998794556,0.3403550088405609
+Antag att vi ville utvärdera faktorer som påverkade sannolikheten att en investerare skulle välja en aktiefond istället för en obligationsfond eller en kontantinvestering. Vilken modellkategori skulle vara mest lämplig?,En logit-modell,En multinomial logit-modell,En tobit-modell,En ordnad logit-modell,B,False,0.4145994782447815,0.16010414063930511,0.22028496861457825,0.13595043122768402
+"Vilket av följande påståenden kommer att vara sant om antalet replikationer som används i en Monte Carlo-studie är litet?
+
+i) Den statistiskt intressanta variabeln kan uppskattas oprecist
+
+
+ii) Resultaten kan påverkas av orepresentativa kombinationer av slumpmässiga dragningar
+
+
+iii) Standardfelen för de uppskattade storheterna kan vara oacceptabelt stora
+
+
+iv) Variansreduceringstekniker kan användas för att minska standardfelen",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iv) endast","(i), (ii), (iii), och (iv)",D,False,0.013344695791602135,0.021872060373425484,0.5191409587860107,0.2361554056406021
+Vilken av följande är en nackdel med den slumpmässiga effekter metoden för att uppskatta en panelmodell?,Metoden kan vara ogiltig om den sammansatta feltermen korrelerar med en eller flera av de förklarande variablerna.,Antalet parametrar att uppskatta kan vara stort och resultera i förlorade frihetsgrader.,Den slumpmässiga effekter metoden kan bara fånga tvärsnittlig heterogenitet och inte tidsvariation i den beroende variabeln.,Alla alternativ (a) till (c) kan vara potentiella nackdelar med den slumpmässiga effekter metoden.,A,False,0.06834430992603302,0.09625711292028427,0.36410433053970337,0.3713642656803131
+"Vilket av följande kan leda till autokorrelerade rester?
+
+i) Tröghet i responsen hos den beroende variabeln till förändringar i värdena av de oberoende variablerna
+
+ii) Överreaktioner hos den beroende variabeln till förändringar i de oberoende variablerna
+
+iii) Uteslutande av relevanta förklarande variabler som är autokorrelerade
+
+iv) Utstickare i datan ",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",C,True,0.009813616052269936,0.022242529317736626,0.4882816672325134,0.28935524821281433
+"Vilka av följande påståenden är sanna vad gäller acf och pacf?
+
+(i) Acf och pacf är ofta svåra att tolka i praktiken
+
+(ii) Acf och pacf kan vara svåra att beräkna för vissa dataset
+
+(iii) Informationskriterier representerar ett alternativt tillvägagångssätt för modellordningsbestämning
+
+(iv) Om de tillämpas korrekt, kommer acf och pacf alltid att leverera unika modellval",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",C,True,0.013416877016425133,0.01855706237256527,0.399745911359787,0.27931150794029236
+"Vilka av följande villkor är nödvändiga för att en serie ska kunna klassificeras som en svagt stationär process?
+
+(i) Den måste ha en konstant medelvärde
+
+(ii) Den måste ha en konstant varians
+
+(iii) Den måste ha konstanta autokovarianser för givna lager
+
+(iv) Den måste ha en konstant sannolikhetsfördelning",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",C,False,0.008449372835457325,0.017856234684586525,0.40945762395858765,0.41022759675979614
+"Överväg följande ekvation och bestäm vilken klass av modell den bäst representerar
+
+$y_{it} = \alpha + \beta_{it} + \mu_i + \nu_{it}$",En modell med fasta entiteterffekter,En modell med fasta tidsffekter,En modell med slumpvisa effekter,En ren tidsmodell,A,False,0.09982750564813614,0.14814510941505432,0.5306991338729858,0.16686104238033295
+Observera att det inte behövs några statistiska tabeller för att besvara denna fråga. För en samplingsstorlek på 1000 observationer är Dickey-Fuller teststatistik värdena,Mer negativ än (dvs. större i absolut värde än) de i vänsterhänthanan av en normal distribution,Mindre negativ än (dvs. mindre i absolut värde än) de i vänsterhänthanan av en normal distribution,Från en analytisk formel för densiteten av Dickey-Fuller fördelning,Mer negativ (dvs. större i absolut värde) för en teststorlek på 10 % än en 5% test.,A,False,0.1159091517329216,0.1573854237794876,0.22917228937149048,0.37006130814552307
+"Antag att en hypotesprövning genomförs med en signifikansnivå på 5%. Vilka av följande påståenden är korrekta?
+
+(i) Signifikansnivån är lika med testets storlek.
+
+(ii) Signifikansnivån är lika med testets styrka.
+
+(iii) 2,5% av den totala fördelningen kommer att vara i varje avvisningsregion för en tvåsidig test.
+
+(iv) 5% av den totala fördelningen kommer att vara i varje avvisningsregion för en tvåsidig test.",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",B,False,0.01605057716369629,0.019694406539201736,0.38994017243385315,0.2967911958694458
+Vilken av följande kritiker mot Dickey-Fuller/Engle-Granger metoden för att hantera koapplicerade variabler övervinns av Engle-Yoo (EY) förfarandet?,I sammanhanget av små urval är Dickey Fuller-test benägna att dra slutsatsen att det finns en enhetsrot i en serie när så inte är fallet,Engle-Granger (EG) tillvägagångssättet kan bara upptäcka upp till en ko-integrationsrelation trots att det kan finnas fler än en,Variablerna behandlas asymmetriskt i de ko-integrerande testerna,Det är inte möjligt att utföra test om ko-integrerande relationen,D,True,0.12922458350658417,0.1372537910938263,0.2379416525363922,0.3311668634414673
+"Överväg en serie som följer en MA(1) med noll medelvärde och en rörlig genomsnittskoefficient på 0,4. Vad är värdet på autocovariansen vid fördröjning 1?",0.4,1,0.34,Det är inte möjligt att bestämma värdet på autocovarianserna utan att känna till störningsvariansen.,D,False,0.043962541967630386,0.07147198170423508,0.618379533290863,0.15587173402309418
+"Vilka av följande uppskattningstekniker är tillgängliga för att uppskatta överidentifierade system av simultana ekvationer?
+
+i) OLS
+
+ii) ILS
+
+iii) 2SLS
+
+iv) IV",(iii) endast,(iii) och (iv),"(ii), (iii) och (iv)","(i), (ii), (iii) och (iv)",B,False,0.007556895725429058,0.01991918496787548,0.564106285572052,0.2782320976257324
+Vilket uttalande beskriver bäst typ II-fel?,Det är sannolikheten att felaktigt förkasta nollhypotesen,Det motsvarar styrkan i testet,Det motsvarar storleken på testet,Det är sannolikheten att inte förkasta en nollhypotes som var felaktig,D,True,0.017299694940447807,0.04879084601998329,0.11861880868673325,0.7371608018875122
+Vilket av följande skulle vara det mest lämpliga som ett 95% (tvåsidigt) konfidensintervall för interceptionstermen i modellen som ges i fråga 21?,"(-4.79,2.19)","(-4.16,4.16)","(-1.98,1.98)","(-5.46,2.86)",D,True,0.05302952975034714,0.07429200410842896,0.07173540443181992,0.1630650907754898
+"Vilka av följande är egenskaper hos en stationär process?
+
+i) Den passerar ofta sitt genomsnittsvärde
+
+
+ii) Den har konstant medelvärde och varians
+
+
+iii) Den innehåller ingen trendkomponent
+
+
+iv) Den blir stationär i första differensform",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",D,False,0.013743476010859013,0.01764639839529991,0.49443307518959045,0.2616465091705322
+Överväg återigen VAR-modellen i ekvation 16. Vilka av följande villkor måste vara uppfyllda för att det ska sägas att det finns tvåvägsfeedback?,b- och d-koefficienterna är signifikanta och a- och c-koefficienterna är insignifikanta,a- och c-koefficienterna är signifikanta och b- och d-koefficienterna är insignifikanta,a- och c-koefficienterna är signifikanta,b- och d-koefficienterna är signifikanta,D,True,0.11076467484235764,0.10451823472976685,0.31019192934036255,0.33993661403656006
+"Överväg följande exempel på autocorrelationsestimeringar som erhållits med hjälp av 250 datapunkter:
+
+1) Lag 1 2 3
+
+2) Koefficient 0,2 -0,15 -0,1
+
+3) Förutsatt att koefficienterna är ungefär normalfördelade, vilka av koefficienterna är statistiskt signifikanta vid en nivå av 5%?",Endast 1,1 och 2 endast,"1, 2 och 3 endast",Det är inte möjligt att bestämma den statistiska signifikansen eftersom inga standardfel har angetts,B,False,0.03348672389984131,0.06775247305631638,0.7064603567123413,0.10857835412025452
+Vilken av följande undersöks genom att titta på en godhet av passning-statistik?,Hur bra populations regressionsfunktion passar datan,Hur bra sample regressionsfunktion passar populations regressionsfunktion,Hur bra sample regressionsfunktion passar datan,Hur bra populations regressionsfunktion passar sample regressionsfunktionen,C,False,0.09012604504823685,0.2114173173904419,0.316313773393631,0.3326886296272278
+"Vilka av följande påståenden är korrekta angående användningen av antitetiska variabler som en del av ett Monte Carlo-experiment?
+
+i) Antitetiska variabler fungerar genom att minska antalet replikeringar som krävs för att täcka hela sannolikhetsrummet
+
+ii) Antitetiska variabler innebär att man använder en liknande variabel som den som används i simuleringen, men vars egenskaper är kända analytiskt
+
+iii) Antitetiska variabler innebär att man använder den negativa av varje slumpmässig dragning och upprepar experimentet med dessa värden som dragningar
+
+iv) Antitetiska variabler innebär att man tar en över varje slumpmässig dragning och upprepar experimentet med dessa värden som dragningar",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iv) endast","(i), (ii), (iii) och (iv)",B,False,0.01118514221161604,0.019992224872112274,0.5413771867752075,0.210519477725029
+Vilket av följande påståenden är sant när det gäller alternativa noggrannhetsmått för prognoser?,Medelkvadratfel är vanligtvis starkt korrelerat med lönsamheten i handelsregler,Medelabsolutfel ger en kvadratisk förlustfunktion,Medelabsolutprocentfel är en användbar mätning för att utvärdera prognoser av tillgångar,Medelkvadratfel straffar stora prognosfel oproportionerligt mer än små prognosfel,D,False,0.10674246400594711,0.0669567883014679,0.40066635608673096,0.25130754709243774
+"Vilken av följande kritiker mot standard (""vanliga"") GARCH-modeller kan övervinnas av EGARCH-modeller?
+
+i) Uppskattade koefficientvärden från GARCH-modeller kan vara negativa
+
+ii) GARCH-modeller kan inte ta hänsyn till hävstångseffekter
+
+iii) Känsligheten hos framtida volatilitet till positiva och negativa störningar är symmetrisk under en GARCH-formulering
+
+iv) GARCH-modeller kan inte tillåta en återkoppling från volatiliteten till avkastningarna",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii), och (iii) endast","(i), (ii), (iii), och (iv)",C,True,0.008615326136350632,0.024667663499712944,0.5132240056991577,0.32195737957954407
+"Anta att 100 separata företag testades för att avgöra hur många av dem som ""besegrade marknaden"" genom att använda en Jensen-typ regression, och det visades sig att 3 fondförvaltare gör det. Indikerar detta prima facie-bevis för ineffektivitet på aktiemarknaden?",Ja,Nej,För att kunna besvara frågan skulle du behöva testa varje fondförvaltare som handlar på den marknaden.,Det ges inte tillräckligt med information i frågan för att dra en slutsats om marknadseffektiviteten.,B,True,0.1478387415409088,0.5189511775970459,0.1097911074757576,0.112857885658741
+"Vilka av följande fördelar har användandet av paneldata i jämförelse med rent tvärsnitts- eller rent tidsseriemodellering?
+
+(i) Användandet av paneldata kan öka antalet frihetsgrader och därmed testens effektivitet
+
+(ii) Användandet av paneldata tillåter medelvärdet av beroende variabeln att variera antingen tvärsnittsvis eller över tid, eller båda
+
+(iii) Användandet av paneldata gör att forskaren kan låta den uppskattade relationen mellan oberoende och beroende variabler variera antingen tvärsnittsvis, över tid eller båda",(i) endast,(i) och (ii) endast,(ii) endast,"(i), (ii) och (iii)",B,False,0.007683655247092247,0.013446144759654999,0.2385205179452896,0.5448595285415649
+"Om Engle-Granger testet tillämpas på residualerna av en potentiellt kointegrerande regression, vad skulle vara tolkningen av nollhypotesen?",Variablerna är kointegrerade,Variablerna är inte kointegrerade,Båda variablerna är stationära,Båda variablerna är icke-stationära,B,True,0.13329699635505676,0.6234033107757568,0.053902383893728256,0.12001655995845795
+"Vilka av följande påståenden är sanna beträffande autokorrelationsfunktionen (acf) och partiella autokorrelationsfunktionen (pacf)?
+
+i) ACF och PACF kommer alltid att vara identiska vid fördröjning ett, oavsett modell
+
+ii) PACF för en MA(q)-modell kommer i allmänhet att vara icke-noll förbi fördröjning q
+
+iii) PACF för en AR(p)-modell kommer att vara noll förbi fördröjning p
+
+iv) ACF och PACF kommer att vara samma vid fördröjning två för en MA(1)-modell",(ii) och (iv) endast,(i) och (iii) endast,"(i), (ii) och (iii) endast","(i), (ii), (iii) och (iv)",C,True,0.012366313487291336,0.017172200605273247,0.42246875166893005,0.28461241722106934

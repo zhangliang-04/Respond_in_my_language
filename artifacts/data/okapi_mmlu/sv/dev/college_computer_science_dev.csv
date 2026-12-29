@@ -1,0 +1,13 @@
+Vilket av följande reguljära uttryck är ekvivalent med (beskriver samma mängd strängar som) (a* + b)*(c + d)?,a*(c + d)+ b(c + d),a*(c + d)* + b(c + d)*,a*(c + d)+ b*(c + d),(a + b)*c +(a + b)*d,D
+"En viss pipelinad RISC-maskin har 8 allmänna register R0, R1, ... , R7 och stöder följande operationer.
+ADD Rs1, Rs2, Rd Lägg till Rs1 och Rs2 och sätt summan i Rd
+MUL Rs1, Rs2, Rd Multiplicera Rs1 med Rs2 och sätt produkten i Rd
+ En operation tar normalt en cykel; emellertid tar en operation två cykler om den producerar ett resultat som krävs av den omedelbart följande operationen i en operationsekvens. Betrakta uttrycket AB + ABC + BC, där variablerna A, B, C finns i registren R0, R1, R2. Om innehållet i dessa tre register inte får ändras, vad är det minsta antalet klockcykler som krävs för en operationsekvens som beräknar värdet av AB + ABC + BC?",5,6,7,8,B
+"Singleton-designmönstret används för att garantera att endast en instans av en klass kan instansieras. Vilket eller vilka av följande påståenden är sant om detta designmönster?
+I. Singleton-klassen har en statisk fabriksmetod för att tillhandahålla dess instans.
+II. Singleton-klassen kan vara en subklass till en annan klass.
+III. Singleton-klassen har en privat konstruktor.",Endast I,Endast II,Endast III,"I, II, och III",D
+"En kompilator genererar kod för följande tilldelningsuttalande.
+G := (A + B) * C - (D + E) * F
+Målmaskinen har en enda ackumulator och en instruktionsuppsättning med en enda adress som består av instruktionerna load, store, add, subtract och multiply. För de aritmetiska operationerna tas vänstra operanden från ackumulatorn och resultatet visas i ackumulatorn. Det minsta möjliga antalet instruktioner i den resulterande koden är",5,6,7,9,D
+"Överväg en datorplan där flera processorer, var och en med en privat cacheminne, delar globalt minne med hjälp av en enda buss. Denna buss är den kritiska systemresursen. Varje processor kan utföra en instruktion varje 500 nanosekunder så länge minnesreferenser tillfredsställs av dess lokala cache. När ett cache-miss inträffar försenas processorn i ytterligare 2 000 nanosekunder. Under hälften av denna extra försening är bussen dedikerad till att tjäna cachemissen. Under den andra halvan kan processorn inte fortsätta, men bussen är fri att ta emot begäranden från andra processorer. I genomsnitt kräver varje instruktion två minnesreferenser. I genomsnitt inträffar cache misses på 1 procent av referenserna. Vilken proportion av kapaciteten på bussen skulle en enda processor konsumera, utan att ta hänsyn till förseningar på grund av konkurrens från andra processorer?",1/50,1/27,1/25,2/27,B

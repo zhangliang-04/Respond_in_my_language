@@ -1,0 +1,5 @@
+"Welche Bedingung ist bei einem SR-Latch, das aus NOR-Gattern aufgebaut ist, nicht erlaubt","S=0, R=0","S=0, R=1","S=1, R=0","S=1, R=1",D
+In einer 2-poligen Schleifwicklung Gleichstrommaschine beträgt der Widerstand eines Leiters 2Ω und die Gesamtzahl der Leiter beträgt 100. Finde den Gesamtwiderstand.,200Ω,100Ω,50Ω,10Ω,C
+"Die Spule eines beweglichen Spulenkensors hat 100 Windungen und ist 40 mm lang und 30 mm breit. Das Steuermoment beträgt bei Vollaussteuerung 240*10-6 N-m. Wenn die magnetische Flussdichte 1 Wb/m2 beträgt, ist der Messbereich des Messgeräts",1 mA.,2 mA.,3 mA.,4 mA.,B
+"Zwei lange parallele Leiter führen einen Strom von 100 A. Wenn die Leiter um 20 mm voneinander getrennt sind, wird die Kraft pro Meter Länge jedes Leiters betragen",100 N.,"0,1 N.",1 N.,"0,01 N.",B
+"Ein Punktpol hat eine Stärke von 4π * 10^-4 Weber. Die Kraft in Newton auf einen Punktpol von 4π * 1,5 * 10^-4 Weber, der sich in 10 cm Abstand von ihm befindet, beträgt",15 N.,20 N.,"7,5 N.","3,75 N.",A

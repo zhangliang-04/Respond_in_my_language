@@ -1,0 +1,219 @@
+A abordagem da matriz de acesso à proteção tem a dificuldade de que,"a matriz, se armazenada diretamente, é grande e pode ser difícil de gerenciar",não é capaz de expressar requisitos de proteção complexos,decidir se um processo tem acesso a um recurso é indecidível,não há como expressar quem tem direitos para alterar a própria matriz de acesso,A
+Um inteiro c é um divisor comum de dois inteiros x e y se e somente se c é um divisor de x e c é um divisor de y. Quais dos seguintes conjuntos de inteiros poderiam ser o conjunto de todos os divisores comuns de dois inteiros?,"{-6,-2, -1, 1, 2, 6}","{-6, -2, -1, 0, 1, 2, 6}","{-6, -3, -2, -1, 1, 2, 3, 6}","{-6, -3, -2, -1, 0, 1, 2, 3, 6}",C
+"No sistema operacional NoNicks, o tempo necessário para a operação de leitura de um único arquivo tem quatro componentes não sobrepostos:
+tempo de busca em disco - 25 msec
+tempo de latência do disco - 8 msec
+tempo de transferência do disco - 1 msec por 1.000 bytes
+overhead do sistema operacional - 1 msec por 1.000 bytes + 10 msec
+Na versão 1 do sistema, a leitura do arquivo recuperou blocos de 1.000 bytes. Na versão 2, a leitura do arquivo (juntamente com o layout subjacente no disco) foi modificada para recuperar blocos de 4.000 bytes. A razão - do tempo necessário para ler um grande arquivo na versão 2 para o tempo necessário para ler o mesmo grande arquivo na versão 1 é aproximadamente",1:4,1:3.5,1:1,1.1:1,B
+"Você quer agrupar 7 pontos em 3 clusters usando o algoritmo de Agrupamento k-Means. Suponha que após a primeira iteração, os clusters C1, C2 e C3 contenham os seguintes pontos bidimensionais: C1 contém 2 pontos: {(0,6), (6,0)}, C2 contém 3 pontos: {(2,2), (4,4), (6,6)} e C3 contém 2 pontos: {(5,5), (7,7)}. Quais são os centros de cluster computados para esses 3 clusters?","C1: (3,3), C2: (4,4), C3: (6,6)","C1: (3,3), C2: (6,6), C3: (12,12)","C1: (6,6), C2: (12,12), C3: (12,12)","C1: (0,0), C2: (48,48), C3: (35,35)",A
+Qualquer conjunto de operadores booleanos que seja suficiente para representar todas as expressões booleanas é considerado completo. Qual dos seguintes NÃO é completo?,"{E, NÃO}","{NÃO, OU}","{E, OU}",{NAND},C
+"Considere a coleção de todos os grafos não direcionados com 10 nós e 6 arestas. Seja M e m, respectivamente, o número máximo e mínimo de componentes conectados em qualquer grafo da coleção. Se um grafo não tiver loops e houver no máximo uma aresta entre qualquer par de nós, o que segue é verdadeiro?","M = 10, m = 10","M = 10, m = 1","M = 7, m = 4","M = 6, m = 4",C
+"Resolução de teoremas para mostrar que uma fórmula de lógica proposicional não é satisfatória tem quais das seguintes propriedades?
+I. É um sistema de prova válido no sentido de que não existe uma prova de insatisfatibilidade de uma fórmula satisfatória de lógica proposicional.
+II. É um sistema de prova completo no sentido de que há uma prova de insatisfatibilidade para cada fórmula insatisfatória de lógica proposicional.
+III. É um sistema de prova sucinto no sentido de que sempre que uma fórmula insatisfatória F de lógica proposicional tem uma prova de resolução, F também tem uma prova cujo comprimento é polinomial no comprimento de F.",Somente I,Somente III,I e II apenas,Somente I e III,C
+"Quais das seguintes afirmações descreve(m) as propriedades de um sistema de memória puramente segmentado?
+I. Divide a memória em unidades de tamanho igual.
+II. Permite a implementação de memória virtual.
+III. Sofre de fragmentação interna.",Apenas I,Apenas II,Apenas III,I e III,B
+Qual das seguintes afirmações sobre a aritmética de ponto flutuante NÃO é verdadeira?,É intrinsecamente não associativa porque alguns números não têm representação exata.,É intrinsecamente não associativa porque deve haver limites superior e inferior no tamanho dos números.,A associatividade pode ser conseguida com convenções adequadas de arredondamento.,Alguns números racionais não têm representação exata.,C
+"Suponha que o compartilhamento de arquivos em uma estrutura de diretório multinível seja alcançado com entradas de diretório que são links apontando para um nó que contém informações sobre um arquivo compartilhado. As informações neste nó incluem (1) o proprietário do arquivo, (2) uma contagem do número de links para o arquivo e (3) os números de bloco de disco do arquivo. Qual é a principal desvantagem deste método de compartilhamento?","Se o proprietário modificar o arquivo, outro usuário que não compartilha verá as alterações.","Se o proprietário renomear o arquivo, outros usuários não poderão acessá-lo.","Se o proprietário tiver permissão para excluir um arquivo, links pendentes podem resultar.","Se qualquer usuário que compartilha o arquivo anexar mais informações a ele, outros usuários que compartilham o arquivo não poderão acessar os novos blocos de disco.",C
+"O mergesort funciona dividindo uma lista de n números pela metade, classificando cada metade recursivamente e mesclando as duas metades. Qual das seguintes estruturas de dados permitirá que o mergesort funcione em tempo O (n log n)?
+I. Uma lista ligada simples
+II. Uma lista duplamente ligada
+III. Uma matriz",Nenhum,III apenas,I e II apenas,"I, II e III",D
+"Se p(x) é o polinômio interpolador de grau mínimo para a função de valores reais f(x) em n + 1 números reais distintos x0, .... xn, qual é o grau máximo possível de p(x)?",n,n + 1,n + 2,2n,A
+"Uma tabela hash interna possui 5 buckets, numerados de 0 a 4. As chaves são números inteiros e a função de hash h(i) = i mod 5 é usada, com resolução linear de colisões (ou seja, se o bucket h(i) estiver ocupado, os buckets h(i) + 1, h(i) + 2, ... são sucessivamente testados com todos os números de bucket calculados módulo 5). Se elementos com as chaves 13, 8, 24, 10 e 3 forem inseridos, nessa ordem, em uma tabela hash inicialmente vazia, então o conteúdo do bucket numerado 2 é",3,8,10,13,A
+O protocolo TCP é responsável (entre outras coisas) por,Encaminhar pacotes pela rede,Entrega confiável de pacotes entre máquinas diretamente conectadas,Entrega confiável de mensagens grandes (de vários pacotes) entre máquinas que não estão necessariamente diretamente conectadas,Lidar com diferenças entre as arquiteturas dos sistemas operacionais,C
+"Sejam A e B dois conjuntos de palavras (strings) de Σ*, para algum alfabeto de símbolos Σ. Suponha que B seja um subconjunto de A. Quais das seguintes afirmações devem ser sempre verdadeiras para A e B?
+I. Se A é finito, então B é finito.
+II. Se A é regular, então B é regular.
+III. Se A é livre de contexto, então B é livre de contexto.",Apenas I,Apenas II,Apenas III,I e II apenas,A
+"Para todas as strings x, a função x^M é definida recursivamente como segue.
+e^M = e, e
+se w é uma string e a é uma string com tamanho 1, então
+(aw)^M = aw^Ma.
+Seja a uma string com tamanho 1, e seja x e y quaisquer strings. Qual das alternativas a seguir é verdadeira?",a^M = a,(ax)^M = (xa)^M,(xy)^M = y^Mx^M,Nenhuma das opções acima,D
+Qual das seguintes opções NÃO é uma justificativa razoável para optar por esperar ativamente por um evento assíncrono?,A espera prevista é curta.,Um loop de espera ativa é mais fácil de codificar do que um manipulador de interrupções.,Não há outras tarefas que possam ser executadas pelo processador.,O programa é executado em um sistema de multiprogramação.,D
+A linguagem {ww | w em (0 + 1)*} é,não aceita por nenhuma Máquina de Turing,"aceita por alguma Máquina de Turing, mas por nenhum Autômato de Pilha","aceita por algum Autômato de Pilha, mas não é livre de contexto","livre de contexto, mas não é regular",B
+Qual das seguintes afirmações sobre Ethernets é geralmente FALSA?,Ethernets usam comutação de circuitos para enviar mensagens.,Ethernets utilizam barramentos com múltiplos mestres.,Os protocolos Ethernet usam um método de detecção de colisão para garantir que as mensagens sejam transmitidas corretamente.,As redes conectadas por Ethernets são limitadas em comprimento a algumas centenas de metros.,A
+"Seja P uma função que para alguns inputs invoca a si própria (isto é, é recursiva). Se P é garantido de terminar, qual das seguintes afirmações deve ser verdadeira?
+I. P tem uma variável local.
+II. P tem uma linha de execução em que não se chama a si própria.
+III. P referencia uma variável global ou tem pelo menos um parâmetro.",Apenas I,Apenas II,Apenas I e II,Apenas II e III,D
+Qual das seguintes opções se aproxima mais de um esquema de criptografia completamente seguro?,"A cifra de César, uma cifra de substituição","DES (Padrão de Criptografia de Dados), um algoritmo de chave simétrica","Enigma, uma cifra de transposição",One-time pad,D
+"Dos seguintes problemas referentes a um grafo não direcionado G dado, qual é atualmente conhecido por ser solucionável em tempo polinomial?",Encontrar o ciclo simples mais longo em G,Encontrar o ciclo mais curto em G,Encontrar TODAS as árvores geradoras de G,Encontrar a maior clique em G,B
+O protocolo IP está principalmente preocupado com,Roteamento de pacotes pela rede,Entrega confiável de pacotes entre máquinas diretamente conectadas,Entrega confiável de mensagens grandes (multi-pacotes) entre máquinas que não estão necessariamente diretamente conectadas,Lidar com as diferenças entre as arquiteturas dos sistemas operacionais,A
+"Entre as seguintes opções, qual melhor aproxima a relação entre o número de nós não-terminais e o número total de nós em uma árvore K-ária completa de profundidade N?",1/K,K-1/K,log_10 (1/N),N-1/m,A
+"Considere um sistema de computador no qual os processos podem solicitar e liberar um ou mais recursos. Uma vez que um processo recebeu um recurso, ele tem uso exclusivo desse recurso até que seja liberado. Se um processo solicitar um recurso que já está em uso, o processo entra em uma fila para esse recurso, aguardando até que o recurso fique disponível. Qual das seguintes opções NÃO lidará efetivamente com o problema de deadlock?",Dando prioridades aos processos e ordenando as filas de espera por prioridade,"Fazendo com que um processo solicite todos os recursos necessários quando ele começa pela primeira vez, e reiniciando se não pode obtê-los todos",Numerando os recursos e exigindo que os processos solicitem recursos em ordem crescente,Fazendo com que os processos expirarem e reiniciem após um intervalo aleatório de espera,A
+"""Memória mágica"" possui duas operações: Ler e Limpar. Ambas são indivisíveis e mutuamente exclusivas. Limpar zera a memória mágica. Ler retorna um valor que representa o número de operações de Leitura desde a última operação de Limpar. Qual das opções abaixo é verdadeira sobre a ""Memória mágica""?
+I. Ela pode fornecer a funcionalidade de um Test-and-Set atômico.
+II. Ela pode ser usada para coordenar processos em um multiprocessador com memória compartilhada.
+III. Ela é útil apenas em um multiprocessador.",Apenas I,Apenas II,Apenas III,I e II,D
+Qual dos seguintes é o nome da estrutura de dados em um compilador que é responsável por gerenciar informações sobre variáveis ​​e seus atributos?,Árvore Sintática Abstrata (AST),Gramática de Atributos,Tabela de Símbolos,Pilha Semântica,C
+"Qual dos seguintes algoritmos tem um tempo de execução Θ(n^2) no pior caso, mas Θ(n log n) em média?",Bubblesort,Mergesort,Heapsort,Quicksort,D
+"Linguagens com uma estrutura que implementa tipos de dados abstratos (por exemplo, uma classe C++) podem impedir o acesso aos componentes dessa estrutura por todas as operações, exceto aquelas que fazem parte dessa estrutura. No entanto, as definições desse tipo de estrutura geralmente contêm declarações de componentes da estrutura (por exemplo, o arquivo de cabeçalho de uma classe C++ pode conter declarações de seus componentes privados). Para essa linguagem, o nome de um objeto pode ser vinculado em tempo de execução para o armazenamento de pilha de seus valores de componente (representação direta) ou para um ponteiro de pilha que referencia um armazenamento de heap para seus valores de componente (representação indireta). Quais das seguintes declarações sobre comparações entre representações diretas e indiretas são verdadeiras?
+I. A representação indireta aumenta perceptivelmente o tempo de compilação.
+II. A representação direta diminui o tempo necessário para acessar os componentes de uma variável.
+III. Quando o tamanho de armazenamento de algum componente privado de uma variável muda, a representação indireta minimiza o número de recompilações dos módulos de origem que devem ser executadas.",Somente I,Somente III,I e II apenas,II e III apenas,D
+Qual dos seguintes NÃO é uma propriedade das imagens bitmap?,Existe hardware rápido para mover blocos de pixels eficientemente.,Iluminação e sombreamento realistas podem ser feitos.,Todos os segmentos de linha podem ser exibidos como retos.,Os polígonos podem ser preenchidos com cores sólidas e texturas.,C
+Qual dos seguintes afirmações é verdadeira sobre interrupções?,"Elas são geradas quando ciclos de memória são ""roubados"".",Elas são usadas no lugar de canais de dados.,Elas podem indicar a conclusão de uma operação de E/S.,Elas não podem ser geradas por operações aritméticas.,C
+"Em uma árvore binária de busca balanceada em altura, as alturas dos descendentes esquerdo e direito de qualquer nó diferem em no máximo 1. Quais dos seguintes são verdadeiros para tal árvore? 
+I. O tempo de busca no pior dos casos é logarítmico no número de nós. 
+II. O tempo de busca em caso médio é logarítmico no número de nós. 
+III. O tempo de busca no melhor dos casos é proporcional à altura da árvore. 
+IV. A altura da árvore é logarítmica no número de nós.",Apenas I e III,Apenas II e III,Apenas II e IV,"I, II e IV",D
+"Bob escreve um número entre 1 e 1.000. Mary deve identificar esse número fazendo perguntas a Bob que possam ser respondidas com ""sim/não"". Mary sabe que Bob sempre diz a verdade. Se Mary usar uma estratégia otimizada, quantas perguntas ela fará no pior dos casos para determinar a resposta?",1.000,999,500,10,D
+"Qual das seguintes afirmações sobre sistemas de memória virtual que usam páginas é verdadeira (verdadeiras)?
+I. O espaço de endereço virtual pode ser maior do que a quantidade de memória física.
+II. Os programas devem estar residentes na memória principal durante toda a sua execução.
+III. As páginas correspondem a características semânticas do programa.",Apenas I,Apenas II,I e II,I e III,A
+Qual dos seguintes geralmente NÃO é representado no quadro de registro de ativação de uma sub-rotina para uma linguagem de programação baseada em pilha?,Valores de variáveis locais,Uma área de heap,O endereço de retorno,Ponteiro de pilha para o registro de ativação que chamou,B
+Qual das seguintes afirmações sobre uma chamada de procedimento remoto é verdadeira?,É usada para chamar procedimentos cujos endereços estão a mais de 2 ^ 16 bytes de distância.,Não pode retornar um valor.,Não pode passar parâmetros por referência.,Não pode chamar procedimentos implementados em uma linguagem diferente.,C
+"Entre os seguintes algoritmos de ordenação, qual tem um tempo de execução que é MENOS dependente da ordenação inicial da entrada?",Ordenação por inserção,Quicksort,Ordenação por mesclagem,Ordenação por seleção,C
+"Uma determinada computação do programa paralelo requer 100 segundos quando executada em um único processador. Se 40% dessa computação for ""intrinsecamente sequencial"" (ou seja, não se beneficiará de processadores adicionais), então os melhores tempos teóricos possíveis para a execução deste programa com 2 e 4 processadores, respectivamente, são",20 e 10 segundos,30 e 15 segundos,50 e 25 segundos,70 e 55 segundos,D
+"Considere a representação de números de seis bits por complemento de dois, complemento de um ou por sinal e magnitude. Em qual representação ocorre overflow da adição dos inteiros 011000 e 011000?",Apenas complemento de dois,Sinal e magnitude e complemento de um apenas,Complemento de dois e complemento de um apenas,As três representações,D
+"Entre as opções, qual melhor caracteriza os computadores que utilizam I/O com mapeamento de memória?",O computador fornece instruções especiais para manipular portas de I/O.,As portas de I/O são colocadas em endereços do barramento e são acessadas como outras localizações de memória.,"Para realizar uma operação de I/O, é suficiente colocar os dados em um registrador de endereço e chamar o canal para realizar a operação.",As portas são referenciadas apenas por instruções de mapeamento de memória do computador e estão localizadas em locais de memória interligados.,B
+Muitos protocolos criptográficos baseiam sua segurança em suposições sobre a dificuldade computacional da factorização de inteiros. A factorização de inteiros serve a esse propósito porque acreditamos que,"a multiplicação de inteiros é uma função cujo inverso, a factorização, permanece difícil para uma grande classe de entradas",P = NP,"mesmo se P = NP, a factorização de inteiros ainda é provavelmente não computável em tempo polinomial",testar a primalidade é computacionalmente intratável,A
+Qual dos seguintes conjuntos de cadeias de bits NÃO pode ser descrito com uma expressão regular?,Todas as cadeias de bits cujo número de zeros é um múltiplo de cinco,Todas as cadeias de bits que começam com zero e terminam com um,Todas as cadeias de bits com um número par de zeros,Todas as cadeias de bits com mais uns do que zeros,D
+"Quais das seguintes condições podem ser expressas por uma fórmula booleana nas variáveis booleanas p_1, p_2, p_3, p_4 e as conectivas ∧,∨ (sem o ¬)?
+I. Pelo menos três de p_1, p_2, p_3, p_4 são verdadeiras.
+II. Exatamente três de p_1, p_2, p_3, p_4 são verdadeiras.
+III. Um número par de p_1, p_2, p_3, p_4 são verdadeiras.",Somente I,Somente II,Somente III,I e III,A
+"Existem duas alternativas para interconectar um conjunto de processadores com links bidirecionais: (1) a rede totalmente interconectada, na qual cada processador está diretamente conectado a todos os outros processadores e (2) a rede em anel, na qual cada processador está conectado a dois outros processadores. O comprimento do caminho no pior caso para uma rede é o máximo, para todos os pares de nós na rede, dos caminhos de comprimento mínimo (medidos pelo número de links) entre os nós. Para cada tipo de interconexão de n processadores, pode-se formar uma medida de mérito como sendo o produto do número de links necessários para a rede multiplicado pelo comprimento do caminho no pior caso, conectando quaisquer dois processadores. A relação dessa medida de mérito para a rede totalmente interconectada em comparação à da rede em anel, para n par e maior que 2, é",1/(n^2),1/(n(n-1)),1/n,(n-1)/n,D
+"Para um grafo conectado e não direcionado G = (V, E), qual das seguintes afirmações deve ser verdadeira?
+I. Σ_{v∈V} grau(v) é par.
+II. |E| ≥ |V| − 1
+III. G tem pelo menos um vértice com grau 1.",Somente a I,Somente a II,Somente a III,I e II,D
+"Em sistemas multiprogramados, é vantajoso se alguns programas, como editores e compiladores, podem ser compartilhados por vários usuários. Qual das seguintes afirmações deve ser verdadeira em sistemas multiprogramados para que uma única cópia de um programa possa ser compartilhada por vários usuários?
+I. O programa é uma macro.
+II. O programa é recursivo.
+III. O programa é reentrante.",Somente I,Somente II,Somente III,Somente II e III,C
+Qual dos seguintes números decimais tem uma representação exata em notação binária?,"0,1","0,2","0,3","0,5",D
+"As assinaturas de funções descrevem os tipos dos argumentos de uma função, bem como o valor de retorno da função. Por exemplo, a função de adição em números reais tem uma assinatura de
+add: real x real -> real
+pois ela recebe dois números reais e retorna um número real. Mas, em uma linguagem que permite funções como valores de retorno, a adição pode ser considerada como tendo a assinatura
+add: real -> (real -> real)
+o que significa que add recebe um único número real (o primeiro operando) e retorna uma nova função que, por sua vez, recebe um único número real (o segundo operando) e retorna um número real (o resultado). Esse processo de reduzir uma função com múltiplos argumentos a uma função com menos argumentos é chamado de currying. Qual das seguintes opções está correta?",O currying pode ser aplicado a qualquer função até o ponto em que ela tem exatamente um argumento de entrada.,O currying não pode ser aplicado a funções com mais de dois argumentos.,O currying não pode ser aplicado a funções que retornam funções como argumentos.,O currying não pode ser aplicado a funções cujos argumentos são funções.,A
+"O Array A contém 256 elementos de 4 bytes cada. Seu primeiro elemento é armazenado no endereço físico 4.096.
+O Array B contém 512 elementos de 4 bytes cada. Seu primeiro elemento é armazenado no endereço físico 8.192.
+Suponha que apenas os arrays A e B possam ser armazenados em cache em uma cache vazia, com endereçamento físico, com marcação física, direta e mapeada, de 2K bytes com um tamanho de bloco de 8 bytes. O seguinte loop é executado.
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+Durante a execução do loop, quantos bytes serão gravados na memória se a política de gravação na cache for write-back?",0,256,1024,2000,A
+"Em qual das seguintes representações de números por palavras de 8 bits a adição dos inteiros 109 e -42 está dentro do intervalo?
+I. Complemento de um
+II. Complemento de dois
+III. Sinal e magnitude",Somente I,Somente II,Somente I e II,"I, II e III",D
+Se um processo malicioso recebe acesso temporário de nível de administrador a um sistema,a ameaça acaba assim que o processo é encerrado,a ameaça acaba depois que o sistema operacional é reiniciado,a ameaça acaba depois de reiniciar a máquina e substituir arquivos que mostram uma infecção por vírus,a ameaça é frequentemente permanente até que todo o disco seja limpo,D
+"Quais das seguintes afirmações sobre microarquitetura horizontal versus vertical é(são) verdadeira(s)?
+I. Programas para arquiteturas horizontais requerem mais passos de tempo do que aqueles para arquiteturas verticais.
+II. As microinstruções horizontais não são codificadas.
+III. As microinstruções horizontais geralmente possuem um único código de operação e múltiplos especificadores de operando.",Apenas I,Apenas II,Apenas III,II e III apenas,B
+"Uma ""árvore estritamente binária"" é uma árvore binária na qual cada nó que não é uma folha tem dois filhos. Suponha que, para uma classe de árvores binárias estritamente, existe c > 0 tal que, para qualquer árvore na classe, a razão dos comprimentos de quaisquer dois caminhos da raiz até uma folha é limitada por c. Qual das alternativas a seguir melhor caracteriza a altura h de qualquer árvore nesta classe, onde N é o número de nós na árvore e N > 1?",h <= log2(N),h = 1/c * log2(N),h < c log2(N),h > c log2(N),C
+Qual dos seguintes algoritmos de ordenação tem os tempos de execução médio e pior caso de O(n log n)?,Ordenação de bolha,Ordenação por inserção,Ordenação por mesclagem,Quicksort,C
+"Considere as seguintes equações referentes a um módulo de pilha que tem as operações Empurrar (Push), Pop, Topo (Top) e Vazio (IsEmpty). Qual das equações NÃO representa a semântica convencional de uma pilha?","IsEmpty(Push(Stack,Elem)) = verdadeiro","Pop(Push(Stack,Elem)) = Stack","Top(Push(Stack,Elem)) = Elem","IsEmpty(Push(Push(Stack,Elem1),Elem2)) = falso",A
+"Assuma que qualquer declaração de atribuição pode ser executada em uma unidade de tempo. Se forem utilizados tão diversos processadores idênticos quantos forem necessários, qual é o número mínimo de unidades de tempo necessário para executar as atribuições
+A := B + C
+B := A - B
+C := A * E
+D := A/F
+E := B - C
+F := A + B
+com o mesmo resultado que se as atribuições fossem executadas na ordem mostrada?",1,2,3,4,C
+"Duas expressões E e F são ditas unificáveis se houver substituições para as variáveis de E e F que tornam as expressões lexicalmente idênticas. Nas seguintes três expressões, apenas w, x, y e z são variáveis.
+I. f(w,w)
+II. f(x,1)
+III. f(y,g(z))
+Quais pares destas expressões são pares de expressões unificáveis?","(I, II) apenas","(I, III) apenas","(II, III) apenas","(I, II) e (I, III) apenas",D
+Qual das seguintes características de conjunto de instruções NÃO é geralmente considerada um obstáculo para a execução agressiva de pipeline de uma unidade inteira?,Códigos de condição definidos por cada instrução,Codificação de comprimento variável de instruções,Instruções que requerem quantidades muito diferentes de ciclos para serem executadas,Várias classes (conjuntos) diferentes de registradores,D
+"Seja k >= 2. Seja L o conjunto de cadeias em {0, 1}^* tal que x \in L se e somente se o número de 0's em x é divisível por k e o número de 1's em x é ímpar. O número mínimo de estados em um autômato finito determinístico (DFA) que reconhece L é",k + 2,2k,k log k,k^2,B
+"Seja G = (V, E) um grafo acíclico direcionado finito com |E| > 0. O que deve ser verdadeiro?
+I. G tem um vértice sem aresta de entrada.
+II. G tem um vértice sem aresta de saída.
+III. G tem um vértice isolado, ou seja, um sem arestas de entrada ou saída.",Apenas I,Apenas II,Apenas III,Apenas I e II,D
+"Seja T uma árvore de busca em profundidade de um grafo não direcionado e conectado G. Para cada vértice v de T, seja pre(v) o número de nós visitados até e incluindo v durante uma travessia em pré-ordem de T, e post(v) seja o número de nós visitados até e incluindo v durante uma travessia em pós-ordem de T. O ancestral comum mais baixo dos vértices u e v em T é um vértice w de T tal que w é um ancestral de ambos u e v, e nenhum filho de w é um ancestral de ambos u e v. Seja (u, v) uma aresta em G que não está em T, tal que pre(u) < pre(v). Qual das seguintes afirmações sobre u e v deve ser verdadeira?
+I. post(u) < post(v)
+II. u é um ancestral de v em T.
+III. Se w é o ancestral comum mais baixo de u e v em T, então w = u.",Somente I,Somente II,Somente III,II e III,D
+"Em sistemas com suporte para gerenciamento automático de memória, um coletor de lixo geralmente tem a responsabilidade de recuperar objetos de memória alocados cujo conteúdo não pode afetar futuros cálculos legais. Esses objetos são identificados determinando que eles não podem ser alcançados a partir de um conjunto raiz. Qual dos seguintes NÃO faz parte do conjunto raiz em um coletor de lixo típico?",Parâmetros reais dos procedimentos ativos,Objetos alocados dinamicamente no heap,Variáveis globais do programa,Variáveis locais na pilha de chamadas,B
+"Na suíte de protocolos de Protocolo de Internet (IP), qual das seguintes opções descreve melhor o objetivo do Protocolo de Resolução de Endereço?",Traduzir endereços Web para nomes de hosts,Determinar o endereço IP de um determinado nome de host,Determinar o endereço de hardware de um determinado nome de host,Determinar o endereço de hardware de um determinado endereço IP,D
+Qual das seguintes características da linguagem requer que seja usado armazenamento baseado em pilha em vez de alocação estática?,Procedimentos recursivos,Gotos arbitrários,Matrizes bidimensionais,Funções de valor inteiro,A
+"Qual das seguintes frases não é gerada pela gramática A -> BC, B -> x|Bx, C -> B|D, D -> y|Ey, E -> z?",xyz,xy,xxzy,xxxxy,A
+Seja T (n) definido por T(1) = 7 e T(n + 1) = 3n + T(n) para todos os inteiros n ≥ 1. Qual das seguintes representa a ordem de crescimento de T(n) como função de n?,Θ(n),Θ(n log n),Θ(n^2),Θ(n^2 log n),C
+"Qual (quais) dos seguintes problemas são decidíveis?
+I. Dado uma cadeia (finita) w, w é um prefixo da expansão decimal de π?
+II. Dado um programa e uma entrada, é a saída do programa a expansão decimal de π?
+III. Dado um programa que recebe como entrada um prefixo da expansão decimal de π, a saída do programa é sempre a mesma para cada prefixo?",Somente I,Somente II,Somente III,I e II somente,A
+"Quais das seguintes afirmações sobre circuitos são verdadeiras?
+I. Circuitos combinatórios podem ter feedback, circuitos sequenciais não.
+II. Circuitos combinatórios têm uma propriedade de 'sem memória'; circuitos sequenciais não têm.
+III. Tanto circuitos sequenciais quanto combinatórios devem ser controlados por um relógio externo.",Somente I,Somente II,I e II apenas,II e III apenas,B
+"Dois estações de trabalho de usuário único estão conectadas à mesma rede local. Em uma dessas estações, as páginas do arquivo são acessadas pela rede a partir de um servidor de arquivos; o tempo médio de acesso por página é de 0,1 segundo. Na outra estação, as páginas do arquivo são acessadas a partir de um disco local; o tempo médio de acesso por página é de 0,05 segundo. Determinada compilação requer 30 segundos de cálculo e 200 acessos à página do arquivo. Qual é a razão do tempo total necessário para esta compilação se executada na estação sem disco (servidor de arquivos) em relação ao tempo total necessário se executada na estação com o disco local, se for assumido que o cálculo não é sobreposto com o acesso ao arquivo?",1/1,5/4,5/3,10/5,B
+"Suponha que um depurador coloque um ponto de interrupção em uma instrução de carga no endereço virtual 0x77E81234 (notação hexadecimal) em um processo depurado P. Se o segmento de texto de P começa em 0x77E80000 no espaço de endereço virtual de P e se o depurador mapeou esse mesmo segmento de texto em 0x01000000 em seu espaço de endereço virtual, qual dos seguintes é o endereço virtual usado pelo depurador em sua operação de ESCRITA, juntamente com uma descrição de como o depurador mapeou a página de memória virtual contendo este endereço?",0x01001234; página mapeada com acesso de LEITURA/ESCRITA,0x01001234; página mapeada com acesso de COPIAR-EM-ESCRITA,0x76E81234; página mapeada com acesso de LEITURA/ESCRITA,0x76E81234; página mapeada com acesso de COPIAR-EM-ESCRITA,A
+"Qual das seguintes considerações se aplica para escolher o tamanho de página em um sistema de paginação?
+I. Uma vantagem de páginas maiores é que elas levam a tabelas menores.
+II. Uma vantagem de páginas menores é que elas levam a menos desperdício devido à fragmentação interna.
+III. Normalmente, o fator dominante no tempo de acesso ao disco não depende do comprimento da página, por isso páginas maiores podem ser usadas com vantagem.",Somente a opção I,Somente a opção II,As opções I e III,"As opções I, II e III",D
+"Dois processadores, M-5 e M-7, implementam o mesmo conjunto de instruções. O processador M-5 utiliza um pipeline de 5 estágios e um ciclo de relógio de 10 nanossegundos. O processador M-7 utiliza um pipeline de 7 estágios e um ciclo de relógio de 7,5 nanossegundos. Qual das seguintes afirmações é verdadeira?
+I. O pipeline de M-7 tem uma melhor taxa máxima de transferência do que o pipeline de M-5.
+II. A latência de uma única instrução é mais curta no pipeline de M-7 do que no pipeline de M-5.
+III. Programas em execução em M-7 sempre executam mais rapidamente do que programas em execução em M-5.",Apenas I,Apenas II,I e III,II e III,A
+Qual dos seguintes pares de números de complemento de dois de 8 bits resultará em overflow quando os membros dos pares forem adicionados?,"11111111, 00000001","00000001, 10000000","11111111, 10000001","10000001, 10101010",D
+Dois computadores se comunicam enviando pacotes de dados através de uma rede local. O tamanho desses pacotes é de 1.000 bytes. A rede tem capacidade para transportar 1.000 pacotes por segundo. O tempo da CPU necessário para executar o protocolo de rede para enviar um único pacote é de 10 milissegundos. A taxa máxima na qual um computador pode enviar dados para outro é de aproximadamente,10.000 bytes/segundo,25.000 bytes/segundo,100.000 bytes/segundo,500.000 bytes/segundo,C
+"Considere a seguinte gramática.
+S → ( S )
+S → x
+Qual das seguintes afirmações é verdadeira?
+I. A gramática é ambígua.
+II. A gramática é adequada para análise top-down.
+III. A gramática é adequada para análise bottom-up.",Somente I,Somente II,Somente III,Somente II e III,D
+"Tabelas hash podem contribuir para uma solução do caso médio eficiente para todos os problemas descritos abaixo, EXCETO:","Contagem de valores distintos: Dado um conjunto de n chaves, determinar o número de valores de chaves distintas.","Dicionário dinâmico: Suportar as operações de inserção, exclusão e pesquisa em um dicionário.","Pesquisa por intervalo: Dados os valores a e b, encontre todos os registros cujo valor de chave está no intervalo a, b.","Pesquisa em tabela de símbolos: Dado um identificador de programa, encontre seu tipo e endereço.",C
+"Seja A um conjunto finito com m elementos, e seja B um conjunto finito com n elementos. O número de funções distintas que mapeiam A em B é",n^m,n!/(n - m)!,n!,n!/(m!(n - m)!),A
+"Para calcular o produto matricial M_1M_2, onde M_1 tem p linhas e q colunas e M_2 tem q linhas e r colunas, leva tempo proporcional a pqr, e o resultado é uma matriz de p linhas e r colunas. Considere o produto de três matrizes N_1N_2N_3 que têm, respectivamente, w linhas e x colunas, x linhas e y colunas e y linhas e z colunas. Em que condição levará menos tempo para calcular o produto como (N_1N_2)N_3 (ou seja, multiplicar as duas primeiras matrizes primeiro) do que calcular como N_1(N_2N_3)?","Não há condição; ou seja, eles sempre levarão o mesmo tempo.",1/x + 1/z < 1/w + 1/y,x > y,1/w + 1/x < 1/y + 1/z,B
+"A taxa de acerto de uma memória cache é a porcentagem de acessos (leituras e escritas) em que os dados são encontrados na cache. Write-through é uma política em que todas as operações de escrita atualizam a memória principal. Write-back é uma política em que uma operação de escrita para uma linha encontrada na cache não afeta a memória principal até que a linha seja removida da cache. Write-allocation é uma política em que uma linha da cache é alocada e carregada em caso de erro de escrita. Se for assumido que a write-allocation é sempre usada, qual das seguintes opções é verdadeira?",Write-back geralmente resulta em uma taxa de acerto melhor do que write-through.,Write-through geralmente resulta em uma taxa de acerto melhor do que write-back.,A porcentagem de operações de escrita que resultam em uma operação de memória principal nunca será maior para write-back do que para write-through.,A porcentagem de operações de escrita que resultam em uma operação de memória principal nunca será maior para write-through do que para write-back.,C
+"Uma unidade de disco específica usa uma sequência de bits para registrar a ocupação ou vaga de suas trilhas, com O denotando vago e 1 denotando ocupado. Um segmento de 32 bits desta sequência tem o valor hexadecimal D4FE2003. A porcentagem de trilhas ocupadas para a parte correspondente do disco, arredondada para o inteiro mais próximo, é",12%,25%,38%,44%,D
+"Um circuito de Euler de um grafo não direcionado é um circuito em que cada aresta do grafo aparece exatamente uma vez. Qual dos seguintes grafos não direcionados deve ter um circuito de Euler?
+I. Um grafo completo com 12 vértices
+II. Um grafo completo com 13 vértices
+III. Uma árvore com 13 vértices",Apenas I,Apenas II,Apenas III,I e II,B
+Qual das seguintes características de uma linguagem de programação é melhor especificada usando uma gramática livre de contexto?,Comprimento do identificador,Nível máximo de aninhamento,Precedência do operador,Compatibilidade de tipo,C
+"Quais das seguintes afirmações sobre datagramas enviados por um nó em uma rede usando o protocolo IPv4 são verdadeiras?
+I. Datagramas na origem devem ter o tamanho da menor unidade de transmissão máxima (MTU) de todos os links em um caminho para o destino.
+II. Datagramas podem ser fragmentados durante o roteamento.
+III. Datagramas são reagrupados apenas no destino.",Apenas I,Apenas II,Apenas III,II e III,D
+Uma política de agendamento de trabalho sem fome garante que nenhum trabalho espere indefinidamente pelo serviço. Qual das seguintes políticas de agendamento de trabalho é sem fome?,Round-robin,Fila de prioridade,Trabalho mais curto primeiro,Trabalho mais novo primeiro,A
+"Qual dos seguintes valores fornece o melhor limite superior para o valor de f(N) onde f é uma solução da recorrência f(2N + 1) = f(2N) = f(N) + log N para N >= 1, com f(1) = 0?",O(log N),O(N log N),O(log N) + 0(1),O((log N)^2),D
+"A Empresa X enviou 5 chips de computador, dos quais 1 estava com defeito, e a Empresa Y enviou 4 chips de computador, dos quais 2 estavam com defeito. Um chip de computador será escolhido aleatoriamente dentre os 9 chips enviados pelas empresas. Se o chip escolhido estiver com defeito, qual é a probabilidade de que esse chip tenha vindo da Empresa Y?",2 / 9,4 / 9,1 / 2,2 / 3,D
+"Quais dos seguintes problemas podem ser resolvidos por um algoritmo ganancioso padrão?
+I. Encontrar uma árvore geradora mínima em um grafo não direcionado com pesos de aresta inteiros positivos
+II. Encontrar uma clique máxima em um grafo não direcionado
+III. Encontrar um fluxo máximo de um nó de origem para um nó de destino em um grafo direcionado com capacidades de aresta inteiras positivas",Apenas I,Apenas II,Apenas III,Apenas I e II,A
+"Um programa que verifica a ortografia funciona da seguinte maneira. Uma tabela hash foi definida na qual cada entrada é uma variável Booleana inicializada como falsa. Uma função hash foi aplicada a cada palavra no dicionário e a entrada apropriada na tabela hash foi definida como verdadeira. Para verificar a ortografia em um documento, a função hash é aplicada a cada palavra no documento e a entrada correspondente na tabela hash é examinada. Qual das seguintes alternativas está correta?
+I. verdadeiro significa que a palavra estava no dicionário.
+II. falso significa que a palavra não estava no dicionário.
+III. O tamanho da tabela hash deve aumentar com o tamanho do documento.",Apenas I,Apenas II,I e II apenas,II e III apenas,B
+"Uma abordagem para lidar com dados de lógica fuzzy pode ser projetar um computador usando lógica ternária (base-3) para que os dados possam ser armazenados como ""verdadeiro"", ""falso"" e ""desconhecido"". Se cada elemento de lógica ternária for chamado de flit, quantos flits são necessários para representar pelo menos 256 valores diferentes?",4,5,6,7,C
+"O armazenamento em cache local de arquivos é comum em sistemas de arquivos distribuídos, porém tem a desvantagem de que",Inconsistências temporárias entre visualizações de um arquivo por diferentes máquinas podem resultar,É provável que o sistema de arquivos seja corrompido quando um computador falha,Uma quantidade muito maior de tráfego de rede resulta,O armazenamento em cache torna a migração de arquivos impossível,A
+"O Array A contém 256 elementos de 4 bytes cada um. Seu primeiro elemento é armazenado no endereço físico 4.096.
+O Array B contém 512 elementos de 4 bytes cada um. Seu primeiro elemento é armazenado no endereço físico 8.192.
+Assuma que apenas os arrays A e B podem ser armazenados em cache em uma memória cache direta, mapeada, fisicamente endereçada e com marcação física inicialmente vazia e com um tamanho de bloco de 8 bytes. O seguinte loop é então executado.
+for (i = 0; i < 256; i++)
+        A[i] = A[i] + B[2*i];
+Durante a execução do loop, quantos bytes serão escritos na memória se a cache tiver uma política de gravação direta?",0,256,1024,2048,C
+"No momento 0, estão disponíveis cinco trabalhos para execução em um único processador, com tempos de serviço de 25, 15, 5, 3 e 2 unidades de tempo. Qual é o valor mínimo do tempo médio de conclusão desses trabalhos?",50,208/5,92/5,10,C
+"Seja G = (V, E) um grafo não direcionado e conectado, e seja a e b dois vértices distintos em V. Seja P_1 o problema de encontrar o caminho simples mais curto entre a e b, e seja P_2 o problema de encontrar o caminho simples mais longo entre a e b. Qual das seguintes afirmações sobre P_1 e P_2 é verdadeira?",Ambos P_1 e P_2 podem ser resolvidos em tempo polinomial.,"P_1 pode ser resolvido em tempo polinomial, mas não se sabe se P_2 pode ser resolvido em tempo polinomial.","Não se sabe se P_1 pode ser resolvido em tempo polinomial, mas P_2 pode ser resolvido em tempo polinomial.",Não se sabe se tanto P_1 quanto P_2 podem ser resolvidos em tempo polinomial.,B
+Uma grande vantagem do mapeamento direto de uma cache é sua simplicidade. A principal desvantagem dessa organização é que,não permite acesso simultâneo aos dados pretendidos e sua marcação,é mais caro do que outros tipos de organizações de cache,a taxa de acerto do cache é degradada se dois ou mais blocos usados alternadamente mapeiam no mesmo quadro de bloco no cache,seu tempo de acesso é maior do que o de outras organizações de cache,C
+"Seja M uma máquina de Turing determinística de única fita com alfabeto da fita {branco,0,1} e seja C denotando a computação (possivelmente infinita) de M começando com uma fita em branco. A entrada para cada problema abaixo é M, juntamente com um inteiro positivo n. Qual dos seguintes problemas é(são) decidível(is)?
+I. A computação C dura pelo menos n etapas.
+II. A computação C dura pelo menos n etapas e M imprime um 1 em algum ponto após a n-ésima etapa.
+III. M examina pelo menos n quadrados distintos da fita durante a computação C.",Nenhum,Somente III,Somente I e II,Somente I e III,D
+Uma cache associativa de 3 vias é,aquela em que cada palavra da memória principal pode ser armazenada em qualquer um dos 3 locais da cache,efetiva somente se 3 ou menos processos estão sendo executados em alternância no processador,possível apenas com escrita atrasada (write-back),mais rápida para acessar do que uma cache mapeada diretamente,A
+"Considere uma linguagem orientada a objetos em que todas as entidades são objetos. Dois relacionamentos surgem: (1) o relacionamento de instância, entre um objeto e a classe da qual esse objeto é um membro, e (2) o relacionamento de subclasse, entre uma classe e a superclasse da qual essa classe herda propriedades. Em tal linguagem, quando uma mensagem é enviada a um objeto solicitando a execução de um de seus métodos (procedimentos), o método é localizado seguindo",um link de instância e então zero ou mais links de subclasse,um ou mais links de instância e então um ou mais links de subclasse,um ou mais links de instância,um link de subclasse e então um ou mais links de instância,A
+"Em um computador RISC segmentado em pipeline em que todas as instruções aritméticas possuem o mesmo CPI (ciclos por instrução), qual das seguintes ações melhoraria o tempo de execução de um programa típico?
+I. Aumentar a taxa de ciclo de relógio
+II. Desabilitar qualquer encaminhamento na pipelina
+III. Dobrar o tamanho do cache de instruções e do cache de dados sem mudar o tempo do ciclo do relógio",Apenas I,Apenas II,Apenas III,I e III,D
+"É necessário um microcomputador usado para aquisição e controle de dados para digitalizar e processar quatro sinais de entrada analógicos e produzir continuamente sua média, ou seja, em tempo real. O tempo para um conversor analógico-digital externo (que é acionado por uma instrução da CPU) digitalizar uma entrada é de 12 microssegundos, e apenas uma digitalização ocorre de cada vez. Cinco instruções da CPU, incluindo a instrução de acionamento, devem ser executadas para cada sinal digitalizado. 10 instruções da CPU são executadas para determinar a média de cada conjunto de quatro amostras e produzir esse valor. O tempo para converter a saída do formato digital para o analógico deve ser ignorado. Se for pressuposto que um buffer de dados adequado está sendo usado, então o tempo máximo de execução de instrução que proporciona ao microcomputador manter-se atualizado com as taxas de entrada e saída de dados é","0,8 microssegundos","1,2 microssegundos","1,6 microssegundos","2,4 microssegundos",C
+"Suponha que um determinado produto de software tenha um tempo médio entre falhas de 10.000 horas e um tempo médio de reparo de 20 horas. Se o produto for usado por 100 clientes, qual é sua disponibilidade?",80%,90%,98%,99.80%,D

@@ -1,0 +1,5 @@
+Encuentra todos los valores c en Z_3 para que Z_3[x]/(x^2 + c) sea un campo.,0,1,2,3,B
+"Declaración 1 | Si aH es un elemento de un grupo de factores, entonces |aH| divide a |a|. Declaración 2 | Si H y K son subgrupos de G, entonces HK es un subgrupo de G.","Verdadero, Verdadero","Falso, Falso","Verdadero, Falso","Falso, Verdadero",B
+Declaración 1 | Cada elemento de un grupo genera un subgrupo cíclico del grupo. Declaración 2 | El grupo simétrico S_10 tiene 10 elementos.,"Verdadero, Verdadero","Falso, Falso","Verdadero, Falso","Falso, Verdadero",C
+Declaración 1| Cada función de un conjunto finito en sí mismo debe ser una a una. Declaración 2 | Cada subgrupo de un grupo abeliano es abeliano.,"Verdadero, Verdadero","Falso, Falso","Verdadero, Falso","Falso, Verdadero",A
+Encuentra la característica del anillo 2Z.,0,3,12,30,A

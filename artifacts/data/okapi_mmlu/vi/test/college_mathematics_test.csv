@@ -1,0 +1,144 @@
+"Hãy cho k là số nghiệm thực của phương trình e^x + x - 2 = 0 trong khoảng [0, 1], và n là số nghiệm thực không thuộc [0, 1]. Câu nào sau đây đúng?",k = 0 và n = 1,k = 1 và n = 0,k = n = 1,k > 1,B
+"Có bao nhiêu nhóm Abel cộng G có bộ ba tính chất sau: đẳng thức x + x + x + x = 0 đúng với mọi x trong G, nếu coi hai nhóm là đồng cấu thì có bao nhiêu nhóm khác nhau?",0,1,2,3,D
+"Giả sử P là tập hợp các đa thức với hệ số thuộc Z_5 và bậc nhỏ hơn hoặc bằng 7. Nếu toán tử D gửi p(x) trong P đến đạo hàm của nó p′(x), thì kích thước của không gian con null n và không gian con range r của D là gì?",n = 1 và r = 6,n = 1 và r = 7,n = 2 và r = 5,n = 2 và r = 6,D
+Khoảng cách ngắn nhất từ đường cong xy = 8 tới gốc là,4,8,16,2sqrt(2),A
+"Có 25 chiếc hành lý, trong đó có 5 chiếc bị hỏng. Ba chiếc hành lý được chọn ngẫu nhiên. Xác suất để đúng 2 chiếc bị hỏng là bao nhiêu?",2/69,1/30,2/23,12/125,C
+"Cho (Z_{10}, +, x) là vòng của các số nguyên tại modulo 10 và cho S là một tập hợp con của Z_{10} được biểu diễn bởi {0, 2, 4, 6, 8}. Câu nào sau đây là SAI?","(S, +, x) được đóng trong phép cộng tại modulo 10.","(S, +, x) được đóng trong phép nhân tại modulo 10.","(S, +, x) có tính đồng nhất trong phép cộng tại modulo 10.","(S, +, x) không có tính đồng nhất trong phép nhân tại modulo 10.",D
+"Một cái thang dài 9 mét nằm nghiêng trên mặt đất, chống vào một bức tường đứng. Khi đáy của thang di chuyển khỏi bức tường với tốc độ 2 mét mỗi giây, đầu trên của thang sẽ trượt xuống theo bức tường. Khi đầu trên của thang cách mặt đất 3 mét, vận tốc trượt xuống là bao nhiêu mét trên mỗi giây?",12*sqrt(2),6*sqrt(2),4*sqrt(2),1/(2*sqrt(2)),C
+Cho đoạn thẳng 10 đơn vị. Chọn ngẫu nhiên hai điểm A và B trên đoạn thẳng đó sao cho A và B chia đoạn thẳng thành ba đoạn nhỏ hơn. Xác suất để ba đoạn thẳng này có thể tạo thành ba cạnh của một tam giác là bao nhiêu?,0,10%,25%,50%,C
+"Hãy cho V là không gian vector thực có hữu hạn chiều và P là một phép biến đổi tuyến tính của V sao cho P^2 = P. Câu nào sau đây phải đúng không?
+I. P khả nghịch.
+II. P có thể chuyển đổi được thành đường chéo.
+III. P là phép biến đổi định danh hoặc phép biến đổi không.
+",Không,I,II,III,C
+Câu nào sau đây đúng?,Mọi không gian nhỏ là đầy đủ,Mọi không gian đầy đủ đều nhỏ,Không phải (a) hay (b),Cả (a) và (b),A
+Đồ thị rời rạc là đầy đủ nếu có một cạnh kết nối bất kỳ cặp đỉnh. Một đồ thị đầy đủ có 10 đỉnh sẽ có bao nhiêu cạnh?,10,20,25,45,D
+"Giả sử X là một biến ngẫu nhiên rời rạc trên tập số nguyên dương sao cho đối với mỗi số nguyên dương n, xác suất để X = n là 1/2^n. Nếu Y là một biến ngẫu nhiên có cùng phân phối xác suất với X và X và Y là độc lập, thì xác suất để giá trị ít nhất của một trong hai biến số X và Y lớn hơn 3 là bao nhiêu?",1/64,15/64,1/4,3/8,B
+Hãy cho V và W là các không gian con 4 chiều của một không gian vector X 7 chiều. Kích thước tối thiểu có thể của không gian con V giao W không thể là bao nhiêu chiều?,0,1,2,3,A
+"Một lớp học lớn cần được chia thành các đội và mỗi học sinh phải là thành viên của đúng một đội. Tuy nhiên, mỗi học sinh không thích ba học sinh trong lớp của mình. Sự không thích giữa các học sinh có thể không đối xứng. Nếu các đội không cần phải có số lượng thành viên bằng nhau, thì cần tạo bao nhiêu đội để không có ai là bạn đồng đội của những người họ không thích?",4,7,10,13,B
+Sofia và Tess sẽ mỗi người chọn ngẫu nhiên một trong 10 số nguyên từ 1 đến 10. Xác suất để không có số nào bằng bình phương của số được chọn là bao nhiêu?,"0,64","0,72","0,81","0,95",D
+"Hãy cho K là một tập con phi rỗng của R^n, với n > 1. Câu nào sau đây phải đúng?
+I. Nếu K là bao đóng, thì mọi hàm giá trị thực liên tục được xác định trên K là bị chặn.
+II. Nếu mọi hàm giá trị thực liên tục được xác định trên K đều bị chặn, thì K là bao đóng.
+III. Nếu K là bao đóng, thì K là liên thông.",I duy nhất,II duy nhất,III duy nhất,I và II duy nhất,D
+"Giả sử V là một không gian vector thực với chiều hạn chế n. Gọi tập ma trận từ V vào chính nó là M(V). Hãy cho T thuộc M(V). Xét hai không gian con U = {X thuộc M(V) : TX = XT} và W = {TX - XT : X thuộc M(V)}. Câu nào sau đây phải đúng?
+I. Nếu V có một cơ sở chỉ chứa các vectơ riêng của T, thì U = M(V).
+II. dim (U) + dim (W) = n^2
+III. dim (U) < n",Chỉ I,Chỉ II,Chỉ III,I và II,B
+"Hãy giả sử F là một lực đơn vị không đổi có hướng song song với vector (-1, 0, 1) trong không gian xyz. Lực F thực hiện công nào trên một hạt di chuyển theo đường đi được xác định bởi (t, t^2, t^3) trong khoảng thời gian từ t=0 đến t=1?",-1/4,-1/(4sqrt(2)),0,sqrt(2),C
+"Hãy cho X là một không gian topo, và cho A, B và C là các tập con không rỗng của X sao cho A c B c C; tức là, A là một tập con thích hợp của B và B là một tập con thích hợp của C. Câu nào sau đây đúng?
+I. Nếu A và C là liên thông, thì B là liên thông.
+II. Nếu A và C là bao phủ, thì B là bao phủ.
+III. Nếu A và C là Hausdorff, thì B là Hausdorff.",I và II,III,I và III,"I, II, và III",D
+"Đặt x_1 = 1 và x_(n+1) = sqrt(3+2x_n) với mọi số nguyên dương n. Nếu giả định rằng {x_n} hội tụ, thì giới hạn của x_n là bao nhiêu?",3,e,sqrt(5),0,A
+"Nếu v là vector riêng của một ma trận khả nghịch A, thì điều nào sau đây về I là đúng?
+I. v cũng là vector riêng của 2A.
+II. v cũng là vector riêng của A^2.
+III. v cũng là vector riêng của A^(-1).",Chỉ có I,Chỉ có II,Chỉ có III,"Có I, II, và III",D
+Có bao nhiêu số nguyên dương k để biểu diễn thập phân thông thường của k! kết thúc bằng chính xác 99 số 0?,Không có,Một,Bốn,Năm,D
+"Hãy cho R là một vòng có đơn vị nhân. Nếu U là một tiểu học cộng của R sao cho ur thuộc U đối với tất cả u thuộc U và r thuộc R, thì U được gọi là một lý thuyết phải của R. Nếu R có chính xác hai lý thuyết phải, điều gì sau đây phải đúng?
+I. R là phản giao hoán.
+II. R là một vòng chia (tức là tất cả các phần tử trừ phần tử số học có đơn vị đều có nghịch đảo nhân).
+III. R là vô hạn.",Chỉ có I,Chỉ có II,Chỉ có III,Chỉ có I và II,B
+"Một con xúc xắc có sáu mặt (được đánh số từ 1 đến 6 như bình thường) biết là giả: Xác suất của việc tung ra bất kỳ số chẵn là gấp đôi xác suất của việc tung ra bất kỳ số lẻ. Tính xác suất rằng nếu con xúc xắc này được tung hai lần, lần tung đầu tiên sẽ ra số 5 và lần tung thứ hai sẽ ra số 6?",2/81,1/18,2/27,1/9,A
+Phát biểu 1 | Giả sử {s_n} và {t_n} là hai dãy số phức sao cho lim_n→∞ s_n = s và lim_n→∞ tn = t. lim_n→∞ s_nt_n = st. Phát biểu 2 | Tồn tại một dãy số thực giới hạn không có dãy con hội tụ.,"Đúng, đúng","Đúng, sai","Sai, đúng","Sai, sai",B
+"Định nghĩa một hoạt động nhị phân trên Z, tập hợp các số nguyên, bằng phương trình m · n = m + n + mn. Câu nào dưới đây là đúng về cấu trúc nhị phân (Z, ·)?
+I. Cấu trúc này không phải là một nhóm vì phép toán không kết hợp được.
+II. Cấu trúc này không phải là một nhóm vì không có phần tử đơn vị.
+III. Cấu trúc này không phải là một nhóm vì không phải tất cả các phần tử đều có nghịch đảo.
+IV. Cấu trúc này là một nhóm.",I và II,I và III,II và III,III,D
+"Kate mất k ngày để viết bài kiểm tra toán GRE. John mất j ngày để viết bài kiểm tra toán GRE. Nếu Kate và John làm việc trên bài kiểm tra trong các ca làm việc xen kẽ hai ngày, thì khi Kate bắt đầu, họ mất 10 ngày và khi John bắt đầu, họ mất 10,5 ngày. Nếu Kate và John làm việc đồng thời, họ mất bao lâu để hoàn thành bài kiểm tra?",9/2 ngày,5 ngày,41/8 ngày,36/7 ngày,D
+Diện tích tam giác lớn nhất có thể có với một đỉnh tại tâm của một đường tròn có bán kính 1 và hai đỉnh còn lại trên đường tròn là bao nhiêu?,1/2,1,căn(2),pi,A
+"Cho hàm số f(x,y) = x^2 - 2xy + y^3 với mọi x, y thuộc tập số thực. Điều gì sau đây là đúng?",f có tất cả điểm cực đại cục bộ tại đường thẳng x = y.,f có tất cả điểm cực đại cục bộ tại đường parabol x = y^2.,"f có điểm cực tiểu cục bộ tại (0, 0).","f có điểm cực tiểu tuyệt đối tại (2/3, 2/3).",A
+Hãy tìm chỉ số lớn nhất của một phần tử trong nhóm hoán vị 5 đối tượng?,5,6,12,15,B
+"S(n) là một câu lệnh về các số nguyên dương n trong đó khi S(k) đúng, S(k + 1) cũng phải đúng. Hơn nữa, tồn tại một số nguyên dương n0 mà S(n0) không đúng. Trong số các phát biểu sau, phát biểu nào là mạnh nhất mà có thể rút ra?",S(n0 + 1) không đúng.,S(n0 - 1) không đúng.,S(n) không đúng cho bất kỳ n nào <= n0,S(n) không đúng cho bất kỳ n nào >= n0,C
+"Trong không gian xyz, tọa độ của điểm nằm trên mặt phẳng 2x + y + 3z = 3 sao cho nó gần gốc nhất là gì?","(0, 0, 1)","(3/7, 3/14, 9/14)","(7/15, 8/15, 1/15)","(5/6, 1/3, 1/3)",B
+"Cho các số nguyên n nào thỏa mãn điều kiện 3 <= n <=11, chỉ có một nhóm có bậc là n (đến tận đẳng cấu)?",Không có số nào thỏa mãn,"Chỉ có số 3, 5, 7, và 11 thỏa mãn","Chỉ có số 3, 5, 7, 9, và 11 thỏa mãn","Chỉ có số 4, 6, 8, và 10 thỏa mãn",B
+Một cây là đồ thị liên thông không có chu trình. Có bao nhiêu cây không đồng dạng nhau với 5 đỉnh?,1,2,3,4,C
+"Giả sử A và B là các ma trận đảo ngược nxn, trong đó n> 1 và I là ma trận đơn vị nxn. Nếu A và B là các ma trận tương tự, điều gì sau đây phải là đúng? I. A - 2I và B - 2I là các ma trận tương tự. II. A và B có trace giống nhau. III. A^-1 và B^-1 là các ma trận tương tự.",Chỉ có I,Chỉ có II,Chỉ có III,"Có I, II và III",D
+"Hãy lấy hình tròn C trong mặt phẳng yz có phương trình là (y - 3)^2 + z^2 = 1. Nếu quay đường tròn C quanh trục z, bề mặt được tạo ra là một đồng trụ. Phương trình của đồng trụ này là gì?",x^2 + y^2 + z^2 + 8 = 6y,(x^2 + y^2 + z^2)^2 = 8 + 36(x^2 + z^2),(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + z^2),(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2),D
+Đâu trong những câu sau là phương trình của đường tiếp tuyến với đồ thị y = x + e^x tại điểm x = 0?,y = 2x + 1,y = 2x,y = x + 2,y = x + 1,A
+"Cho {V} là không gian vectơ thực của tất cả các ma trận thực 2 x 3 và {W} là không gian vectơ thực của tất cả các vector cột thực 4 x 1 . Nếu {T} là một phép biến đổi tuyến tính từ {V} sang {W}, chiều của không gian con hạt nhân của {T} là bao nhiêu?",2,3,4,5,A
+Phát biểu 1 |Giả sử ∑ |a_i | không hội tụ và ∑ a_i = 2. Có một sắp xếp lại a_i_k của các số hạng sao cho ∑ a_i_k = 4. Phát biểu 2 | Tồn tại các không gian metric X và Y chỉ định với X đóng và bị chặn và một ánh xạ liên tục f: X → Y sao cho f(X) KHÔNG phải “đóng và bị chặn”.,"Đúng, Đúng","Đúng, Sai","Sai, Đúng","Sai, Sai",A
+Số lượng góc nhọn tối đa trong một đa giác lồi 10 cạnh trong mặt phẳng Euclid là,1,2,3,4,C
+"Nếu f(z) là một hàm phân tích ánh xạ mặt phẳng phức hữu hạn vào trục số thực, thì trục số ảo phải được ánh xạ thành",toàn bộ trục số thực,một điểm,một tia,một khoảng mở hữu hạn,B
+"Nhóm G trong đó (ab)^2 = a^2b^2 cho tất cả a, b trong G thì nhóm G bắt buộc là",hữu hạn,chu kỳ,có độ bằng hai,abelian,D
+"Nếu f là một hàm giá trị thực có đạo hàm liên tục và được xác định trên khoảng mở (-1,4) sao cho f(3) = 5 và f'(x) ≥ -1 cho mọi x, giá trị lớn nhất có thể của f(0) là bao nhiêu?",3,4,5,8,D
+"Giả sử A và B là các ma trận $n 	imes n$ với các phần tử thực. Các câu nào sau đây là ĐÚNG?
+I. Dấu vết của $A^2$ là không âm.
+II. Nếu $A^2 = A$, thì dấu vết của A không âm.
+III. Dấu vết của AB là tích của dấu vết của A và B.",Chỉ có II,Chỉ có III,Có I và II,Có II và III,A
+Tìm chữ số đơn vị trong dạng thập phân chuẩn của số 7^25?,1,3,5,7,D
+"Lệnh 1 | f: X → Y liên tục và X là khép. f phải là đều liên tục. Lệnh 2 | Nếu f(x), g(x): R → R khác nhau ở mọi nơi thì f(g(x)) phải khác nhau ở mọi nơi.","Đúng, Đúng","Đúng, Sai","Sai, Đúng","Sai, Sai",A
+Khu vực được giới hạn bởi đồ thị y = x và y = x^2 trong nửa đầu mặt phẳng xy được quay xung quanh trục y. Thể tích của khối rắn xoay được tạo thành là,π/12,π/6,π/3,2π/3,B
+"Trong mặt phẳng xy, đường cong có phương trình tham số x = cos t và y = sin t, 0 <= t <= pi có độ dài là",3,pi,3pi,3/2,B
+"Các khoảng hội tụ hợp lệ của một chuỗi lũy thừa là gì sau đây?
+(I) [−1, 3)
+(II) (−∞, 0]
+(III) [2, 2] ∪ [3, 3]
+(IV) (−∞,∞)",Chỉ có (II),Chỉ có (IV),(I) và (IV),(II) và (III),C
+"Nếu f: R -> R là một hàm bị chặn và có khả tích Lebesgue, thì điều gì sau đây phải đúng?",f có thể tích Riemann.,Không tồn tại một tập hợp đếm được vô hạn E của R sao cho f không khả vi tại mọi x \in E.,Không tồn tại một tập hợp không đếm được E của R sao cho f không khả vi tại mọi x \in E.,Không có đáp án nào đúng.,D
+"Trong mặt phẳng tọa độ xy, đồ thị của phương trình x^(log y) = y^log x là",góc phần tư thứ nhất mở,một đường cong đóng,một tia trong góc phần tư thứ nhất mở,một điểm duy nhất,A
+Cho p nào thì chuẩn ||x||_p có thể biểu diễn như một tích vô hướng (inner product)?,1,2,p >= 1,vô cực (infinity),B
+"Hãy cho S là một không gian topo compact, T là một không gian topo và f là một hàm từ S chuyển đến T. Trong các điều kiện sau đây về f, điều kiện nào là yếu nhất đủ để đảm bảo tính topo compact của T?",f là một phép đồng dạng.,f liên tục và một-một,f là liên tục.,f là một-một,C
+Tính diện tích của một tam giác đều có bán kính đường tròn nội tiếp bằng 2?,12,16,12*sqrt(3),16*sqrt(3),C
+Cho giá trị n nào thì có đúng hai nhóm abelian có cùng đơn vị hình học với n?,4,7,8,12,A
+"Trong số các điều sau đây, điều nào không phải luôn đúng đối với x, y, z ∈ R^k?",|x| ≥ 0,|x · y| ≤ |x||y|,|x| = 0 nếu và chỉ nếu x = 0,|x + y| = |x| + |y|,D
+"Hãy cho V là không gian vector, dưới các phép toán thông thường, của đa thức thực có bậc tối đa là 3. Hãy cho W là không gian con của tất cả các đa thức p (x) trong V sao cho p (0) = p(1) = p(-1) = 0. Kích thước của V + W là",4,5,6,7,B
+"Nếu V và W là các không gian con 2 chiều của R ^ 4, thì kích thước các không gian con chung của V và W có thể là gì?",Chỉ có 1,Chỉ có 2,Chỉ có 0 và 1,"Chỉ có 0, 1 và 2",D
+"Đường cong y = (sin x + cos x)^4 và y = (sin x - cos x)^4 giao nhau tại x = 0. Nếu a là giá trị dương nhỏ nhất của x mà hai đường cong này giao nhau tiếp theo, xác định diện tích giữa hai đường cong này từ x = 0 đến x = a.",2,π,4,3π/2,C
+"Nếu f là một phép biến đổi tuyến tính từ mặt phẳng tới các số thực và f(1, 1) = 1 và f(-1, 0) = 2, thì f(3, 5) =",9,8,0,-5,A
+Đa thức 2x^5 + 8x - 7 có bao nhiêu nghiệm thực?,Không,Một,Hai,Ba,B
+"Khoa toán của một trường đại học có 10 giảng viên và sẽ mở 20 khóa học khác nhau trong học kỳ tới. Mỗi giảng viên sẽ được phân công để giảng dạy đúng 2 trong số các khóa học, và mỗi khóa học sẽ được chỉ định duy nhất một giảng viên để giảng dạy. Nếu bất kỳ giảng viên nào có thể được chỉ định để giảng dạy bất kỳ khóa học nào, có bao nhiêu phân công hoàn chỉnh khác nhau của 10 giảng viên cho 20 khóa học là có thể?",20!/2^(10),10!/2^9,10^(20) - 2^(10),10^(20) - 100,A
+Câu nào sau đây là đúng:,"Có thể đặt một quan hệ thứ tự tuyến tính ≤ trên số phức C sao cho (C, +, ×, ≤) không phải là trường có trật tự.","Có thể đặt một quan hệ thứ tự tuyến tính trên số phức C để khi đó (C, +, ×, ≤) là trường có trật tự.",Không phải (a) cũng không phải (b),Cả (a) và (b).,A
+"Trong một trò chơi, hai người chơi lần lượt tung đồng xu có độ công bằng. Người thắng là người đầu tiên tung được mặt ngửa. Xác suất để người chơi tung đồng xu đầu tiên thắng là",1/4,1/3,1/2,2/3,D
+"Trong các lựa chọn sau, cái nào KHÔNG phải là một nhóm?",Các số nguyên dương với phép cộng,Các số nguyên khác 0 với phép nhân,Các số thực khác 0 với phép nhân,Các số phức với phép cộng,B
+Hãy cho x và y là số nguyên dương sao cho 3x + 7y chia hết cho 11. Cái nào sau đây cũng phải chia hết cho 11?,4x + 6y,x + y + 5,9x + 4y,4x - 9y,D
+"Tìm giá trị nhỏ nhất của biểu thức x + 4z là hàm số được định nghĩa trên R^3, với ràng buộc x^2 + y^2 + z^2 <= 2?",0,-2,-sqrt(34),-sqrt(35),C
+"Giả sử R là một nhóm và U và V là các lý thuyết con (hai mặt) của R. Cái nào sau đây cũng phải là các lý thuyết con của R?
+I. {u + v : u \in and v \in V}
+II. {uv : u \in U and v \in V}
+III. {x : x \in U and x \in V}",Chỉ có II,Chỉ có III,Cả I và II,Cả I và III,D
+Hình chóp có đáy là khu vực giới hạn bởi trục hoành và hàm số f(x) = x/(1 + x^3) được quay quanh trục hoành. Thể tích của đối tượng tạo ra là bao nhiêu?,π/3,π/4,π,2π,A
+Giả sử hôm nay là thứ Tư. Thứ mấy trong tuần sẽ là sau 10^(10^(10)) ngày nữa?,Chủ nhật,Thứ Hai,Thứ Ba,Thứ Tư,A
+"Nước chảy nhỏ giọt ra khỏi một lỗ ở đỉnh của một hình nón đổ ngược với tốc độ 3 cm^3 mỗi phút. Chiều cao và bán kính của hình nón lần lượt là 2 cm và 1 cm. Tốc độ thay đổi chiều cao của nước là bao nhiêu khi mực nước cách đỉnh của hình nón một nửa centimet? Thể tích của một hình nón là V = (π/3)*r^2*h, trong đó r là bán kính và h là chiều cao của hình nón.",−48/π cm/phút,−4/(3π) cm/phút,−8/(3π) cm/phút,−16/(3π) cm/phút,D
+"Xét hệ phương trình tuyến tính
+w + 3x + 2y + 2z = 0
+w + 4x + y = 0
+3w + 5x + 10 y + 14z = 0
+2w + 5x + 5y + 6z = 0
+với các giá trị (w, x, y, z) là thực số. Câu nào trong các câu sau ĐÚNG?",Hệ phương trình có thể giải được.,Hệ phương trình có vô số nghiệm.,Tổng của hai nghiệm bất kỳ cũng là một nghiệm.,"Mọi nghiệm là bội số của (-5, 1, 1, 0).",D
+"Nếu c > 0 và f(x) = e^x - cx với tất cả các số thực x, thì giá trị tối thiểu của f là",f(c),f(e^c),f(1/c),f(log c),D
+"Giả sử A là ma trận 3 × 3 sao cho det (A − λI) = −λ^3 + 3λ^2 + λ − 3, trong đó I là ma trận đơn vị 3 × 3. Các điều sau đây đúng của A là gì?
+I. Dấu vết của A bằng 3. 
+II. Định thức của A là −3. 
+III. Ma trận A có các giá trị riêng là −3 và 1.",Chỉ có I,Chỉ có II,Chỉ có III,Có I và II,D
+Hãy để y = f(x) là một giải pháp của phương trình vi phân x dy + (y - xe^x) dx = 0 sao cho y = 0 khi x = 1. Giá trị của f(2) là bao nhiêu?,1/(2e),1/e,e^2/2,2e,C
+"Ném một đồng xu công bằng 100 lần, mỗi lần ném sẽ ra mặt sấp hoặc mặt ngửa. Nếu H là tổng số mặt ngửa và T là tổng số mặt sấp, sự kiện nào sau đây có xác suất lớn nhất?",H = 50,T >= 60,51 <= H <= 55,H >= 48 và T >= 48,D
+"Câu 1 | Giả sử hàm f: [a, b] là một hàm và giả sử f có cực đại cục bộ. f '(x) phải tồn tại và bằng 0? Câu 2 | Tồn tại các ánh xạ liên tục không đồng nhất từ R đến Q.","Đúng, Đúng","Đúng, Sai","Sai, Đúng","Sai, Sai",D
+"Hãy cho I != A != -I, trong đó I là ma trận đơn vị và A là ma trận thực 2 x 2. Nếu A = A^(-1), thì vết của A là",2,1,0,-1,C
+"Có tổng cộng x feet hàng rào được sử dụng để bao quanh ba cạnh của một khu vực hình chữ nhật phẳng. Diện tích lớn nhất của khu vực đó, theo điều kiện của x, là bao nhiêu?",x^2/9,x^2/8,x^2/4,x^2,B
+"Phát biểu 1 | Nếu A kết nối, bao đóng của A phải kết nối. Phát biểu 2 | Mọi hàm liên tục f: (0, 1) → (0, 1) đều có ít nhất một điểm bất động.","Đúng, Đúng","Đúng, Sai","Sai, Đúng","Sai, Sai",B
+"Trong các tập sau, tập nào có độ lớn tối đa nhất?",R,Tập các hàm từ Z đến Z,"Tập các hàm từ R đến {0, 1}",Tập tất cả các tập con hữu hạn của R,C
+"Hãy cho f(x) là hàm số mà đồ thị của nó đi qua gốc tọa độ. Nếu f(2n) = n^2 + f[2(n - 1)] cho mọi số nguyên n, giá trị của f(8) là bao nhiêu?",24,30,32,36,B
+Có bao nhiêu nhóm Abelian kết cấu khác nhau có bậc là 72?,4,6,8,9,B
+"Nếu nhóm hữu hạn G chứa một nhóm con có bậc bằng bảy nhưng không có một phần tử nào (ngoại trừ phần tử đơn vị) tự nghịch đảo của nó, thì bậc của G có thể là",27,28,35,37,C
+"Hãy cho f(x, y) = x^3 + y^3 + 3xy với mọi x, y là số thực. Sau đó có tồn tại hai điểm P và Q khác nhau sao cho f có một",cực đại địa phương tại P và tại Q,điểm cân bằng địa phương tại P và tại Q,cực đại địa phương tại P và một điểm cân bằng địa phương tại Q,cực tiểu địa phương tại P và một điểm cân bằng địa phương tại Q,C
+"Nếu A là một tập con của đường thẳng thực R và A chứa mọi số hữu tỉ, điều gì sau đây phải đúng?","Nếu A là tập mở, thì A = R.","Nếu A là tập đóng, thì A = R.","Nếu A không đếm được, thì A = R.","Nếu A không đếm được, thì A là tập mở.",B
+Hãy coi M là ma trận thực 5 x 5. Chính xác bốn trong số năm điều kiện sau trên M tương đương với nhau. Điều kiện nào trong số năm điều kiện là KHÔNG tương đương với bốn điều kiện còn lại?,"Đối với hai vectơ cột phân biệt u và v bất kỳ của M, tập {u, v} là độc lập tuyến tính.",Hệ thống đồng nhất Mx = 0 chỉ có nghiệm triviacal.,Hệ phương trình Mx = b có một nghiệm duy nhất cho mỗi vectơ cột thực 5 x 1 b.,Định thức của M khác không.,A
+Có bao nhiêu số dương x thỏa mãn phương trình cos(97x) = x?,1,15,31,49,C
+"Đối với những nhóm như sau, nhân của hai phần tử khác không có thể bằng không?",Nhóm số phức,Nhóm số nguyên theo modulo 11,"Nhóm các hàm liên tục có giá trị thực trên [0, 1]",Nhóm {a + b * sqrt(2) : a và b là số hữu tỉ},C
+Ánh xạ x -> axa^2 của một nhóm G vào chính nó là một đồng cấu tức là,G là Abel,G = {e},a^3 = e,a^2 = a,C
+"Nếu A là ma trận 2x2 và phần tử tại vị trí (i, j) bằng i + j, và B là ma trận 3x3 và phần tử tại vị trí (i, j) bằng i + j, tìm giá trị của tổng detA + detB.",-2,-1,0,2,B
+"Nếu f : (0, 1) → (0, 1], thì điều sau đây có thể đúng không?
+I. f là ánh xạ một-một và duy ánh.
+II. Ảnh của f là tập hợp giới hạn.
+III. f là liên tục, một-một và duy ánh.",Chỉ I,Chỉ II,I và II,I và III,C
+"Nếu số thực x được chọn ngẫu nhiên trong khoảng [0, 3] và số thực y được chọn ngẫu nhiên trong khoảng [0, 4], xác suất để x < y là bao nhiêu?",1/2,7/12,5/8,2/3,C
+"Xác suất một điểm (x, y) trong R^2 được chọn theo phân phối ngẫu nhiên đồng đều trong khu vực được mô tả bởi bất đẳng thức 0 < |x| + |y| < 1. Xác suất có điều kiện 2(x + y) > 1 là bao nhiêu?",0,1/4,sqrt(2)/4,1/sqrt(2),B
+(1+i)^10 =,1,i,32,32i,D
+"Nếu U và V là các không gian con 3 chiều của R^5, các chiều có thể có của U ∩ V là gì?",0,1,0 hoặc 1,"1, 2 hoặc 3",D
+"Hãy để S là tập con của R^2 bao gồm tất cả các điểm (x, y) trong hình vuông đơn vị [0, 1] × [0, 1] cho mà x hoặc y, hoặc cả hai cùng là vô tỉ. Liên quan đến topologie tiêu chuẩn trên R^2, S là",đóng,mở,liên thông,hoàn toàn không liên thông,C
+"Trong các hình tròn sau, hình tròn nào cắt đường parabol x^2 = y + 4 nhiều điểm nhất?",x^2 + y^2 = 1,x^2 + y^2 = 2,x^2 + y^2 = 9,x^2 + y^2 = 16,C
+X là tập hợp hữu hạn có thuộc tính sau: Số lượng tập con của X chứa chính xác 3 phần tử nhiều hơn 14 tập con của X chứa chính xác 2 phần tử. Bao nhiêu tập con của X chứa chính xác 4 phần tử?,24,25,28,35,D
+"Hãy để T: R^2 -> R^2 là phép biến đổi tuyến tính ánh xạ điểm (1, 2) vào (2, 3) và điểm (-1, 2) vào (2, -3). Sau đó, T ánh xạ điểm (2, 1) vào","(1, 6)","(-1, 4)","(3, 2)","(-4, 3)",A

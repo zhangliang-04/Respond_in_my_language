@@ -1,0 +1,39 @@
+¿Cuál de las siguientes opciones es un ejemplo del uso de un dispositivo en Internet de las Cosas (IoT)?,Un coche alerta al conductor de que está a punto de chocar con un objeto.,Un senderista utiliza un reloj GPS para llevar un registro de su posición.,Un refrigerador ordena leche de un servicio de entrega en línea cuando la leche en el refrigerador está casi agotada.,Un corredor utiliza un reloj con sensores ópticos para monitorear su frecuencia cardíaca.,C
+"Muchos navegadores web permiten a los usuarios abrir ventanas anónimas. Durante una sesión de navegación en una ventana anónima, el navegador no registra un historial de navegación ni una lista de archivos descargados. Al salir de la ventana anónima, se eliminan las cookies creadas durante la sesión. ¿Cuál de las siguientes afirmaciones sobre las sesiones de navegación en una ventana anónima es cierta?","Las actividades de un usuario que navega en una ventana anónima no serán visibles para las personas que monitorean la red del usuario, como el administrador del sistema.",Los elementos colocados en el carrito de compras de una tienda en línea para su compra futura durante la sesión de navegación anónima no se guardarán en la computadora del usuario.,Un usuario no podrá iniciar sesión en cuentas de correo electrónico o redes sociales durante la sesión de navegación anónima.,Un usuario que navega en una ventana anónima estará protegido contra virus lanzados desde cualquier sitio web visitado o archivo descargado.,B
+"¿Cuál es el resultado de ""abc""[::-1] en Python 3?",Error,abc,cba,c,C
+"En el programa debajo, el valor inicial de x es 5 y el valor inicial de y es 10.
+ SI (X < O)
+ {
+ MUESTRA (""Foxtrot"")
+ }
+ SINO
+ {
+ SI (X > y)
+ {
+   MUESTRA (""Hotel"")
+ }
+ SINO 
+ {
+   SI (y > O)
+   {
+   MUESTRA (""November"")
+   }
+   SINO
+   {
+   MUESTRA (""Yankee"")
+   }
+ }
+ }
+ 
+ ¿Qué se muestra como resultado de ejecutar el programa?",Foxtrot,Hotel,November,Yankee,C
+"Una lista de números tiene n elementos, indexados del 1 al n. El siguiente algoritmo tiene la intención de mostrar el número de elementos en la lista que tienen un valor mayor a 100. El algoritmo utiliza las variables count y position. Los pasos 3 y 4 están faltando.
+ Paso 1: Establecer count a 0 y position a 1.
+ Paso 2: Si el valor del elemento en el índice position es mayor que 100, aumentar el valor de count en 1.
+ Paso 3: (paso faltante)
+ Paso 4: (paso faltante)
+ Paso 5: Mostrar el valor de count.
+ ¿Cuál de las siguientes opciones podrían ser usadas para reemplazar los pasos 3 y 4 para que el algoritmo funcione como se desea?","Paso 3: Aumentar el valor de position en 1.
+ Paso 4: Repetir los pasos 2 y 3 hasta que el valor de count sea mayor que 100.","Paso 3: Aumentar el valor de position en 1.
+ Paso 4: Repetir los pasos 2 y 3 hasta que el valor de position sea mayor que n.","Paso 3: Repetir el paso 2 hasta que el valor de count sea mayor que 100.
+ Paso 4: Aumentar el valor de position en 1.","Paso 3: Repetir el paso 2 hasta que el valor de position sea mayor que n.
+ Paso 4: Aumentar el valor de count en 1.",D

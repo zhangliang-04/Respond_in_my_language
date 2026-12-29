@@ -1,0 +1,5 @@
+Tìm tất cả c trong Z_3 sao cho Z_3[x]/(x^2 + c) là một trường.,0,1,2,3,B
+"Phát biểu 1 | Nếu aH là một phần tử của một nhóm chỉ số, thì |aH| chia hết cho |a|. Phát biểu 2 | Nếu H và K là các nhóm con của G thì HK là một nhóm con của G.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+Phiên bản 1 | Mỗi phần tử trong một nhóm tạo ra một nhóm vòng của nhóm đó. Phiên bản 2 | Nhóm đối xứng S_10 có 10 phần tử.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Phát biểu 1 | Mọi hàm từ một tập hữu hạn tới chính nó đều phải là một một. Phát biểu 2 | Mọi nhóm con của một nhóm abelian đều phải là abelian.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+Tìm đặc trưng của vòng 2Z.,0,3,12,30,A

@@ -1,0 +1,8 @@
+"Sei V die Menge aller reellen Polynome p(x). Definiere Transformationen T und S auf V durch T:p(x) -> xp(x) und S:p(x) -> p'(x) = d/dx p(x), und interpretiere (ST)(p(x)) als S(T(p(x))). Welches der folgenden ist wahr?",ST = 0,ST = T,ST = TS,ST - TS ist die Identitätsabbildung von V auf sich selbst.,D
+"Ein Tank enthält zunächst eine Salzlösung mit 3 Gramm Salz, das in 100 Litern Wasser gelöst ist. Eine Salzlösung, die 0,02 Gramm Salz pro Liter Wasser enthält, wird mit einer Rate von 4 Litern pro Minute in den Tank gesprüht. Die gesprühte Lösung wird kontinuierlich mit der Salzlösung im Tank gemischt und die Mischung fließt mit einer Rate von 4 Litern pro Minute aus dem Tank. Wenn die Mischung augenblicklich erfolgt, wie viele Gramm Salz befinden sich nach 100 Minuten im Tank?",2,2 - e^ -2,2 + e^ -2,2 + e^ -4,D
+"Sei A eine reelle 2x2 Matrix. Welche der folgenden Aussagen muss wahr sein?
+I. Alle Einträge von A^2 sind nicht-negativ.
+II. Die Determinante von A^2 ist nicht-negativ.
+III. Wenn A zwei unterschiedliche Eigenwerte hat, dann hat A^2 zwei unterschiedliche Eigenwerte.",Nur I,Nur II,Nur III,Nur II und III,B
+"Angenommen, f(1 + x) = f(x) für alle reellen x. Wenn f ein Polynom ist und f(5) = 11, dann f(15/2)",-11,0,11,33/2,C
+"Sei A die Menge aller geordneten Paare von ganzen Zahlen (m, n), so dass 7m + 12n = 22 gilt. Was ist die größte negative Zahl in der Menge B = {m + n : (m, n) \in A}?",-5,-4,-3,-2,B

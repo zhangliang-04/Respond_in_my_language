@@ -1,0 +1,100 @@
+"Tìm bậc của trường mở rộng Q(sqrt(2), sqrt(3), sqrt(18)) trên Q.",0,4,2,6,B
+"Cho p = (1, 2, 5, 4)(2, 3) trong S_5. Tìm chỉ số của <p> trong S_5.",8,2,24,120,C
+Tìm tất cả các giá trị bằng 0 trong trường hữu hạn được chỉ định của đa thức được cho với các hệ số trong trường đó. x^5 + 3x^3 + x^2 + 2x trong Z_5,0,1,"0,1","0,4",D
+"Tuyên bố 1 | Một nhóm thức chất của một nhóm không-Abelian không phải là nhóm Abelian. Tuyên bố 2 | Nếu K là một nhóm thức chất bình thường của nhóm H và H là một nhóm thức chất bình thường của nhóm G, thì K là một nhóm thức chất bình thường của G.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+"Tìm tích của hai đa thức được cho trong trường đa thức được cho. f(x) = 4x - 5, g(x) = 2x^2 - 4x + 2 trong Z_8[x].",2x^2 + 5,6x^2 + 4x + 6,0,x^2 + 1,B
+"Phát biểu 1 | Nếu một nhóm có một phần tử có thứ tự là 15 thì nó phải có ít nhất 8 phần tử có thứ tự là 15. Phát biểu 2 | Nếu một nhóm có nhiều hơn 8 phần tử có thứ tự 15, nó phải có ít nhất 16 phần tử có thứ tự là 15.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+Tuyên bố 1 | Mọi hình ảnh đồng cấu của một nhóm G là đồng cấu với một nhóm thương của G. Tuyên bố 2 | Các hình ảnh đồng cấu của một nhóm G là giống nhau (đến đồng cấu) như các nhóm thương của G.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+Phát biểu 1 | Một ánh xạ homomorphism giữa các nhóm vòng là một một khi và chỉ khi hạt nhân bằng {0}. Phát biểu 2 | Q là một lý thuyết trong R.,"Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",D
+Tìm bậc của trường mở rộng Q(sqrt(2) + sqrt(3)) trên Q.,0,4,2,6,B
+Tìm tất cả các số không trong trường hữu hạn được chỉ định của đa thức cho trước có hệ số trong trường đó. x^3 + 2x + 2 tại Z_7,1,2,"2,3",6,C
+"Tuyên bố 1 | Nếu H là một nhóm con của G và a thuộc G thì |aH| = |Ha|. Tuyên bố 2 | Nếu H là một nhóm con của G và a và b thuộc G, thì aH và Hb là giống nhau hoặc rời nhau.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+"Nếu A = {1, 2, 3} thì mối quan hệ S = {(1, 1), (2, 2)} là",đối xứng chỉ,chống đối xứng chỉ,vừa đối xứng vừa chống đối xứng,một mối quan hệ tương đương,C
+"Tìm thứ tự của nhóm thương theo nhóm con (Z_11 x Z_15)/(<1, 1>)",1,2,5,11,A
+Đa thức x^3 + 2x^2 + 2x + 1 có thể phân tích thành nhân tử tuyến tính trong Z_7[x]. Tìm phân tích này.,(x − 2)(x + 2)(x − 1),(x + 1)(x + 4)(x − 2),(x + 1)(x − 4)(x − 2),(x - 1)(x − 4)(x − 2),C
+Tìm thứ tự tối đa có thể của một phần tử trong S_n cho n = 10.,6,12,30,105,C
+Tuyên bố 1 | R là một trường chia của một đa thức nào đó trên Q. Tuyên bố 2 | Có một trường với 60 phần tử.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+"Nghịch đảo của -i trong nhóm nhân, {1, -1, i, -i}, là",1,-1,i,-i,C
+"Tính tích trong nhóm được cho. (2,3)(3,5) trong Z_5 x Z_9","(1,1)","(3,1)","(1,6)","(3,6)",C
+Tập hợp tất cả các số thực theo phép nhân thông thường không phải là một nhóm bởi vì,phép nhân không phải là phép toán hai ngôi,phép nhân không kết hợp được,không tồn tại phần tử đơn vị,số 0 không có nghịch đảo,D
+"Phát biểu 1| Mọi nhóm cấp p^2 với p là số nguyên tố là Abelian. Phát biểu 2 | Với một số nguyên tố p cố định, một Sylow p-phân nhóm của một nhóm G là một phân nhóm bình thường của G nếu và chỉ nếu nó là duy nhất Sylow p-phân nhóm của G.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"Tuyên bố 1 | Với các nhóm G và H hữu hạn, |G + H| = |G||H|. (G + H là tích trực tiếp nội.) Tuyên bố 2 | Nếu r chia hết cho m và s chia hết cho n thì Z_m + Z_n có một nhóm con đồng cấu với Z_r + Z_s.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"Tìm tổng của đa thức đã cho trong vòng tròn đa thức đã cho. f(x) = 4x - 5, g(x) = 2x^2 - 4x + 2 trong Z_8[x].",2x^2 + 5,6x^2 + 4x + 6,0,x^2 + 1,A
+"Phát biểu 1 | Bất kỳ cặp vector nào trong không gian R^2 đều độc lập tuyến tính. Phát biểu 2 | Nếu V = span(v1, ... , vk) và {v1, ... , vk} độc lập tuyến tính, thì dim(V) = k.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Tập hợp tất cả các căn thức bậc n của đơn vị dưới phép nhân của số phức tạo thành một,bán nhóm với đơn vị,bán nhóm giao hoán với đơn vị,nhóm,nhóm Abel,D
+"Tuyên bố 1 | Mọi lý tưởng cực đại đều là lý tưởng nguyên. Tuyên bố 2 | Nếu I là một lý tưởng cực đại của một nhóm trường giao hoán R, thì R/I là trường.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+"Hãy để G ký hiệu tập hợp tất cả các ma trận khả nghịch cỡ n x n với các số hữu tỉ làm các phần tử. Sau đó, với phép nhân, G là một/chiều",tập hợp con,nhóm hữu hạn Abel,"nhóm vô hạn, không Abel","nhóm vô hạn, Abel",C
+Phát biểu 1 | Mỗi nhóm có độ bộ của 42 đều có một nhóm con bình thường có độ bộ là 7. Phát biểu 2 | Mỗi nhóm có độ bộ của 42 đều có một nhóm con bình thường có độ bộ là 8.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Xác định xem đa thức trong Z[x] đáp ứng tiêu chuẩn Eisenstein để là vô hạn trên Q hay không. 8x^3 + 6x^2 - 9x + 24,"Có, với p=2.","Có, với p=3.","Có, với p=5.",Không.,B
+Tuyên bố 1 | Hình ảnh của một nhóm gồm 6 phần tử dưới một ánh xạ đồng cấu có thể có 12 phần tử. Tuyên bố 2 | Tồn tại một ánh xạ đồng cấu từ một nhóm gồm 6 phần tử vào một nhóm gồm 12 phần tử nào đó.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Tuyên bố 1 | Hình ảnh đồng cấu của một nhóm vòng là một nhóm vòng. Tuyên bố 2 | Hình ảnh đồng cấu của một nhóm Abelian là một nhóm Abelian.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"Phát biểu 1 | Nếu H là một nhóm con của nhóm G và a thuộc G, thì aH = Ha. Phát biểu 2 | Nếu H là một nhóm bình thường của G và a thuộc G, thì ah = ha cho tất cả các h thuộc H.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+"Nếu (G, .) là một nhóm sao cho (ab)^-1 = a^-1b^-1, với mọi a, b thuộc G, thì G là một",bán nhóm giao hoán,nhóm Abel,nhóm không giao hoán,Không có lựa chọn nào đúng,B
+"Tuyên bố 1 | Trong không gian vector hữu hạn chiều, mọi tập vector độc lập tuyến tính được chứa trong một cơ sở. Tuyên bố 2 | Nếu B_1 và B_2 là hai cơ sở của cùng một không gian vector, thì |B_1| = |B_2|.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"Một nhóm G, 0 đã được biết là Abel. Vậy câu nào sau đây là ĐÚNG với G?",g = g^-1 cho mọi g trong G,g = g^2 cho mọi g trong G,"(g o h)^2 = g^2 o h^2 cho mọi g,h trong G",G có số lượng phần tử hữu hạn,C
+"Câu 1 | Nếu T: V -> W là một phép toán tuyến tính và dim(V) < dim(W) < 1, thì T phải là một ứng đầu. Câu 2 | Giả sử dim(V) = n và T: V -> V là một phép toán tuyến tính. Nếu T là ứng đầu, thì nó là một ánh xạ song ánh.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"Tìm bậc của đại số trường Q(sqrt(2), sqrt(3)) trên Q.",0,4,2,6,B
+Tính tích trong nhóm. (20)(-8) trong Z_26,0,1,11,22,D
+Phân định xem đa thức trong Z[x] có thoả Eisenstein để là không giả thức trên Q hay không. x^2 - 12,"Có, với p=2.","Có, với p=3.","Có, với p=5.",Không.,B
+Tìm phần tử sinh trong trường hữu hạn Z_7.,1,2,3,4,C
+Khẳng định 1 | Mọi hoán vị đều là chu trình. Khẳng định 2 | Mọi chu trình đều là hoán vị.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+"Tập các số nguyên Z với phép toán nhị phân ""*"" được định nghĩa là a*b = a + b + 1 với a, b thuộc Z, là một nhóm. Phần tử đơn vị của nhóm này là",0,1,-1,12,C
+Tìm đặc trưng của nhóm Z_3 x 3Z.,0,3,12,30,A
+Phát biểu 1 | Một nhóm abelian có bậc 45 có một phân nhóm có bậc 10. Phát biểu 2 | H là một phân nhóm của nhóm G là một phân nhóm bình thường nếu và chỉ nếu số lượng phần tử trong tập các coset trái của H bằng số lượng phần tử trong tập các coset phải của H.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+Tuyên bố 1 | Mọi miền nguyên với đặc tính 0 đều vô hạn. Tuyên bố 2 | Mọi miền nguyên với đặc tính nguyên tố đều hữu hạn.,"Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",C
+"Hãy cho A và B là các tập hợp, f: A -> B và g: B -> A là hàm sao cho với mọi a \in A, g(f(a)) = a. Tuyên bố 1 | Hàm f phải thuộc tính khác nhau (injective). Tuyên bố 2 | Hàm f phải thuộc tính nghịch đảo (surjective).","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+"Phiên bản 1 | Đối với bất kỳ hai nhóm G và G' nào, luôn tồn tại một ánh xạ đồng nhóm từ G sang G'. Phiên bản 2 | Mọi ánh xạ đồng nhóm đều là một ánh xạ một-một.","Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",C
+Phát biểu 1 | Một đồng cấu có thể có lõi rỗng. Phát biểu 2 | Không thể có một đồng cấu phi trùng với một nhóm hữu hạn trong một nhóm vô hạn nào đó.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+Tìm tất cả các giá trị c trong Z_3 sao cho Z_3[x]/(x^3 + x^2 + c) là một trường.,0,2,1,3,B
+"Câu 1 | Nếu R là lĩnh vực nguyên, thì R[x] cũng là lĩnh vực nguyên. Câu 2 | Nếu R là một vòng và f(x) và g(x) đều thuộc R[x], thì deg(f(x)g(x)) = deg f(x) + deg g(x).","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Tìm bậc lớn nhất có thể đạt được cho một phần tử nào đó của Z_8 x Z_10 x Z_24.,8,120,240,24,B
+Phiên bản 1 | Mọi nhóm giải được đều có bội số là lũy thừa của số nguyên tố. Phiên bản 2 | Mọi nhóm có bội số là lũy thừa của số nguyên tố đều giải được.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Tìm tất cả c trong Z_3 sao cho Z_3[x]/(x^3 + cx^2 + 1) là một trường.,0,2,1,3,B
+"Trong nhóm G = {2, 4, 6, 8} trong phép nhân theo phần dư 10, phần tử đồng nhất là",6,8,4,2,A
+"Phát biểu 1 | Nếu G, H và K là nhóm có bậc là 4, thì ít nhất hai trong số chúng là đồng cấu. Phát biểu 2 | Nếu Z_r + Z_s đồng cấu với một nhóm con Z_m + Z_n, thì r chia hết cho m và s chia hết cho n.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Tìm bậc của phần mở rộng trường Q(sqrt(2)) trên Q đã cho.,0,2,1,3,B
+Lệnh 1 | Mọi nhóm Abel tự do đều là nhóm không chùn. Lệnh 2 | Mọi nhóm Abel không chùn và sinh hữu hạn đều là nhóm Abel tự do.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+Phát biểu 1 | 4x - 2 không thể phân tích được trên Z. Phát biểu 2 | 4x - 2 không thể phân tích được trên Q.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Tìm phần tử tạo ra trường hữu hạn Z_11.,1,2,3,4,B
+Tuyên bố 1 | Mỗi nhóm có bậc 159 là chu trình. Tuyên bố 2 | Mỗi nhóm có bậc 102 có một tổ chức con bình thường khác không trùng lặp.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"Phiên bản 1 | Nếu H và K là các tập con của G và H hoặc K là một nhóm con bình thường của G, thì HK là một nhóm con của G. Phiên bản 2 | Tất cả nhóm có thứ tự p^2 nơi p là số nguyên tố đều là nhóm Abel.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+Phát biểu 1 | Đơn vị của khóm con phải giống với đơn vị của vòng. Phát biểu 2 | Mọi trường số là miền nguyên.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Câu 1 | Tập các ma trận 2 x 2 có các phần tử là số nguyên và định thức khác 0 tạo thành một nhóm theo phép nhân ma trận. Câu 2 | Tập các ma trận 2 x 2 có các phần tử là số nguyên và định thức bằng 1 tạo thành một nhóm theo phép nhân ma trận.,"Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",D
+Tuyên bố 1 | Mỗi nhóm phần bất kỳ của mỗi vòng đơn là một vòng đơn. Tuyên bố 2 | Một lý thuyết N trong một vòng R có 1 là tất cả R nếu và chỉ nếu 1 thuộc N.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+"Nếu A = (1, 2, 3, 4). Hãy cho ~= {(1, 2), (1, 3), (4, 2)}. Sau đó ~ là",không đối xứng,có tính chất bắc cầu,có tính chất phản xạ,đối xứng,B
+Có bao nhiêu ánh xạ đồng cấu từ Z vào Z_2?,1,2,Vô hạn,0,B
+Phát biểu 1 | Mọi trường cũng là một vòng tròn. Phát biểu 2 | Mọi vòng tròn đều có một bản địa tích luỹ.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+"Câu 1 | Nếu R là một vòng và f(x) và g(x) thuộc R[x], thì deg (f(x)+g(x)) = max (deg f(x), deg g(x)). Câu 2 | Nếu F là một trường thì mọi lý thuyết của F[x] đều là nguyên tố.","Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",D
+"Một tập con H của nhóm (G,*) là một nhóm nếu","a,b thuộc H => a * b thuộc H",a thuộc H => a^-1 thuộc H,"a,b thuộc H=> a * b^-1 thuộc H",H chứa phần tử đơn vị,C
+Đa thức x^4 + 4 có thể phân giải thành nhân tử tuyến tính trong Z_5[x]. Hãy tìm phân giải này.,(x − 2)(x + 2)(x − 1)(x + 1),(x+1)^4,(x-1)(x+1)^3,(x-1)^3(x+1),A
+Phát biểu 1 | Tồn tại một nhóm Abel tự do với mọi bậc số nguyên dương. Phát biểu 2 | Một nhóm Abel sinh hữu hạn là nhóm Abel tự do nếu số Betti bằng số phần tử trong một tập sinh.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"(Z,*) là một nhóm với a*b = a+b+1 cho mọi a, b thuộc Z. Nghịch đảo của a là",0,-2,a-2,(2+a)*-1,D
+Tìm bậc của trường mở rộng Q(sqrt(2)*sqrt(3)) trên Q.,0,4,2,6,C
+"Sử dụng định lý Fermat, tìm phần dư của 3^47 khi chia cho 23.",1,2,3,4,D
+Tìm đặc trưng của vòng Z_3 x Z_3.,0,3,12,30,B
+"Phát biểu 1 | Nếu a và b là các phần tử của một nhóm và a không bằng b, thì a^2 không bằng b^2. Phát biểu 2 | Tập hợp các xoay trong một nhóm hai mặt là một chuỗi con tuần hoàn.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Câu 1 | Trong nhóm (ab)^{-2} = b^{-2}a^{-2}. Câu 2 | Trong nhóm (ab)^n = a^nb^n.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",B
+"Phát biểu 1 | S_n không Abel với mọi n >= 3. Phát biểu 2 | Nếu a là m chuyển vòng và b là n chuyển vòng, thì |ab| = lcm(m,n).","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Tìm đặc điểm của nhóm Z x Z.,0,3,12,30,A
+"Phát biểu 1 | Đối với n > 1, tập hợp {1,2, ..., n-1} là một nhóm theo phép nhân modulo n. Phát biểu 2 | Tồn tại một số nguyên x sao cho 63x mod 100 = 1.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Phát biểu 1 | Nếu K là một con đoàn khác không bằng không của một nhóm đa thức tự do abelian có hữu hạn số phần tử sinh thì K là abelian tự do. Phát biểu 2 | Nếu K là một con đoàn khác không bằng không của một nhóm đa thức tự do abelian có hữu hạn số phần tử sinh thì G/K cũng là abelian tự do.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Phát biểu 1 | Tích trực tiếp ngoài của các nhóm tuần hoàn là tuần hoàn. Phát biểu 2 | Tích trực tiếp ngoài của D_3 và D_4 đồng cấu với D_12.,"Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",B
+Mệnh đề 1 | Mọi nhóm Abel tự do khác không có phần tử không và không vô hạn số cơ sở. Mệnh đề 2 | Mọi nhóm Abel tự do có hạng ít nhất bằng 2 không có số cơ sở vô hạn.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+"Phát biểu 1 | Với mỗi số nguyên dương n, có một nhóm tuần hoàn bậc n. Phát biểu 2 | Mỗi nhóm tuần hoàn hữu hạn đều chứa một phần tử của mọi bậc mà chia hết cho bậc của nhóm.","Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",A
+"Phát biểu 1 | Nếu một nhóm có một phần tử có bậc là 10, thì nó có các phần tử có bậc là 1, 2 và 5. Phát biểu 2 | Nếu một nhóm có một phần tử có bậc 2 và một phần tử có bậc 3, thì nó có một phần tử có bậc 6.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+"Cho A và B là các tập hợp, f: A -> B và g: B -> A là các hàm sao cho với mọi a \in A, g(f(a)) = a. Tuyên bố 1 | Hàm g phải tất yếu là ánh xạ một phía. Tuyên bố 2 | Hàm g phải tất yếu là ánh xạ trên.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Trạng thái 1 | Một ánh xạ đồng nhất là một một nếu và chỉ nếu các nhân thuộc về phần tử đơn vị một mình. Trạng thái 2 | Hình ảnh của một nhóm 6 phần tử dưới một số ánh xạ đồng nhất có thể có 4 phần tử.,"Đúng, đúng","Sai, sai","Đúng, sai","Sai, đúng",C
+"Phát biểu 1 | Nếu H và K là nhóm con của nhóm G, thì |HK| = |H||K|/|H giao K|. Phát biểu 2 | Một nhóm có bậc 2p với p là số nguyên tố lẻ là chu trình hoặc đồng cấu với D_p.","Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",A
+"Cho T: Z x Z -> Z với T(1, 0) = 3 và T(0, 1) = -5, tìm T(-3,2).",-19,-10,19,10,A
+Tính tích trong vòng này. (12)(16) trong Z_24,0,1,4,6,A
+Tuyên bố 1 | Mọi hoán vị là một hàm một một. Tuyên bố 2 | Mọi hàm số là một hoán vị nếu và chỉ nếu nó là một một.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Phát biểu 1 | Nếu một nhóm hữu hạn có bậc là n thì nhóm đó chứa một nhóm con có bậc d cho mọi ước số d dương của n. Phát biểu 2 | Nếu a thuộc một nhóm hữu hạn thì |a| chia hết cho |G|.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Tìm tất cả các cosets của tiểu nhóm 4Z của 2Z.,4Z,"4Z, 2 + 4Z",2Z,Z,B
+Câu nào sau đây là đúng?,Mọi quan hệ tương đương đều là quan hệ trật tự bộ phận.,"Số lượng quan hệ từ tập A = {x, y, z} đến B = (1, 2), là 64.",Quan hệ rỗng _ là phản xạ,Các tính chất của một quan hệ là đối xứng và không đối xứng là phủ định của nhau.,B
+Tìm giá trị lớn nhất có thể của một phần tử trong tập hợp S_n với n = 6.,6,12,30,105,A
+Câu 1 | Q là một trường mở rộng của Z_2. Câu 2 | Mọi đa thức khác hằng số trên một trường có một số không trong một trường mở rộng nào đó.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",D
+Câu 1 | Nếu H là một tổ hợp con của G và a thuộc G thì aH là một tổ hợp con của G khi và chỉ khi a thuộc H. Câu 2 | Nếu H là một tổ hợp con của G và a và b thuộc G thì aH = bH khi và chỉ khi ab thuộc H.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C
+Tìm tất cả các số 0 trong trường hữu hạn chỉ định của đa thức đã cho với các hệ số trong trường đó. x^2 + 1 trong Z_2,0,1,"0,1",2,B
+Tìm số phần tử của nhóm tuần hoàn sau: Nhóm con tuần hoàn của Z_30 được tạo ra bởi 25.,25,5,6,30,C
+"Phần tử (4, 2) của Z_12 x Z_8 có thứ tự là",4,8,12,6,C
+Tuyên bố 1 | Mọi lý tưởng trong một nhóm vòng là một nhóm con của vòng. Tuyên bố 2 | Mọi nhóm con của mọi nhóm vòng là một lý tưởng của vòng.,"Đúng, Đúng","Sai, Sai","Đúng, Sai","Sai, Đúng",C

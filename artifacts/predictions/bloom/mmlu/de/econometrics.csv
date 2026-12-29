@@ -1,0 +1,456 @@
+0,1,2,3,4,5,correct,choiceA_probs,choiceB_probs,choiceC_probs,choiceD_probs
+Was ist die am besten geeignete Definition für ein 99% Konfidenzintervall?,99% der Zeit in wiederholten Stichproben würde das Intervall den wahren Wert des Parameters enthalten,99% der Zeit in wiederholten Stichproben würde das Intervall den geschätzten Wert des Parameters enthalten,99% der Zeit in wiederholten Stichproben wird die Nullhypothese abgelehnt,"99% der Zeit in wiederholten Stichproben wird die Nullhypothese nicht abgelehnt, wenn sie falsch war",A,True,0.3074859380722046,0.29138681292533875,0.1648426651954651,0.23237675428390503
+Was ist der Hauptunterschied zwischen den Dickey-Fuller- (DF) und Phillips-Perron (PP) Ansätzen zur Überprüfung auf Einheitswurzeln?,"ADF ist ein Einzelgleichungsansatz zur Überprüfung auf Einheitswurzeln, während PP ein Systemansatz ist.","PP-Tests kehren die DF-Null- und Alternativhypothese um, sodass unter der Nullhypothese des PP-Tests Stationarität herrscht.",Der PP-Test enthält eine automatische Korrektur für autokorrelierte Restglieder in der Testregression.,"PP-Tests haben eine gute Leistung bei kleinen Stichproben, wohingegen DF-Tests dies nicht haben.",C,False,0.3217063546180725,0.29928675293922424,0.17020805180072784,0.2058500498533249
+"Wenn es eine Hebelwirkung in der Praxis geben würde, welche Form hätte die Nachrichtenwirkungskurve für ein Modell, das diese Hebelwirkung berücksichtigt?",Es würde für negative Störungen schneller ansteigen als für positive Störungen gleicher Größe,Es wäre symmetrisch um Null,Es würde für negative Störungen weniger schnell ansteigen als für positive Störungen gleicher Größe,Es wäre für alle positiven Störungen gleich Null,A,True,0.29880771040916443,0.26000458002090454,0.16365472972393036,0.2754999101161957
+Welche der folgenden Aussagen ist falsch in Bezug auf das lineare Wahrscheinlichkeitsmodell?,"Es gibt nichts im Modell, das sicherstellt, dass die geschätzten Wahrscheinlichkeiten zwischen Null und Eins liegen.","Auch wenn die Wahrscheinlichkeiten auf Null und Eins beschränkt sind, wird es wahrscheinlich viele Beobachtungen geben, bei denen die Wahrscheinlichkeit entweder genau Null oder genau Eins ist.",Die Fehlerteilung ist heteroskedastisch und nicht normal verteilt.,Das Modell ist viel schwieriger zu schätzen als ein Standardregressionsmodell mit einer kontinuierlichen abhängigen Variable.,D,False,0.2713383734226227,0.3024885952472687,0.12135442346334457,0.29904261231422424
+Welche der folgenden Aussagen über die Regressionspopulation und -stichprobe ist FALSCH?,Die Population ist die Gesamtheit aller relevanten Elemente,Die Population kann unendlich sein,In der Theorie könnte die Stichprobe größer als die Population sein,"Eine Zufallsstichprobe ist eine, bei der jedes einzelne Element aus der Population gleich wahrscheinlich gezogen wird.",C,False,0.29012441635131836,0.25985461473464966,0.14765487611293793,0.2935028672218323
+Welche der folgenden Aussagen ist FALSCH hinsichtlich des Vergleichs von Box-Pierce-Q- und Ljung-Box-Q*-Statistik für lineare Abhängigkeit in Zeitreihen?,Asymptotisch werden die Werte der beiden Teststatistiken gleich sein.,Der Q-Test hat bessere Eigenschaften bei kleinen Stichproben als der Q*-Test.,Der Q-Test ist manchmal für kleine Stichproben zu groß.,"Wenn die Stichprobengröße gegen Unendlich geht, werden beide Tests eine Tendenz zeigen, die Nullhypothese der Nullautokorrelationskoeffizienten immer abzulehnen.",B,False,0.28780028223991394,0.2676205635070801,0.1257466971874237,0.3148430585861206
+"Ein parsimonisches Modell ist eins, das",Zu viele Variablen enthält,"So wenige Variablen wie möglich enthält, um die Daten zu erklären",Ein gut spezifiziertes Modell ist,Ein falsch spezifiziertes Modell ist,A,False,0.24455857276916504,0.2254217118024826,0.16970865428447723,0.355177640914917
+Welche der folgenden Aussagen trifft NICHT auf kontinuierlich zusammengesetzte Renditen (d. h. Log-Renditen) zu?,Sie können als kontinuierlich zusammengesetzte Veränderungen der Preise interpretiert werden,"Sie können im Laufe der Zeit addiert werden, um Renditen für längere Zeiträume zu erhalten","Sie können über ein Portfolio von Vermögenswerten hinweg addiert werden, um Portfolio-Renditen zu erhalten","Sie sind in der Regel fat-tailed (also in der Regel schwanzlastig, haben also eine hohe Volatilität im oberen Bereich).",C,False,0.331472247838974,0.2843269109725952,0.1302269846200943,0.2504805624485016
+"Welche der folgenden Merkmale von Finanzanlagen-Rendite-Zeitreihen könnten mit einem standardmäßigen GARCH(1,1)-Modell erfasst werden?
+
+i) Fette Schwänze in der Renditeverteilung
+
+ii) Hebeleffekte
+
+iii) Volatilitätsclustering
+
+iv) Volatilität, die Renditen beeinflusst",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",B,False,0.18036988377571106,0.27972811460494995,0.17973078787326813,0.31816917657852173
+"Betrachten Sie die Schätzung eines GARCH-M-Modells. Wenn die verwendeten Daten eine Zeitreihe täglicher prozentualer Renditen von Unternehmensanleihen waren, welchen Wert würden Sie für die Schätzung des GARCH-in-Mean-Parameters erwarten?",Weniger als -1,Zwischen -1 und 0,Zwischen 0 und 1,Größer als 1,C,False,0.1964794397354126,0.35722053050994873,0.23699311912059784,0.20659634470939636
+"Unter welchen der folgenden Situationen ist Bootstrapping gegenüber einer reinen Simulation bevorzugt?
+
+i) Wenn es gewünscht ist, dass die Verteilungseigenschaften der Daten im Experiment
+
+mit denen einiger tatsächlicher Daten übereinstimmen
+
+
+ii) Wenn es gewünscht ist, dass die Verteilungseigenschaften der Daten im Experiment
+
+exakt bekannt sind
+
+
+iii) Wenn die Verteilungseigenschaften der tatsächlichen Daten unbekannt sind
+
+
+iv) Wenn die Stichprobe der tatsächlichen Daten sehr klein ist",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iv) nur","(i), (ii), (iii) und (iv)",B,False,0.15448680520057678,0.2755632698535919,0.20473788678646088,0.3129660189151764
+"Was können mögliche Folgen sein, wenn eine oder mehrere Annahmen der CLRM verletzt werden?
+
+i) Die Koeffizientenschätzungen sind nicht optimal
+
+
+ii) Die Standardfehlerschätzungen sind nicht optimal
+
+
+iii) Die angenommenen Verteilungen für die Teststatistik sind unangemessen
+
+
+iv) Schlussfolgerungen über die Stärke der Beziehungen zwischen abhängigen und unabhängigen Variablen können ungültig sein.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",D,True,0.1692039668560028,0.2638522982597351,0.17137329280376434,0.3667301833629608
+Welche der folgenden Aussagen zur Prognose in der Ökonometrie ist korrekt?,Prognosen können nur für Zeitreihendaten erstellt werden,Falsch spezifizierte Modelle führen unweigerlich zu ungenauen Prognosen,Strukturelle Prognosen sind einfacher zu erstellen als solche aus Zeitreihenmodellen,Die Fähigkeit zur Prognose in der Stichprobe ist kein geeigneter Test der Modelladäquanz,D,False,0.35943832993507385,0.2781161069869995,0.11707689613103867,0.24240465462207794
+"Die PACF ist notwendig, um zwischen folgenden Optionen zu unterscheiden:",Einem AR- und einem MA-Modell,Einem AR- und einem ARMA-Modell,Einem MA- und einem ARMA-Modell,Verschiedenen Modellen innerhalb der ARMA-Familie,B,True,0.2768895924091339,0.3097829818725586,0.17542125284671783,0.23141875863075256
+Welches der folgenden Muster zeigt eine negative Restautokorrelation an?,Ein zyklisches Muster in den Residuen,Ein alternierendes Muster in den Residuen,Eine vollständige Zufälligkeit in den Residuen,"Residuen, die alle nahe Null liegen",B,False,0.24451828002929688,0.2809469997882843,0.14655594527721405,0.32430127263069153
+"Welche der folgenden Aussagen sind wahr bezüglich eines Vergleichs zwischen ARCH(q) und GARCH(1, 1) Modellen?
+
+i) Das ARCH(q) Modell ist wahrscheinlich das parsimonischere
+
+
+ii) Das ARCH(q) Modell ist wahrscheinlicher, Nicht-Negativitäts-Beschränkungen zu verletzen
+
+
+iii) Das ARCH(q) Modell kann zulassen, dass eine unendliche Anzahl von zurückliegenden quadrierten
+
+ Erträgen die aktuelle bedingte Varianz beeinflusst
+
+
+iv) Das GARCH(1,1) Modell wird in der Regel ausreichen, um die gesamte Abhängigkeit
+
+in der bedingten Varianz zu erfassen.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.13583800196647644,0.26422008872032166,0.19159477949142456,0.34981846809387207
+"Welche Aussagen sind bezüglich eines dreieckigen oder rekursiven Systems zutreffend?
+
+i) Die Parameter können durch separate Anwendungen von OLS auf jede Gleichung gültig geschätzt werden.
+
+
+ii) Die unabhängigen Variablen können mit den Fehlertermen in anderen Gleichungen korreliert sein.
+
+
+iii) Eine Anwendung von 2SLS würde zu unverzerrten, aber ineffizienten Parameterschätzungen führen.
+
+
+iv) Die unabhängigen Variablen können mit den Fehlertermen in den Gleichungen korreliert sein, in denen sie als unabhängige Variablen erscheinen.",nur (ii) und (iv),nur (i) und (iii),"nur (i), (ii), und (iii)","(i), (ii), (iii), und (iv)",C,False,0.10461430251598358,0.2702971398830414,0.25345084071159363,0.32076913118362427
+Welche der folgenden Aussagen beschreibt am besten die algebraische Darstellung der angepassten Regressionsgeraden?,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t,\hat{y}_t = \hat{\alpha} + \hat{\beta}x_t + u_t,y_t = \hat{\alpha} + \hat{\beta}x_t + \hat{u}_t,B,False,0.3496893644332886,0.2863389253616333,0.13856695592403412,0.2218737006187439
+Was sind die Dimensionen von $\hat{u}^t \hat{u}?,T x k,T x 1,k x 1,1 x 1,D,False,0.22169479727745056,0.29466354846954346,0.23814520239830017,0.241327702999115
+"Die charakteristischen Wurzeln des MA-Prozesses
+
+$y_t = -3u_{t-1} + u_{t-2} + u_t$
+
+sind",1 und 2,1 und 0.5,2 und -0.5,1 und -3,B,False,0.3212248682975769,0.2684241235256195,0.12615028023719788,0.2806774079799652
+"Welcher der folgenden Ausdrücke drückt aus, dass die erklärte Variable 'nicht-stochastisch' ist?",Die erklärte Variable ist teilweise zufällig.,Die erklärte Variable ist in wiederholten Stichproben festgelegt.,Die erklärte Variable korreliert mit den Fehlern.,Die erklärte Variable hat immer einen Wert von eins.,B,False,0.3098761737346649,0.2602083384990692,0.15312913060188293,0.2740522027015686
+"Angenommen, der Durbin-Watson-Test wird auf eine Regression angewendet, die zwei erklärende Variablen plus eine Konstante mit 50 Datenpunkten enthält. Die Teststatistik ergibt einen Wert von 1,53. Was ist der angemessene Schluss?",Die Residuen scheinen positiv autokorreliert zu sein,Die Residuen scheinen negativ autokorreliert zu sein,Die Residuen scheinen nicht autokorreliert zu sein,Das Testergebnis ist unentscheidend,D,False,0.19486740231513977,0.3419729471206665,0.18921415507793427,0.2713719308376312
+"Wenn OLS in Gegenwart von Autokorrelation verwendet wird, welche der folgenden Auswirkungen sind wahrscheinlich?
+
+i) Die Koeffizientenschätzungen können irreführend sein
+
+
+ii) Hypothesentests könnten zu falschen Schlussfolgerungen führen
+
+
+iii) Prognosen, die aus dem Modell stammen, könnten verfälscht sein
+
+
+iv) Standardfehler können unangemessen sein",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.1657433956861496,0.2646980881690979,0.17414440214633942,0.3284897208213806
+Was sind die Eigenschaften des OLS-Schätzers bei Vorliegen einer Multikollinearität?,"Er wird konsistent, unverzerrt und effizient sein.","Er wird konsistent und unverzerrt, aber nicht effizient sein.","Er wird konsistent, aber nicht unverzerrt sein.",Er wird nicht konsistent sein.,A,False,0.2770516872406006,0.2829280495643616,0.19789080321788788,0.24030530452728271
+Welche der folgenden Optionen ist KEINE Konsequenz der Verwendung von nicht-stationären Daten in Niveauplehre?,Die Regression $R^2$ kann irreführend hoch sein,Teststatistiken folgen möglicherweise nicht den Standardsverteilungen,Statistische Schlussfolgerungen können ungültig sein,Parameterabschätzungen können verzerrt werden,D,True,0.28040942549705505,0.2791936993598938,0.12423931807279587,0.30958792567253113
+"Wenn eine Serie, y, einem Random Walk folgt, was ist die optimale Prognose für y eins Schritt voraus?",Der aktuelle Wert von y,Null,Eins,Der Durchschnittswert von y über den In-Sample-Zeitraum,A,True,0.3176642656326294,0.2569507956504822,0.2359447032213211,0.18377037346363068
+Die Auftragsbedingung lautet,Eine notwendige und hinreichende Bedingung für die Identifikation,"Eine notwendige, aber nicht hinreichende Bedingung für die Identifikation","Eine hinreichende, aber nicht notwendige Bedingung für die Identifikation","Eine Bedingung, die weder notwendig noch hinreichend für die Identifikation ist",B,False,0.26669538021087646,0.2543233633041382,0.12348834425210953,0.35256946086883545
+"Wenn gesagt wird, dass ein Schätzer eine minimale Varianz hat, welche der folgenden Aussagen ist NICHT impliziert?","Die Wahrscheinlichkeit, dass die Schätzung weit von ihrem wahren Wert entfernt ist, wird minimiert",Der Schätzer ist effizient,"Ein solcher Schätzer würde als ""bester"" bezeichnet werden",Ein solcher Schätzer wird immer unverzerrt sein,D,True,0.191456139087677,0.28199586272239685,0.13478562235832214,0.3848109245300293
+"Welche der folgenden sind Nachteile des Dickey-Fuller / Engle-Granger Ansatzes zum Testen auf Kointegration und Modellieren von kointegrierenden Beziehungen?
+
+i) Es kann nur eine kointegrierende Beziehung geschätzt werden
+
+ii) Besonders bei kleinen Stichproben besteht eine hohe Wahrscheinlichkeit, dass die Tests nahelegen, dass Variablen nicht kointegriert sind, obwohl sie es sind
+
+iii) Es ist nicht möglich, Schlussfolgerungen über die kointegrierende Regression zu ziehen.
+
+iv) Das Verfahren zwingt den Forscher dazu, zu spezifizieren, welche die abhängigen und welche die unabhängigen Variablen sind.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",D,True,0.14345571398735046,0.30095499753952026,0.19450806081295013,0.31547456979751587
+Welche der folgenden Aussagen trifft auf die Populationsregressionsfunktion (PRF) und die Stichprobenregressionsfunktion (SRF) zu?,Die PRF ist das geschätzte Modell,"Die PRF wird verwendet, um wahrscheinliche Werte der SRF zu schließen","Ob das Modell gut ist, kann durch den Vergleich der SRF und der PRF bestimmt werden","Die PRF ist eine Beschreibung des Prozesses, von dem angenommen wird, dass er die Daten generiert.",D,False,0.30599892139434814,0.30381861329078674,0.14943264424800873,0.2361876517534256
+"Was ist einer der Nachteile des allgemeinen zu spezifischen oder ""LSE"" (""Hendry"")-Ansatzes zum Aufbau ökonometrischer Modelle im Vergleich zum spezifischen zu allgemeinen Ansatz?","Einige Variablen können in der ersten Phase ausgeschlossen werden, was zu Koeffizienten-Bias führt",Das Endmodell kann theoretische Interpretation mangels,Das Endmodell kann statistisch unzureichend sein,"Wenn das anfängliche Modell falsch spezifiziert ist, sind alle darauffolgenden Schritte ungültig.",B,True,0.28149691224098206,0.2970728278160095,0.17662593722343445,0.24061638116836548
+"Welche der folgenden Aussagen sind im Zusammenhang mit der Maximum-Likelihood (ML) Schätzung bei GARCH-Modellen wahr?
+
+i) Die Maximum-Likelihood-Schätzung wählt die Parameterwerte aus, die die Wahrscheinlichkeit maximieren, dass wir tatsächlich die Werte der Reihe y beobachtet haben, die wir tatsächlich getan haben.
+
+ii) GARCH-Modelle können nur durch ML und nicht durch OLS geschätzt werden.
+
+iii) Für die Schätzung eines standardmäßigen linearen Modells (ohne GARCH) sind die OLS- und ML-Schätzungen für die Neigungs- und Achsenabschnittsparameter identisch, aber der Schätzer für die Varianz der Störungen ist etwas anders.
+
+iv) Die meisten Computerprogramme verwenden numerische Verfahren zur Schätzung von GARCH-Modellen anstelle eines Satzes analytischer Formeln.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",D,True,0.17302441596984863,0.2943216562271118,0.15767522156238556,0.3099183738231659
+Das Einbeziehen relevanter zurückliegender Werte der abhängigen Variablen auf der rechten Seite einer Regressionsgleichung könnte zu welchem der folgenden Ergebnisse führen?,"Verzerrten, aber konsistenten Koeffizientenschätzungen",Verzerrten und inkonsistenten Koeffizientenschätzungen,"Unverzerrten, aber inkonsistenten Koeffizientenschätzungen","Unverzerrten und konsistenten, aber ineffizienten Koeffizientenschätzungen.",A,False,0.24800844490528107,0.32800617814064026,0.17224517464637756,0.24811680614948273
+Welcher der folgenden Faktoren führt wahrscheinlich zu einem relativ hohen Maß an Prognosegenauigkeit außerhalb der Stichprobe?,"Ein Modell, das auf Finanztheorie basiert","Ein Modell, das viele Variablen enthält","Ein Modell, dessen abhängige Variable kürzlich eine strukturelle Veränderung aufweist","Ein Modell, das vollständig statistisch ist und keine Möglichkeit zur Urteilsanpassung der Prognosen bietet",A,False,0.28531867265701294,0.30802854895591736,0.15041346848011017,0.2530764639377594
+"Welche der folgenden Ansätze sind mögliche Lösungen für den Umgang mit Restautokorrelationen?
+
+i) Anwendung des Logarithmus auf jede Variable
+
+ii) Hinzufügen von verzögerten Werten der Variablen zur Regressionsgleichung
+
+iii) Verwendung von Dummy-Variablen zur Entfernung von Ausreißer-Beobachtungen
+
+iv) Versuch eines Modells in erster differenzierter Form anstatt in Ebenen.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.16406939923763275,0.272757887840271,0.17637264728546143,0.32502010464668274
+"Um zu gewährleisten, dass ein autoregressiver Prozess stationär ist",müssen die Wurzeln der charakteristischen Gleichung alle innerhalb des Einheitskreises liegen,müssen die Wurzeln der charakteristischen Gleichung alle auf dem Einheitskreis liegen,müssen die Wurzeln der charakteristischen Gleichung alle außerhalb des Einheitskreises liegen,müssen die Wurzeln der charakteristischen Gleichung alle einen absoluten Wert kleiner als eins haben,C,False,0.34516826272010803,0.24244706332683563,0.1433112770318985,0.2659790813922882
+"Welche der folgenden Aussagen treffen auf Informationskriterien zu?
+
+(i) Adjusted R-squared ist ein Informationskriterium
+
+(ii) Wenn sich die Residualsumme der Quadrate erhöht, wenn ein zusätzlicher Term hinzugefügt wird, wird sich der Wert des Informationskriteriums erhöhen
+
+(iii) Akaike's Informationskriterium führt immer zu Modellordnungen, die mindestens so groß sind wie die von Schwarz's Informationskriterium
+
+(iv) Akaike's Informationskriterium ist konsistent",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",B,False,0.14587678015232086,0.23269861936569214,0.1817503124475479,0.38517293334007263
+"Die ""within transformation"" beinhaltet",das Durchschnittswerte der Variablen zu nehmen,die Subtraktion des Mittelwerts jeder Entität von jeder Beobachtung auf dieser Entität,die Schätzung eines Panel-Datenmodells unter Verwendung von Least-Squares-Dummy-Variablen,die Verwendung von Zeit-Dummies und Querschnitts-Dummies in einem Fixed-Effects-Panel-Modell,B,False,0.30415356159210205,0.29957062005996704,0.11740509420633316,0.27518054842948914
+"Der Zweck der ""Erweiterung"" der Dickey-Fuller-Testregression besteht darin,","zu gewährleisten, dass keine Heteroskedastizität in den Testregressionsresten vorhanden ist.","zu gewährleisten, dass die Testregressions-Restwerte normalverteilt sind.","zu gewährleisten, dass keine Autokorrelation in den Testregressionsresten vorhanden ist.",sämtliche Nicht-Stationaritäten berücksichtigen.,C,False,0.2890378534793854,0.2252441942691803,0.16262830793857574,0.31786099076271057
+"Wenn eine Serie y einem Random Walk mit Drift b folgt, was ist die optimale ein Schritt voraus Prognose der Änderung von y?",Der momentane Wert von y,Null,Eins,Der Durchschnittswert der Änderung von y über den In-Sample-Zeitraum,D,False,0.26595935225486755,0.24609655141830444,0.24332687258720398,0.23917871713638306
+"Welche der folgenden Methoden sind plausible Ansätze, um mit einem Modell umzugehen, das Heteroskedastizität aufweist?
+
+i) Logarithmieren jeder Variablen
+
+ii) Verwenden modifizierter Standardfehler
+
+iii) Verwenden eines generalisierten kleinsten Quadratverfahrens
+
+iv) Hinzufügen verzögerter Werte der Variablen zur Regressionsgleichung.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.1555226743221283,0.264406681060791,0.19584307074546814,0.3440268337726593
+"Welche der folgenden Aussagen sind wahr in Bezug auf die standardisierten Residuen (Residuen geteilt durch ihre jeweiligen bedingten Standardabweichungen) aus einem geschätzten GARCH-Modell?
+
+i) Es wird davon ausgegangen, dass sie normal verteilt sind.
+
+
+ii) Ihre Quadrate werden mit ihren verzögerten Quadratwerten zusammenhängen, wenn das GARCH-Modell angemessen ist.
+
+
+iii) In der Praxis haben sie wahrscheinlich fette Schwänze.
+
+
+iv) Wenn das GARCH-Modell angemessen ist, werden die standardisierten Residuen und die rohen Residuen identisch sein.",nur (ii) und (iv),nur (i) und (iii),"nur (i), (ii) und (iii)","(i), (ii), (iii) und (iv)",B,False,0.10017135739326477,0.2696632444858551,0.269898921251297,0.32926276326179504
+Welche der folgenden Aussagen trifft auf VARs zu?,Die Koeffizientenschätzungen haben intuitiv theoretische Interpretationen,Die Koeffizientenschätzungen haben in der Regel für alle Lags einer gegebenen Variable in einer gegebenen Gleichung das gleiche Vorzeichen,VARs liefern oft bessere Vorhersagen als simultane strukturelle Gleichungsmodelle,"Alle Komponenten eines VARs müssen stationär sein, bevor es zur Vorhersage verwendet werden kann",C,False,0.2976906895637512,0.2818688452243805,0.1214049831032753,0.29526984691619873
+Welche der folgenden Aussagen ist FALSCH bezüglich des klassischen Hypothesentest-Frameworks?,"Wenn die Nullhypothese abgelehnt wird, wird die Alternative akzeptiert","Die Nullhypothese ist die Aussage, die getestet wird, während die Alternative die übrigen interessanten Ergebnisse umfasst",Die Teststatistik und die Konfidenzintervall-Methoden führen immer zu denselben Schlussfolgerungen,"Hypothesentests werden verwendet, um Schlussfolgerungen über die Populationparameter zu ziehen.",A,True,0.3171367049217224,0.2847500145435333,0.13453717529773712,0.2577393651008606
+"Ein ARMA(p,q) (p, q sind größer als Null) -Modell wird haben","Eine acf und pacf, die beide geometrisch abnehmen","Eine acf, die geometrisch abnimmt, und eine pacf, die nach p Verzögerungen Null ist","Eine acf, die geometrisch abnimmt, und eine pacf, die nach q Verzögerungen Null ist","Eine acf, die nach p Verzögerungen Null ist, und eine pacf, die nach q Verzögerungen Null ist",A,True,0.29974278807640076,0.2644347846508026,0.17509035766124725,0.255914568901062
+"Angenommen, die folgende Regression wird unter Verwendung von 27 vierteljährlichen Beobachtungen geschätzt:
+
+$y_t = \beta_1 + \beta_2 x_2 + \beta_3 x_{3t} + u_t$
+
+Was ist der geeignete kritische Wert für einen 2-seitigen Test mit einer Testgröße von 5% von $H_0: \beta_3 = 1$?","1,64","1,71","2,06","1,96",C,False,0.15488718450069427,0.3475237488746643,0.21710634231567383,0.2785022258758545
+"Angenommen, dass zwei Forscher unter Verwendung derselben drei Variablen und derselben 250 Beobachtungen auf jeder Variablen eine VAR schätzen. Der eine schätzt eine VAR(6), während der andere eine VAR(4) schätzt. Die Determinanten der Varianz-Kovarianz-Matrizen der Residuen für jede VAR betragen 0,0036 bzw. 0,0049. Was ist der Wert der Teststatistik für ein Testverfahren, bei dem geprüft wird, ob die VAR(6) auf eine VAR(4) eingeschränkt werden kann?","77,07","0,31","0,33","4,87",A,False,0.16293568909168243,0.26635241508483887,0.257315993309021,0.31164586544036865
+Was ist ein NACHTEIL der ausschließlichen Verwendung von Zeitreihenmodellen im Vergleich zu strukturellen Modellen?,Sie sind nicht theoretisch motiviert.,Sie können nicht einfach Vorhersagen erstellen.,Sie können nicht für sehr häufige Daten verwendet werden.,"Es ist schwierig, die geeigneten erklärenden Variablen für die Verwendung in reinen Zeitreihenmodellen zu bestimmen.",A,False,0.24527429044246674,0.2710985541343689,0.14837390184402466,0.332579106092453
+"Welche der folgenden sind alternative Bezeichnungen für die abhängige Variable (in der Regel mit y bezeichnet) in der linearen Regressionsanalyse?
+
+(i) Das Regressandum
+
+(ii) Der Regressor
+
+(iii) Die erklärte Variable
+
+(iv) Die erklärende Variable",(ii) und (iv) ausschließlich,(i) und (iii) ausschließlich,"(i), (ii), und (iii) ausschließlich","(i), (ii), (iii), und (iv)",B,True,0.21374039351940155,0.32827532291412354,0.1357937902212143,0.30210432410240173
+"Welche der folgenden sind Vorteile des VAR-Ansatzes zur Modellierung der Beziehung zwischen Variablen im Verhältnis zur Schätzung von strukturellen Modellen?
+
+i) VARs erhalten eine starke Motivation aus der Finanz- und Wirtschaftstheorie
+
+
+ii) VARs in ihren reduzierten Formen können leicht zur Erstellung von Zeitreihenprognosen verwendet werden
+
+
+iii) VAR-Modelle sind typischerweise sehr parsimonisch
+
+
+iv) OLS kann separat auf jede Gleichung in einer reduzierten Form VAR angewendet werden",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.14558959007263184,0.2572208046913147,0.19663546979427338,0.3394278883934021
+Welche der folgenden Aussagen ist bzgl. des Standardregressionsmodells RICHTIG?,y hat eine Wahrscheinlichkeitsverteilung,x hat eine Wahrscheinlichkeitsverteilung,"Es wird angenommen, dass der Störterm mit x korreliert ist",Für ein adäquates Modell wird das Residuum (u-Hut) für alle Stichprobenpunkte null sein,A,True,0.3336716890335083,0.23778903484344482,0.1634906381368637,0.2568529546260834
+"Betrachten Sie das folgende Modell für $y_t$:
+
+$y_t = \mu + \lambda t + u_t$
+
+Welches der folgenden beschreibt am genauesten den Prozess für $y_t$?",Ein Prozess mit Einheitswurzel,Ein stationärer Prozess,Ein deterministischer Trendprozess,Ein Random Walk mit Anstieg,C,False,0.31427496671676636,0.26716873049736023,0.14166942238807678,0.2718729078769684
+Welche der folgenden Aussagen ist korrekt in Bezug auf Logit- und Probit-Modelle?,"Sie verwenden eine andere Methode zur Transformation des Modells, damit die Wahrscheinlichkeiten zwischen null und eins liegen.","Das Logit-Modell kann dazu führen, dass zu viele Beobachtungen genau bei null oder genau bei eins liegen.","Für das Logit-Modell ist die marginale Auswirkung einer Veränderung einer der erklärungstheoretischen Variablen einfach die Schätzung des Parameters, der dieser Variable zugeordnet ist, während dies für das Probit-Modell nicht der Fall ist.",Das Probit-Modell basiert auf einer kumulativen logistischen Funktion.,A,True,0.3566737174987793,0.305981308221817,0.1359584927558899,0.19821539521217346
+"Was ist der wichtigste Nachteil des diagonalen VECH-Ansatzes zum Aufbau multivariater GARCH-Modelle, der durch die BEKK-Formulierung überwunden wird?",Das diagonale VECH-Modell ist schwer intuitiv zu interpretieren,Das diagonale VECH-Modell enthält zu viele Parameter,Das diagonale VECH-Modell gewährleistet keine positiv-definite Varianz-Kovarianz-Matrix,"Das BEKK-Modell reduziert das Problem der Dimensionalität, das auftritt, wenn eine Reihe von Serien gemeinsam modelliert werden.",C,False,0.24141019582748413,0.2773510217666626,0.19039544463157654,0.28761714696884155
+"Wenn eine relevante Variable aus einer Regressionsgleichung weggelassen wird, sind die Konsequenzen folgende:
+
+i) Die Standardfehler würden voreingenommen sein.
+
+
+ii) Wenn die ausgeschlossene Variable unkorreliert mit allen eingeschlossenen Variablen ist, werden alle Steigungskoeffizienten inkonsistent sein.
+
+
+iii) Wenn die ausgeschlossene Variable unkorreliert mit allen eingeschlossenen Variablen ist, wird der Intercept-Koeffizient inkonsistent sein.
+
+
+iv) Wenn die ausgeschlossene Variable unkorreliert mit allen eingeschlossenen Variablen ist, werden alle Steigungskoeffizienten und Interzeptkoeffizienten konsistent und unvoreingenommen, aber ineffizient sein.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.17600490152835846,0.2546613812446594,0.19018076360225677,0.3538517355918884
+"Welche der folgenden sind alternative Bezeichnungen für die unabhängige Variable (in der Regel mit x bezeichnet) bei der linearen Regressionsanalyse?
+
+(i) Der Regressor
+
+(ii) Der Regressand
+
+(iii) Die kausale Variable
+
+(iv) Die Effektvariable",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",B,True,0.18413017690181732,0.3290461301803589,0.15490181744098663,0.3073957860469818
+"Betrachten Sie den OLS-Schätzer für den Standardfehler des Steigungsparameters. Welche der folgenden Aussage(n) ist (sind) wahr?
+
+(i) Der Standardfehler wird positiv mit der Residualvarianz korreliert sein.
+
+(ii) Der Standardfehler wird negativ mit der Streuung der Beobachtungen auf der explanatorischen Variable um ihren Mittelwert korreliert sein.
+
+(iii) Der Standardfehler wird negativ mit der Stichprobengröße korreliert sein.
+
+(iv) Der Standardfehler liefert ein Maß für die Präzision der Koeffizientschätzung.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",D,True,0.16377364099025726,0.2501697540283203,0.18397662043571472,0.3693082928657532
+"Was bedeutet der Begriff ""Heteroskedastizität""?",Die Varianz der Fehler ist nicht konstant,Die Varianz der abhängigen Variablen ist nicht konstant,Die Fehler sind nicht linear voneinander unabhängig,Die Fehler haben einen nicht-nullen Mittelwert,A,True,0.33629828691482544,0.2721136808395386,0.1416008323431015,0.2471110224723816
+"Wenn eine Durbin-Watson-Statistik einen Wert nahe null annimmt, was wird dann der Wert des Autokorrelationskoeffizienten erster Ordnung sein?",Nahe bei null,Nahe bei plus eins,Nahe bei minus eins,Nahe bei entweder minus eins oder plus eins,C,False,0.18965831398963928,0.31355729699134827,0.18784315884113312,0.3045862317085266
+Unter der Nullhypothese eines Bera-Jarque-Tests hat die Verteilung,Null Schiefe und null Exzess,Null Schiefe und einen Exzess von drei,Eine Schiefe von eins und null Exzess,Eine Schiefe von eins und einen Exzess von drei.,B,False,0.3083043694496155,0.27602145075798035,0.12810994684696198,0.2814493477344513
+"Wenn gesagt wird, dass ein Schätzer konsistent ist, bedeutet dies, dass",im Durchschnitt die geschätzten Koeffizientenwerte den wahren Werten entsprechen werden,der OLS-Schätzer unverzerrt ist und kein anderer unverzerrter Schätzer eine kleinere Varianz aufweist,die Schätzungen als Stichprobengröße zunimmt auf die wahren Werte konvergieren werden,die Koeffizientenschätzungen für kleine und große Stichproben so nah wie möglich an ihren wahren Werten liegen werden.,C,False,0.2728986442089081,0.306751549243927,0.18612058460712433,0.23041421175003052
+Welches der folgenden Merkmale ist typisch für Zeitreihen von Finanzanlage-Renditen?,Ihre Verteilungen sind dünn-schwänzig.,Sie sind nicht schwach stationär.,Sie sind stark autokorreliert.,Sie haben keinen Trend.,D,False,0.31967905163764954,0.2638661861419678,0.13793827593326569,0.27458107471466064
+"Welche der folgenden Annahmen sind erforderlich, um die Konsistenz, Unverzerrtheit und Effizienz des OLS-Schätzers zu zeigen?
+
+i) $E(u_t) = 0$
+
+
+ii) $\text{Var}(u_t) = \sigma^2$
+
+
+iii) $\text{Cov}(u_t, u_{t-j}) = 0 \forall j$
+
+
+iv) $u_t \sim N(0, \sigma^2)$",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.1660991758108139,0.2757112681865692,0.13609756529331207,0.39939847588539124
+Was ist einer der Nachteile des Fixed-Effects-Ansatzes zur Schätzung eines Panel-Modells?,Das Modell ist wahrscheinlich technisch schwer zu schätzen,"Der Ansatz kann ungültig sein, wenn der zusammengesetzte Fehlerterm mit einer oder mehreren erklärenden Variablen korreliert","Die Anzahl der zu schätzenden Parameter kann groß sein, was zu einem Verlust von Freiheitsgraden führt",Der Fixed-Effects-Ansatz kann nur die querschnittliche Heterogenität und nicht die zeitliche Variation in der abhängigen Variable einfangen.,C,False,0.26428261399269104,0.29958683252334595,0.15890011191368103,0.2739793360233307
+"Betrachten Sie eine identische Situation wie in Frage 21, mit der Ausnahme, dass jetzt eine zweiseitige Alternative verwendet wird. Was wäre jetzt die geeignete Schlussfolgerung?",H0 wird abgelehnt,H0 wird nicht abgelehnt,H1 wird abgelehnt,"Es liegen nicht genügend Informationen in der Frage vor, um eine Schlussfolgerung zu treffen.",A,False,0.18931081891059875,0.32734501361846924,0.18641988933086395,0.2939971089363098
+Wie lässt sich der Preis eines Hauses am besten beschreiben?,Diskret,Kardinal,Ordinal,Nominal,B,True,0.21013198792934418,0.29305389523506165,0.25762760639190674,0.23671332001686096
+"Wenn ein Johansen-""Trace""-Test für die Nullhypothese von 2 kointegrierenden Vektoren auf ein System mit 4 Variablen angewendet wird, welche Eigenwerte würden bei dem Test verwendet?",Alle davon,Die größten 2,Die kleinsten 2,Die zweitgrößten,C,False,0.2154616266489029,0.3414156138896942,0.20343197882175446,0.23490920662879944
+"Welche der folgenden Aussagen trifft auf die Variantenzerlegungsanalyse von VARs zu?
+
+i) Variantenzerlegungen messen die Auswirkungen eines Einheitsschocks auf jede Variable des VAR-Modells.
+
+ii) Variantenzerlegungen können als Messung des Anteils der Prognosefehlervarianz angesehen werden, der auf jede Variable zurückzuführen ist.
+
+iii) Die Reihenfolge der Variablen ist wichtig für die Berechnung der Impulsantworten, nicht aber der Variantenzerlegungen.
+
+iv) Es ist üblich, dass der Großteil der Prognosefehlervarianz für eine bestimmte Variable auf Schocks dieser Variable zurückzuführen ist.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.1426970511674881,0.29112863540649414,0.18207977712154388,0.3169268071651459
+"Angenommen, wir haben ein GARCH-Modell für tägliche Eigenkapitalrenditen geschätzt und möchten eine 10-Tage-Prognose für die Volatilität (gemessen durch die Standardabweichung der Renditen) erstellen, um sie in einem Value-at-Risk-Modell zu verwenden. Wie könnte eine solche Vorhersage am zuverlässigsten berechnet werden?","Erstellen Sie 1-, 2-, 3-,..., 10-Schritt voraus bedingte Varianzprognosen und addieren Sie sie","Erstellen Sie 1-, 2-, 3-,..., 10-Schritt voraus bedingte Varianzprognosen, addieren Sie sie und ziehen Sie die Wurzel","Erstellen Sie 1-, 2-, 3-,..., 10-Schritt voraus bedingte Varianzprognosen, ziehen Sie die Wurzeln und addieren Sie sie","Erstellen Sie eine bedingte Varianzprognose für einen Schritt voraus, ziehen Sie die Wurzel und multiplizieren Sie sie mit der Wurzel von 10",B,False,0.16581721603870392,0.229021817445755,0.2876700460910797,0.3153434991836548
+"Angenommen, der Wert von $R^2$ für ein geschätztes Regressionsmodell ist exakt Null. Welche der folgenden Aussagen sind wahr?
+
+i) Alle Koeffizientenschätzungen auf den Steigungen werden Null sein
+
+ii) Die Anpassungslinie wird horizontal bezüglich aller erklärenden Variablen sein.
+
+iii) Die Regressionsgerade hat keine der Variabilität von y um ihren Mittelwert erklärt.
+
+iv) Die Schätzung des Achsenabschnitts muss Null sein.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.14771835505962372,0.2354026734828949,0.17378607392311096,0.3889099955558777
+"Ein White-Noise-Prozess hat
+
+(i) einen Null-Mittelwert
+
+(ii) eine konstante Varianz
+
+(iii) Autokovarianzen, die konstant sind
+
+(iv) Autokovarianzen, die nur bei Verzögerung null sind",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.20096778869628906,0.23994411528110504,0.1812426894903183,0.36236870288848877
+"Welche der folgenden Aussagen sind wahr in Bezug auf den Box-Jenkins-Ansatz zur diagnostischen Prüfung von ARMA-Modellen??
+
+(i) Die Tests zeigen, ob das identifizierte Modell entweder zu groß oder zu klein ist
+
+(ii) Die Tests beinhalten die Überprüfung der Modellrestwerte auf Autokorrelation, Heteroskedastizität und Nichtnormalität
+
+(iii) Wenn das Modell, das in der Identifikationsphase vorgeschlagen wurde, angemessen ist, sollten die acf und pacf für die Restwerte keine zusätzliche Struktur aufweisen
+
+(iv) Wenn das Modell, das in der Identifikationsphase vorgeschlagen wurde, angemessen ist, werden die Koeffizienten der zusätzlichen Variablen im Overfitting-Ansatz statistisch insignifikant sein.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.17039470374584198,0.28238925337791443,0.167052760720253,0.34003251791000366
+Was wäre eine plausible Antwort auf die Feststellung einer verbleibenden Nichtnormalität?,Verwenden Sie eine logarithmische Funktionsform anstelle einer linearen.,Fügen Sie Verzögerungen der Variablen auf der rechten Seite des Regressionsmodells hinzu.,Schätzen Sie das Modell in einer erstunterschiedenen Form.,Entfernen Sie alle großen Ausreißer aus den Daten.,D,False,0.36281993985176086,0.256233274936676,0.15124383568763733,0.22353540360927582
+Das Fixed-Effects-Panel-Modell wird manchmal auch als,scheinbar nicht zusammenhängendes Regressionsmodell bezeichnet,der Ansatz der kleinsten Quadrate mit Dummy-Variablen,das Random-Effects-Modell,Heteroskedastizität und Autokorrelation konsistent,B,True,0.2569916248321533,0.287590891122818,0.204217791557312,0.24467462301254272
+Welche(s) der folgenden Aussagen ist/sind BEZÜGLICH der OLS-Schätzung wahr?,OLS minimiert die Summe der vertikalen Abstände von den Punkten zur Linie.,OLS minimiert die Summe der Quadrate der vertikalen Abstände von den Punkten zur Linie.,OLS minimiert die Summe der horizontalen Abstände von den Punkten zur Linie.,OLS minimiert die Summe der Quadrate der horizontalen Abstände von den Punkten zur Linie.,B,False,0.3061680495738983,0.2786288261413574,0.11343342065811157,0.2926461696624756
+"Wenn die Standardwerkzeuge für Zeitreihenanalyse, wie die Schätzungen der acf, pacf und spektralen Analyse, keinen Hinweis auf eine Struktur in den Daten finden, impliziert dies, dass die Daten welcher der folgenden Optionen entsprechen?",Normalverteilt,Unkorreliert,Unabhängig,Schwerfällig (fat-tailed),B,False,0.17026926577091217,0.20158632099628448,0.16143076121807098,0.4626200497150421
+"Wenn von zwei Variablen $x_t$ und $y_t$ gesagt wird, dass sie kointegriert sind, welche der folgenden Aussagen sind wahr?
+
+i) $x_t$ und $y_t$ müssen beide stationär sein
+
+
+ii) Nur eine lineare Kombination von $x_t$ und $y_t$ wird stationär sein
+
+
+iii) Die kointegrierende Gleichung für $x_t$ und $y_t$ beschreibt die kurzfristige Beziehung between the two series
+
+iv) Die Residuen einer Regression von $y_t$ auf $x_t$ müssen stationär sein",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",A,False,0.16096314787864685,0.24725838005542755,0.1760992705821991,0.3866891860961914
+"Was für eine Art von Variable wäre am genauesten als abhängige Variable zu beschreiben, deren Werte außerhalb eines bestimmten Bereichs nicht beobachtbar sind, während die entsprechenden Werte der unabhängigen Variablen noch verfügbar sind?",Zensiert,Abgeschnitten,Multinomiale Variable,Diskrete Wahl,A,False,0.18949709832668304,0.28644198179244995,0.19903987646102905,0.32305511832237244
+Für was wird ein Hausman-Test verwendet?,"Zur Bestimmung, ob eine Gleichung, die Teil eines simultanen Systems ist, identifiziert ist.","Zur Bestimmung, ob ein simultanes Modell für eine bestimmte Variable benötigt wird.","Zur Bestimmung, ob 2SLS oder ILS optimal sind.","Zur Bestimmung, ob die Strukturgleichungen durch Substitution aus den reduzierten Formen erhalten werden können.",B,False,0.340048611164093,0.2550356090068817,0.17127148807048798,0.23066051304340363
+"Unter der Matrixdarstellung des klassischen linearen Regressionsmodells, $y = X \beta + u$, welche Dimensionen hat $u$?",T x k,T x 1,k x 1,1 x 1,B,True,0.19996798038482666,0.29885751008987427,0.21261972188949585,0.2856356203556061
+"Wie viele Parameter müssen insgesamt für alle Gleichungen einer standardmäßigen, uneingeschränkten, dreivariaten VAR(4) geschätzt werden, wobei die Schnittpunkte ignoriert werden?",12,4,3,36,D,True,0.08354224264621735,0.32231405377388,0.2303171455860138,0.3621331453323364
+"Ein Forscher überprüft die strukturelle Stabilität im folgenden Regressionsmodell:
+
+$y_t = \beta_1 + \beta_2 x_{2t} + \beta_3 x_{3t} + u_t$
+
+Die Gesamtstichprobe von 200 Beobachtungen wird genau in der Mitte aufgeteilt, um die Teilstichproben-Regressionen durchzuführen. Was wäre die nicht eingeschränkte Summe der Quadratsummen der Regression? ",Die RSS für die ganze Stichprobe,Die RSS für die erste Teilstichprobe,Die RSS für die zweite Teilstichprobe,Die Summe der RSS für die erste und zweite Teilstichprobe,D,True,0.2028275579214096,0.2113264799118042,0.23415367305278778,0.34815341234207153
+"Angenommen, wir möchten die Nullhypothese testen, dass ein GARCH(2,2)-Modell auf einen Prozess mit konstanter bedingter Varianz eingeschränkt werden kann, indem ein Ansatz mit dem Likelihood-Quotienten-Test verwendet wird. Welche der folgenden Aussagen sind wahr?",Die Teststatistik folgt unter der Nullhypothese einer Chi-Quadrat-Verteilung mit 2 Freiheitsgraden.,Der Wert der Log-Likelihood-Funktion wird fast immer größer für das eingeschränkte Modell als für das uneingeschränkte Modell.,"Wenn die relevanten Werte der Log-Likelihood-Funktionen -112,3 und -118,4 betragen, dann hat die Teststatistik den Wert 12,2.",Der Likelihood-Quotienten-Test vergleicht die Steigungen der Log-Likelihood-Funktion an der maximalen und an der eingeschränkten Parameterstelle.,C,False,0.31416699290275574,0.24291162192821503,0.1654631495475769,0.27305349707603455
+Welche der folgenden Maßnahmen ist KEINE plausible Lösung für eine nahe Multikollinearität?,Verwenden der Hauptkomponentenanalyse,Lassen Sie eine der kollinearen Variablen weg.,Verwenden einer längeren Datenreihe,Nehmen Sie den Logarithmus jeder Variable,D,True,0.29853153228759766,0.2243061065673828,0.16868558526039124,0.3048948645591736
+"Betrachten Sie den folgenden AR(2) Prozess:
+
+yt = 1.5 yt-1 - 0.5 yt-2 + ut
+
+Dies ist ein",stationärer Prozess,Prozess mit Einheitswurzel,explosiver Prozess,stationärer und Prozess mit Einheitswurzel,B,False,0.3339642584323883,0.25974956154823303,0.16396798193454742,0.23672989010810852
+Welcher der folgenden Tests kann bis zur dritten Ordnung zur Überprüfung der Autokorrelation verwendet werden?,Der Durbin-Watson-Test,Whites Test,Der RESET-Test,Der Breusch-Godfrey-Test,D,False,0.22136013209819794,0.33088797330856323,0.19883395731449127,0.24556930363178253
+Der Rest von einem Standard-Regression-Modell wird definiert als,"Der Unterschied zwischen dem tatsächlichen Wert, y, und dem Mittelwert, y-Bindestrich","Der Unterschied zwischen dem geschätzten Wert, y-Hut, und dem Mittelwert, y-Bindestrich","Der Unterschied zwischen dem tatsächlichen Wert, y, und dem geschätzten Wert, y-Hut","Das Quadrat des Unterschieds zwischen dem geschätzten Wert, y-Hut, und dem Mittelwert, y-Bindestrich",C,False,0.31936565041542053,0.31455889344215393,0.13010025024414062,0.23067191243171692
+"Wenn OLS separat auf jede Gleichung angewendet wird, die Teil eines simultanen Systems ist, werden die resultierenden Schätzungen",unverzerrt und konsistent sein,"verzerrt, aber konsistent sein",verzerrt und inkonsistent sein,"Es ist unmöglich, OLS auf Gleichungen anzuwenden, die Teil eines simultanen Systems sind",C,False,0.25279518961906433,0.27511826157569885,0.1633579283952713,0.30549156665802
+Welches der folgenden Vorgehensweisen stellt KEIN Beispiel für die falsche Spezifikation der Funktionsform dar?,"Verwendung einer linearen Spezifikation, wenn y als Funktion der Quadrate von x skaliert wird","Verwendung einer linearen Spezifikation, wenn ein doppelt-logarithmisches Modell geeigneter wäre","Modellierung von y als Funktion von x, wenn es tatsächlich als Funktion von 1/x skaliert",Ausschluss einer relevanten Variablen aus einem linearen Regressionsmodell,D,False,0.3080689013004303,0.2789478600025177,0.1547611653804779,0.25451934337615967
+"Angenommen, wir möchten die Faktoren bewerten, die die Wahrscheinlichkeit beeinflussen, dass ein Investor einen Aktienfonds anstelle eines Anleihefonds oder einer Bargeldinvestition wählt. Welche Art von Modell wäre am besten geeignet?",Ein Logit-Modell,Ein Multinomial-Logit-Modell,Ein Tobit-Modell,Ein geordnetes Logit-Modell,B,True,0.20064164698123932,0.3352126181125641,0.23749785125255585,0.22403478622436523
+"Was wird bei einer Monte-Carlo-Studie wahr sein, wenn nur wenige Replikationen verwendet werden?
+
+i) Die Statistik von Interesse kann unpräzise geschätzt werden
+
+
+ii) Die Ergebnisse können durch unrepräsentative Kombinationen von zufälligen Ziehungen beeinflusst werden
+
+
+iii) Die Standardfehler auf den geschätzten Größen können inakzeptabel groß sein
+
+
+iv) Techniken zur Varianzreduzierung können verwendet werden, um die Standardfehler zu reduzieren",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iv) nur","(i), (ii), (iii) und (iv)",D,True,0.1569463610649109,0.249915212392807,0.21006110310554504,0.32996296882629395
+Was ist ein Nachteil des random effects Ansatzes bei der Schätzung eines Panel-Modells?,"Der Ansatz kann ungültig sein, wenn der Gesamtfehlerterm mit einer oder mehreren erklärenden Variablen korreliert ist.","Die Anzahl der zu schätzenden Parameter kann groß sein, was zu einem Verlust von Freiheitsgraden führt.",Der random effects Ansatz kann nur Querschnittsheterogenität und nicht zeitliche Variationen in der abhängigen Variable erfassen.,Alle Optionen (a) bis (c) sind potenzielle Nachteile des random effects Ansatzes.,A,False,0.17482048273086548,0.34861230850219727,0.1854834407567978,0.2562888562679291
+"Welches der folgenden Faktoren kann zu auto-korrelierten Residuen führen?
+
+i) Verzögerung der Reaktion der abhängigen Variable auf Änderungen der Werte von unabhängigen Variablen
+
+ii) Überreaktionen der abhängigen Variable auf Änderungen der unabhängigen Variablen
+
+iii) Auslassung relevanter erklärungsnotweniger Variablen, die auto-korreliert sind
+
+iv) Ausreißer in den Daten",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.1879115253686905,0.25371626019477844,0.14756351709365845,0.31764084100723267
+"Welche der folgenden Aussagen treffen auf acf und pacf zu?
+
+(i) Die acf und pacf sind in der Praxis oft schwer zu interpretieren.
+
+(ii) Die acf und pacf können bei einigen Datensätzen schwer zu berechnen sein.
+
+(iii) Informationskriterien stellen einen alternativen Ansatz zur Bestimmung der Modellreihenfolge dar.
+
+(iv) Wenn sie korrekt angewendet werden, liefern die acf und pacf immer eindeutige Modellauswahlen.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.1817649006843567,0.29890498518943787,0.14536242187023163,0.30173584818840027
+"Welche der folgenden Bedingungen sind notwendig, damit eine Serie als schwach stationär eingestuft werden kann?
+
+(i) Es muss ein konstanter Mittelwert haben.
+
+(ii) Es muss eine konstante Varianz haben.
+
+(iii) Es muss konstante Autokovarianzen für gegebene Verzögerungen haben.
+
+(iv) Es muss eine konstante Wahrscheinlichkeitsverteilung haben.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.1747920960187912,0.26846951246261597,0.17785650491714478,0.3561972379684448
+"Betrachten Sie die folgende Gleichung und bestimmen Sie die Klasse des Modells, das sie am besten darstellt
+
+$y_{it} = \alpha + \beta_{it} + \mu_i + \nu_{it}$",Ein Modell mit festen Entity-Effekten,Ein Modell mit festen Zeit-Effekten,Ein Modell mit zufälligen Effekten,Ein reines Zeitreihenmodell,A,False,0.2204323709011078,0.30677759647369385,0.1860944926738739,0.2828243672847748
+"Bitte beachten Sie, dass statistische Tabellen nicht notwendig sind, um diese Frage zu beantworten. Für eine Stichprobe von 1000 Beobachtungen haben die Dickey-Fuller-Teststatistik-Werte folgende Eigenschaften:",Mehr negativ als (d.h. größer im absoluten Wert als) diejenigen im linken Schwanz einer Normalverteilung,Weniger negativ als (d.h. kleiner im absoluten Wert als) diejenigen im linken Schwanz einer Normalverteilung,Werden aus einer analytischen Formel für die Dichte der Dickey-Fuller-Verteilung berechnet,Mehr negativ (d.h. größer im absoluten Wert) für einen Test mit einer Größe von 10% als für einen Test mit einer Größe von 5%.,A,False,0.2849540710449219,0.21586067974567413,0.18272016942501068,0.30998802185058594
+"Angenommen, es wird ein Hypothesentest mit einem Signifikanzniveau von 5% durchgeführt. Welche der folgenden Aussagen sind korrekt?
+
+(i) Das Signifikanzniveau entspricht der Testgröße.
+
+(ii) Das Signifikanzniveau entspricht der Teststärke.
+
+(iii) 2,5 % der Gesamtverteilung wird in jeder Ablehnungsregion des Schwanzes für einen zweiseitigen Test sein.
+
+(iv) 5% der Gesamtverteilung wird in jeder Ablehnungsregion des Schwanzes bei einem zweiseitigen Test sein.",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",B,False,0.14290988445281982,0.27502769231796265,0.14953365921974182,0.4135558307170868
+Welche der folgenden Kritikpunkte an dem Dickey-Fuller / Engle-Granger Ansatz zur Bewältigung kointegrierter Variablen wird durch das Engle-Yoo (EY) Verfahren überwunden?,"Im Kontext kleiner Stichproben besteht die Gefahr, dass Dickey-Fuller-Tests den Schluss ziehen, dass eine Einheitswurzel in einer Reihe vorhanden ist, wenn dies nicht der Fall ist.","Der Engle-Granger-Ansatz kann nur bis zu einer kointegrierenden Beziehung erkennen, obwohl es mehr als eine geben könnte.",Die Variablen werden asymmetrisch in den kointegrierenden Tests behandelt.,"Es ist nicht möglich, Tests zur kointegrierenden Beziehung durchzuführen.",D,False,0.3249538838863373,0.29028400778770447,0.13864368200302124,0.24194948375225067
+"Betrachten Sie eine Reihe, die einer MA(1) mit Nullmittelwert und einem gleitenden Durchschnittskoeffizienten von 0,4 folgt. Was ist der Wert der Autokovarianz bei Verzögerung 1?","0,4",1,"0,34","Es ist nicht möglich, den Wert der Autokovarianzen zu bestimmen, ohne die Störungsvarianz zu kennen.",D,True,0.2572569251060486,0.23743687570095062,0.22768716514110565,0.2706855237483978
+"Welche der folgenden Schätzungsmethoden sind für die Schätzung von überidentifizierten Systemen von gleichzeitigen Gleichungen verfügbar?
+
+i) OLS
+
+ii) ILS
+
+iii) 2SLS
+
+iv) IV",(iii) nur,(iii) und (iv) nur,"(ii), (iii) und (iv) nur","(i), (ii), (iii) und (iv)",B,False,0.152906596660614,0.28425994515419006,0.1970040500164032,0.35091981291770935
+Welche der folgenden Aussagen beschreibt am besten einen Typ-II-Fehler?,"Es ist die Wahrscheinlichkeit, die Nullhypothese fälschlicherweise abzulehnen.",Es entspricht der Teststärke.,Es entspricht der Testgröße.,"Es ist die Wahrscheinlichkeit, eine Nullhypothese abzulehnen, die falsch war.",D,True,0.29027026891708374,0.2579566538333893,0.12657530605793,0.3208540678024292
+Welcher der folgenden Intervalle wäre am geeignetsten als 95% (zweiseitiges) Konfidenzintervall für den Achsenabschnitt des in Frage 21 gegebenen Modells?,"(-4,79,2,19)","(-4,16,4,16)","(-1,98,1,98)","(-5,46,2,86)",D,False,0.246770977973938,0.3268629312515259,0.2234686017036438,0.20059658586978912
+"Welche der folgenden Aussagen trifft auf einen stationären Prozess zu?
+
+i) Es kreuzt oft seinen Mittelwert
+
+
+ii) Es hat eine konstante mittlere und Varianz
+
+
+iii) Es enthält keine Trendkomponente
+
+
+iv) Es wird in erster Unterschiedsform stationär sein",Nur (ii) und (iv),Nur (i) und (iii),"Nur (i), (ii) und (iii)","(i), (ii), (iii) und (iv)",D,True,0.17039570212364197,0.23215730488300323,0.16110661625862122,0.38492095470428467
+"Betrachten Sie erneut das VAR-Modell der Gleichung 16. Welche der folgenden Bedingungen muss erfüllt sein, um sagen zu können, dass eine bidirektionale Rückkopplung vorliegt?",Die Koeffizienten b und d sind signifikant und die Koeffizienten a und c sind nicht signifikant,Die Koeffizienten a und c sind signifikant und die Koeffizienten b und d sind nicht signifikant,Die Koeffizienten a und c sind signifikant,Die Koeffizienten b und d sind signifikant,D,False,0.2905353605747223,0.3273162841796875,0.1625896394252777,0.2156980186700821
+"Betrachten Sie die folgenden Beispielautokorrelationsschätzungen, die unter Verwendung von 250 Datenpunkten erhalten wurden:
+
+1) Verzögerung 1 2 3
+
+2) Koeffizient 0,2 -0,15 -0,1
+
+3) Wenn die Koeffizienten ungefähr normalverteilt sind, welche der Koeffizienten sind auf dem 5%-Niveau statistisch signifikant?",Nur 1,1 und 2,"1, 2 und 3","Es ist nicht möglich, die statistische Signifikanz zu bestimmen da keine Standardfehler angegeben wurden",B,True,0.21230767667293549,0.28012752532958984,0.21298708021640778,0.2754554748535156
+Was wird durch Betrachtung einer Anpassungsgüte-Statistik untersucht?,Wie gut die Populationsregressionsfunktion zu den Daten passt,Wie gut die Stichprobenregressionsfunktion zur Populationsregressionsfunktion passt,Wie gut die Stichprobenregressionsfunktion zu den Daten passt,Wie gut die Populationsregressionsfunktion zur Stichprobenregressionsfunktion passt.,C,False,0.28013479709625244,0.3138599693775177,0.1685742437839508,0.23396004736423492
+"Welche der folgenden Aussagen sind korrekt bezüglich der Verwendung von Gegensätzlichen Variates als Teil eines Monte Carlo Experiments?
+
+i) Gegensätzliche Variates funktionieren durch Reduzierung der Anzahl von Replikationen, die zur Abdeckung des gesamten Wahrscheinlichkeitsraums erforderlich sind 
+
+ii) Gegensätzliche Variates erfordern die Verwendung einer ähnlichen Variable wie in der Simulation, deren Eigenschaften jedoch bekannt sind
+
+iii) Gegensätzliche Variates erfordern die Verwendung des Negativs jedes zufälligen Ziehens und die Wiederholung des Experiments unter Verwendung dieser Werte als Ziehungen
+
+iv) Gegensätzliche Variates erfordern das Eingeben des Kehrwerts jedes der zufälligen Ziehungen und die Wiederholung des Experiments unter Verwendung dieser Werte als Ziehungen",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii), und (iv) nur","(i), (ii), (iii), und (iv)",B,False,0.17037592828273773,0.2445163130760193,0.1721562296152115,0.30578097701072693
+Welche der folgenden Aussagen ist wahr in Bezug auf alternative Genauigkeitsmaße für Prognosen?,Die mittlere quadratische Abweichung korreliert in der Regel stark mit der Rentabilität von Handelsregeln.,Der mittlere absolute Fehler liefert eine quadratische Verlustfunktion.,Der mittlere absolute Prozentfehler ist ein nützliches Maß zur Bewertung von Asset-Return-Prognosen.,Die mittlere quadratische Abweichung bestraft große Prognosefehler unverhältnismäßig stärker als kleine Prognosefehler.,D,False,0.3479572534561157,0.2702161967754364,0.14233636856079102,0.23538893461227417
+"Welche der folgenden Kritikpunkte an Standard (""plain vanilla"") GARCH-Modellen können durch EGARCH-Modelle überwunden werden?
+
+i) Geschätzte Koeffizientenwerte von GARCH-Modellen können negativ sein
+
+ii) GARCH-Modelle können Leverage-Effekte nicht berücksichtigen
+
+iii) Die Reaktionsfähigkeit der zukünftigen Volatilität auf positive und negative Schocks ist unter einer GARCH-Formulierung symmetrisch
+
+iv) GARCH-Modelle können kein Feedback von der Volatilität auf die Renditen zulassen",(ii) und (iv) nur,(i) und (iii) nur,"(i), (ii) und (iii) nur","(i), (ii), (iii) und (iv)",C,False,0.18224835395812988,0.2573513090610504,0.163294717669487,0.36337581276893616
+"Angenommen, es wurden 100 separate Firmen getestet, um zu bestimmen, wie viele von ihnen aufgrund einer Jensen-Regression den Markt schlagen. Es stellte sich heraus, dass 3 Fondsmanager das signifikant schaffen. Deutet dies auf eine offenkundige Ineffizienz des Aktienmarktes hin?",Ja,Nein,"Um diese Frage zu beantworten, müsste jeder Fondsmanager, der am Markt handelt, getestet werden.","In der Fragestellung ist nicht genügend Information gegeben, um eine Schlussfolgerung über die Effizienz des Marktes zu ziehen.",B,True,0.1978684365749359,0.3381634056568146,0.22499272227287292,0.23287490010261536
+"Welche der folgenden Vorteile hat die Verwendung von Panel-Daten gegenüber reinen Querschnitts- oder reinen Zeitreihenmodellen?
+
+(i) Die Verwendung von Panel-Daten kann die Anzahl der Freiheitsgrade und damit die Teststärke erhöhen
+
+(ii) Die Verwendung von Panel-Daten ermöglicht es dem Durchschnittswert der abhängigen Variable, querschnittlich oder im Laufe der Zeit oder beides zu variieren
+
+(iii) Die Verwendung von Panel-Daten ermöglicht es dem Forscher, die geschätzte Beziehung zwischen den unabhängigen und abhängigen Variablen entweder querschnittlich oder im Laufe der Zeit oder beides zu variieren.",nur (i),nur (i) und (ii),nur (ii),"(i), (ii) und (iii)",B,False,0.21561215817928314,0.2757037878036499,0.17987054586410522,0.3023650646209717
+"Wenn der Engle-Granger-Test auf den Residuen einer potenziell kointegrierten Regression angewendet wird, was wäre die Interpretation der Nullhypothese?",Die Variablen sind kointegriert,Die Variablen sind nicht kointegriert,Beide Variablen sind stationär,Beide Variablen sind nicht-stationär,B,True,0.27706605195999146,0.2927494943141937,0.17918814718723297,0.248032808303833
+"Welche der folgenden Aussagen sind bezüglich der Autokorrelationsfunktion (acf) und der partiellen Autokorrelationsfunktion (pacf) korrekt?
+
+i) Die acf und pacf sind bei Verzögerung eins unabhängig vom Modell identisch
+
+ii) Die pacf für ein MA(q)-Modell wird im Allgemeinen über Verzögerung q hinaus nicht null sein.
+
+iii) Die pacf für ein AR(p)-Modell wird über Verzögerung p hinaus null sein.
+
+iv) Die acf und pacf sind bei Verzögerung zwei für ein MA(1)-Modell gleich.",nur (ii) und (iv),nur (i) und (iii),"nur (i), (ii) und (iii)","(i), (ii), (iii) und (iv)",C,False,0.1766541749238968,0.2799050807952881,0.17795786261558533,0.3323321044445038

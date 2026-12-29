@@ -1,0 +1,10 @@
+Välj den bästa översättningen till predikatlogik: Inga människor kör på Mars.,~Pd,(∀x)(Px ∨ ~Dx),(∀x)(Px ⊃ ~Dx),~Dp,C
+Välj den bästa översättningen till predikatlogik.George lånar Hector's gräsklippare. (g: George; h: Hector; l: Hector's gräsklippare; Bxyx: x lånar y från z),Blgh,Bhlg,Bglh,Bghl,C
+"Välj den bästa engelska tolkningen av de angivna argumenten i predikatlogik.
+Dm
+(∀x)(Wx ⊃ ~Dx)
+(∀x)Wx ∨ Ag	/ (∃x)Ax",Marina är en dansare. Vissa svaga är inte dansare. Antingen är allt en svagling eller spelar Georgia volleyboll. Så något spelar volleyboll.,Marina är en dansare. Inga svaga är dansare. Allt är antingen en svagling eller spelar volleyboll. Så något spelar volleyboll.,Marina är en dansare. Vissa svaga är inte dansare. Allt är antingen en svagling eller spelar volleyboll. Så något spelar volleyboll.,Marina är en dansare. Inga svaga är dansare. Antingen är allt en svagling eller spelar Georgia volleyboll. Så något spelar volleyboll.,D
+"Konstruera en komplett sanningstabell för följande par av påståenden. Använd sedan sanningstabellerna för att bestämma om uttalandena är logiskt ekvivalenta eller motsägelsefulla. Om inte, bestäm om de är konsekventa eller inkonsekventa. Motivera dina svar.
+E ⊃ (F · E) och ~E · F",Logiskt ekvivalenta,Motsägelsefulla,"Varken logiskt ekvivalenta eller motsägelsefulla, men konsekventa",Inkonsekventa,C
+"Vilken av de givna formlerna av PL är den bästa symboliseringen av följande mening?
+Sköldpaddor lever länge och är lyckliga varelser, såvida de inte är skadade.",(L • H) ≡ I,(L • H) ∨ I,L • (H ∨ I),L • (H ⊃ R),B

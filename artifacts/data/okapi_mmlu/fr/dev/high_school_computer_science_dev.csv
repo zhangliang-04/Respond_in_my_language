@@ -1,0 +1,38 @@
+Quel est l'exemple suivant de l'utilisation d'un dispositif sur l'Internet des objets (IoT) ?,Une voiture alerte un conducteur qu'elle est sur le point de heurter un objet.,Un randonneur utilise une montre GPS pour suivre sa position.,Un réfrigérateur commande du lait auprès d'un service de livraison en ligne lorsque le lait dans le réfrigérateur est presque épuisé.,Un coureur utilise une montre avec des capteurs optiques pour surveiller son rythme cardiaque.,C
+"Quel est le résultat de ""abc"" [:: - 1] en Python 3?",Erreur,abc,cba,c,C
+"Dans le programme ci-dessous, la valeur initiale de x est de 5 et la valeur initiale de y est de 10.
+ SI (X < O)
+ {
+ AFFICHER (""Foxtrot"")
+ }
+ SINON
+ {
+ SI (X > y)
+ {
+   AFFICHER (""Hotel"")
+ }
+ SINON 
+ {
+   SI (y > O)
+   {
+   AFFICHER (""November"")
+   }
+   SINON
+   {
+   AFFICHER (""Yankee"")
+   }
+ }
+ }
+ 
+ Quel est le résultat affiché après l'exécution du programme?",Foxtrot,Hotel,November,Yankee,C
+"Une liste de nombres a n éléments, indexés de 1 à n. L'algorithme suivant vise à afficher le nombre d'éléments de la liste qui ont une valeur supérieure à 100. L'algorithme utilise les variables de comptage et de position. Les étapes 3 et 4 sont manquantes.
+ Étape 1: Définir le compteur à 0 et la position à 1.
+ Étape 2: Si la valeur de l'élément à l'index de position est supérieure à 100, augmenter la valeur du compteur de 1.
+ Étape 3: (étape manquante)
+ Étape 4: (étape manquante)
+ Étape 5: Afficher la valeur du compteur.
+ Quelle est la réponse correcte pour remplacer les étapes 3 et 4 afin que l'algorithme fonctionne comme prévu?","Étape 3: Augmenter la valeur de la position de 1.
+ Étape 4: Répéter les étapes 2 et 3 jusqu'à ce que la valeur du compteur soit supérieure à 100.","Étape 3: Augmenter la valeur de la position de 1.
+ Étape 4: Répéter les étapes 2 et 3 jusqu'à ce que la valeur de la position soit supérieure à n.","Étape 3: Répéter l'étape 2 jusqu'à ce que la valeur du compteur soit supérieure à 100.
+ Étape 4: Augmenter la valeur de la position de 1.","Étape 3: Répéter l'étape 2 jusqu'à ce que la valeur de la position soit supérieure à n.
+ Étape 4: Augmenter la valeur du compteur de 1.",D

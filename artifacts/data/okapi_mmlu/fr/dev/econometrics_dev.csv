@@ -1,0 +1,17 @@
+"Pour un processus autorégressif stationnaire, les chocs finiront par",S'éteindre finalement,Persistez indéfiniment,Croître exponentiellement,Ne jamais se produire,A
+"Considérez le modèle AR(1) suivant avec des perturbations ayant une moyenne nulle et une variance unitaire
+
+yt = 0,2 + 0,4 yt-1 + ut
+
+La moyenne (inconditionnelle) de y sera donnée par","0,2","0,4","0,5","0,33",D
+"Supposons qu'un test statistique ait associé à lui une valeur p de 0,08. Lequel des énoncés suivants est vrai ?
+
+(i) Si la taille du test était exactement de 8 %, nous serions indifférents quant à rejeter ou non l'hypothèse nulle
+
+(ii) L'hypothèse nulle serait rejetée si une taille de test de 10 % était utilisée
+
+(iii) L'hypothèse nulle ne serait pas rejetée si une taille de test de 1 % était utilisée
+
+(iv) L'hypothèse nulle serait rejetée si une taille de test de 5 % était utilisée.",(ii) et (iv) seulement,(i) et (iii) seulement,"(i), (ii), et (iii) seulement","(i), (ii), (iii), et (iv)",C
+Quelles seraient les conséquences pour l'estimateur OLS si l'hétéroscédasticité est présente dans un modèle de régression mais ignorée?,Il sera biaisé,Il sera non convergent,Il sera inefficace,"Les options (a), (b) et (c) seront toutes vraies.",C
+"Supposons maintenant qu'un chercheur souhaite utiliser des critères d'information pour déterminer la longueur de retard optimale pour un VAR. 500 observations sont disponibles pour le VAR bivarié et les valeurs du déterminant de la matrice de variance-covariance des résidus sont de 0,0336, 0,0169, 0,0084 et 0,0062 pour respectivement 1, 2, 3 et 4 retards. Quel est l'ordre de modèle optimal selon le critère d'information d'Akaike ?",1 retard,2 retards,3 retards,4 retards,C

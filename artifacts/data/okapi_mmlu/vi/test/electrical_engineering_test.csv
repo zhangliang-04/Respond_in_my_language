@@ -1,0 +1,145 @@
+Tiêu chuẩn Barkhausen cho một bộ dao động,Hệ số vòng lặp phải bằng một,Hệ số vòng lặp phải nhỏ hơn một,Pha của tín hiệu phản hồi so với tín hiệu đầu vào phải là 0° hoặc 360°,Cả A và C,D
+Phương pháp đo điện áp DC bằng bộ trở biến trở (potentiometer) chính xác hơn phương pháp đo trực tiếp bằng voltmeter vì,Nó tải mạch một cách vừa phải.,Nó tải mạch tới mức tối đa.,Nó sử dụng máy đo năng lượng giữa tâm không thay vì voltmeter.,Nó không tải mạch.,D
+Những bộ cổng logic nào được xác định là các cổng logic toàn cục?,"NOR, NAND.","XOR, NOR, NAND.","OR, NOT, AND.","NOR, NAND, XNOR.",A
+"Mạch điều khiển một pha một xung được điều khiển bằng góc kích chân có điện trở R và đối điện thế đối lực E, tải 400 sin(314 t) là điện áp nguồn. Với đối điện thế đối của tải là 200 V, khoảng kiểm soát góc kích chân là",30° đến 150°.,30° đến 180°.,60° đến 120°.,60° đến 180°.,A
+Hộp mô tả tác động của đầu vào lên hệ thống điều khiển được gọi là,Hộp dữ liệu.,Hộp logic.,Hộp quyết định.,Hộp trạng thái.,C
+Hai tấm kim loại đối xứng vô tận có mật độ điện tích bề mặt bằng nhau và cùng độ lưỡng tính. Trường điện trong khoảng cách giữa hai tấm kim loại là,giống như trường điện do một tấm tạo ra.,gấp đôi trường điện do một tấm tạo ra.,phụ thuộc vào tọa độ của điểm trường.,bằng không.,D
+Trở kháng trong mạch cuộn di động của đồng hồ công suất động cơ điện nên là,Thấp.,Rất thấp.,Cao.,Gần như bằng không.,C
+Các yêu cầu cần thiết của một dao động viên như sau,Độ ổn định độ lớn sóng,Độ ổn định tần số,Độ ổn định công suất,Cả A và B,D
+Điện áp bình thường được sử dụng trong hệ thống sưởi có hướng là,"1,5 KV.",15 KV.,33 KV.,66 KV.,A
+LC dao động được sử dụng để tạo ra một dạng sóng có tần số dao động từ,1MHz đến 500 MHz,100 KHz đến 500 MHz,1 KHz đến 1 MHz,1MHz đến 100 GHz,A
+Một chiếc điốt hoạt động phải có,Trở kháng cao khi tiến hoặc lùi,"Trở kháng thấp khi tiến, trong khi trở kháng cao khi lùi","Trở kháng cao khi tiến, trong khi trở kháng thấp khi lùi",Trở kháng thấp khi tiến hoặc lùi,B
+Tên vật liệu phát quang màu đỏ là gì?,Silicat kẽm.,Silicat canxi.,Sunfua kẽm.,Silicat magiê.,D
+Bao nhiêu bit cần để lưu trữ một chữ số BCD?,1,2,3,4,D
+Commutator trong máy phát DC được sử dụng để,thu thập dòng điện,giảm tổn thất,tăng hiệu suất,chuyển đổi dòng từ máy phát xoay chiều sang máy phát một chiều,D
+1 F lý thuyết bằng,1 ohm trở kháng,tỷ lệ của 1 V đến 1 C,tỷ lệ của 1 C đến 1 V,không có trong số này,C
+Trong bảng chân trị của cổng NAND có 3 đầu vào sẽ có bao nhiêu dòng?,3,6,8,9,C
+"Trong hệ thập phân, MSD là gì?",Chữ số đầu tiên từ trái sang phải,Chữ số đầu tiên từ phải sang trái,Chữ số ở giữa,Trung bình của tất cả các chữ số,A
+"Trong Thiết kế Logic Kỹ thuật số, GAL viết tắt của",Logic Nâng cao Chung,Mạch Logic Mảng Chung,Logic Nâng cao Tổng quát,Mạch Logic Mảng Tổng quát,D
+"Trong vi xử lý Intel 8085A, tín hiệu ALE được đưa lên mức cao để",Kích hoạt bus dữ liệu để được sử dụng như bus địa chỉ thấp,Để nắm giữ dữ liệu D0-D7 từ bus dữ liệu,Để tắt bus dữ liệu,Để đạt tất cả các chức năng được liệt kê ở trên,A
+"Cho một đặc tính cực cổng SCR là một đường thẳng dài 130. Với tỷ lệ thể tích nguồn kích hoạt là 15 V và sức kháng điện có thể phân tán của cổng cho phép là 0.5W, tính sức kháng nguồn kích hoạt?",111.9 ohm,11.19 ohm,108 ohm,115 ohm,A
+Khái niệm điều khiển V/f của biến tần điều khiển động cơ không đồng bộ dẫn đến,hoạt động mô-men xoắn không đổi,đảo chiều tốc độ,giảm thiểu mất mát từ tính,loại bỏ sóng điện áp biến thiên,A
+"Năng lượng được lưu trữ trong trường từ trong một dây cuộn dài 30 cm và đường kính 3 cm có 1000 vòng dây, mang một dòng điện 10 amp, là","0,015 joule.","0,15 joule.","0,015 joule.","1,15 joule.",B
+"Khi hoạt động trên nguồn cung cấp tần số biến đổi, động cơ AC yêu cầu điện áp biến thiên để",bảo vệ lớp cách điện.,tránh tác động của bão hoà.,nâng cao khả năng của biến tần.,bảo vệ thyristor khỏi dV / dt.,B
+Các cuộn dây nào sau đây là cần thiết trong trường hợp của tất cả các máy điện xoay chiều?,cuộn dây đóng,cuộn dây lap,cuộn dây sóng,cuộn dây kiểu mở,A
+Điều khiển điện áp Giảm căng được sử dụng để tạo ra,Sóng sin,Sóng tam giác,Sóng xén,Cả B và C,D
+Tần số cung cấp thông thường được sử dụng cho việc sưởi ấm dòng xoáy tần số cao là,1 KHz.,5 KHz.,10 MHz.,10 KHz đến 400 KHz.,D
+"Trong chế độ chuyển đổi, một JK flip-flop có","J = 0, K = 0.","J = 1, K = 1.","J = 0, K = 1.","J = 1, K = 0.",B
+Động cơ điện đang trở nên ngày càng phổ biến vì,tất cả các lý do dưới đây.,nó cung cấp sự kiểm soát mượt mà và dễ dàng.,nó rẻ hơn về giá thành.,nó đơn giản và đáng tin cậy.,A
+Một bộ chuyển mạch bước lên có điện áp đầu vào là 110 V và đầu ra là 150 V. Giá trị chu kỳ nhiệm vụ là,"0,32.","0,67.","0,45.","0,27.",B
+Hệ số nhị phân có bao nhiêu chữ số.,0,1,2,10,C
+"Tần số tối đa giới hạn thấp nhất được do cực xuất hiện tại gốc hoặc gần gốc, sau đó loại mạng là",LC.,RL.,RC.,Bất cứ cái nào trong số trên.,C
+Ưu điểm của hệ thống điều khiển mở là/gồm,đơn giản và tiết kiệm.,chính xác.,đáng tin cậy.,tất cả các phương án trên.,A
+"Điện áp gây ra trên cuộn cảm được biểu thị như sau,",tích của độ tự cảm và dòng điện thông qua nó.,tỷ lệ giữa độ tự cảm và dòng điện thông qua nó.,tỷ lệ giữa dòng điện thông qua nó và độ tự cảm của nó.,tích của độ tự cảm và tốc độ thay đổi của dòng điện thông qua nó.,D
+"Nếu muốn chuyển đổi một số thập lục phân sang nhị phân. Với mỗi chữ số thập lục phân, sẽ có bao nhiêu bit",1,2,4,8,C
+Sưởi cách điện bằng dẫn chất đồng truyền nhiệt diễn ra trong,các vật liệu dẫn điện nhưng không có tính từ,các vật liệu dẫn điện có thể là vật liệu từ hoặc không từ,các vật liệu cách điện,các vật liệu dẫn điện và từ.,B
+"Trong máy điện xoay chiều với dây quấn liên tục, số dây dẫn là 100, số đường song song là 10. Tính khoảng cách trung bình giữa các dây dẫn liên tiếp.",10,100,50,1,A
+Điện flux có đơn vị là,Newton,Ampere xoay,Weber,Tesla,C
+"Trong cầu cân bằng, nếu vị trí của bộ đo và nguồn được hoán đổi với nhau thì cầu vẫn giữ nguyên được sự cân bằng. Điều này có thể được giải thích từ định lý nào",Định lý hòa đáp,Định lý Thevinin,Định lý Norton,Định lý đền bù,A
+Một D-flip-flop được cho là trong suốt khi,đầu ra là LOW,đầu ra là HIGH,đầu ra theo clock,đầu ra theo input,D
+Trên màn hình hiện thị Dao động Lissajous có 5 điểm tiếp xúc theo chiều ngang và 2 điểm tiếp xúc theo chiều dọc. Tần số của dòng đầu vào theo chiều ngang là 100 Hz. Tần số của dòng đầu vào theo chiều dọc là,500 Hz.,250 Hz.,400 Hz.,625 Hz.,B
+Điều khiển tốc độ bằng sự thay đổi dòng từ trường dẫn đến kết quả là,động cơ điều khiển công suất không đổi.,động cơ điều khiển mô-men xoắn không đổi.,động cơ điều khiển công suất thay đổi.,không có câu trả lời nào trên.,A
+"Trong các bộ nhớ sau, bộ nhớ nào sử dụng một transistor và một tụ điện làm đơn vị lưu trữ cơ bản",SRAM,DRAM,Cả SRAM và DRAM,Không có,B
+"Cần bao nhiêu bóng đèn, mỗi bóng có độ sáng 300 lumen, để đạt được độ chiếu sáng trung bình là 50 lux trong một phòng hình chữ nhật có diện tích 4m * 3m?",2,4,5,6,A
+Khi đầu ra của hệ thống ảnh hưởng đến lượng đầu vào thì hệ thống đó là,hệ thống điều khiển vòng mở.,hệ thống điều khiển vòng đóng.,cả A và B đều được.,không thuộc các trường hợp trên.,B
+"Tín hiệu điều hòa sin là tín hiệu analog, bởi vì",nó có thể có nhiều giá trị giữa đỉnh âm và đỉnh dương,nó là âm trong một chu kỳ nửa,nó là dương trong một chu kỳ nửa,nó có giá trị dương cũng như giá trị âm,A
+FM đứng cho,điều chế tần số.,phương pháp điều chế tần số.,điều chế tần số nguồn.,điều chế tần số thường xuyên.,B
+Ngăn xếp còn được gọi là,Bộ nhớ FIFO,Bộ nhớ Flash,Bộ nhớ LIFO,Bộ nhớ LILO,C
+"Trong hệ thống Ward-Leonard, giới hạn dưới của tốc độ được áp dụng bởi",Trở kháng trường.,Trở kháng rotor.,Nam châm còn sót lại trên máy phát.,Không có phương án nào đúng.,C
+Dao động Colpitts còn được gọi là,Dao động mạch Tank,Dao động LC,Dao động mạch Resonant,Tất cả các đáp án trên,D
+Một SCR có khả năng chịu được dòng tăng gấp đôi của 3000 A cho nguồn cấp 50 Hz. Dòng tăng gấp đôi trong một chu kỳ sẽ là,1500 A.,6000 A.,"2121,32 A.","4242,64 A.",C
+Phần ALU và điều khiển CPU đều sử dụng vị trí lưu trữ mục đích đặc biệt nào?,Bộ đệm,Mã giải mã,Bộ cộng,Bộ đăng ký,C
+Lỗi hệ thống là,lỗi môi trường.,lỗi quan sát.,lỗi thiết bị.,tất cả các phương án trên.,D
+Có/Chọn những yếu điểm nào của hệ thống điều khiển mở?,Không chính xác.,Không tin cậy.,cả A và B.,không có lựa chọn nào là đúng.,C
+"Khi được đặt ngược, một bóng điện (ràng buộc p-n) hoạt động như",Nút bật,Điốt Zener,Tụ điện,Nút tắt,D
+Hiệu ứng Piezoelectric được thực hiện trong,bộ lọc composite.,bộ lọc tinh thể.,sản phẩm m tạo ra.,nguyên mẫu hằng số k.,B
+Điện trở của dây dẫn phụ thuộc vào,diện tích của dây dẫn.,độ dài của dây dẫn.,loại vật liệu.,không có cái nào trong số này.,C
+Độ nhạy của dụng cụ đo là giá trị nhỏ nhất của biến đổi đo được mà dụng cụ đó có thể phản hồi,độ phân giải.,độ chính xác.,độ chuẩn xác.,độ nhạy cảm.,A
+"Trong truyền thông điện tử, ""AM"" viết tắt của",Sửa đổi Amp,Phương pháp biên độ,Điều chế biên độ,Phương pháp Ampere,C
+Hệ thống nào còn được gọi là hệ thống điều khiển tự động?,Hệ thống điều khiển lặp mở,Hệ thống điều khiển lặp đóng,Cả A hoặc B,Không phải A hoặc B,B
+Một thiết bị PLD kết hợp với một mảng AND cố định và một mảng OR có thể lập trình được được gọi là,PLD,PROM,PAL,PLA,B
+"So với loại dụng cụ có điểm lệch, dụng cụ loại không điểm lệch có",độ nhạy thấp hơn.,tốc độ phản hồi nhanh hơn.,độ chính xác cao hơn.,tất cả các phương án trên đều đúng.,C
+"Khi chiều dài của cáp tăng gấp đôi, dung tích điện C sẽ",giảm một tứ.,giảm một nửa.,tăng gấp đôi.,không đổi.,C
+Các electrons trong vật liệu p-type của bán dẫn được gọi là,được gọi là either minority carriers (nạp tỉ lệ thấp) hoặc majority carriers (nạp tỉ lệ cao),nạp tỉ lệ thấp,nạp tỉ lệ cao,nạp trụ (valance carriers),B
+________ là tạp chất gây hại nhất trong các vật liệu từ.,Cacbon.,Lưu huỳnh.,Oxy.,Nitơ.,A
+Các bộ dao động được điều khiển bởi điện áp thường được sử dụng trong,"Bộ điều chế xung, bộ điều chế tần số, các vòng khóa pha",Bộ điều chế tần số,Các vòng khóa pha,Tất cả các phương án trên,D
+Cung cấp tần số thấp là cần thiết cho các lò nung trực tiếp loại lõi vì,"Với cung cấp tần số bình thường, lực điện động gây ra tác động khuấy động nghiêm trọng vào kim loại chảy.",Điểm cộng hưởng từ mạch chính đến mạch phụ kém.,Cả A và B.,Không có câu trả lời nào ở trên.,C
+"Các đồng hồ cuộn cảm chuyển động, được giảm chấn bởi",khung nhôm của cuộn cảm.,lò xo cuộn cảm được gắn vào bộ chuyển động.,đĩa dòng xoay.,thanh giảm chấn trong buồng kín.,A
+"Trong tương tự lực - điện thế, đại lượng tương đương với phần tử khối lượng là gì?",Trở kháng.,Dòng điện.,Dung tích điện.,Cả ba đáp án trên đều đúng.,B
+Một bộ khóa (latch) có độ nhạy ________,cả tín hiệu cạnh và tín hiệu mức,tín hiệu cạnh,tín hiệu mức,Không có,C
+Cái gì được sử dụng để bảo vệ SCR khỏi dòng quá tải?,CB và máy chắn.,Tản nhiệt.,Mạch Snubber.,Thiết bị kẹp điện áp.,A
+Các lỗi chủ yếu do sai sót của con người là,lỗi to lớn.,lỗi thiết bị.,lỗi quan sát.,lỗi có hệ thống.,A
+Đại lượng tương tự điện cho giảm chấn cơ trong tương tự dòng điện là,sự kháng.,điện dẫn.,tỉ số tự cảm.,tỉ số điện dung.,B
+Đèn nào có chỉ số CRI tốt nhất?,Đèn LED,Đèn huỳnh quang,Đèn bóng đốt,Đèn sodium có áp suất cao,C
+Công suất tỏa ra trong cuộn cảm lý tưởng là,Tối đa,Tối thiểu,Bằng 0,Một giá trị hữu hạn,C
+"Đối với công việc không liên tục, lò nào sau đây phù hợp?",Lò không có lõi.,Lò cung cấp năng lượng gián tiếp.,Cả hai lò trên đều phù hợp.,Không có lò nào phù hợp.,B
+"Trong quá trình hàn điện trở, vật liệu của điện cực nên có",điện dẫn cao hơn.,độ dẫn nhiệt cao hơn.,độ bền đủ để chịu áp lực cao ở nhiệt độ cao.,tất cả các yếu tố trên.,D
+Các thành phần nào sau đây là các thành phần chủ động?,Trở kháng,Bóng đèn,Cả hai,Không có cái nào.,C
+Lợi ích chính của sưởi bằng cách cách điện là,quá trình sưởi xảy ra trực tiếp trong chất liệu.,quá trình sưởi xảy ra do tần số cao.,nó có thể được sử dụng để làm khô các chất nổ.,Không có đáp án nào trên đây.,A
+Các vật liệu được sử dụng trong tản nhiệt nên có,độ dẫn nhiệt cao.,diện tích bề mặt lớn.,điểm nóng chảy cao.,Tất cả các lựa chọn trên.,D
+Nếu dòng điện dẫn sẽ tĩnh và trường đang thay đổi thì sẽ phát sinh điện động trong dây dẫn. Nguyên lý này được gọi là,điện động giả tạo.,điện động động.,điện động tĩnh.,không có cái nào trong số này,C
+"Bốn máy phát xếp chồng nhau giống nhau, mỗi máy có công suất danh định là 20 MVA, điện áp định mức là 11 KV có trở kháng ngắn mạch phụ thuộc vào thời kỳ phụ là 16% đang hoạt động song song. Cấp độ ngắn mạch tại bộ nguồn là",500 MVA,400 MVA,125 MVA,100 MVA,A
+"Theo mô hình Bohr, điện tử chỉ tăng hoặc giảm năng lượng bằng cách",di chuyển nhanh hoặc chậm trên quỹ đạo được phép.,nhảy từ một quỹ đạo được phép sang quỹ đạo khác.,hoàn toàn được loại bỏ khỏi nguyên tử.,nhảy từ một nguyên tử sang một nguyên tử khác.,B
+Bộ đệm ba trạng thái có các trạng thái đầu ra sau đây,"1, 0, trôi","Cao, Thấp, Trôi",Cả A và B,"Đặt, Thiết lập lại, Dừng",C
+"Bằng cách sử dụng các yếu tố nào sau đây, các hệ thống dịch chuyển cơ học được thu được?",yếu tố khối lượng,yếu tố lò xo,yếu tố thấm dầu,tất cả các phương án trên,D
+"Khi nối đồng thời 4 tụ có dung tích mỗi tụ là 40 µF, thì dung tích tương đương của hệ thống sẽ là",160 µF,10 µF,40 µF,5 µF,A
+"Trở kháng của một dây dẫn có đường kính d và chiều dài l là R Ω. Nếu đường kính của dây dẫn bị giảm một nửa và chiều dài của nó được kéo dài gấp đôi, trở kháng sẽ là",R Ω,2R Ω,4R Ω,8R Ω,C
+Một bộ chuyển đổi cầu đầy đủ một pha có thể hoạt động trong chế độ tự động chuyển đổi tải khi tải được thắng lại gồm,RL.,RLC không lắc.,RLC dưới lắc.,RLC vừa phải lắc.,B
+Một vi xử lý là bộ xử lý ALU,và bộ điều khiển trên một chip đơn.,và bộ nhớ trên một chip đơn.,và bộ đăng ký và thiết bị I/O trên một chip đơn.,và bộ đăng ký và bộ điều khiển trên một chip đơn.,D
+"Để đạt được giá trị dung tích cao, hằng số trương năng của chất điện môi cần phải là",thấp,bằng không,cao,bằng một,C
+Phương pháp đo trực tiếp bằng phương pháp lệch là phương pháp phổ biến nhất vì chúng là,tốn ít thời gian nhất.,đơn giản nhất.,đơn giản nhất và tốn ít thời gian nhất.,chính xác nhất.,C
+Các công cụ cơ khí đơn thuần không thể được sử dụng cho các phép đo động vì chúng có,khối lượng trầm lớn.,thời gian phản hồi chậm hơn.,hằng số thời gian lớn.,tất cả các phương án trên.,D
+Lợi ích của điện áp truyền tải cao là/được,Khả năng truyền tải điện năng của đường truyền tăng lên,Tổn thất điện năng trên đường truyền được giảm thiểu,Diện tích mặt cắt và thể tích của dây dẫn được giảm thiểu,Tất cả các phương án trên,D
+"Trong điều kiện quá áp và quá thấp, trở kháng được cung cấp bởi thiết bị kẹp áp là",cao.,thấp.,vừa phải.,vô hạn.,B
+Một sợi dây dài được làm từ một chất dẫn tròn và trơn chạy trên không gian dưới đất (giả sử là một mặt phẳng dẫn điện lớn). Có điện áp cao tồn tại giữa chất dẫn và mặt đất. Dòng điện đi qua dây này gây ra áp suất điện tối đa tại,Bề mặt dưới của chất dẫn.,Bề mặt trên của chất dẫn.,Bề mặt đất.,Chính giữa giữa chất dẫn và mặt đất.,A
+"Trong máy điện xoay chiều, có sử dụng dây quấn sóng 6 cực. Số lượng đường dây song song là?",6,4,2,1,C
+"Trong số các thiết bị sau, thiết bị nào là thiết bị số",Bộ điều chỉnh quạt,Microphone,Hệ số kháng của vật liệu,Công tắc ánh sáng,D
+Công suất tức thời trong cuộn cảm tỉ lệ thuận với,tích của dòng điện tức thời và tốc độ thay đổi dòng điện.,bình phương của dòng điện tức thời.,bình phương của tốc độ thay đổi dòng điện.,nhiệt độ của cuộn cảm.,A
+"Trong những lựa chọn sau, cái nào là bộ biến đổi di chuyển có biến thiên khối lượng?",đồng hồ tốc độ,bộ biến trở,máy đồng bộ,không có lựa chọn nào đúng,B
+"Năm cục tụ mỗi cái đều có giá trị là 5 µF được nối tiếp với nhau, tổng giá trị tụ tương đương của hệ thống là",5 µF,25 µF,10 µF,1 µF,D
+Độ dễ bị tác động Âm là của,các chất không từ.,các chất cấu tạo Điện từ trường hóa học.,các chất từ trường cực lớn.,không thuộc các loại trên.,B
+Một trong các chức năng chính của bộ dao động là gì?,tạo ra dao động sin,tạo ra dạng sóng không sin,tạo ra dao động liên tục ở một biên độ và tần số nhất định,không có đáp án nào ở trên,C
+Bề mặt kim loại cho hàn trở kháng điện phải được,sần sùi.,sạch.,ướt,được tô màu,B
+Dòng nắn của SCR là 20 mA. Dòng giữ của nó sẽ là,23 mA.,40 mA.,10 mA.,60 mA.,C
+"Trong phương pháp tương tự điện áp điện dòng, đại lượng tương tự điện cho khoảng cách (x) là",điện áp.,độ lưu thông.,điện dung.,fluơ.,D
+Phần phản hồi trong một tín hiệu dao động có thể thực hiện bằng cách nào sau đây?,Kết nối điện trở giữa đầu vào và đầu ra,Kết nối điện dung giữa đầu vào và đầu ra,Kết nối cuộn cảm giữa đầu vào và đầu ra,Bất kỳ một hoặc một số phương pháp trên,D
+"Tần số tối thiểu cần thiết để mạch trở nên quan trọng nhất là do điểm số không và có thể xuất hiện tại gốc hoặc gần gốc, sau đó loại mạch là",Mạch LC.,Mạch RC.,Mạch RLC.,Mạch RL.,D
+Giá trị hằng điện trơ của không khí là bao nhiêu?,Nhỏ hơn 1,0.,1.,không có cái nào trong các lựa chọn này.,C
+Biến đổi nhiệt độ là một,Số kỹ thuật số (Digital),Số tương tự (Analog),Cả số kỹ thuật số và số tương tự,Không có,B
+Độ chiếu sáng tại một điểm cách đèn 5 mét là 6 lux. Công suất đèn là,30,140.,150.,200.,C
+"Đối với máy điện xoay chiều, giá trị trở kháng ly tâm và trở kháng tấm dây có giá trị là",cao và cao,cao và thấp,thấp và thấp,thấp và cao,B
+Sự thay đổi diện tích dây dẫn trong trường từ sẽ ảnh hưởng đến,độ khó chịu của dây dẫn.,điện trở của dây dẫn.,Cả (A) và (B) đều như nhau.,không có phương án nào đúng.,C
+"Trong SCR, cái nào được sử dụng để bảo vệ khỏi dV / dt cao?",Mạch snubber.,Cầu chì.,Mạch cân bằng.,Công tắc mạch.,A
+Các tập lệnh trong một chương trình mà không được dịch sang các chỉ thị máy trong quá trình lắp ráp được gọi là gì?,Nhớp,Chỉ thị,Tên biến,Phần tử,B
+Tốc độ truyền dữ liệu trong mạng 4G của viễn thông là,386 kbps - 2 mbps.,2 mbps.,2 mbps - 1 gbps.,100 mbps - 1 gbps.,D
+"Trong số các thành phần sau, thành phần nào là hoạt động?",Nguồn điện áp,Nguồn dòng điện,Cả hai,Không có cái nào.,C
+"Trong tương tự điện, lượng tương tự với hằng số lò xo (K) là",L,R,1/C,C,C
+Một bộ dao động tinh thể quartz bao gồm,chỉ tần số dao động nối tiếp.,chỉ tần số dao động song song.,cả tần số dao động nối tiếp và song song.,không phải tần số dao động nối tiếp hay song song nào.,C
+Các dao động sau đây được sử dụng cho các ứng dụng tần số thấp (LF),Dao động LC,Dao động RC,Cả Dao động LC và RC,Không có,B
+Góc rộng bằng diện tích 2400 cm^2 trên bề mặt của một hình cầu có đường kính 1.2 m là,3 / 2.,1 / 3.,2 / 3.,2 / 5.,C
+Sai số tương đối là giống như,tỷ lệ giữa sai số tuyệt đối và giá trị thực sự.,sai số tuyệt đối.,sai số thực tế.,không có câu trả lời nào trên.,A
+Nếu dòng giữ của một thyristor là 2 mA thì dòng kẹp nên là,0.01 A.,0.002 A.,0.009 A.,0.004 A.,D
+"Trong bộ vi xử lý intel 8085A, chu kỳ máy đầu tiên của một chỉ thị là gì?",Một chu kỳ lấy mã hoạt động,Một chu kỳ đọc bộ nhớ,Một chu kỳ ghi bộ nhớ,Một chu kỳ đọc I/O,A
+Những điều gì sau đây là bất lợi của hệ thống điều khiển vòng khép kín?,Giảm tổng lợi.,Phức tạp và tốn kém.,Phản ứng dao động.,Tất cả các phương án trên.,D
+"Các cực và các không điểm được sắp xếp xen kẽ trên trục số âm, sau đó loại mạng là/gồm",Mạng LC.,Mạng RC.,Mạng RL.,Cả 2 và 3.,D
+Tính từ trường và trường điện từ được sử dụng trong các vật liệu từ trường liên quan đến nhau,theo hàm sin.,không có tính chất phi tuyến.,tuyến tính.,theo hàm bậc hai.,B
+"Để giảm tổn thất dòng xoay, ta sử dụng các đĩa mỏng",tổn thất dòng xoay do hiệu ứng Eddy,tổn thất tụ động,Cả A và B,tổn thất đồng,A
+Một bề mặt kim loại có bán kính 1 mét và mật độ điện tích bề mặt là 20 coulombs / m2 được bao quanh bởi một khối lập phương cạnh 10 m. Tổng lượng điện bức phát ra hướng bên ngoài vuông góc với bề mặt của khối lập phương là,40π coulombs.,80π coulombs.,10π coulombs.,không có phương án nào là đúng.,B
+"Trong hệ thống số nhị phân, chữ số đầu tiên (bit) từ phải qua trái được gọi là","LSB, Bit Ít Quan Trọng Nhất","MSB, Bit Quan Trọng Nhất",Chữ số đầu tiên,Chữ số cuối cùng,A
+"Trong phương pháp đo công suất bằng hai máy đo công suất, nếu chỉ có một máy đo công suất đo được công suất tổng, thì hệ số công suất của hệ thống là",0.,0.5.,1.,không phải là bất kỳ phương án nào trên.,B
+Một công tắc điện áp từ 0 đến 100 V có độ chính xác đảm bảo là 2% của giá trị đo. Điện áp đo bằng công tắc là 75 V. Sai số giới hạn là bao nhiêu phần trăm,"3,33%","2,66%",2%,1%.,B
+Phương pháp nào sau đây được sử dụng cho bù điện áp hoặc điện áp phản ứng,tụ shunt,tụ nối tiếp,điều khiển kích thích phát điện,tất cả các phương án trên,D
+ROM được lập trình trong quá trình sản xuất gọi là,MROM,PROM,EPROM,EEPROM,A
+"Trong 8085, tên của thanh ghi 16 bit là/gồm",con trỏ ngăn xếp.,đếm chương trình.,cả A và B.,không có cái nào trong số này.,C
+Ổn định của đường truyền có thể tăng bằng cách,tụ nối tiếp,tụ song song,cuộn phản kháng,cả A và B,D
+Mạch bù áp dùng với SCR,nối tiếp.,song song.,nối tiếp hoặc song song.,chống song song.,B
+Số vòng trong mô hình Bohr của bất kỳ nguyên tố nào được xác định bởi cái gì?,Số cột trên bảng tuần hoàn.,Khối lượng nguyên tử.,Số hàng trên bảng tuần hoàn.,Số nguyên tử.,C
+Silicon và Germanium là các nguyên tố ________.,ba trị,năm trị,sáu trị,bốn trị,D
+Số chân đầu ra trong vi xử lý 8085 là,27.,40.,21.,19.,A
+Nếu P là công suất của một hệ thống nối sao thì công suất của một hệ thống nối tam giác tương đương sẽ là bao nhiêu?,P,3P,P/3,Không có đáp án nào ở trên,A
+Các bộ dao động nào dễ dàng sản xuất trong một vi mạch đồng bộ?,Bộ dao động tinh thể.,Bộ dao động Hartley.,Bộ dao động Wien bridge.,Bộ dao động nghỉ ngơi.,D
+"Nếu tất cả các yếu tố trong mạng nhất định đều tuyến tính, thì định lý siêu hợp thành sẽ được áp dụng khi sóng kích thích là",Chỉ DC,Chỉ AC,AC hoặc DC,Một xung,C
+Hệ số phản hồi của bộ dao động Wien sử dụng Op-Amp là,1/3,1/4,1/2,1,C
+"Độ dài chu kỳ xe buýt trong 8086/8088 là bốn chu kỳ đồng hồ, T1, T2, T3, T4 và một số chu kỳ đồng hồ trạng thái chờ xác định được đánh dấu bằng Tw. Các trạng thái chờ luôn được chèn giữa",T1 & T2,T2 & T3,T3 & T4,T4 & T1,C
+Trong số những đồng phân không phải là dao động sin?,Dao động LC,Dao động RC phase shift,Dao động thư giãn,Dao động tinh thể,C
+"Một sợi dây dẫn điện được uốn thành hình vòng tròn. Khi đó, trường từ xung quanh từng phần của dây sẽ là",song song với mặt phẳng của dây.,vuông góc với chu vi của dây.,song song với nửa phần và vuông góc với nửa phần còn lại.,không thuộc các trường hợp trên.,A

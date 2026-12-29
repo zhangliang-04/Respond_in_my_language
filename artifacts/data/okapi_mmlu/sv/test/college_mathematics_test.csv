@@ -1,0 +1,143 @@
+"Låt k vara antalet reella lösningar av ekvationen e^x + x - 2 = 0 i intervallet [0, 1], och låt n vara antalet reella lösningar som inte är i [0, 1]. Vilket av följande påståenden är sant?",k = 0 och n = 1,k = 1 och n = 0,k = n = 1,k > 1,B
+"Upp till isomorfi, hur många additiva abelska grupper G av ordning 16 har egenskapen att x + x + x + x = 0 för varje x i G?",0,1,2,3,D
+"Anta att P är mängden av polynom med koefficienter i Z_5 och grad mindre än eller lika med 7. Om operatorn D skickar p(x) i P till dess derivat p′(x), vad är dimensionerna på nollrummet n och räckvidden r av D?",n = 1 och r = 6,n = 1 och r = 7,n = 2 och r = 5,n = 2 och r = 6,D
+Det kortaste avståndet från kurvan xy = 8 till ursprunget är,4,8,16,2sqrt(2),A
+"Det finns 25 resväskor, varav 5 är skadade. Tre resväskor väljs slumpmässigt. Vad är sannolikheten att exakt 2 är skadade?",2/69,1/30,2/23,12/125,C
+"Låt (Z_{10}, +, x) vara ringen av heltal modulo 10, och låt S vara delmängden av Z_{10} representerad av {0, 2, 4, 6, 8}. Vilket av följande påståenden är FALSE?","(S, +, x) är sluten under addition modulo 10.","(S, +, x) är sluten under multiplikation modulo 10.","(S, +, x) har en identitet under addition modulo 10.","(S, +, x) har ingen identitet under multiplikation modulo 10.",D
+"En stege med en längd på 9 meter lutande mot en vertikal mur på plan mark. När stegens nedre ände rör sig bort från muren med en konstant hastighet av 2 meter per sekund glider stegens övre ände ner längs med muren. Hur snabbt, i meter per sekund, kommer stegens övre ände att glida ner när stegens övre ände är 3 meter över marken?",12*sqrt(2),6*sqrt(2),4*sqrt(2),1/(2*sqrt(2)),C
+Betänk en segment av längd 10. Punkterna A och B väljs slumpmässigt så att A och B delar segmentet i tre mindre segment. Vad är sannolikheten att de tre mindre segmenten kan bilda sidorna av en triangel?,0,10%,25%,50%,C
+"Låt V vara ett ändligtdimensionellt reellt vektorrum och låt P vara en linjär transformation av V så att P^2 = P. Vilket av följande måste vara sant?
+I. P är inverterbar.
+II. P är diagonaliserbar.
+III. P är antingen identitetstransformationen eller nolltransformationen.",Inget,Endast I,Endast II,Endast III,C
+Vilket av följande påståenden är sant?,Varje kompakt rum är komplett,Varje komplett rum är kompakt,Ingen av ovanstående påståenden är sanna.,Både påstående (a) och (b) är sanna.,A
+En diskret graf är komplett om det finns en kant som förbinder varje par av hörn. Hur många kanter har en komplett graf med 10 hörn?,10,20,25,45,D
+"Anta att X är en diskret slumpvariabel på mängden av positiva heltal sådan att sannolikheten att X = n är 1/2^n för varje positivt heltal n. Om Y är en slumpvariabel med samma sannolikhetsfördelning och X och Y är oberoende, vad är sannolikheten att värdet av åtminstone en av variablerna X och Y är större än 3?",1/64,15/64,1/4,3/8,B
+Låt V och W vara 4-dimensionella delrum av ett 7-dimensionellt vektorrum X. Vilken av följande dimensioner kan INTE vara dimensionen på delrummet V skär W?,0,1,2,3,A
+"En stor klass ska delas upp i lag och varje elev måste vara medlem i exakt ett lag. Varje elev ogillar dock tre av sina klasskamrater. Otympati mellan elever behöver inte vara ömsesidig. Om lagen inte behöver vara lika stora, hur många måste skapas så att ingen elev är lagkamrat med någon de ogillar?",4,7,10,13,B
+Sofia och Tess kommer slumpmässigt välja en av de 10 heltalen från 1 till 10. Vad är sannolikheten att inget av de valda heltalen är kvadraten på det andra?,"0,64","0,72","0,81","0,95",D
+"Låt K vara en icke-tom delmängd av R^n, där n > 1. Vilka av följande påståenden måste vara sanna?
+I. Om K är kompakt är varje kontinuerlig funktion med värdemängd över reella tal definierad på K begränsad.
+II. Om varje kontinuerlig funktion med värdemängd över reella tal definierad på K är begränsad, är K kompakt.
+III. Om K är kompakt, är K sammanhängande.",Endast I,Endast II,Endast III,Både I och II,D
+"Antag att V är en verklig vektorrum med ändlig dimension n. Kalla mängden av matriser från V till sig själv M(V). Låt T vara i M(V). Betrakta de två delrummen U = {X ∈ M(V) : TX = XT} och W = {TX − XT : X ∈ M(V)}. Vilket av följande måste vara SANT?
+I. Om V har en bas som bara innehåller egenväktorer för T är U = M(V).
+II. dim (U) + dim (W) = n^2
+III. dim (U) < n",Endast I,Endast II,Endast III,I och II endast,B
+"Låt F vara en konstant enhetskraft som är parallell med vektorn (-1, 0, 1) i xyz-rymden. Vad är arbetet som utförs av F på en partikel som rör sig längs vägen given av (t, t^2, t^3) mellan tid t=0 och tid t=1?",-1/4,-1/(4sqrt(2)),0,sqrt(2),C
+"Låt X vara en topologisk rymd, och låt A, B och C vara icke-tomma delmängder av X sådana att A &#8834; B &#8834; C; det vill säga A är en korrekt delmängd av B och B är en korrekt delmängd av C. Vilken av följande påståenden är sant eller är de sanna?
+I. Om A och C är sammanhängande, då är B sammanhängande.
+II. Om A och C är kompakta, då är B kompakt.
+III. Om A och C är Hausdorff, då är B Hausdorff.",Endast I och II,Endast III,Endast I och III,"I, II och III",D
+"Låt x_1 = 1 och x_(n+1) = sqrt(3+2x_n) för alla positiva heltal n. Om man antar att {x_n} konvergerar, så är lim x_n =",3,e,sqrt(5),0,A
+"Om v är en egenvector till en inverterbar matris A, vilket av följande påståenden om I är nödvändigtvis sant?
+I. v är också en egenvector till 2A.
+II. v är också en egenvector till A^2.
+III. v är också en egenvector till A^-1.",Endast I,Endast II,Endast III,"I, II, och III",D
+För hur många positiva heltal k slutar den vanliga decimalrepresentationen av heltalen k! i exakt 99 nollor?,Ingen,En,Fyra,Fem,D
+"Låt R vara en ring med en multiplikativ enhet. Om U är en additiv undergrupp av R sådan att ur ingår i U för alla u i U och för alla r i R, då sägs att U är en högerideal av R. Om R har exakt två högerideal, vilket av följande kan vara sant?
+I. R är kommutativt.
+II. R är en divisionsring (det vill säga alla element förutom den additiva identiteten har multiplikativa inverser).
+III. R är oändligt.",Endast I,Endast II,Endast III,Både I och II,B
+"En sexsidig tärning (vars sidor numreras 1 till 6 som vanligt) är känt för att vara förfalskad: Sannolikheten att rulla ett jämnt nummer är dubbelt så stor som sannolikheten att rulla ett udda nummer. Vad är sannolikheten att om denna tärning kastas två gånger, kommer den första rullen att vara en 5 och den andra rullen kommer att vara en 6?",2/81,1/18,2/27,1/9,A
+Uttalande 1 | Anta att {s_n} och {t_n} är följder av komplexa tal sådana att lim_n→∞ s_n = s och lim_n→∞ tn = t. lim_n→∞ s_nt_n = st. Uttalande 2 | Det finns en bunden följd av reella tal utan konvergent delföljd.,"Sant, Sant","Sant, Falskt","Falskt, Sant","Falskt, Falskt",B
+"Definiera en binär operation på Z, mängden av heltal, genom ekvationen m • n = m + n + mn. Vilka av
+deföljande påståenden är sanna om den binära strukturen (Z, • )?
+I. Denna struktur är inte en grupp eftersom operationen inte är associativ.
+II. Denna struktur är inte en grupp eftersom det inte finns något enhetselement.
+III. Denna struktur är inte en grupp eftersom inte alla element har en invers.
+IV. Denna struktur är en grupp.",Endast I och II,Endast I och III,Endast II och III,Endast III,D
+"Det tar Kate k dagar att skriva en GRE matematik övningstest. Det tar John j dagar att skriva en GRE matematik övningstest. Om Kate och John arbetar med en övningstest i alternerande 2-dagars skift tar det dem 10 dagar när Kate börjar och 10,5 dagar när John börjar. Hur lång tid skulle det ta de två att slutföra en övningstest om Kate och John arbetade samtidigt?",9/2 dagar,5 dagar,41/8 dagar,36/7 dagar,D
+Vad är den största tänkbara arean av en triangulär region med en hörn vid centrum av en cirkel med radie 1 och de andra två hörnen på cirkeln?,1/2,1,sqrt(2),pi,A
+"Låt f(x,y) = x^2 - 2xy + y^3 för alla reella x och y. Vilket av följande påståenden är sant?",f har alla sina relativa extrempunkter på linjen x = y.,f har alla sina relativa extrempunkter på parabeln x = y^2.,"f har en relativa minimum vid (0, 0).","f har en absolut minimum vid (2/3, 2/3).",A
+Vad är den största ordningen på ett element i gruppen av permutationer av 5 objekt?,5,6,12,15,B
+"S(n) är en påstående om positiva heltal n så att när S(k) är sant, måste S(k + 1) också vara sant. Dessutom finns det något positivt heltal n0 så att S(n0) inte är sant. Av följande, vilken är den starkaste slutsatsen som kan dras?",S(n0 + 1) är inte sant.,S(n0 - 1) är inte sant.,S(n) är inte sant för något n <= n0,S(n) är inte sant för något n >= n0,C
+"I ett rymdkoordinatsystem, vilka är koordinaterna för den punkt på planet 2x + y + 3z = 3 som är närmast ursprunget?","(0, 0, 1)","(3/7, 3/14, 9/14)","(7/15, 8/15, 1/15)","(5/6, 1/3, 1/3)",B
+För vilka heltal n sådana att 3 <= n <= 11 finns det endast en grupp av ordning n (upp till isomorfi)?,För inget sådant heltal n,"För endast 3, 5, 7 och 11","För endast 3, 5, 7, 9 och 11","För endast 4, 6, 8 och 10",B
+En träd är en sammanhängande graf utan cykler. Hur många icke-isomorfa träd med 5 hörn finns det?,1,2,3,4,C
+"Anta att A och B är n x n inverterbara matriser, där n > 1, och I är n x n identitetsmatrisen. Om A och B är liknande matriser, vilka av följande påståenden måste vara sanna?	I. A - 2I och B - 2I är liknande matriser. II. A och B har samma spår.	 III. A^-1 och B^-1 är liknande matriser.",Endast I,Endast II,Endast III,"I, II och III",D
+Låt C vara cirkeln i yz-planet vars ekvation är (y - 3)^2 + z^2 = 1. Om C roteras runt z-axeln är den yta som genereras en torus. Vad är ekvationen för denna torus?,x^2 + y^2 + z^2 + 8 = 6y,(x^2 + y^2 + z^2)^2 = 8 + 36(x^2 + z^2),(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + z^2),(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2),D
+Vilket av följande är en ekvation för linjen tangent till grafen av y = x + e^x vid x = 0?,y = 2x + 1,y = 2x,y = x + 2,y = x + 1,A
+"Låt V vara den reella vektorrummet av alla reella 2 x 3 matriser, och låt W vara den reella vektorrummet av alla reella 4 x 1 kolonnvektorer. Om T är en linjär transformation från V till W, vad är dimensionen på delrumskärnan av T?",2,3,4,5,A
+Uttalande 1 | Anta att ∑|a_i| divergerar och ∑ a_i = 2. Det finns en omfördelning a_i_k av termerna sådan att ∑ a_i_k = 4. Uttalande 2 | Det finns metriska rymder X och Y med X sluten och begränsad och en kontinuerlig avbildning f : X → Y sådan att f(X) INTE är ”stängd och begränsad”.,"Sant, Sant","Sant, Falskt","Falskt, Sant","Falskt, Falskt",A
+Det maximala antalet spetsvinklar i en konvex 10-hörning i det euklidiska planet är,1,2,3,4,C
+"Om f(z) är en analytisk funktion som kartlägger hela den ändliga komplexa planet till den reella axeln, måste den imaginära axeln kartläggas till",hela den reella axeln,en punkt,en stråle,ett öppet ändligt intervall,B
+"En grupp G där (ab)^2 = a^2b^2 för alla a, b i G är nödvändigtvis",ändlig,cyklisk,av ordning två,abelsk,D
+"Om f är en kontinuerligt differentierbar reell funktion som är definierad på det öppna intervallet (-1, 4) sådan att f(3) = 5 och f'(x) ≥ -1 för alla x, vad är det största möjliga värdet av f(0)?",3,4,5,8,D
+"Anta att A och B är n × n matriser med reella tal. Vilket av följande påståenden är SANT?
+I. Spåret av A^2 är icke-negativt.
+II. Om A^2 = A så är spåret av A icke-negativt.
+III. Spåret av AB är produkten av spåren av A och B.",Endast II,Endast III,I och II endast,II och III endast,A
+Vilket är enhetssiffran i det standardiserade decimaltalet av talet 7^25?,1,3,5,7,D
+"Uttryck 1 | f : X → Y är kontinuerlig och X är kompakt. f måste vara enhetligt kontinuerlig. Uttryck 2 | Om f(x), g(x) : R → R har derivering i varje punkt, måste f(g(x)) ha derivering i varje punkt.","Sant, Sant","Sant, Falskt","Falskt, Sant","Falskt, Falskt",A
+Området begränsat av kurvorna y = x och y = x^2 i första kvadranten i xy-planet roteras kring y-axeln. Volymen av det resulterande rotationskroppen är,π/12,π/6,π/3,2π/3,B
+"På xy-planet har kurvan med parametriska ekvationer x = cos t och y = sin t, 0 <= t <= pi, längd.",3,pi,3pi,3/2,B
+"Vilka av följande intervall är giltiga konvergensintervall för en potensserie?
+(I) [−1, 3)
+(II) (−∞, 0]
+(III) [2, 2] ∪ [3, 3]
+(IV) (−∞,∞)",Endast (II),Endast (IV),(I) och (IV),(II) och (III),C
+"Om f: R -> R är en begränsad funktion som är Lebesgue integrerbar, vilket av följande måste vara sant?",f är Riemann integrerbar.,Det finns inte en räknebar oändlig E av R så att f är icke-differentierbar vid varje x \in E.,Det finns inte en överräknelig delmängd E av R så att f är icke-differentierbar vid varje x \in E.,Ingen av ovanstående.,D
+"I xy-planet, grafen av x^(log y) = y^log x är",första kvadranten utanför origo,en sluten kurva,en stråle i första kvadranten utanför origo,en enda punkt,A
+För vilket p är normen ||x||_p uttryckbar som en inre produkt?,1,2,p >= 1,oändlighet,B
+"Låt S vara en kompakt topologisk rymd, låt T vara en topologisk rymd och låt f vara en funktion från S på T. Av följande villkor på f, vilket är det svagaste villkoret som är tillräckligt för att säkerställa kompaktheten av T?",f är en homeomorfism.,f är kontinuerlig och injektiv,f är kontinuerlig.,f är injektiv,C
+Vad är arean av en liksidig triangel vars inskrivna cirkel har radie 2?,12,16,12*sqrt(3),16*sqrt(3),C
+För vilket värde av n finns det exakt två abelianska grupper av ordning n upp till isomorfism?,4,7,8,12,A
+"Vilket av följande är inte alltid sant för x, y, z ∈ R^k?",|x| ≥ 0,|x · y| ≤ |x||y|,|x| = 0 om och endast om x = 0,|x + y| = |x| + |y|,D
+"Låt V vara vektorrummet, under de vanliga operationerna, av reella polynom som är av grad högst 3. Låt W vara delrummet av alla polynom p (x) i V sådana att p (0) = p(1) = p(-1) = 0. Då är dim V + dim W",4,5,6,7,B
+"Om V och W är 2-dimensionella delrum av R^4, vilka är de möjliga dimensionerna av delrummet V snitt W?",Endast 1,Endast 2,Endast 0 och 1,"Endast 0, 1 och 2",D
+"Kurvorna y = (sin x + cos x)^4 och y = (sin x - cos x)^4 skär varandra vid x = 0. Om a är det minsta positiva värdet på x där dessa kurvor skär varandra nästa gång, bestäm arean mellan dessa kurvor från x = 0 till x = a.",2,π,4,3π/2,C
+"Om f är en linjär transformation från planet till de reella talen och om f(1, 1) = 1 och f(-1, 0) = 2, då f(3, 5) =",9,8,0,-5,A
+Hur många reella rötter har polynomet 2x^5 + 8x - 7?,Ingen,En,Två,Tre,B
+"En matematikavdelning på ett universitet har 10 professorer och kommer att erbjuda 20 olika kurser nästa termin. Varje professor kommer att tilldelas att undervisa exakt 2 av kurserna och varje kurs kommer ha exakt en professor tilldelad att undervisa den. Om varje professor kan tilldelas att undervisa vilken kurs som helst, hur många olika fullständiga tilldelningar av de 10 professorerna till de 20 kurserna är möjliga?",20!/2^(10),10!/2^9,10^(20) - 2^(10),10^(20) - 100,A
+Vilka av följande påståenden är sanna:,"Det är möjligt att placera en linjär ordning relation ≤ på de komplexa talen C så att (C, +, ×, ≤) inte är ett ordnat fält.","Det är möjligt att placera en linjär ordning relation på de komplexa talen C som gör (C, +, ×, ≤) till ett ordnat fält.",Varken (a) eller (b),Både (a) och (b).,A
+I ett spel turas två spelare om att kasta en rättvis slant; vinnaren är den första som kastar en krona. Sannolikheten att spelaren som gör det första kastet vinner spelet är,1/4,1/3,1/2,2/3,D
+Vilken av följande är INTE en grupp?,Heltalen under addition,De icke-noll skilda heltalen under multiplikation,De icke-noll skilda reella talen under multiplikation,De komplexa talen under addition,B
+Låt x och y vara positiva heltal sådana att 3x + 7y är delbart med 11. Vilket av följande alternativ måste också vara delbart med 11?,4x + 6y,x + y + 5,9x + 4y,4x - 9y,D
+"Vad är det minsta värdet på uttrycket x + 4z som en funktion definierad på R^3, med hänsyn till villkoret x^2 + y^2 + z^2 <= 2?",0,-2,-sqrt(34),-sqrt(35),C
+"Låt R vara en ring och låt U och V vara (tvåsidiga) ideal i R. Vilka av följande måste också vara ideal i R?
+I. {u + v: u \in och v\in V}
+II. {uv: u \in U och v\in V}
+III. {x: x \in U och x \in V}",Endast II,Endast III,I och II endast,I och III endast,D
+Området som begränsas av x-axeln och funktionen f(x) = x / (1 + x^3) roteras runt x-axeln. Vad är volymen av den genererade solida?,π/3,π/4,π,2π,A
+Antag att det idag är onsdag. Vilken dag i veckan blir det om 10^(10^(10)) dagar från nu?,Söndag,Måndag,Tisdag,Onsdag,A
+"Vatten droppar ut ur ett hål vid toppen av en upp-och-nedvänd kon med hastigheten 3 cm^3 per minut. Konens höjd och radie är 2 cm respektive 1 cm. Vilken hastighet ändras höjden på vattnet med när vattennivån är en halv cm under toppen av konen? En kon har volymen V = (π/3)*r^2*h, där r är konens radie och h är konens höjd.",−48/π cm/min,−4/(3π) cm/min,−8/(3π) cm/min,−16/(3π) cm/min,D
+"Överväg systemet av linjära ekvationer
+w + 3x + 2y + 2z = 0
+w + 4x + y = 0
+3w + 5x + 10 y + 14z = 0
+2w + 5x + 5y + 6z = 0
+med lösningar av formen (w, x, y, z), där w, x, y och z är reella. Vilket av följande påståenden är FALSKT?",Systemet är samstämmigt.,Systemet har oändligt många lösningar.,Summan av vilka två lösningar som helst är en lösning.,"Varje lösning är en skalär produkt av (-5, 1, 1, 0).",D
+"Om c > 0 och f(x) = e^x - cx för alla reella tal x, då är det minsta värdet på f",f(c),f(e^c),f(1/c),f(log c),D
+"Anta att A är en 3 × 3 matris sådan att det(A − λI) = −λ^3 + 3λ^2 + λ − 3, där I är identitetsmatrisen 3 × 3. Vilka av följande påståenden är SANT om A?
+I. Spåret av A är 3.
+II. Determinanten av A är −3.
+III. Matrisen A har egenvärden −3 och 1.",Endast I,Endast II,Endast III,Endast I och II,D
+Låt y = f(x) vara en lösning till differensekvationen x dy + (y - xe^x) dx = 0 där y = x när x = 1. Vad är värdet av f(2)?,1/(2e),1/e,e^2/2,2e,C
+"En rättvis slant ska kastas 100 gånger, med varje kast som resulterar i en krona eller klave. Om H är det totala antalet kronor och T är det totala antalet klaver, vilket av följande händelser har störst sannolikhet?",H = 50,T >= 60,51 <= H <= 55,H >= 48 and T >= 48,D
+"Uttalande 1 | Anta att f : [a, b] är en funktion och anta att f har en lokalt maximal punkt. Måste f'(x) finnas och vara lika med 0? Uttalande 2 | Det finns icke-konstanta kontinuerliga kartor från R till Q.","Sant, Sant","Sant, Falskt","Falskt, Sant","Falskt, Falskt",D
+"Låt I != A != -I, där I är identitetsmatrisen och A är en riktig 2 x 2 matris. Om A = A^(-1), då är spåret av A",2,1,0,-1,C
+"Ett totalt av x fot staket ska bilda tre sidor av en nivå rektangulär trädgård. Vad är den maximala möjliga ytan på trädgården, i termer av x ?",x^2/9,x^2/8,x^2/4,x^2,B
+"Uttalande 1 | Om A är sammanhängande, måste A:s slutna mängd vara sammanhängande. Uttalande 2 | Varje kontinuerlig funktion f: (0, 1) → (0, 1) har en fixpunkt.","Sant, Sant","Sant, Falskt","Falskt, Sant","Falskt, Falskt",B
+Vilket av följande set har störst kardinalitet?,R,Mängden av alla funktioner från Z till Z,"Mängden av alla funktioner från R till {0, 1}",Mängden av alla ändliga delmängder av R,C
+"Låt f(x) vara en funktion vars graf passerar genom origo. Om f(2n) = n^2 + f[2(n - 1)] för varje heltal n, vad är värdet av f(8)?",24,30,32,36,B
+Hur många strukturellt distinkta abelska grupper har ordningen 72?,4,6,8,9,B
+"Om den ändliga gruppen G innehåller en delgrupp av ordning sju men inget element (förutom enhetselementet) är sin egen invers, då kan ordningen av G vara",27,28,35,37,C
+"Låt f(x, y) = x^3 + y^3 + 3xy för alla reella x och y. Då finns det distinkta punkter P och Q så att f har en",lokal maximum vid P och vid Q,sadelpunkt vid P och vid Q,lokal maximum vid P och en sadelpunkt vid Q,lokal minimum vid P och en sadelpunkt vid Q,C
+"Om A är en delmängd av den reella linjen R och A innehåller varje rationellt tal, vilket av följande måste vara sant?","Om A är öppen, då A = R.","Om A är sluten, då A = R.","Om A är icke-uppräknelig, då A = R.","Om A är icke-uppräknelig, då är A öppen.",B
+Låt M vara en 5x5-matris med reella tal. Exakt fyra av följande fem villkor för M är ekvivalenta med varandra. Vilket av de fem villkoren är inte ekvivalent till något av de andra fyra?,"För vilka två olika kolumnvektorer u och v av M är mängden {u, v} linjärt oberoende.",Det homogena systemet Mx = 0 har endast den triviala lösningen.,Systemet av ekvationer Mx = b har en unik lösning för varje 5 x 1 kolonnvektor b med reella tal.,Determinanten av M är annorlunda än noll.,A
+Hur många positiva tal x uppfyller ekvationen cos(97x) = x?,1,15,31,49,C
+För vilka av följande ringar är det möjligt att produkten av två icke-noll element blir noll?,Ring av komplexa tal,Ring av heltal modulo 11,"Ring av kontinuerliga reella funktioner på [0, 1]",Ring {a + b * sqrt(2) : a och b är rationella tal},C
+Avbildningen x -> axa^2 av en grupp G i sig själv är en homomorfism om och endast om,G är abelsk,G = {e},a^3 = e,a^2 = a,C
+"Om A är en 2 × 2 matris vars (i, j)-post är lika med i + j, och B är en 3 × 3 matris vars (i, j)-post är lika med i + j, hitta värdet av summan detA + detB.",-2,-1,0,2,B
+"Om f : (0, 1) → (0, 1], vilket av följande skulle då kunna vara SANNT?
+I. f är ett-för-ett och på.
+II. Bilden av f är kompakt.
+III. f är kontinuerlig, ett-för-ett och på.",Endast I,Endast II,I och II endast,I och III endast,C
+"Om ett reellt tal x väljs slumpmässigt i intervallet [0, 3], och ett reellt tal y väljs slumpmässigt i intervallet [0, 4], vad är sannolikheten att x < y?",1/2,7/12,5/8,2/3,C
+"Sannolikheten att en punkt (x, y) i R^2 väljs enligt ett uniformt slumpmässigt fördelning inom området beskrivet av ojämlikheten 0 < |x| + |y| < 1. Vad är sannolikheten att 2(x + y) > 1?",0,1/4,sqrt(2)/4,1/sqrt(2),B
+"Om U och V är 3-dimensionella delrum av R^5, vilka är de möjliga dimensionerna av U ∩ V?",0,1,0 eller 1,"1, 2 eller 3",D
+"Låt S vara delmängden av R^2 som består av alla punkter (x, y) i enhetliga kvadraten [0, 1] × [0, 1] för vilka x eller y, eller båda, är irrationella. Med avseende på standardtopologin på R^2 är S",stängd,öppen,sammanhängande,totalt diskret,C
+Vilken av följande cirklar har det största antalet skärningspunkter med parabeln x^2 = y + 4?,x^2 + y^2 = 1,x^2 + y^2 = 2,x^2 + y^2 = 9,x^2 + y^2 = 16,C
+X är en ändlig mängd med följande egenskap: Antalet delmängder av X som innehåller exakt 3 element är 14 mer än antalet delmängder av X som innehåller exakt 2 element. Hur många delmängder av X innehåller exakt 4 element?,24,25,28,35,D
+"Låt T: R^2 -> R^2 vara linjärtransformationen som avbildar punkten (1, 2) till (2, 3) och punkten (-1, 2) till (2, -3). Vilken punkt avbildar T punkten (2, 1) till?","(1, 6)","(-1, 4)","(3, 2)","(-4, 3)",A

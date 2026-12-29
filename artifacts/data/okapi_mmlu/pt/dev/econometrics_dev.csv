@@ -1,0 +1,17 @@
+"Para um processo autoregressivo estacionário, choques irão",Eventualmente desaparecer,Persistir indefinidamente,Crescer exponencialmente,Nunca ocorrer,A
+"Considere o seguinte modelo AR(1) com distúrbios tendo média zero e variância unitária
+
+yt = 0.2 + 0.4 yt-1 + ut
+
+A média (incondicional) de y será dada por",0.2,0.4,0.5,0.33,D
+"Suponha que uma estatística de teste tenha associada a ela um valor p de 0,08. Qual das seguintes afirmações é verdadeira?
+
+(i) Se o tamanho do teste fosse exatamente 8%, ficaríamos indiferentes em rejeitar ou não rejeitar a hipótese nula
+
+(ii) A hipótese nula seria rejeitada se um tamanho de teste de 10% fosse usado
+
+(iii) A hipótese nula não seria rejeitada se um tamanho de teste de 1% fosse usado
+
+(iv) A hipótese nula seria rejeitada se um tamanho de teste de 5% fosse usado.",(ii) e (iv) somente,(i) e (iii) somente,"(i), (ii) e (iii) somente","(i), (ii), (iii) e (iv)",C
+"Quais seriam as consequências para o estimador OLS se a heteroscedasticidade estiver presente em um modelo de regressão, mas for ignorada?",Ficará enviesado,Ficará inconsistente,Será ineficiente,"Todas as alternativas (a), (b) e (c) serão verdadeiras.",C
+"Suponha agora que um pesquisador deseja usar critérios de informação para determinar o comprimento de defasagem ótimo para um VAR. 500 observações estão disponíveis para o VAR bivariado, e os valores do determinante da matriz de variância-covariância de resíduos são 0,0336, 0,0169, 0,0084 e 0,0062 para 1, 2, 3 e 4 defasagens, respectivamente. Qual é a ordem do modelo ótimo de acordo com o critério de informação de Akaike?",1 defasagem,2 defasagens,3 defasagens,4 defasagens,C
